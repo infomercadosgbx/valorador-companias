@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "generado": "2026-11-28T00:38:34+00:00",
+ "generado": "2026-11-30T08:50:13+00:00",
  "grupos": {
   "bolsa": "Bolsa",
   "volatilidad": "Volatilidad y divisas",
@@ -330,17 +330,13 @@
    "unidad": "pts",
    "fuente": "Cboe",
    "corto": "Cboe · S&P 500 a 30 días",
-   "valor": 26.8,
-   "anterior": 28.29,
-   "fecha": "2026-11-26",
+   "valor": 23.81,
+   "anterior": 26.8,
+   "fecha": "2026-11-27",
    "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-   "var": -1.49,
-   "var_pct": -5.27,
+   "var": -2.99,
+   "var_pct": -11.16,
    "serie": [
-    [
-     "2026-08-28",
-     14.43
-    ],
     [
      "2026-08-31",
      14.92
@@ -596,6 +592,10 @@
     [
      "2026-11-26",
      26.8
+    ],
+    [
+     "2026-11-27",
+     23.81
     ]
    ]
   },
@@ -2003,12 +2003,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1.0935,
-   "anterior": 1.0935,
-   "fecha": "2026-11-28",
+   "valor": 1.092,
+   "anterior": 1.0939,
+   "fecha": "2026-11-30",
    "url": "https://twelvedata.com/",
-   "var": -0.0,
-   "var_pct": -0.0
+   "var": -0.0018,
+   "var_pct": -0.17
   },
   {
    "id": "usdjpy",
@@ -2019,12 +2019,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 159.5614,
-   "anterior": 159.5682,
-   "fecha": "2026-11-28",
+   "valor": 159.6741,
+   "anterior": 159.5805,
+   "fecha": "2026-11-30",
    "url": "https://twelvedata.com/",
-   "var": -0.0068,
-   "var_pct": -0.0
+   "var": 0.0936,
+   "var_pct": 0.06
   },
   {
    "id": "gbpusd",
@@ -2035,12 +2035,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1.3102,
-   "anterior": 1.3097,
-   "fecha": "2026-11-28",
+   "valor": 1.3083,
+   "anterior": 1.3105,
+   "fecha": "2026-11-30",
    "url": "https://twelvedata.com/",
-   "var": 0.0005,
-   "var_pct": 0.04
+   "var": -0.0022,
+   "var_pct": -0.16
   },
   {
    "id": "usdcny",
@@ -2051,12 +2051,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 6.6573,
-   "anterior": 6.6575,
-   "fecha": "2026-11-28",
+   "valor": 6.6531,
+   "anterior": 6.6626,
+   "fecha": "2026-11-30",
    "url": "https://twelvedata.com/",
-   "var": -0.0002,
-   "var_pct": -0.0
+   "var": -0.0095,
+   "var_pct": -0.14
   },
   {
    "id": "us3m",
@@ -4621,12 +4621,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 3654.5645,
-   "anterior": 3654.3981,
-   "fecha": "2026-11-28",
+   "valor": 3656.1488,
+   "anterior": 3654.5572,
+   "fecha": "2026-11-30",
    "url": "https://twelvedata.com/",
-   "var": 0.1664,
-   "var_pct": 0.0
+   "var": 1.5916,
+   "var_pct": 0.04
   },
   {
    "id": "plata",
@@ -5544,12 +5544,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 59956.48,
-   "anterior": 59923.1,
-   "fecha": "2026-11-28",
+   "valor": 59605.4,
+   "anterior": 60013.02,
+   "fecha": "2026-11-30",
    "url": "https://twelvedata.com/",
-   "var": 33.38,
-   "var_pct": 0.06
+   "var": -407.62,
+   "var_pct": -0.68
   },
   {
    "id": "ethereum",
@@ -5560,12 +5560,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1664.64,
-   "anterior": 1662.48,
-   "fecha": "2026-11-28",
+   "valor": 1661.55,
+   "anterior": 1656.21,
+   "fecha": "2026-11-30",
    "url": "https://twelvedata.com/",
-   "var": 2.16,
-   "var_pct": 0.13
+   "var": 5.34,
+   "var_pct": 0.32
   }
  ],
  "sentimiento": {
@@ -5579,7 +5579,7 @@
    "url": "https://www.financialresearch.gov/financial-stress-index/"
   },
   "miedo_codicia": {
-   "valor": 12.5,
+   "valor": 15.7,
    "etiqueta": "Miedo extremo",
    "fecha": "2026-11-27",
    "n_componentes": 5,
@@ -5610,9 +5610,9 @@
      "id": "volatilidad",
      "nombre": "Volatilidad",
      "descripcion": "VIX frente a su media de 50 sesiones. Si sube por encima, miedo.",
-     "puntuacion": 6.2,
+     "puntuacion": 13.5,
      "etiqueta": "Miedo extremo",
-     "bruto": 0.3924,
+     "bruto": 0.2256,
      "fuente": "VIX · Cboe",
      "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
     },
@@ -5640,9 +5640,9 @@
      "id": "put_call",
      "nombre": "Ratio put/call",
      "descripcion": "Media de 5 sesiones del ratio put/call total del Cboe. Muchas puts, miedo.",
-     "puntuacion": 37.0,
-     "etiqueta": "Miedo",
-     "bruto": 1.002,
+     "puntuacion": 46.0,
+     "etiqueta": "Neutral",
+     "bruto": 0.966,
      "fuente": "Cboe · estadísticas diarias",
      "url": "https://www.cboe.com/us/options/market_statistics/daily/"
     }
@@ -5886,7 +5886,7 @@
     ],
     [
      "2026-11-27",
-     12.5
+     15.7
     ]
    ],
    "metodo": "Media de los componentes disponibles, cada uno puntuado de 0 a 100 según su percentil frente a los dos últimos años de sesiones (el put/call, por tramos fijos). Misma receta que el índice de CNN, sin los dos componentes de amplitud de la NYSE, que no tienen fuente gratuita."
@@ -5901,7 +5901,7 @@
      "fin": "2026-12-09",
      "proyecciones": true,
      "hora_madrid": "20:00",
-     "dias": 11,
+     "dias": 9,
      "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
      "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm",
      "actas_fecha": "2026-12-30",
@@ -5912,7 +5912,7 @@
      "fin": "2027-01-27",
      "proyecciones": false,
      "hora_madrid": "20:00",
-     "dias": 60,
+     "dias": 58,
      "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20270127a.htm",
      "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20270127.htm",
      "actas_fecha": "2027-02-17"
@@ -5922,7 +5922,7 @@
      "fin": "2027-03-17",
      "proyecciones": true,
      "hora_madrid": "19:00",
-     "dias": 109,
+     "dias": 107,
      "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20270317a.htm",
      "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20270317.htm",
      "actas_fecha": "2027-04-07",
@@ -5933,7 +5933,7 @@
      "fin": "2027-04-28",
      "proyecciones": false,
      "hora_madrid": "20:00",
-     "dias": 151,
+     "dias": 149,
      "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20270428a.htm",
      "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20270428.htm",
      "actas_fecha": "2027-05-19"
@@ -5944,7 +5944,7 @@
     "fin": "2026-10-28",
     "proyecciones": false,
     "hora_madrid": "19:00",
-    "dias": -31,
+    "dias": -33,
     "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
     "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261028.htm",
     "actas_fecha": "2026-11-18",
@@ -5959,7 +5959,7 @@
   "fed": {
    "inferior": 3.75,
    "superior": 4.0,
-   "fecha": "2026-11-27",
+   "fecha": "2026-11-29",
    "fuente": "Reserva Federal vía FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "efectivo": {
@@ -7654,6 +7654,10 @@
    [
     "2026-11-25",
     0.98
+   ],
+   [
+    "2026-11-27",
+    0.83
    ]
   ]
  }
