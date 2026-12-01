@@ -2,6 +2,28 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-01
+
+_Lo útil salió de las webs oficiales en lecturas/ (re:Invent de AWS, blog de Google con Gemini 4 Neon, 10-Q de Broadcom), de AWS What's New (Quick Docs) y de búsquedas web (Reuters vía MarketScreener para la subida de Alphabet del 30-nov; TipRanks, MarketBeat y WallStreetZen para el consenso). Gmail solo trajo boletines generales (myFT, Investing) sin alertas que nombren a GOOGL, AMZN o AVGO; ruido en Finnhub (ChartMill, Benzinga) y en la sala de prensa de Moderna (PDF sin título). No se pudieron leer GuruFocus (error del sitio) ni aboutamazon.com/news/aws/aws-quick-ai-for-work (límite de peticiones): quedan en lecturas pendientes._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 0, MarketWatch 0, Morningstar 0, CNBC 0, Reuters 0, FT 1, Investing 1, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 76, Google News 15, Seeking Alpha 4, Yahoo Finance 1, Marketaux 5, Medios (prensa, sector y agencias) 8.
+- **Fuentes con fallo** (nº de compañías): ninguna.
+- **Compañías con señal para la revisión de internet:** APP (1 publicación(es) en la sala de prensa de la compañía); RDDT (1 nota(s) de prensa o noticia(s) sectorial(es)); ORCL (1 nota(s) de prensa o noticia(s) sectorial(es)); MRNA (cotización +6.6 % el 2026-11-30).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 9 | 3 | 3 | 0 | 1 | 1 | 0 | 100 % alc. | — | 0 |
+| GOOGL | 25 | 13 | 1 | 1 | 0 | 1 | 6 | 80 % alc. | — | 0 |
+| RDDT | 5 | 2 | 2 | 0 | 0 | 0 | 1 | 94 % alc. | — | 0 |
+| AMZN | 30 | 16 | 7 | 1 | 0 | 1 | 0 | 100 % alc. | — | 0 |
+| VST | 7 | 6 | 0 | 0 | 0 | 1 | 0 | 71 % alc. | — | 0 |
+| AVGO | 20 | 14 | 2 | 1 | 0 | 0 | 1 | 29 % alc. | — | 0 |
+| PEP | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| PATH | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87 % alc. | — | 0 |
+| ORCL | 13 | 12 | 0 | 0 | 0 | 1 | 0 | 100 % alc. | — | 0 |
+| MRNA | 8 | 3 | 0 | 1 | 0 | 0 | 0 | 60 % alc. | — | 0 |
+
 ## 2026-11-27
 
 _Aportaron la vía oficial (10-Q 3T26 y web vistracorp.com en lecturas/, sin fallos en lecturas/_estado.json) y Gmail (resumen semanal de Investing con la caída de VST y alertas de Bloomberg que fechan la venta y el rebote tecnológico del 20 y 23-nov). Ruido: la mayoría de titulares de Finnhub y Yahoo Finance de la semana eran genéricos. No se pudieron leer Utility Dive, TIKR (Morgan Stanley) ni Barchart: WebFetch se quedó sin permiso a tiempo en la ejecución desatendida; el consenso de analistas no se actualizó._
