@@ -11932,14 +11932,14 @@
   "fuente": "SEC EDGAR · formularios 4",
   "resumen": {
    "compras_mercado": 1173069.25,
-   "ventas_mercado": 25878802.75,
+   "ventas_mercado": 25054002.75,
    "n_compras": 3,
-   "n_ventas": 14,
+   "n_ventas": 13,
    "ventas_con_plan": 24318002.75,
    "compradores": [
     "BURKE JAMES A"
    ],
-   "desde": "2026-05-29"
+   "desde": "2026-06-01"
   },
   "operaciones": [
    {
@@ -12245,22 +12245,6 @@
     "plan_10b5_1": false,
     "fecha_presentacion": "2026-06-04",
     "url": "https://www.sec.gov/Archives/edgar/data/1692819/000160211426000006/0001602114-26-000006-index.htm"
-   },
-   {
-    "fecha": "2026-05-27",
-    "codigo": "S",
-    "tipo": "Venta en mercado",
-    "acciones": 5000.0,
-    "precio": 164.96,
-    "importe": 824800.0,
-    "sentido": "venta",
-    "tras_operacion": 14360.0,
-    "clase": "Common Stock",
-    "persona": "Montemayor Margaret",
-    "cargo": "SVP, Chief Accounting Officer",
-    "plan_10b5_1": false,
-    "fecha_presentacion": "2026-05-29",
-    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000160211426000004/0001602114-26-000004-index.htm"
    }
   ],
   "operaciones_por_filing": [
@@ -12668,34 +12652,9 @@
       "clase": "Common Stock"
      }
     ]
-   },
-   {
-    "accn": "0001602114-26-000004",
-    "fecha_presentacion": "2026-05-29",
-    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000160211426000004/0001602114-26-000004-index.htm",
-    "personas": [
-     {
-      "nombre": "Montemayor Margaret",
-      "cargo": "SVP, Chief Accounting Officer"
-     }
-    ],
-    "plan_10b5_1": false,
-    "operaciones": [
-     {
-      "fecha": "2026-05-27",
-      "codigo": "S",
-      "tipo": "Venta en mercado",
-      "acciones": 5000.0,
-      "precio": 164.96,
-      "importe": 824800.0,
-      "sentido": "venta",
-      "tras_operacion": 14360.0,
-      "clase": "Common Stock"
-     }
-    ]
    }
   ],
-  "n_formularios": 15
+  "n_formularios": 14
  },
  "riesgos_10k": {
   "version": 4,
@@ -12740,11 +12699,11 @@
  "precio": {
   "minimo_52s": 110.89,
   "maximo_52s": 182.56,
-  "beta": 1.4084501,
-  "valor": 122.65,
-  "cierre_anterior": 121.32,
+  "beta": 1.4028436,
+  "valor": 126.87,
+  "cierre_anterior": 122.65,
   "moneda": "USD",
-  "fecha": "2026-11-27",
+  "fecha": "2026-11-30",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
@@ -12852,54 +12811,87 @@
  ],
  "noticias": [
   {
-   "titular": "Has Vistra Changed What You Own?",
-   "medio": "Yahoo Finance",
-   "url": "https://www.trefis.com/stock/vst/articles/629395/has-vistra-changed-what-you-own/2026-11-27",
-   "fecha": "2026-11-27",
-   "resumen": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
+   "titular": "Nuclear Energy Stocks: Owners, Builders, SMRs and Miners",
+   "url": "https://equedia.com/nuclear-energy-stocks",
+   "fecha": "2026-11-30",
+   "resumen": "Nuclear energy stocks sorted by what they earn, from Q3 2026 filings: Constellation, Vistra, BWXT, Westinghouse, Oklo, NuScale and the NLR ETF.",
+   "medio": "equedia.com",
    "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=707895246e6b100fa9f9282c44f826bebac33fa35ee8aefb4d109e944cc49389"
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.35,
+    "etiqueta": "Alcista"
+   }
   },
   {
-   "titular": "The Nuclear Stock AI Investors Loved Is Down 33% This Year. Is Constellation Energy a Buy Now?",
+   "titular": "Top 5 Electricity Infrastructure Stocks to Buy for 2027",
    "medio": "Yahoo Finance",
-   "url": "https://247wallst.com/investing/2026/11/27/the-nuclear-stock-ai-investors-loved-is-down-33-this-year-is-constellation-energy-a-buy-now/",
-   "fecha": "2026-11-27",
-   "resumen": "Amazon and Google signed 20-year nuclear deals, earnings beat by a wide margin, and guidance moved higher, yet Constellation's shares keep sinking. One number in its cash flow may explain why Wall Street stopped paying up for the AI power story.",
+   "url": "https://finance.yahoo.com/energy/articles/top-5-electricity-infrastructure-stocks-204556587.html",
+   "fecha": "2026-11-30",
+   "resumen": "The constraint on artificial intelligence has stopped being a question of chips and become a question of electricity. Companies building the next generation of computing capacity have the capital, the permits in many cases, and the customer contracts. What several of them do not ",
    "tipo": "prensa",
    "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=a20f0686aa2ae7c9328e0a948abc5dce5cd463affd93ef02e7f8b9471a779479"
+   "url_finnhub": "https://finnhub.io/api/news?id=ecec7237cc4235d5791fae080cc974a33259bc7e50d2ea94f75f87efa87401bd"
   },
   {
-   "titular": "Which Gives You More Power Demand, Exelon Or Vistra?",
+   "titular": "Raised EBITDA Outlook Might Change The Case For Investing In Vistra Stock (VST)",
    "medio": "Yahoo Finance",
-   "url": "https://www.trefis.com/stock/exc/articles/629337/which-gives-you-more-power-demand-exelon-or-vistra/2026-11-27",
-   "fecha": "2026-11-27",
-   "resumen": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/raised-ebitda-outlook-might-change-180859932.html",
+   "fecha": "2026-11-30",
+   "resumen": "Vistra raised the midpoint of its 2026 adjusted EBITDA forecast after record summer electricity demand and is continuing to fund clean energy and broader growth projects. The combination of higher projected cash generation and ongoing investment in lower carbon power sources has ",
    "tipo": "prensa",
    "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=d44423c82bd27680614ba3147894676f11627f4bd909f4a520fefd323867a11d"
+   "url_finnhub": "https://finnhub.io/api/news?id=fec88e211ec6283552627f9fee66436b778141d2da4b3274442fc374167485ba"
   },
   {
-   "titular": "3 AI Infrastructure Stocks That Pay You While You Wait",
+   "titular": "Can CEG's Completed PJM Asset Sale Improve Financial Flexibility?",
    "medio": "Yahoo Finance",
-   "url": "https://247wallst.com/investing/2026/11/26/3-ai-infrastructure-stocks-that-pay-you-while-you-wait/",
-   "fecha": "2026-11-26",
-   "resumen": "The AI selloff has hammered chip and power stocks, yet three companies powering the buildout keep raising payouts that earnings and cash flow cover many times over. The yields look tiny, so what makes these dividends worth the wait?",
+   "url": "https://finance.yahoo.com/energy/articles/cegs-completed-pjm-asset-sale-165100700.html",
+   "fecha": "2026-11-30",
+   "resumen": "CEG's completed 4.4-GW PJM asset sale removes a regulatory overhang and strengthens financial flexibility as it advances its post-Calpine integration.",
    "tipo": "prensa",
    "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=b905cd06d55433530c43a58156a1fdb071322abfeefd53d3776ade5e6f01d368"
+   "url_finnhub": "https://finnhub.io/api/news?id=6dac732ea2d8bc8513d2f6688cccdbb243f8e78caa5a6bcebbfe60a57f79bfe5"
   },
   {
-   "titular": "Energy Transition Update - Green Rain Energy Expands With Innovative EV Charging Deal",
+   "titular": "Is Vistra Stock Priced Right Against Its Peers?",
    "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/energy/articles/energy-transition-green-rain-energy-113711470.html",
-   "fecha": "2026-11-26",
-   "resumen": "Green Rain Energy Holdings, through its Green Rain Development division, has entered into a distribution agreement with Orbey Power Inc. for a cutting-edge solar-powered, bidirectional electric vehicle (EV) charging and battery storage solution. This agreement is a significant st",
+   "url": "https://www.trefis.com/stock/vst/articles/629643/is-vistra-stock-priced-right-against-its-peers/2026-11-30",
+   "fecha": "2026-11-30",
+   "resumen": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
    "tipo": "prensa",
    "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=9ac39155db4a27dfb5c32b883de9a73b782a2a1bb43971f9c1b3202ec2de7ccf"
+   "url_finnhub": "https://finnhub.io/api/news?id=a503e26a63df8b15cfff2c2603ecb7c9f6b7799c68839bbd1d2ada3f3b7c4e7f"
+  },
+  {
+   "titular": "VST or PEG: Which Utility Stock Has Greater Upside Potential Now?",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/energy/articles/vst-peg-utility-stock-greater-140200978.html",
+   "fecha": "2026-11-30",
+   "resumen": "Vistra trades at a lower valuation than Public Service Enterprise, but the latter offers greater upside based on earnings prospects, financial strength and dividend yields.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=ecc3bc455cd04564ff682e47c0f239837f978962ef923e46899f102503194cc4"
+  },
+  {
+   "titular": "Should Exelon Holders Look At Vistra Instead?",
+   "medio": "Yahoo Finance",
+   "url": "https://www.trefis.com/stock/exc/articles/629593/should-exelon-holders-look-at-vistra-instead/2026-11-30",
+   "fecha": "2026-11-30",
+   "resumen": "Vistra comes out ahead of Exelon on most of the measures that set them side by side. Both are bought for rising US demand for electricity, but they earn from it in opposite ways. Exelon owns the wires, and its utilities earn on grid spending once regulators approve their rates. V",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=7b626195f5f96a54c2f73409f11ef4761dd83e9f9b213168d6e12a5d04a81f10"
+  },
+  {
+   "titular": "Oklo: A Leap Of Faith I Would Not Take",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4972877-oklo-a-leap-of-faith-i-would-not-take",
+   "fecha": "2026-11-29",
+   "resumen": "Oklo's binding 1.2 GW Meta agreement targets first power in 2030, but commercial licensing, interconnection, and fuel remain critical hurdles.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=d8898239278902df732684d0b9230fb7a6a78d7adeb2606c80aa96ea11cc31c0"
   },
   {
    "titular": "Is Trending Stock Vistra Corp. (VST) a Buy Now?",
@@ -12922,16 +12914,6 @@
    "medio": "WSJ",
    "tipo": "prensa",
    "via": "Google News"
-  },
-  {
-   "titular": "67% Upside for Constellation Energy? Morgan Stanley Thinks So, and Here’s How",
-   "medio": "Yahoo Finance",
-   "url": "https://www.tikr.com/blog/61-upside-for-constellation-energy-morgan-stanley-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261127-gg393jw6&.tsrc=rss",
-   "fecha": "2026-11-25",
-   "resumen": "Key TakeawaysMorgan Stanley kept its Overweight rating on Constellation Energy and raised its price target to $393 from $391, 67% above the stock’s price. Constellation is down 38% from its high last December, and Vistra has slid too, even though both raised their 2026 guidance.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=52fab9def8852354c555e5579d19932b343b7bfbfe9fa74cdbd41ad7f9e119f8"
   },
   {
    "titular": "Midterms provide clarity on data center development: Vistra CEO",
@@ -13102,29 +13084,6 @@
    "via": "RSS de Seeking Alpha"
   },
   {
-   "titular": "NRG Energy: One Step Back For Two Steps Forward",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4966856-nrg-energy-stock-one-step-back-for-two-steps-forward",
-   "fecha": "2026-11-12",
-   "resumen": "NRG Energy faces reputational challenges after selling back 4.9GW of LS Power assets, but the move aids debt reduction and capital returns. Read more on NRG here.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=476069ba4f1eca064abd0f93ee846e6f43639db693c53a0faa4de389bbe1fefc"
-  },
-  {
-   "titular": "Vistra Corp. (VST) is Attracting Investor Attention: Here is What You Should Know",
-   "url": "https://www.zacks.com/stock/news/3028186/vistra-corp-vst-is-attracting-investor-attention-here-is-what-you-should-know?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks-3028186",
-   "fecha": "2026-11-11",
-   "resumen": "Vistra (VST) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-   "medio": "Zacks",
-   "tipo": "prensa",
-   "via": "Marketaux",
-   "sentimiento": {
-    "puntuacion": 0.477,
-    "etiqueta": "Alcista"
-   }
-  },
-  {
    "titular": "8-K a la SEC: Otros hechos relevantes",
    "medio": "SEC · 8-K (oficial)",
    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126042795/ef20085053_8k.htm",
@@ -13153,7 +13112,7 @@
   }
  ],
  "noticias_sentimiento": {
-  "puntuacion": 0.125,
+  "puntuacion": 0.083,
   "etiqueta": "Neutral",
   "noticias": 3,
   "fuente": "Alpha Vantage / Marketaux (puntuación media de las noticias del último mes)"
@@ -13163,13 +13122,13 @@
    "fuente": "StockTwits (API pública)",
    "url": "https://stocktwits.com/symbol/VST",
    "mensajes": 30,
-   "alcistas": 9,
+   "alcistas": 5,
    "bajistas": 2,
-   "pct_alcista": 82,
-   "seguidores": 18831,
-   "desde": "2026-11-21",
-   "hasta": "2026-11-27",
-   "fecha": "2026-11-28"
+   "pct_alcista": 71,
+   "seguidores": 18839,
+   "desde": "2026-11-24",
+   "hasta": "2026-11-30",
+   "fecha": "2026-12-01"
   }
  },
  "noticias_fuentes": {
@@ -13196,7 +13155,7 @@
    },
    "Yahoo Finance": {
     "ok": true,
-    "titulares": 12
+    "titulares": 13
    },
    "Marketaux": {
     "ok": true,
@@ -13204,7 +13163,7 @@
    },
    "RSS de medios": {
     "ok": true,
-    "titulares": 1
+    "titulares": 0
    },
    "Sala de prensa": {
     "ok": true,
@@ -13218,10 +13177,6 @@
  },
  "historico_precio": {
   "serie": [
-   [
-    "2021-08-26",
-    18.49
-   ],
    [
     "2021-08-27",
     18.68
@@ -18497,18 +18452,22 @@
    [
     "2026-11-27",
     122.65
+   ],
+   [
+    "2026-11-30",
+    126.87
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-11-27",
+  "fecha": "2026-11-30",
   "ajuste": "splits"
  },
- "generado": "2026-11-28T00:04:12+00:00",
+ "generado": "2026-12-01T00:06:56+00:00",
  "peers": {
   "fuente_lista": "manual",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-12-01",
   "propia": {
    "ingresos": 20588000000,
    "crecimiento": 19.76,
@@ -18526,13 +18485,13 @@
    "informe": "10-Q",
    "informe_fecha": "2026-11-09",
    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/0001692819-26-000025-index.htm",
-   "precio": 122.65,
-   "capitalizacion": 41626757869.950005,
-   "ev": 60029757869.950005,
-   "per": 15.38,
-   "precio_ventas": 2.02,
-   "ev_ebitda": 9.48,
-   "rentabilidad_fcf": 6.26,
+   "precio": 126.87,
+   "capitalizacion": 43059003432.21,
+   "ev": 61462003432.21,
+   "per": 15.91,
+   "precio_ventas": 2.09,
+   "ev_ebitda": 9.7,
+   "rentabilidad_fcf": 6.05,
    "deuda_neta_ebitda": 2.9,
    "ticker": "VST",
    "nombre": "Vistra",
@@ -18543,7 +18502,7 @@
     "ticker": "CEG",
     "nombre": "Constellation Energy",
     "cik": "0001868275",
-    "calculado": "2026-11-23",
+    "calculado": "2026-12-01",
     "soportada": true,
     "version": 3,
     "logo": "logos/CEG.png",
@@ -18566,20 +18525,20 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-09",
     "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/0001868275-26-000119-index.htm",
-    "precio": 238.1,
-    "capitalizacion": 84360586939.9,
-    "ev": 108363586939.9,
-    "per": 24.35,
-    "precio_ventas": 3.4,
-    "ev_ebitda": 13.11,
-    "rentabilidad_fcf": 0.37,
+    "precio": 239.7,
+    "capitalizacion": 84927478746.3,
+    "ev": 108930478746.3,
+    "per": 24.51,
+    "precio_ventas": 3.43,
+    "ev_ebitda": 13.18,
+    "rentabilidad_fcf": 0.36,
     "deuda_neta_ebitda": 2.9
    },
    {
     "ticker": "NRG",
     "nombre": "Nrg Energy",
     "cik": "0001013871",
-    "calculado": "2026-11-23",
+    "calculado": "2026-12-01",
     "soportada": true,
     "version": 3,
     "logo": "logos/NRG.png",
@@ -18602,20 +18561,20 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-09",
     "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/0001013871-26-000025-index.htm",
-    "precio": 93.83,
-    "capitalizacion": 19706296702.4,
-    "ev": 42610296702.4,
-    "per": 15.66,
-    "precio_ventas": 0.57,
-    "ev_ebitda": 9.48,
-    "rentabilidad_fcf": 3.5,
+    "precio": 96.1,
+    "capitalizacion": 20183045008.0,
+    "ev": 43087045008.0,
+    "per": 16.04,
+    "precio_ventas": 0.59,
+    "ev_ebitda": 9.58,
+    "rentabilidad_fcf": 3.41,
     "deuda_neta_ebitda": 5.09
    },
    {
     "ticker": "TLN",
     "nombre": "Talen Energy",
     "cik": "0001622536",
-    "calculado": "2026-11-23",
+    "calculado": "2026-12-01",
     "soportada": true,
     "version": 3,
     "logo": "logos/TLN.png",
@@ -18638,9 +18597,9 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-03",
     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/0001622536-26-000086-index.htm",
-    "precio": 359.64,
-    "capitalizacion": 15646250407.68,
-    "ev": 24880250407.68,
+    "precio": 372.4,
+    "capitalizacion": 16201378188.8,
+    "ev": 25435378188.8,
     "per": null,
     "precio_ventas": null,
     "ev_ebitda": null,
@@ -18651,7 +18610,7 @@
     "ticker": "AES",
     "nombre": "AES",
     "cik": "0000874761",
-    "calculado": "2026-11-23",
+    "calculado": "2026-12-01",
     "soportada": true,
     "version": 3,
     "logo": "logos/AES.png",
@@ -18687,7 +18646,7 @@
     "ticker": "NEE",
     "nombre": "Nextera Energy",
     "cik": "0000753308",
-    "calculado": "2026-11-23",
+    "calculado": "2026-12-01",
     "soportada": true,
     "version": 3,
     "logo": "logos/NEE.png",
@@ -18710,12 +18669,12 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-21",
     "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000081/0000753308-26-000081-index.htm",
-    "precio": 84.95,
-    "capitalizacion": 177149756687.2,
-    "ev": 278296756687.2,
-    "per": 21.65,
+    "precio": 85,
+    "capitalizacion": 177254023760,
+    "ev": 278401023760,
+    "per": 21.66,
     "precio_ventas": 6.84,
-    "ev_ebitda": 18.44,
+    "ev_ebitda": 18.45,
     "rentabilidad_fcf": null,
     "deuda_neta_ebitda": 6.7
    }
@@ -18754,7 +18713,7 @@
     "0001692819-26-000023",
     "0001692819-26-000025"
    ],
-   "revisado": "2026-11-28"
+   "revisado": "2026-12-01"
   }
  ],
  "perfil": {
