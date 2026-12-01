@@ -1,0 +1,1560 @@
+{
+ "_nota": "Informe de resultados generado por el Action (fetcher/resultados.py). No se edita a mano.",
+ "esquema": 1,
+ "ticker": "META",
+ "nombre": "Meta Platforms",
+ "color": null,
+ "monograma": "MP",
+ "logo": "logos/META.png",
+ "periodo": "3T26",
+ "periodo_fin": "2026-09-30",
+ "fecha_resultados": "2026-10-21",
+ "estado": "definitivo",
+ "fuente_cifras": "SEC EDGAR · 10-Q (XBRL)",
+ "informe": {
+  "accn_8k": "0001628280-26-066700",
+  "url_8k": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/0001628280-26-066700-index.htm",
+  "url_nota": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+  "anexos": [
+   {
+    "tipo": "EX-99.1",
+    "descripcion": "",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm"
+   }
+  ],
+  "periodico": {
+   "formulario": "10-Q",
+   "fecha_presentacion": "2026-10-22",
+   "url_indice": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+   "url_documento": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+  }
+ },
+ "tabla": [
+  {
+   "concepto": "ingresos",
+   "nombre": "Ingresos",
+   "tipo": "total",
+   "reportado": {
+    "valor": 64601000000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+    "fecha_presentacion": "2026-10-22",
+    "etiqueta": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "periodo": "3T26",
+    "periodo_inicio": "2026-07-01",
+    "periodo_fin": "2026-09-30",
+    "formulario": "10-Q"
+   },
+   "estimado": null,
+   "dif_pct": null,
+   "resultado": null,
+   "anio_anterior": 51242000000,
+   "interanual_pct": 26.07
+  },
+  {
+   "concepto": "beneficio_operativo",
+   "nombre": "Beneficio operativo (EBIT)",
+   "tipo": "total",
+   "reportado": {
+    "valor": 12988000000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+    "fecha_presentacion": "2026-10-22",
+    "etiqueta": "us-gaap:OperatingIncomeLoss",
+    "periodo": "3T26",
+    "periodo_inicio": "2026-07-01",
+    "periodo_fin": "2026-09-30",
+    "formulario": "10-Q"
+   },
+   "estimado": null,
+   "dif_pct": null,
+   "resultado": null,
+   "anio_anterior": 20535000000,
+   "interanual_pct": -36.75
+  },
+  {
+   "concepto": "beneficio_neto",
+   "nombre": "Beneficio neto",
+   "tipo": "total",
+   "reportado": {
+    "valor": 9860000000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+    "fecha_presentacion": "2026-10-22",
+    "etiqueta": "us-gaap:NetIncomeLoss",
+    "periodo": "3T26",
+    "periodo_inicio": "2026-07-01",
+    "periodo_fin": "2026-09-30",
+    "formulario": "10-Q"
+   },
+   "estimado": null,
+   "dif_pct": null,
+   "resultado": null,
+   "anio_anterior": 2709000000,
+   "interanual_pct": 263.97
+  },
+  {
+   "concepto": "bpa_diluido",
+   "nombre": "BPA diluido",
+   "tipo": "total",
+   "reportado": {
+    "valor": 3.83,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+    "fecha_presentacion": "2026-10-22",
+    "etiqueta": "us-gaap:EarningsPerShareDiluted",
+    "periodo": "3T26",
+    "periodo_inicio": "2026-07-01",
+    "periodo_fin": "2026-09-30",
+    "formulario": "10-Q"
+   },
+   "estimado": {
+    "valor": 6.8723,
+    "fuente": "Finnhub · historial de sorpresas de BPA",
+    "url": "https://finnhub.io/docs/api/company-earnings"
+   },
+   "dif_pct": 7.68,
+   "resultado": "Beat",
+   "anio_anterior": 1.05,
+   "interanual_pct": 264.76,
+   "comparable": {
+    "valor": 7.4,
+    "fuente": "Finnhub · BPA real en la base del consenso",
+    "url": "https://finnhub.io/docs/api/company-earnings"
+   },
+   "nota": "El consenso se refiere al BPA ajustado (7,40 $ según Finnhub); el contable (GAAP) es 3,83 $."
+  }
+ ],
+ "guia": {
+  "items": [],
+  "texto": [
+   "We expect fourth quarter 2026 total revenue to be in the range of $73-76 billion. Our guidance assumes foreign currency is an approximately 1% headwind to year-over-year total revenue growth, based on current exchange rates.",
+   "We are raising our expense outlook to incorporate the $9.9 billion charge related to legal proceedings recognized in the third quarter. We now expect full year 2026 total expenses to be in the range of $175-179 billion.",
+   "Excluding the third quarter legal charge, we continue to expect 2026 operating income to be above 2025 operating income.",
+   "At a segment level, we now expect Reality Labs losses to decline compared to 2025 to a range of $18-19 billion.",
+   "We anticipate 2026 capital expenditures, including principal payments on finance leases, to be in the range of $135-145 billion, narrowed from our prior outlook of $130-145 billion.",
+   "Absent any changes to our tax landscape, we expect our fourth quarter 2026 tax rate to be between 15-17%.",
+   "Additionally, we continue to monitor active legal and regulatory matters that could significantly impact our business and financial results. For example, we continue to see scrutiny on youth-related issues in several markets and have a number of youth-related trials scheduled in the coming months in the U.S.",
+   "Looking beyond 2026, we are still developing our budget and capacity plans for next year, but we expect to continue investing aggressively to support both our core business and emerging AI initiatives. Our current capacity and what is scheduled to come online gives us the flexibility to allocate resources across model training, core business growth, and the development and support of new products."
+  ],
+  "titulo": "CFO Outlook Commentary",
+  "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (texto original)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+  "texto_es": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "reaccion": {
+  "hora": "tras el cierre",
+  "hora_supuesta": true,
+  "fecha_antes": "2026-10-21",
+  "cierre_antes": 697.52,
+  "fuente": "Twelve Data (API oficial, plan gratuito)",
+  "fecha_despues": "2026-10-22",
+  "cierre_despues": 648.85,
+  "variacion_pct": -6.98,
+  "provisional": false
+ },
+ "cotizacion": {
+  "serie": [
+   [
+    "2025-10-22",
+    733.41
+   ],
+   [
+    "2025-10-23",
+    734.0
+   ],
+   [
+    "2025-10-24",
+    738.36
+   ],
+   [
+    "2025-10-27",
+    750.82
+   ],
+   [
+    "2025-10-28",
+    751.44
+   ],
+   [
+    "2025-10-29",
+    751.67
+   ],
+   [
+    "2025-10-30",
+    666.47
+   ],
+   [
+    "2025-10-31",
+    648.35
+   ],
+   [
+    "2025-11-03",
+    637.71
+   ],
+   [
+    "2025-11-04",
+    627.32
+   ],
+   [
+    "2025-11-05",
+    635.95
+   ],
+   [
+    "2025-11-06",
+    618.94
+   ],
+   [
+    "2025-11-07",
+    621.71
+   ],
+   [
+    "2025-11-10",
+    631.76
+   ],
+   [
+    "2025-11-11",
+    627.08
+   ],
+   [
+    "2025-11-12",
+    609.01
+   ],
+   [
+    "2025-11-13",
+    609.89
+   ],
+   [
+    "2025-11-14",
+    609.46
+   ],
+   [
+    "2025-11-17",
+    602.01
+   ],
+   [
+    "2025-11-18",
+    597.69
+   ],
+   [
+    "2025-11-19",
+    590.32
+   ],
+   [
+    "2025-11-20",
+    589.15
+   ],
+   [
+    "2025-11-21",
+    594.25
+   ],
+   [
+    "2025-11-24",
+    613.05
+   ],
+   [
+    "2025-11-25",
+    636.22
+   ],
+   [
+    "2025-11-26",
+    633.61
+   ],
+   [
+    "2025-11-28",
+    647.95
+   ],
+   [
+    "2025-12-01",
+    640.87
+   ],
+   [
+    "2025-12-02",
+    647.1
+   ],
+   [
+    "2025-12-03",
+    639.6
+   ],
+   [
+    "2025-12-04",
+    661.53
+   ],
+   [
+    "2025-12-05",
+    673.42
+   ],
+   [
+    "2025-12-08",
+    666.8
+   ],
+   [
+    "2025-12-09",
+    656.96
+   ],
+   [
+    "2025-12-10",
+    650.13
+   ],
+   [
+    "2025-12-11",
+    652.71
+   ],
+   [
+    "2025-12-12",
+    644.23
+   ],
+   [
+    "2025-12-15",
+    647.51
+   ],
+   [
+    "2025-12-16",
+    657.15
+   ],
+   [
+    "2025-12-17",
+    649.5
+   ],
+   [
+    "2025-12-18",
+    664.45
+   ],
+   [
+    "2025-12-19",
+    658.77
+   ],
+   [
+    "2025-12-22",
+    661.5
+   ],
+   [
+    "2025-12-23",
+    664.94
+   ],
+   [
+    "2025-12-24",
+    667.55
+   ],
+   [
+    "2025-12-26",
+    663.29
+   ],
+   [
+    "2025-12-29",
+    658.69
+   ],
+   [
+    "2025-12-30",
+    665.95
+   ],
+   [
+    "2025-12-31",
+    660.09
+   ],
+   [
+    "2026-01-02",
+    650.41
+   ],
+   [
+    "2026-01-05",
+    658.79
+   ],
+   [
+    "2026-01-06",
+    660.62
+   ],
+   [
+    "2026-01-07",
+    648.69
+   ],
+   [
+    "2026-01-08",
+    646.06
+   ],
+   [
+    "2026-01-09",
+    653.06
+   ],
+   [
+    "2026-01-12",
+    641.97
+   ],
+   [
+    "2026-01-13",
+    631.09
+   ],
+   [
+    "2026-01-14",
+    615.52
+   ],
+   [
+    "2026-01-15",
+    620.8
+   ],
+   [
+    "2026-01-16",
+    620.25
+   ],
+   [
+    "2026-01-20",
+    604.12
+   ],
+   [
+    "2026-01-21",
+    612.96
+   ],
+   [
+    "2026-01-22",
+    647.63
+   ],
+   [
+    "2026-01-23",
+    658.76
+   ],
+   [
+    "2026-01-26",
+    672.36
+   ],
+   [
+    "2026-01-27",
+    672.97
+   ],
+   [
+    "2026-01-28",
+    668.73
+   ],
+   [
+    "2026-01-29",
+    738.31
+   ],
+   [
+    "2026-01-30",
+    716.5
+   ],
+   [
+    "2026-02-02",
+    706.41
+   ],
+   [
+    "2026-02-03",
+    691.7
+   ],
+   [
+    "2026-02-04",
+    668.99
+   ],
+   [
+    "2026-02-05",
+    670.21
+   ],
+   [
+    "2026-02-06",
+    661.46
+   ],
+   [
+    "2026-02-09",
+    677.22
+   ],
+   [
+    "2026-02-10",
+    670.72
+   ],
+   [
+    "2026-02-11",
+    668.69
+   ],
+   [
+    "2026-02-12",
+    649.81
+   ],
+   [
+    "2026-02-13",
+    639.77
+   ],
+   [
+    "2026-02-17",
+    639.29
+   ],
+   [
+    "2026-02-18",
+    643.22
+   ],
+   [
+    "2026-02-19",
+    644.78
+   ],
+   [
+    "2026-02-20",
+    655.66
+   ],
+   [
+    "2026-02-23",
+    637.25
+   ],
+   [
+    "2026-02-24",
+    639.3
+   ],
+   [
+    "2026-02-25",
+    653.69
+   ],
+   [
+    "2026-02-26",
+    657.01
+   ],
+   [
+    "2026-02-27",
+    648.18
+   ],
+   [
+    "2026-03-02",
+    653.56
+   ],
+   [
+    "2026-03-03",
+    655.08
+   ],
+   [
+    "2026-03-04",
+    667.73
+   ],
+   [
+    "2026-03-05",
+    660.57
+   ],
+   [
+    "2026-03-06",
+    644.86
+   ],
+   [
+    "2026-03-09",
+    647.39
+   ],
+   [
+    "2026-03-10",
+    654.07
+   ],
+   [
+    "2026-03-11",
+    654.86
+   ],
+   [
+    "2026-03-12",
+    638.18
+   ],
+   [
+    "2026-03-13",
+    613.71
+   ],
+   [
+    "2026-03-16",
+    627.45
+   ],
+   [
+    "2026-03-17",
+    622.66
+   ],
+   [
+    "2026-03-18",
+    615.68
+   ],
+   [
+    "2026-03-19",
+    606.7
+   ],
+   [
+    "2026-03-20",
+    593.66
+   ],
+   [
+    "2026-03-23",
+    604.06
+   ],
+   [
+    "2026-03-24",
+    592.92
+   ],
+   [
+    "2026-03-25",
+    594.89
+   ],
+   [
+    "2026-03-26",
+    547.54
+   ],
+   [
+    "2026-03-27",
+    525.72
+   ],
+   [
+    "2026-03-30",
+    536.38
+   ],
+   [
+    "2026-03-31",
+    572.13
+   ],
+   [
+    "2026-04-01",
+    579.23
+   ],
+   [
+    "2026-04-02",
+    574.46
+   ],
+   [
+    "2026-04-06",
+    573.02
+   ],
+   [
+    "2026-04-07",
+    575.05
+   ],
+   [
+    "2026-04-08",
+    612.42
+   ],
+   [
+    "2026-04-09",
+    628.39
+   ],
+   [
+    "2026-04-10",
+    629.86
+   ],
+   [
+    "2026-04-13",
+    634.53
+   ],
+   [
+    "2026-04-14",
+    662.49
+   ],
+   [
+    "2026-04-15",
+    671.58
+   ],
+   [
+    "2026-04-16",
+    676.87
+   ],
+   [
+    "2026-04-17",
+    688.55
+   ],
+   [
+    "2026-04-20",
+    670.91
+   ],
+   [
+    "2026-04-21",
+    668.84
+   ],
+   [
+    "2026-04-22",
+    674.72
+   ],
+   [
+    "2026-04-23",
+    659.15
+   ],
+   [
+    "2026-04-24",
+    675.03
+   ],
+   [
+    "2026-04-27",
+    678.62
+   ],
+   [
+    "2026-04-28",
+    671.34
+   ],
+   [
+    "2026-04-29",
+    669.12
+   ],
+   [
+    "2026-04-30",
+    611.91
+   ],
+   [
+    "2026-05-01",
+    608.75
+   ],
+   [
+    "2026-05-04",
+    610.41
+   ],
+   [
+    "2026-05-05",
+    604.96
+   ],
+   [
+    "2026-05-06",
+    612.88
+   ],
+   [
+    "2026-05-07",
+    616.81
+   ],
+   [
+    "2026-05-08",
+    609.63
+   ],
+   [
+    "2026-05-11",
+    598.86
+   ],
+   [
+    "2026-05-12",
+    603.0
+   ],
+   [
+    "2026-05-13",
+    616.63
+   ],
+   [
+    "2026-05-14",
+    618.43
+   ],
+   [
+    "2026-05-15",
+    614.23
+   ],
+   [
+    "2026-05-18",
+    611.21
+   ],
+   [
+    "2026-05-19",
+    602.61
+   ],
+   [
+    "2026-05-20",
+    605.06
+   ],
+   [
+    "2026-05-21",
+    607.38
+   ],
+   [
+    "2026-05-22",
+    610.26
+   ],
+   [
+    "2026-05-26",
+    612.34
+   ],
+   [
+    "2026-05-27",
+    635.26
+   ],
+   [
+    "2026-05-28",
+    635.29
+   ],
+   [
+    "2026-05-29",
+    632.51
+   ],
+   [
+    "2026-06-01",
+    600.47
+   ],
+   [
+    "2026-06-02",
+    597.63
+   ],
+   [
+    "2026-06-03",
+    622.98
+   ],
+   [
+    "2026-06-04",
+    627.57
+   ],
+   [
+    "2026-06-05",
+    593.0
+   ],
+   [
+    "2026-06-08",
+    585.39
+   ],
+   [
+    "2026-06-09",
+    584.59
+   ],
+   [
+    "2026-06-10",
+    570.98
+   ],
+   [
+    "2026-06-11",
+    568.43
+   ],
+   [
+    "2026-06-12",
+    566.98
+   ],
+   [
+    "2026-06-15",
+    593.48
+   ],
+   [
+    "2026-06-16",
+    600.21
+   ],
+   [
+    "2026-06-17",
+    567.58
+   ],
+   [
+    "2026-06-18",
+    577.22
+   ],
+   [
+    "2026-06-22",
+    563.85
+   ],
+   [
+    "2026-06-23",
+    562.2
+   ],
+   [
+    "2026-06-24",
+    557.67
+   ],
+   [
+    "2026-06-25",
+    542.87
+   ],
+   [
+    "2026-06-26",
+    550.25
+   ],
+   [
+    "2026-06-29",
+    562.6
+   ],
+   [
+    "2026-06-30",
+    563.29
+   ],
+   [
+    "2026-07-01",
+    612.91
+   ],
+   [
+    "2026-07-02",
+    582.9
+   ],
+   [
+    "2026-07-06",
+    600.29
+   ],
+   [
+    "2026-07-07",
+    615.58
+   ],
+   [
+    "2026-07-08",
+    603.12
+   ],
+   [
+    "2026-07-09",
+    631.48
+   ],
+   [
+    "2026-07-10",
+    669.21
+   ],
+   [
+    "2026-07-13",
+    656.73
+   ],
+   [
+    "2026-07-14",
+    661.04
+   ],
+   [
+    "2026-07-15",
+    681.31
+   ],
+   [
+    "2026-07-16",
+    664.54
+   ],
+   [
+    "2026-07-17",
+    646.01
+   ],
+   [
+    "2026-07-20",
+    645.85
+   ],
+   [
+    "2026-07-21",
+    643.81
+   ],
+   [
+    "2026-07-22",
+    627.17
+   ],
+   [
+    "2026-07-23",
+    606.1
+   ],
+   [
+    "2026-07-24",
+    595.19
+   ],
+   [
+    "2026-07-27",
+    593.87
+   ],
+   [
+    "2026-07-28",
+    593.41
+   ],
+   [
+    "2026-07-29",
+    585.61
+   ],
+   [
+    "2026-07-30",
+    539.03
+   ],
+   [
+    "2026-07-31",
+    556.71
+   ],
+   [
+    "2026-08-03",
+    590.24
+   ],
+   [
+    "2026-08-04",
+    587.94
+   ],
+   [
+    "2026-08-05",
+    588.77
+   ],
+   [
+    "2026-08-06",
+    589.9
+   ],
+   [
+    "2026-08-07",
+    592.1
+   ],
+   [
+    "2026-08-10",
+    594.92
+   ],
+   [
+    "2026-08-11",
+    599.12
+   ],
+   [
+    "2026-08-12",
+    578.85
+   ],
+   [
+    "2026-08-13",
+    594.97
+   ],
+   [
+    "2026-08-14",
+    589.85
+   ],
+   [
+    "2026-08-17",
+    568.97
+   ],
+   [
+    "2026-08-18",
+    543.67
+   ],
+   [
+    "2026-08-19",
+    546.03
+   ],
+   [
+    "2026-08-20",
+    545.83
+   ],
+   [
+    "2026-08-21",
+    549.9
+   ],
+   [
+    "2026-08-24",
+    559.02
+   ],
+   [
+    "2026-08-25",
+    570.05
+   ],
+   [
+    "2026-08-26",
+    576.14
+   ],
+   [
+    "2026-08-27",
+    571.1
+   ],
+   [
+    "2026-08-28",
+    578.02
+   ],
+   [
+    "2026-08-31",
+    572.34
+   ],
+   [
+    "2026-09-01",
+    578.54
+   ],
+   [
+    "2026-09-02",
+    592.85
+   ],
+   [
+    "2026-09-03",
+    610.68
+   ],
+   [
+    "2026-09-04",
+    616.77
+   ],
+   [
+    "2026-09-08",
+    613.48
+   ],
+   [
+    "2026-09-09",
+    653.69
+   ],
+   [
+    "2026-09-10",
+    644.38
+   ],
+   [
+    "2026-09-11",
+    648.03
+   ],
+   [
+    "2026-09-14",
+    665.6
+   ],
+   [
+    "2026-09-15",
+    670.24
+   ],
+   [
+    "2026-09-16",
+    673.31
+   ],
+   [
+    "2026-09-17",
+    682.31
+   ],
+   [
+    "2026-09-18",
+    665.75
+   ],
+   [
+    "2026-09-21",
+    741.25
+   ],
+   [
+    "2026-09-22",
+    736.6
+   ],
+   [
+    "2026-09-23",
+    744.1
+   ],
+   [
+    "2026-09-24",
+    777.59
+   ],
+   [
+    "2026-09-25",
+    751.66
+   ],
+   [
+    "2026-09-28",
+    715.62
+   ],
+   [
+    "2026-09-29",
+    738.79
+   ],
+   [
+    "2026-09-30",
+    725.18
+   ],
+   [
+    "2026-10-01",
+    725.93
+   ],
+   [
+    "2026-10-02",
+    728.08
+   ],
+   [
+    "2026-10-05",
+    741.9
+   ],
+   [
+    "2026-10-06",
+    738.88
+   ],
+   [
+    "2026-10-07",
+    721.31
+   ],
+   [
+    "2026-10-08",
+    720.89
+   ],
+   [
+    "2026-10-09",
+    718.67
+   ],
+   [
+    "2026-10-12",
+    742.96
+   ],
+   [
+    "2026-10-13",
+    762.5
+   ],
+   [
+    "2026-10-14",
+    737.54
+   ],
+   [
+    "2026-10-15",
+    736.72
+   ],
+   [
+    "2026-10-16",
+    709.33
+   ],
+   [
+    "2026-10-19",
+    705.44
+   ],
+   [
+    "2026-10-20",
+    694.25
+   ],
+   [
+    "2026-10-21",
+    697.52
+   ],
+   [
+    "2026-10-22",
+    648.85
+   ]
+  ],
+  "precio": 648.85,
+  "fecha_precio": "2026-10-22",
+  "capitalizacion": 1669491050000.0,
+  "minimo_12m": 525.72,
+  "maximo_12m": 777.59,
+  "variacion_12m_pct": -11.53,
+  "fuente": "Twelve Data (API oficial, plan gratuito)"
+ },
+ "desglose": {
+  "producto": [
+   {
+    "nombre": "Advertising",
+    "miembro": "us-gaap:AdvertisingMember",
+    "valor": 63061000000.0,
+    "anio_anterior": 50082000000.0,
+    "interanual_pct": 25.92,
+    "peso_pct": 97.6,
+    "margen_operativo_pct": null,
+    "margen_operativo_ya_pct": null
+   },
+   {
+    "nombre": "Service, Other",
+    "miembro": "us-gaap:ServiceOtherMember",
+    "valor": 1097000000.0,
+    "anio_anterior": 690000000.0,
+    "interanual_pct": 58.99,
+    "peso_pct": 1.7,
+    "margen_operativo_pct": null,
+    "margen_operativo_ya_pct": null
+   }
+  ],
+  "segmento": [
+   {
+    "nombre": "Family of Apps",
+    "miembro": "meta:FamilyOfAppsMember",
+    "valor": 64158000000.0,
+    "anio_anterior": 50772000000.0,
+    "interanual_pct": 26.36,
+    "peso_pct": 99.3,
+    "margen_operativo_pct": 26.7,
+    "margen_operativo_ya_pct": 49.2
+   },
+   {
+    "nombre": "Reality Labs",
+    "miembro": "meta:RealityLabsMember",
+    "valor": 443000000.0,
+    "anio_anterior": 470000000.0,
+    "interanual_pct": -5.74,
+    "peso_pct": 0.7,
+    "margen_operativo_pct": -932.1,
+    "margen_operativo_ya_pct": -943.0
+   }
+  ]
+ },
+ "estrella": null,
+ "margenes": {
+  "trimestral": [
+   {
+    "periodo": "4T23",
+    "margen_pct": 40.85
+   },
+   {
+    "periodo": "1T24",
+    "margen_pct": 37.9
+   },
+   {
+    "periodo": "2T24",
+    "margen_pct": 38.0
+   },
+   {
+    "periodo": "3T24",
+    "margen_pct": 42.75
+   },
+   {
+    "periodo": "4T24",
+    "margen_pct": 48.29
+   },
+   {
+    "periodo": "1T25",
+    "margen_pct": 41.49
+   },
+   {
+    "periodo": "2T25",
+    "margen_pct": 43.02
+   },
+   {
+    "periodo": "3T25",
+    "margen_pct": 40.07
+   },
+   {
+    "periodo": "4T25",
+    "margen_pct": 41.31
+   },
+   {
+    "periodo": "1T26",
+    "margen_pct": 40.62
+   },
+   {
+    "periodo": "2T26",
+    "margen_pct": 30.88
+   },
+   {
+    "periodo": "3T26",
+    "margen_pct": 20.1
+   }
+  ]
+ },
+ "dentro": {
+  "periodo": "3T26",
+  "ingresos": [
+   {
+    "periodo": "3T24",
+    "valor": 40589000000,
+    "interanual_pct": 18.87
+   },
+   {
+    "periodo": "4T24",
+    "valor": 48386000000,
+    "interanual_pct": 20.63
+   },
+   {
+    "periodo": "1T25",
+    "valor": 42314000000,
+    "interanual_pct": 16.07
+   },
+   {
+    "periodo": "2T25",
+    "valor": 47516000000,
+    "interanual_pct": 21.61
+   },
+   {
+    "periodo": "3T25",
+    "valor": 51242000000,
+    "interanual_pct": 26.25
+   },
+   {
+    "periodo": "4T25",
+    "valor": 59894000000,
+    "interanual_pct": 23.78
+   },
+   {
+    "periodo": "1T26",
+    "valor": 56311000000,
+    "interanual_pct": 33.08
+   },
+   {
+    "periodo": "2T26",
+    "valor": 60801000000,
+    "interanual_pct": 27.96
+   },
+   {
+    "periodo": "3T26",
+    "valor": 64601000000,
+    "interanual_pct": 26.07
+   }
+  ],
+  "caja": [
+   {
+    "periodo": "3T25",
+    "beneficio_neto": 2709000000,
+    "caja_operativa": 29999000000,
+    "capex": 18829000000,
+    "fcf": 11170000000,
+    "conversion_pct": 1107.0
+   },
+   {
+    "periodo": "4T25",
+    "beneficio_neto": 22768000000,
+    "caja_operativa": 36214000000,
+    "capex": 21383000000,
+    "fcf": 14831000000,
+    "conversion_pct": 159.0
+   },
+   {
+    "periodo": "1T26",
+    "beneficio_neto": 26773000000,
+    "caja_operativa": 32226000000,
+    "capex": 18997000000,
+    "fcf": 13229000000,
+    "conversion_pct": 120.0
+   },
+   {
+    "periodo": "2T26",
+    "beneficio_neto": 15848000000,
+    "caja_operativa": 31862000000,
+    "capex": 30116000000,
+    "fcf": 1746000000,
+    "conversion_pct": 201.0
+   },
+   {
+    "periodo": "3T26",
+    "beneficio_neto": 9860000000,
+    "caja_operativa": 32785000000,
+    "capex": 33942000000,
+    "fcf": -1157000000,
+    "conversion_pct": 333.0
+   }
+  ],
+  "capex_solo_anual": false,
+  "gastos": [
+   {
+    "clave": "coste_ventas",
+    "nombre": "Coste de ventas",
+    "valor": 13369000000,
+    "pct": 20.7,
+    "pct_ya": 18.0
+   },
+   {
+    "clave": "investigacion_desarrollo",
+    "nombre": "I+D",
+    "valor": 20054000000,
+    "pct": 31.0,
+    "pct_ya": 29.6
+   },
+   {
+    "clave": "ventas_marketing",
+    "nombre": "Ventas y marketing",
+    "valor": 3333000000,
+    "pct": 5.2,
+    "pct_ya": 5.6
+   },
+   {
+    "clave": "gastos_admin",
+    "nombre": "Generales y administración",
+    "valor": 14857000000,
+    "pct": 23.0,
+    "pct_ya": 6.9
+   },
+   {
+    "clave": "remuneracion_acciones",
+    "nombre": "Remuneración en acciones (incluida arriba)",
+    "valor": 7313000000,
+    "pct": 11.3,
+    "pct_ya": 10.8
+   }
+  ],
+  "accionista": {
+   "recompras": 0,
+   "recompras_ya": 3327000000,
+   "recompras_12m": 0,
+   "dividendos": 1361000000,
+   "dividendos_12m": 5388000000,
+   "acciones_diluidas": 2573000000,
+   "acciones_diluidas_ya": 2572000000,
+   "acciones_var_pct": 0.04,
+   "remuneracion_acciones": 7313000000,
+   "remuneracion_pct_ingresos": 11.3,
+   "retorno_sobre_caja_pct": 19.0,
+   "retorno_base": "flujo de caja libre"
+  },
+  "fuente": "SEC EDGAR · XBRL (10-Q/10-K)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+  "fecha_presentacion": "2026-10-22"
+ },
+ "cita": {
+  "cita": "We hit major milestones this quarter toward delivering personal superintelligence for everyone - including launching Muse and Muse Wonder, our first frontier model",
+  "quien": "Mark Zuckerberg, Meta founder and CEO",
+  "cita_es": null
+ },
+ "destacados": {
+  "titulo": "Third Quarter 2026 Financial Highlights",
+  "texto": [
+   "Income from operations $ 12,988 $ 20,535 (37) %",
+   "Provision for income taxes $ 3,141 $ 18,954 (83) %",
+   "Agreement with U.S. State Attorneys General",
+   "In August 2026, we announced an agreement with 52 attorneys general to resolve litigation related to teen mental health and social media, which provides for payments of up to approximately $18.59 billion. Third quarter 2026 costs and expenses includes a $9.89 billion charge related to this agreement. Excluding this charge, the third quarter 2026:",
+   "Income from operations of $12.99 billion would have increased by $9.89 billion to $22.88 billion.",
+   "Diluted EPS of $3.83 would have increased by $3.57 to $7.40.",
+   "Effective tax rate of 24% would have decreased by 7 percentage points to 17%.",
+   "Third Quarter 2026 Operational and Other Financial Highlights",
+   "Family daily active people (DAP) – DAP was 3.64 billion on average for September 2026, an increase of 3% year-over-year.",
+   "Ad impressions – Ad impressions delivered across our Family of Apps increased by 10% year-over-year."
+  ],
+  "filas": [
+   {
+    "etiqueta": "Revenue",
+    "valores": [
+     "$64,601",
+     "$51,242",
+     "26%"
+    ],
+    "etiqueta_es": "Ingresos",
+    "valores_es": [
+     "64.601",
+     "51.242",
+     "26%"
+    ]
+   },
+   {
+    "etiqueta": "Costs and expenses",
+    "valores": [
+     "51,613",
+     "30,707",
+     "68%"
+    ],
+    "etiqueta_es": null,
+    "valores_es": [
+     "51.613",
+     "30.707",
+     "68%"
+    ]
+   },
+   {
+    "etiqueta": "Operating margin",
+    "valores": [
+     "20%",
+     "40%"
+    ],
+    "etiqueta_es": "Margen operativo",
+    "valores_es": [
+     "20%",
+     "40%"
+    ]
+   },
+   {
+    "etiqueta": "Effective tax rate",
+    "valores": [
+     "24%",
+     "87%"
+    ],
+    "etiqueta_es": null,
+    "valores_es": [
+     "24%",
+     "87%"
+    ]
+   },
+   {
+    "etiqueta": "Net income",
+    "valores": [
+     "$9,860",
+     "$2,709",
+     "264%"
+    ],
+    "etiqueta_es": "Beneficio neto",
+    "valores_es": [
+     "9.860",
+     "2.709",
+     "264%"
+    ]
+   },
+   {
+    "etiqueta": "Diluted earnings per share (EPS)",
+    "valores": [
+     "$3.83",
+     "$1.05",
+     "265%"
+    ],
+    "etiqueta_es": null,
+    "valores_es": [
+     "3,83",
+     "1,05",
+     "265%"
+    ]
+   }
+  ],
+  "cabecera": "In millions, except percentages and per share amounts 2026 2025",
+  "unidad": "million",
+  "texto_es": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "cabecera_es": "In millions, except percentages and per share amounts 2026 2025"
+ },
+ "lectura": null,
+ "estimaciones": {
+  "foto": null,
+  "manual": false
+ },
+ "avisos": [],
+ "_calendario_finnhub": null,
+ "_cifras_nota": null,
+ "traduccion": {
+  "pendientes": 22,
+  "completa": false,
+  "fuente": "Glosario automático y i18n/notas_es.json (revisión tras resultados)"
+ }
+}
