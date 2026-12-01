@@ -1,0 +1,1653 @@
+{
+ "_nota": "Informe de resultados generado por el Action (fetcher/resultados.py). No se edita a mano.",
+ "esquema": 1,
+ "ticker": "MLM",
+ "nombre": "Martin Marietta Materials",
+ "color": null,
+ "monograma": "MM",
+ "logo": "logos/MLM.png",
+ "periodo": "3T26",
+ "periodo_fin": "2026-09-30",
+ "fecha_resultados": "2026-11-04",
+ "estado": "definitivo",
+ "fuente_cifras": "SEC EDGAR · 10-Q (XBRL)",
+ "informe": {
+  "accn_8k": "0001193125-26-446178",
+  "url_8k": "https://www.sec.gov/Archives/edgar/data/916076/000119312526446178/0001193125-26-446178-index.htm",
+  "url_nota": "https://www.sec.gov/Archives/edgar/data/916076/000119312526446178/mlm-ex99_1.htm",
+  "anexos": [
+   {
+    "tipo": "EX-99.1",
+    "descripcion": "",
+    "url": "https://www.sec.gov/Archives/edgar/data/916076/000119312526446178/mlm-ex99_1.htm"
+   }
+  ],
+  "periodico": {
+   "formulario": "10-Q",
+   "fecha_presentacion": "2026-11-04",
+   "url_indice": "https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/0001193125-26-447418-index.htm",
+   "url_documento": "https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/mlm-20260930.htm"
+  }
+ },
+ "tabla": [
+  {
+   "concepto": "ingresos",
+   "nombre": "Ingresos",
+   "tipo": "total",
+   "reportado": {
+    "valor": 2369000000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/0001193125-26-447418-index.htm",
+    "fecha_presentacion": "2026-11-04",
+    "etiqueta": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "periodo": "3T26",
+    "periodo_inicio": "2026-07-01",
+    "periodo_fin": "2026-09-30",
+    "formulario": "10-Q"
+   },
+   "estimado": {
+    "valor": 2330882545,
+    "fuente": "Finnhub · calendario de resultados",
+    "url": "https://finnhub.io/docs/api/earnings-calendar"
+   },
+   "dif_pct": 1.64,
+   "resultado": "Beat",
+   "anio_anterior": 1846000000,
+   "interanual_pct": 28.33
+  },
+  {
+   "concepto": "segmento",
+   "nombre": "Specialties",
+   "tipo": "segmento",
+   "reportado": {
+    "valor": 362000000.0,
+    "fuente": "SEC EDGAR · 10-Q (XBRL, segmentos)",
+    "url": "https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/0001193125-26-447418-index.htm",
+    "fecha_presentacion": "2026-11-04",
+    "periodo": "3T26",
+    "etiqueta": "mlm:SpecialtiesMember"
+   },
+   "estimado": null,
+   "dif_pct": null,
+   "resultado": null,
+   "anio_anterior": 131000000.0,
+   "interanual_pct": 176.34,
+   "pendiente": null
+  },
+  {
+   "concepto": "beneficio_operativo",
+   "nombre": "Beneficio operativo (EBIT)",
+   "tipo": "total",
+   "reportado": {
+    "valor": 438000000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/0001193125-26-447418-index.htm",
+    "fecha_presentacion": "2026-11-04",
+    "etiqueta": "us-gaap:OperatingIncomeLoss",
+    "periodo": "3T26",
+    "periodo_inicio": "2026-07-01",
+    "periodo_fin": "2026-09-30",
+    "formulario": "10-Q"
+   },
+   "estimado": null,
+   "dif_pct": null,
+   "resultado": null,
+   "anio_anterior": 505000000,
+   "interanual_pct": -13.27
+  },
+  {
+   "concepto": "beneficio_neto",
+   "nombre": "Beneficio neto",
+   "tipo": "total",
+   "reportado": {
+    "valor": 256000000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/0001193125-26-447418-index.htm",
+    "fecha_presentacion": "2026-11-04",
+    "etiqueta": "us-gaap:NetIncomeLoss",
+    "periodo": "3T26",
+    "periodo_inicio": "2026-07-01",
+    "periodo_fin": "2026-09-30",
+    "formulario": "10-Q"
+   },
+   "estimado": null,
+   "dif_pct": null,
+   "resultado": null,
+   "anio_anterior": 414000000,
+   "interanual_pct": -38.16
+  },
+  {
+   "concepto": "bpa_diluido",
+   "nombre": "BPA diluido",
+   "tipo": "total",
+   "reportado": {
+    "valor": 3.94,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/0001193125-26-447418-index.htm",
+    "fecha_presentacion": "2026-11-04",
+    "etiqueta": "us-gaap:EarningsPerShareDiluted",
+    "periodo": "3T26",
+    "periodo_inicio": "2026-07-01",
+    "periodo_fin": "2026-09-30",
+    "formulario": "10-Q"
+   },
+   "estimado": {
+    "valor": 5.8475,
+    "fuente": "Finnhub · calendario de resultados",
+    "url": "https://finnhub.io/docs/api/earnings-calendar"
+   },
+   "dif_pct": -6.46,
+   "resultado": "Miss",
+   "anio_anterior": 6.85,
+   "interanual_pct": -42.48,
+   "comparable": {
+    "valor": 5.47,
+    "fuente": "Finnhub · BPA real en la base del consenso",
+    "url": "https://finnhub.io/docs/api/company-earnings"
+   },
+   "nota": "El consenso se refiere al BPA ajustado (5,47 $ según Finnhub); el contable (GAAP) es 3,94 $."
+  }
+ ],
+ "guia": {
+  "items": [],
+  "texto": [
+   "Based on strong acquisition performance, partially offset by softer heritage demand and inflationary cost pressures, the Company is updating its full-year 2026 guidance.",
+   "Interest expense, net of interest income",
+   "Estimated tax rate (excluding discrete events)",
+   "Estimated tax rate (excluding discrete events): 20.5",
+   "Net earnings from continuing operations attributable to Martin",
+   "Adjusted EBITDA from continuing operations: 1",
+   "Volume % growth: 2",
+   "ASP % growth: 3"
+  ],
+  "titulo": "Updated 2026 Guidance",
+  "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (texto original)",
+  "url": "https://www.sec.gov/Archives/edgar/data/916076/000119312526446178/mlm-ex99_1.htm",
+  "texto_es": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "reaccion": {
+  "hora": "antes de la apertura",
+  "hora_supuesta": false,
+  "fecha_antes": "2026-11-03",
+  "cierre_antes": 543.77,
+  "fuente": "Twelve Data (API oficial, plan gratuito)",
+  "fecha_despues": "2026-11-04",
+  "cierre_despues": 556.56,
+  "variacion_pct": 2.35,
+  "provisional": false
+ },
+ "cotizacion": {
+  "serie": [
+   [
+    "2025-11-04",
+    625.26
+   ],
+   [
+    "2025-11-05",
+    610.61
+   ],
+   [
+    "2025-11-06",
+    608.33
+   ],
+   [
+    "2025-11-07",
+    610.64
+   ],
+   [
+    "2025-11-10",
+    616.77
+   ],
+   [
+    "2025-11-11",
+    620.4
+   ],
+   [
+    "2025-11-12",
+    614.81
+   ],
+   [
+    "2025-11-13",
+    602.13
+   ],
+   [
+    "2025-11-14",
+    596.44
+   ],
+   [
+    "2025-11-17",
+    589.97
+   ],
+   [
+    "2025-11-18",
+    593.18
+   ],
+   [
+    "2025-11-19",
+    596.82
+   ],
+   [
+    "2025-11-20",
+    597.0
+   ],
+   [
+    "2025-11-21",
+    603.18
+   ],
+   [
+    "2025-11-24",
+    604.59
+   ],
+   [
+    "2025-11-25",
+    617.93
+   ],
+   [
+    "2025-11-26",
+    622.5
+   ],
+   [
+    "2025-11-28",
+    623.24
+   ],
+   [
+    "2025-12-01",
+    615.25
+   ],
+   [
+    "2025-12-02",
+    607.99
+   ],
+   [
+    "2025-12-03",
+    615.87
+   ],
+   [
+    "2025-12-04",
+    618.78
+   ],
+   [
+    "2025-12-05",
+    624.37
+   ],
+   [
+    "2025-12-08",
+    622.2
+   ],
+   [
+    "2025-12-09",
+    612.01
+   ],
+   [
+    "2025-12-10",
+    623.41
+   ],
+   [
+    "2025-12-11",
+    632.08
+   ],
+   [
+    "2025-12-12",
+    628.25
+   ],
+   [
+    "2025-12-15",
+    633.88
+   ],
+   [
+    "2025-12-16",
+    629.49
+   ],
+   [
+    "2025-12-17",
+    619.01
+   ],
+   [
+    "2025-12-18",
+    627.38
+   ],
+   [
+    "2025-12-19",
+    633.94
+   ],
+   [
+    "2025-12-22",
+    632.51
+   ],
+   [
+    "2025-12-23",
+    638.78
+   ],
+   [
+    "2025-12-24",
+    643.14
+   ],
+   [
+    "2025-12-26",
+    645.01
+   ],
+   [
+    "2025-12-29",
+    637.27
+   ],
+   [
+    "2025-12-30",
+    631.42
+   ],
+   [
+    "2025-12-31",
+    622.66
+   ],
+   [
+    "2026-01-02",
+    634.44
+   ],
+   [
+    "2026-01-05",
+    642.0
+   ],
+   [
+    "2026-01-06",
+    646.24
+   ],
+   [
+    "2026-01-07",
+    625.04
+   ],
+   [
+    "2026-01-08",
+    638.11
+   ],
+   [
+    "2026-01-09",
+    666.67
+   ],
+   [
+    "2026-01-12",
+    663.71
+   ],
+   [
+    "2026-01-13",
+    665.71
+   ],
+   [
+    "2026-01-14",
+    636.71
+   ],
+   [
+    "2026-01-15",
+    640.94
+   ],
+   [
+    "2026-01-16",
+    651.66
+   ],
+   [
+    "2026-01-20",
+    630.9
+   ],
+   [
+    "2026-01-21",
+    641.14
+   ],
+   [
+    "2026-01-22",
+    652.07
+   ],
+   [
+    "2026-01-23",
+    649.48
+   ],
+   [
+    "2026-01-26",
+    651.8
+   ],
+   [
+    "2026-01-27",
+    649.25
+   ],
+   [
+    "2026-01-28",
+    650.23
+   ],
+   [
+    "2026-01-29",
+    653.33
+   ],
+   [
+    "2026-01-30",
+    651.95
+   ],
+   [
+    "2026-02-02",
+    654.33
+   ],
+   [
+    "2026-02-03",
+    663.02
+   ],
+   [
+    "2026-02-04",
+    671.17
+   ],
+   [
+    "2026-02-05",
+    670.95
+   ],
+   [
+    "2026-02-06",
+    690.0
+   ],
+   [
+    "2026-02-09",
+    695.73
+   ],
+   [
+    "2026-02-10",
+    708.11
+   ],
+   [
+    "2026-02-11",
+    661.65
+   ],
+   [
+    "2026-02-12",
+    660.07
+   ],
+   [
+    "2026-02-13",
+    678.86
+   ],
+   [
+    "2026-02-17",
+    666.53
+   ],
+   [
+    "2026-02-18",
+    661.73
+   ],
+   [
+    "2026-02-19",
+    675.4
+   ],
+   [
+    "2026-02-20",
+    685.94
+   ],
+   [
+    "2026-02-23",
+    683.6
+   ],
+   [
+    "2026-02-24",
+    696.85
+   ],
+   [
+    "2026-02-25",
+    673.29
+   ],
+   [
+    "2026-02-26",
+    678.46
+   ],
+   [
+    "2026-02-27",
+    676.57
+   ],
+   [
+    "2026-03-02",
+    665.35
+   ],
+   [
+    "2026-03-03",
+    656.78
+   ],
+   [
+    "2026-03-04",
+    660.6
+   ],
+   [
+    "2026-03-05",
+    632.93
+   ],
+   [
+    "2026-03-06",
+    609.99
+   ],
+   [
+    "2026-03-09",
+    612.52
+   ],
+   [
+    "2026-03-10",
+    607.54
+   ],
+   [
+    "2026-03-11",
+    597.59
+   ],
+   [
+    "2026-03-12",
+    587.37
+   ],
+   [
+    "2026-03-13",
+    583.75
+   ],
+   [
+    "2026-03-16",
+    585.31
+   ],
+   [
+    "2026-03-17",
+    582.5
+   ],
+   [
+    "2026-03-18",
+    567.92
+   ],
+   [
+    "2026-03-19",
+    567.47
+   ],
+   [
+    "2026-03-20",
+    560.69
+   ],
+   [
+    "2026-03-23",
+    577.59
+   ],
+   [
+    "2026-03-24",
+    576.18
+   ],
+   [
+    "2026-03-25",
+    589.42
+   ],
+   [
+    "2026-03-26",
+    580.11
+   ],
+   [
+    "2026-03-27",
+    570.94
+   ],
+   [
+    "2026-03-30",
+    573.57
+   ],
+   [
+    "2026-03-31",
+    588.68
+   ],
+   [
+    "2026-04-01",
+    598.92
+   ],
+   [
+    "2026-04-02",
+    597.18
+   ],
+   [
+    "2026-04-06",
+    598.48
+   ],
+   [
+    "2026-04-07",
+    594.43
+   ],
+   [
+    "2026-04-08",
+    624.36
+   ],
+   [
+    "2026-04-09",
+    625.5
+   ],
+   [
+    "2026-04-10",
+    631.53
+   ],
+   [
+    "2026-04-13",
+    635.29
+   ],
+   [
+    "2026-04-14",
+    630.8
+   ],
+   [
+    "2026-04-15",
+    616.94
+   ],
+   [
+    "2026-04-16",
+    607.98
+   ],
+   [
+    "2026-04-17",
+    622.02
+   ],
+   [
+    "2026-04-20",
+    627.35
+   ],
+   [
+    "2026-04-21",
+    614.49
+   ],
+   [
+    "2026-04-22",
+    610.64
+   ],
+   [
+    "2026-04-23",
+    618.89
+   ],
+   [
+    "2026-04-24",
+    615.3
+   ],
+   [
+    "2026-04-27",
+    609.75
+   ],
+   [
+    "2026-04-28",
+    614.04
+   ],
+   [
+    "2026-04-29",
+    612.85
+   ],
+   [
+    "2026-04-30",
+    619.07
+   ],
+   [
+    "2026-05-01",
+    614.49
+   ],
+   [
+    "2026-05-04",
+    603.29
+   ],
+   [
+    "2026-05-05",
+    606.1
+   ],
+   [
+    "2026-05-06",
+    615.48
+   ],
+   [
+    "2026-05-07",
+    600.49
+   ],
+   [
+    "2026-05-08",
+    590.38
+   ],
+   [
+    "2026-05-11",
+    585.98
+   ],
+   [
+    "2026-05-12",
+    581.14
+   ],
+   [
+    "2026-05-13",
+    576.79
+   ],
+   [
+    "2026-05-14",
+    575.23
+   ],
+   [
+    "2026-05-15",
+    558.66
+   ],
+   [
+    "2026-05-18",
+    555.78
+   ],
+   [
+    "2026-05-19",
+    532.65
+   ],
+   [
+    "2026-05-20",
+    541.98
+   ],
+   [
+    "2026-05-21",
+    537.97
+   ],
+   [
+    "2026-05-22",
+    536.48
+   ],
+   [
+    "2026-05-26",
+    560.93
+   ],
+   [
+    "2026-05-27",
+    574.39
+   ],
+   [
+    "2026-05-28",
+    575.14
+   ],
+   [
+    "2026-05-29",
+    581.64
+   ],
+   [
+    "2026-06-01",
+    570.96
+   ],
+   [
+    "2026-06-02",
+    576.93
+   ],
+   [
+    "2026-06-03",
+    583.15
+   ],
+   [
+    "2026-06-04",
+    580.86
+   ],
+   [
+    "2026-06-05",
+    575.83
+   ],
+   [
+    "2026-06-08",
+    553.98
+   ],
+   [
+    "2026-06-09",
+    572.25
+   ],
+   [
+    "2026-06-10",
+    552.87
+   ],
+   [
+    "2026-06-11",
+    565.54
+   ],
+   [
+    "2026-06-12",
+    577.33
+   ],
+   [
+    "2026-06-15",
+    588.89
+   ],
+   [
+    "2026-06-16",
+    603.57
+   ],
+   [
+    "2026-06-17",
+    591.08
+   ],
+   [
+    "2026-06-18",
+    609.12
+   ],
+   [
+    "2026-06-22",
+    609.88
+   ],
+   [
+    "2026-06-23",
+    604.18
+   ],
+   [
+    "2026-06-24",
+    616.62
+   ],
+   [
+    "2026-06-25",
+    628.94
+   ],
+   [
+    "2026-06-26",
+    616.06
+   ],
+   [
+    "2026-06-29",
+    581.23
+   ],
+   [
+    "2026-06-30",
+    576.7
+   ],
+   [
+    "2026-07-01",
+    579.24
+   ],
+   [
+    "2026-07-02",
+    599.42
+   ],
+   [
+    "2026-07-06",
+    605.3
+   ],
+   [
+    "2026-07-07",
+    594.17
+   ],
+   [
+    "2026-07-08",
+    570.0
+   ],
+   [
+    "2026-07-09",
+    571.9
+   ],
+   [
+    "2026-07-10",
+    577.72
+   ],
+   [
+    "2026-07-13",
+    569.35
+   ],
+   [
+    "2026-07-14",
+    573.75
+   ],
+   [
+    "2026-07-15",
+    569.32
+   ],
+   [
+    "2026-07-16",
+    576.93
+   ],
+   [
+    "2026-07-17",
+    562.59
+   ],
+   [
+    "2026-07-20",
+    553.62
+   ],
+   [
+    "2026-07-21",
+    547.33
+   ],
+   [
+    "2026-07-22",
+    550.66
+   ],
+   [
+    "2026-07-23",
+    546.87
+   ],
+   [
+    "2026-07-24",
+    559.6
+   ],
+   [
+    "2026-07-27",
+    572.03
+   ],
+   [
+    "2026-07-28",
+    583.67
+   ],
+   [
+    "2026-07-29",
+    569.66
+   ],
+   [
+    "2026-07-30",
+    540.0
+   ],
+   [
+    "2026-07-31",
+    525.14
+   ],
+   [
+    "2026-08-03",
+    542.27
+   ],
+   [
+    "2026-08-04",
+    555.82
+   ],
+   [
+    "2026-08-05",
+    553.37
+   ],
+   [
+    "2026-08-06",
+    538.28
+   ],
+   [
+    "2026-08-07",
+    548.57
+   ],
+   [
+    "2026-08-10",
+    549.54
+   ],
+   [
+    "2026-08-11",
+    553.67
+   ],
+   [
+    "2026-08-12",
+    543.9
+   ],
+   [
+    "2026-08-13",
+    544.76
+   ],
+   [
+    "2026-08-14",
+    547.93
+   ],
+   [
+    "2026-08-17",
+    538.66
+   ],
+   [
+    "2026-08-18",
+    522.81
+   ],
+   [
+    "2026-08-19",
+    535.53
+   ],
+   [
+    "2026-08-20",
+    525.27
+   ],
+   [
+    "2026-08-21",
+    534.92
+   ],
+   [
+    "2026-08-24",
+    533.11
+   ],
+   [
+    "2026-08-25",
+    531.74
+   ],
+   [
+    "2026-08-26",
+    532.18
+   ],
+   [
+    "2026-08-27",
+    528.59
+   ],
+   [
+    "2026-08-28",
+    531.05
+   ],
+   [
+    "2026-08-31",
+    518.7
+   ],
+   [
+    "2026-09-01",
+    504.92
+   ],
+   [
+    "2026-09-02",
+    517.07
+   ],
+   [
+    "2026-09-03",
+    508.94
+   ],
+   [
+    "2026-09-04",
+    514.77
+   ],
+   [
+    "2026-09-08",
+    511.98
+   ],
+   [
+    "2026-09-09",
+    502.99
+   ],
+   [
+    "2026-09-10",
+    502.47
+   ],
+   [
+    "2026-09-11",
+    509.96
+   ],
+   [
+    "2026-09-14",
+    500.92
+   ],
+   [
+    "2026-09-15",
+    506.81
+   ],
+   [
+    "2026-09-16",
+    496.76
+   ],
+   [
+    "2026-09-17",
+    494.44
+   ],
+   [
+    "2026-09-18",
+    490.64
+   ],
+   [
+    "2026-09-21",
+    499.67
+   ],
+   [
+    "2026-09-22",
+    499.34
+   ],
+   [
+    "2026-09-23",
+    490.45
+   ],
+   [
+    "2026-09-24",
+    480.1
+   ],
+   [
+    "2026-09-25",
+    484.3
+   ],
+   [
+    "2026-09-28",
+    490.77
+   ],
+   [
+    "2026-09-29",
+    479.09
+   ],
+   [
+    "2026-09-30",
+    479.81
+   ],
+   [
+    "2026-10-01",
+    479.17
+   ],
+   [
+    "2026-10-02",
+    482.27
+   ],
+   [
+    "2026-10-05",
+    485.5
+   ],
+   [
+    "2026-10-06",
+    489.01
+   ],
+   [
+    "2026-10-07",
+    479.01
+   ],
+   [
+    "2026-10-08",
+    481.57
+   ],
+   [
+    "2026-10-09",
+    478.35
+   ],
+   [
+    "2026-10-12",
+    477.18
+   ],
+   [
+    "2026-10-13",
+    472.4
+   ],
+   [
+    "2026-10-14",
+    471.1
+   ],
+   [
+    "2026-10-15",
+    491.23
+   ],
+   [
+    "2026-10-16",
+    500.84
+   ],
+   [
+    "2026-10-19",
+    501.65
+   ],
+   [
+    "2026-10-20",
+    507.58
+   ],
+   [
+    "2026-10-21",
+    509.02
+   ],
+   [
+    "2026-10-22",
+    517.67
+   ],
+   [
+    "2026-10-23",
+    507.17
+   ],
+   [
+    "2026-10-26",
+    503.92
+   ],
+   [
+    "2026-10-27",
+    503.69
+   ],
+   [
+    "2026-10-28",
+    510.0
+   ],
+   [
+    "2026-10-29",
+    534.39
+   ],
+   [
+    "2026-10-30",
+    540.41
+   ],
+   [
+    "2026-11-02",
+    552.22
+   ],
+   [
+    "2026-11-03",
+    543.77
+   ],
+   [
+    "2026-11-04",
+    556.56
+   ]
+  ],
+  "precio": 556.56,
+  "fecha_precio": "2026-11-04",
+  "capitalizacion": 39581704011.6,
+  "minimo_12m": 471.1,
+  "maximo_12m": 708.11,
+  "variacion_12m_pct": -10.99,
+  "fuente": "Twelve Data (API oficial, plan gratuito)"
+ },
+ "desglose": {
+  "producto": [],
+  "segmento": [
+   {
+    "nombre": "Reportable Segments",
+    "miembro": "mlm:ReportableSegmentsMember",
+    "valor": 2369000000.0,
+    "anio_anterior": 1846000000.0,
+    "interanual_pct": 28.33,
+    "peso_pct": 100.0,
+    "margen_operativo_pct": 23.6,
+    "margen_operativo_ya_pct": 29.1
+   },
+   {
+    "nombre": "Building Materials Business",
+    "miembro": "mlm:BuildingMaterialsBusinessMember",
+    "valor": 2007000000.0,
+    "anio_anterior": 1715000000.0,
+    "interanual_pct": 17.03,
+    "peso_pct": 84.7,
+    "margen_operativo_pct": null,
+    "margen_operativo_ya_pct": null
+   },
+   {
+    "nombre": "Building Materials Business East Group",
+    "miembro": "mlm:BuildingMaterialsBusinessEastGroupMember",
+    "valor": 1020000000.0,
+    "anio_anterior": 943000000.0,
+    "interanual_pct": 8.17,
+    "peso_pct": 43.1,
+    "margen_operativo_pct": 30.6,
+    "margen_operativo_ya_pct": 35.5
+   },
+   {
+    "nombre": "Building Materials Business West Group",
+    "miembro": "mlm:BuildingMaterialsBusinessWestGroupMember",
+    "valor": 987000000.0,
+    "anio_anterior": 772000000.0,
+    "interanual_pct": 27.85,
+    "peso_pct": 41.7,
+    "margen_operativo_pct": 18.2,
+    "margen_operativo_ya_pct": 22.8
+   },
+   {
+    "nombre": "Specialties",
+    "miembro": "mlm:SpecialtiesMember",
+    "valor": 362000000.0,
+    "anio_anterior": 131000000.0,
+    "interanual_pct": 176.34,
+    "peso_pct": 15.3,
+    "margen_operativo_pct": 18.8,
+    "margen_operativo_ya_pct": 19.8
+   }
+  ]
+ },
+ "estrella": {
+  "nombre": "Specialties",
+  "miembro": "mlm:SpecialtiesMember",
+  "elegido": "automático",
+  "serie": [
+   {
+    "periodo": "1T25",
+    "periodo_fin": "2025-03-31",
+    "valor": 87000000.0,
+    "run_rate": 348000000.0,
+    "interanual_pct": null,
+    "margen_operativo_pct": 37.9
+   },
+   {
+    "periodo": "2T25",
+    "periodo_fin": "2025-06-30",
+    "valor": 90000000.0,
+    "run_rate": 360000000.0,
+    "interanual_pct": null,
+    "margen_operativo_pct": 34.4
+   },
+   {
+    "periodo": "3T25",
+    "periodo_fin": "2025-09-30",
+    "valor": 131000000.0,
+    "run_rate": 524000000.0,
+    "interanual_pct": 59.76,
+    "margen_operativo_pct": 19.8
+   },
+   {
+    "periodo": "4T25",
+    "periodo_fin": "2025-12-31",
+    "valor": 133000000.0,
+    "run_rate": 532000000.0,
+    "interanual_pct": null,
+    "margen_operativo_pct": 15.0
+   },
+   {
+    "periodo": "1T26",
+    "periodo_fin": "2026-03-31",
+    "valor": 143000000.0,
+    "run_rate": 572000000.0,
+    "interanual_pct": 64.37,
+    "margen_operativo_pct": 24.5
+   },
+   {
+    "periodo": "2T26",
+    "periodo_fin": "2026-06-30",
+    "valor": 152000000.0,
+    "run_rate": 608000000.0,
+    "interanual_pct": 68.89,
+    "margen_operativo_pct": 27.6
+   },
+   {
+    "periodo": "3T26",
+    "periodo_fin": "2026-09-30",
+    "valor": 362000000.0,
+    "run_rate": 1448000000.0,
+    "interanual_pct": 176.34,
+    "margen_operativo_pct": 18.8
+   }
+  ]
+ },
+ "margenes": {
+  "trimestral": [
+   {
+    "periodo": "3T23",
+    "margen_pct": 28.44
+   },
+   {
+    "periodo": "1T24",
+    "margen_pct": 134.56
+   },
+   {
+    "periodo": "2T24",
+    "margen_pct": 25.64
+   },
+   {
+    "periodo": "3T24",
+    "margen_pct": 24.73
+   },
+   {
+    "periodo": "4T24",
+    "margen_pct": 17.99
+   },
+   {
+    "periodo": "1T25",
+    "margen_pct": 15.4
+   },
+   {
+    "periodo": "2T25",
+    "margen_pct": 25.67
+   },
+   {
+    "periodo": "3T25",
+    "margen_pct": 27.36
+   },
+   {
+    "periodo": "4T25",
+    "margen_pct": 22.16
+   },
+   {
+    "periodo": "1T26",
+    "margen_pct": 11.89
+   },
+   {
+    "periodo": "2T26",
+    "margen_pct": 19.11
+   },
+   {
+    "periodo": "3T26",
+    "margen_pct": 18.49
+   }
+  ]
+ },
+ "dentro": {
+  "periodo": "3T26",
+  "ingresos": [
+   {
+    "periodo": "3T24",
+    "valor": 1642000000,
+    "interanual_pct": -17.65
+   },
+   {
+    "periodo": "4T24",
+    "valor": 1412000000,
+    "interanual_pct": null
+   },
+   {
+    "periodo": "1T25",
+    "valor": 1162000000,
+    "interanual_pct": 10.04
+   },
+   {
+    "periodo": "2T25",
+    "valor": 1609000000,
+    "interanual_pct": 3.67
+   },
+   {
+    "periodo": "3T25",
+    "valor": 1846000000,
+    "interanual_pct": 12.42
+   },
+   {
+    "periodo": "4T25",
+    "valor": 1534000000,
+    "interanual_pct": 8.64
+   },
+   {
+    "periodo": "1T26",
+    "valor": 1362000000,
+    "interanual_pct": 17.21
+   },
+   {
+    "periodo": "2T26",
+    "valor": 1947000000,
+    "interanual_pct": 21.01
+   },
+   {
+    "periodo": "3T26",
+    "valor": 2369000000,
+    "interanual_pct": 28.33
+   }
+  ],
+  "caja": [
+   {
+    "periodo": "3T25",
+    "beneficio_neto": 414000000,
+    "caja_operativa": 551000000,
+    "capex": 190000000,
+    "fcf": 361000000,
+    "conversion_pct": 133.0
+   },
+   {
+    "periodo": "4T25",
+    "beneficio_neto": 279000000,
+    "caja_operativa": 629000000,
+    "capex": 205000000,
+    "fcf": 424000000,
+    "conversion_pct": 225.0
+   },
+   {
+    "periodo": "1T26",
+    "beneficio_neto": 1513000000,
+    "caja_operativa": 227000000,
+    "capex": 186000000,
+    "fcf": 41000000,
+    "conversion_pct": 15.0
+   },
+   {
+    "periodo": "2T26",
+    "beneficio_neto": 251000000,
+    "caja_operativa": 112000000,
+    "capex": 128000000,
+    "fcf": -16000000,
+    "conversion_pct": 45.0
+   },
+   {
+    "periodo": "3T26",
+    "beneficio_neto": 256000000,
+    "caja_operativa": 557000000,
+    "capex": 131000000,
+    "fcf": 426000000,
+    "conversion_pct": 218.0
+   }
+  ],
+  "capex_solo_anual": false,
+  "gastos": [
+   {
+    "clave": "coste_ventas",
+    "nombre": "Coste de ventas",
+    "valor": 1718000000,
+    "pct": 72.5,
+    "pct_ya": 66.9
+   },
+   {
+    "clave": "gastos_generales",
+    "nombre": "Comerciales, generales y admin.",
+    "valor": 133000000,
+    "pct": 5.6,
+    "pct_ya": 6.0
+   },
+   {
+    "clave": "remuneracion_acciones",
+    "nombre": "Remuneración en acciones (incluida arriba)",
+    "valor": 8000000,
+    "pct": 0.3,
+    "pct_ya": 0.3
+   }
+  ],
+  "accionista": {
+   "recompras": 0,
+   "recompras_ya": 0,
+   "recompras_12m": 200000000,
+   "dividendos": 59000000,
+   "dividendos_12m": 211000000,
+   "acciones_diluidas": 65100000,
+   "acciones_diluidas_ya": 60400000,
+   "acciones_var_pct": 7.78,
+   "remuneracion_acciones": 8000000,
+   "remuneracion_pct_ingresos": 0.3,
+   "retorno_sobre_caja_pct": 47.0,
+   "retorno_base": "flujo de caja libre"
+  },
+  "fuente": "SEC EDGAR · XBRL (10-Q/10-K)",
+  "url": "https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/0001193125-26-447418-index.htm",
+  "fecha_presentacion": "2026-11-04"
+ },
+ "cita": null,
+ "destacados": {
+  "titulo": "Unaudited Product Line Financial Highlights",
+  "texto": [
+   "Total Building Materials business",
+   "Total Building Materials business",
+   "Depreciation, Depletion and Amortization*",
+   "Total Building Materials business"
+  ],
+  "filas": [
+   {
+    "etiqueta": "Other Building Materials",
+    "valores": [
+     "399"
+    ],
+    "etiqueta_es": null,
+    "valores_es": [
+     "399"
+    ]
+   },
+   {
+    "etiqueta": "Less: Interproduct sales",
+    "valores": [
+     "(54"
+    ],
+    "etiqueta_es": null,
+    "valores_es": [
+     "54"
+    ]
+   },
+   {
+    "etiqueta": "Total Building Materials business",
+    "valores": [
+     "2,007"
+    ],
+    "etiqueta_es": null,
+    "valores_es": [
+     "2.007"
+    ]
+   },
+   {
+    "etiqueta": "Specialties",
+    "valores": [
+     "362"
+    ],
+    "etiqueta_es": null,
+    "valores_es": [
+     "362"
+    ]
+   },
+   {
+    "etiqueta": "Other Building Materials",
+    "valores": [
+     "63"
+    ],
+    "etiqueta_es": null,
+    "valores_es": [
+     "63"
+    ]
+   },
+   {
+    "etiqueta": "Total Building Materials business",
+    "valores": [
+     "575"
+    ],
+    "etiqueta_es": null,
+    "valores_es": [
+     "575"
+    ]
+   },
+   {
+    "etiqueta": "Specialties",
+    "valores": [
+     "88"
+    ],
+    "etiqueta_es": null,
+    "valores_es": [
+     "88"
+    ]
+   },
+   {
+    "etiqueta": "Corporate",
+    "valores": [
+     "(12"
+    ],
+    "etiqueta_es": null,
+    "valores_es": [
+     "12"
+    ]
+   },
+   {
+    "etiqueta": "Other Building Materials",
+    "valores": [
+     "14"
+    ],
+    "etiqueta_es": null,
+    "valores_es": [
+     "14"
+    ]
+   },
+   {
+    "etiqueta": "Total Building Materials business",
+    "valores": [
+     "193"
+    ],
+    "etiqueta_es": null,
+    "valores_es": [
+     "193"
+    ]
+   }
+  ],
+  "cabecera": "(in millions)",
+  "unidad": "million",
+  "texto_es": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "cabecera_es": "(millones de $)"
+ },
+ "lectura": null,
+ "estimaciones": {
+  "foto": null,
+  "manual": false
+ },
+ "avisos": [],
+ "_calendario_finnhub": {
+  "fecha": "2026-11-04",
+  "hora": "bmo",
+  "trimestre": 3,
+  "anio": 2026,
+  "bpa_estimado": 5.8475,
+  "ingresos_estimados": 2330882545,
+  "bpa_real": 5.47,
+  "ingresos_reales": 2369000000
+ },
+ "_cifras_nota": null,
+ "traduccion": {
+  "pendientes": 22,
+  "completa": false,
+  "fuente": "Glosario automático y i18n/notas_es.json (revisión tras resultados)"
+ }
+}
