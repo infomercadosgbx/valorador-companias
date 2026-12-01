@@ -58,6 +58,10 @@ FEEDS = {
     "supplychaindive": ("Supply Chain Dive", "https://www.supplychaindive.com/feeds/news/", "sectorial"),
     "biopharmadive": ("BioPharma Dive", "https://www.biopharmadive.com/feeds/news/", "sectorial"),
     "fiercebiotech": ("Fierce Biotech", "https://www.fiercebiotech.com/rss/xml", "sectorial"),
+    "constructiondive": ("Construction Dive", "https://www.constructiondive.com/feeds/news/", "sectorial"),
+    "enr": ("ENR", "https://www.enr.com/rss/articles", "sectorial"),
+    "pitandquarry": ("Pit & Quarry", "https://www.pitandquarry.com/feed/", "sectorial"),
+    "aggman": ("Aggregates Manager", "https://www.aggman.com/feed/", "sectorial"),
     "businesswire": ("Business Wire", "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFtRWQ==", "nota_prensa"),
     "prnewswire": ("PR Newswire", "https://www.prnewswire.com/rss/news-releases-list.rss", "nota_prensa"),
     # Prensa financiera con RSS propio (no depende de Google News). Se filtra por el nombre de la compañía.
@@ -88,6 +92,8 @@ SIC_MEDIOS = [
     (("5311", "5331", "5399", "5411", "5900", "5961", "5990"), ["retaildive", "supplychaindive"]),
     (("4210", "4213", "4512", "4513", "4731"), ["supplychaindive"]),
     (("2833", "2834", "2835", "2836", "8731"), ["biopharmadive", "fiercebiotech"]),
+    (("1400", "1422", "1423", "1429", "1442", "3241", "3270", "3272", "3273"), ["pitandquarry", "aggman", "constructiondive", "enr"]),
+    (("1520", "1531", "1540", "1600", "1611", "1620", "1623", "1700", "1731", "8711"), ["constructiondive", "enr"]),
 ]
 
 
