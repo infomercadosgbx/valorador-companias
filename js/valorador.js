@@ -272,6 +272,18 @@ function parseEsDate(t){ t=String(t||""); let m=/(\d{4})-(\d{2})-(\d{2})/.exec(t
   m=/(\d{1,2})[\s\-\/]+([a-záéíóú]{3,})[a-z]*[\s\-\/]+(\d{2,4})/i.exec(t); if(!m) return null;
   const mi=MESES.indexOf(m[2].slice(0,3).toLowerCase()); if(mi<0) return null; const y=m[3].length===2?"20"+m[3]:m[3];
   return `${y}-${String(mi+1).padStart(2,"0")}-${String(+m[1]).padStart(2,"0")}`; }
+/* Próximos resultados: la fecha del análisis (confirmada en la web de inversores de la compañía) manda sobre la de Finnhub
+   cuando es futura y anterior a la de Finnhub (Finnhub a veces se salta un trimestre: UiPath 3-dic-26 frente a 9-mar-27). */
+function proxRes(c){
+  const d=c&&c._data, E=d&&d.resultados_previstos&&d.resultados_previstos.proximos, txt=c&&c.meta&&c.meta.nextEarnings;
+  const hoy=new Date().toISOString().slice(0,10), iso=parseEsDate(txt);
+  const fE=E&&E.fecha&&E.fecha>=hoy?E.fecha:null;
+  if(iso&&iso>=hoy&&(!fE||iso<fE)){
+    const hora=/tras el cierre|after/i.test(txt)?"tras el cierre":/antes de la apertura|before/i.test(txt)?"antes de la apertura":"";
+    return {fecha:iso,hora,fuente:"analisis",finnhub:E&&E.fecha||null,E:null};
+  }
+  return E&&E.fecha?{fecha:E.fecha,hora:E.hora||"",fuente:"finnhub",finnhub:E.fecha,E}:null;
+}
 /* Repaso a fondo semanal (parte C de la tarea): analysis.meta.repasoFondo = fecha del último; companies.json → repaso = su día */
 const DIA_N={martes:2,"miércoles":3,jueves:4,viernes:5}, DIA_C={martes:"mar","miércoles":"mié",jueves:"jue",viernes:"vie"};
 function repasoInfo(c){
@@ -660,10 +672,10 @@ function renderHeader(){
     ${fin(pos)?`<div class="r52" title="Rango de 52 semanas"><span class="lab">52 semanas</span><span class="v">${nf(lo,2)}</span><span class="bar"><i style="left:${pos.toFixed(1)}%"></i></span><span class="v">${nf(hi,2)}</span></div>
       <span class="note">${pos<5?"En mínimos del año":pos>95?"En máximos del año":`+${nf((px/lo-1)*100,0)}% desde el mínimo · ${nf((px/hi-1)*100,0)}% desde el máximo`}</span>`:""}
     <span class="note">Capitalización <b>${big(mcap)}</b></span>`;
-  const E=cur._data&&cur._data.resultados_previstos&&cur._data.resultados_previstos.proximos;
+  const E=proxRes(cur);
   const days=E&&E.fecha?Math.round((Date.parse(E.fecha+"T00:00:00Z")-Date.parse(new Date().toISOString().slice(0,10)+"T00:00:00Z"))/864e5):NaN;
   const dow=E&&E.fecha?["dom","lun","mar","mié","jue","vie","sáb"][new Date(E.fecha+"T12:00:00Z").getUTCDay()]:"";
-  const nx=E&&E.fecha?`<span class="hs-k">Próximos resultados</span> <b>${dow} ${esc(fecha(E.fecha))}</b>${E.hora?` · ${esc(E.hora)}`:""}${fin(days)&&days>=0?` <span class="soon${days<=7?" hot":""}">${days===0?"hoy":days===1?"mañana":`en ${days} días`}</span>`:""}`
+  const nx=E&&E.fecha?`<span class="hs-k">Próximos resultados</span> <b>${dow} ${esc(fecha(E.fecha))}</b>${E.hora?` · ${esc(E.hora)}`:""}${fin(days)&&days>=0?` <span class="soon${days<=7?" hot":""}">${days===0?"hoy":days===1?"mañana":`en ${days} días`}</span>`:""}${E.fuente==="analisis"?` <span class="note" title="Finnhub da ${esc(fecha(E.finnhub||""))}">· según tu análisis</span>`:""}`
     :cur.meta.nextEarnings?`<span class="hs-k">Próximos resultados</span> <b>${esc(cur.meta.nextEarnings)}</b> <span class="note">· según tu análisis</span>`:`<span class="note">Sin fecha de próximos resultados</span>`;
   const RP=repasoInfo(cur), rp=RP.iso?` · <span title="Repaso a fondo semanal: webs oficiales, prensa y mercado">repaso a fondo ${RP.days<=0?"hoy":RP.days===1?"ayer":`hace ${RP.days} días`}</span>`:RP.dia?` · repaso a fondo los ${esc(RP.dia)}`:"";
   $("hdrStrip").innerHTML=`<div class="hs-l">🗓 ${nx}</div><div class="hs-r note">${ref?`Cifras SEC hasta ${esc(fecha(ref))}`:"Sin datos de la SEC"}${cur._data&&cur._data.generado?` · datos actualizados ${esc(ago(cur._data.generado))}`:""}${rp}</div>`;
@@ -1822,7 +1834,7 @@ function drawCartera(){
 function watchRows(){
   return Object.entries(store.companies).map(([k,c])=>{
     const vz=valuation(c), sc=scorecard(c,vz), v=c.v, d=c._data||{}, P=d.precio||{}, st=staleInfo(c);
-    const E=d.resultados_previstos&&d.resultados_previstos.proximos, eDays=E?Math.round((Date.parse(E.fecha)-Date.now())/864e5):NaN;
+    const E=proxRes(c), eDays=E?Math.round((Date.parse(E.fecha)-Date.now())/864e5):NaN;
     const bb=+c.verdict.buyBelow, toBuy=fin(bb)&&bb>0&&fin(v.price)?(v.price/bb-1)*100:NaN;
     const ws=(allWarnings(c)||[]).filter(w=>w.nivel!=="info"&&!wApproved(w,c)).length;   /* sin los aprobados (análisis o este navegador) */
     const day=dayPct(c);
@@ -2825,6 +2837,13 @@ function qtrData(){
 }
 /* ---------- próximos resultados: fecha, consenso, guía y historial de sorpresas ---------- */
 function nextHtml(){
+  const PR=proxRes(cur);
+  if(PR&&PR.fuente==="analisis"){
+    const t0=Date.parse(new Date().toISOString().slice(0,10)+"T00:00:00Z"), dd=Math.round((Date.parse(PR.fecha+"T00:00:00Z")-t0)/864e5);
+    const dw=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"][new Date(PR.fecha+"T12:00:00Z").getUTCDay()];
+    return `<section class="card" style="--tc:var(--c4)"><div class="invhead"><h2>Próximos resultados</h2><span class="soon${dd<=7?" hot":""}" style="font-size:13px">${dd===0?"hoy":dd===1?"mañana":`en ${dd} días`}</span></div>
+   <p class="sub"><b style="color:var(--ink)">${dw} ${esc(fecha(PR.fecha))}</b>${PR.hora?` · ${esc(PR.hora)}`:""}. Fecha de tu análisis («${esc(cur.meta.nextEarnings)}»). Finnhub da ${esc(fecha(PR.finnhub||""))||"otra fecha"}, así que sus previsiones de analistas, que son de otro trimestre, no se muestran.</p></section>`;
+  }
   const d=cur._data, RP=d&&d.resultados_previstos, E=RP&&RP.proximos; if(!E||!E.fecha) return "";
   const today=Date.parse(new Date().toISOString().slice(0,10)+"T00:00:00Z"), days=Math.round((Date.parse(E.fecha+"T00:00:00Z")-today)/864e5);
   if(days<0) return "";
