@@ -1,0 +1,737 @@
+# fuente: AWS re:Invent 2026: noticias y lanzamientos
+# url: https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates
+# copiado: 2026-12-02T18:23Z
+# hash: 6e9e597525cd5820
+
+2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches
+
+News
+
+AWS
+
+Devices
+
+Entertainment
+
+Artificial Intelligence
+
+Workplace
+
+Sustainability
+
+Community
+
+International
+
+Featured Topics AWS re:Invent Holiday
+
+About Us
+
+Working at Amazon
+
+Leadership Principles
+
+Shareholder Letters
+
+Reports
+
+Featured Topics Artificial Intelligence Amazon's Custom Chips
+
+Our Impact
+
+Community
+
+Sustainability
+
+Small Businesses
+
+Featured Topics Affordability Building Skills for the Future Our Data Center Approach
+
+Subscribe
+
+AWS re:Invent 2026: AI innovations, AWS news and launches
+
+Catch up on the biggest announcements from the third day of AWS re:Invent 2026, including Amazon Ergo, Trainium3SR, AWS Greenlight, Amazon Bedrock Gateway, and more.
+
+Share
+
+Written by Amazon Staff
+
+Updated: December 02, 2026
+
+20 min read
+
+Welcome to the AWS re:Invent News Briefing
+
+Key takeaways
+Complete
+
+Introducing Amazon Ergo , a fast, cost-effective frontier open-weights model for software engineering and agentic workflows.
+
+Amazon unveils Trainium3SR , a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements.
+
+AWS is announcing AWS Greenlight in preview, a first-of-its-kind automated reasoning service that keeps agents within bounds and on task, so companies can trust them with their most complex work.
+
+AWS is announcing Amazon Bedrock Gateway Amazon Bedrock Gateway and smart routing in Amazon Bedrock, both in gated preview, to help companies more closely manage their AI costs.
+
+Amazon Athena is now powered by DuckDB , making it the first AWS analytics service built on this technology. DuckDB SQL is also becoming the universal language for AWS analytics.
+
+AWS Amplify brings together everything a developer needs to launch apps that scale, so they can focus on growing their business instead of juggling vendors.
+
+AWS is introducing shared Kiro Crew , so one developer’s progress moves the whole team forward.
+
+Project C2 combines agentic AI with automated reasoning to spot the rare bugs the most advanced models miss, finding over 800 bugs across 22 popular pieces of open source software.
+
+AWS Context creates a living map of how a company’s data connects and how it is related.
+
+AWS announced three new capabilities of AWS Continuum , its autonomous security service that continuously discovers, prioritizes, validates, and remediates security risks at machine speed.
+
+AWS announced several updates to AWS Quick , including AI-native productivity tools, industry-specific customizations, a new collaboration with HP, integration with Kiro, and more.
+
+Amazon Connect Customer is introducing new agentic capabilities that help businesses predict what customers need before they ask, stay with their problem until it's fully resolved across every team involved, and see where AI is working well and where a human should step in.
+
+Bookmark this page as your go-to resource for the full list of AWS product and service launches, as well as customer and partner news, from AWS re:Invent 2026. We’ll update this page regularly, so be sure to check back throughout the week for the latest news and innovations.
+
+Explore re:Invent keynotes, session recordings, and event details .
+
+Visit AWS Blogs for in-depth technical deep dives, tutorials, and behind-the-scenes details on every launch.
+
+Welcome to AWS re:Invent 2026. Whether it’s your first time here or your 15th, you’ve arrived at the right moment. This year's re:Invent welcomes more than 60,000 customers and partners to Las Vegas, and millions around the world, as the conversation moves from building agents to running and trusting them at scale.
+
+AI agents are here, and they're changing how work gets done. Unlike the AI tools most organizations have used so far, which wait for a question and then answer it, agents take action. Give an agent a goal and it can plan the steps, use the right tools, check its own work, and see the job through. Agents are already helping scientists speed up the search for new medicines, helping communities predict and prepare for natural disasters, and taking over the repetitive tasks that eat up our days, so people can focus on the work that matters most.
+
+Agents move fast, talk to each other, and put new kinds of pressure on every system they touch. They represent a genuine step change in the way we work, and it’s a change that demands more than just new tools. It demands new governance, new rules, and new thinking. That's where AWS comes in. AWS is building a complete foundation for the agent era, from the chips and data that power agents, to the intelligence that drives them, to the tools that help you build agents and keep them safe.
+
+This week, AWS will unveil hundreds of launches across generative and agentic AI, automated reasoning, developer tools, compute, inference, storage, databases, analytics, and security, all designed to help developers, customers, and partners put agents to work. No one is innovating at more layers, and no one offers more choice. The agent-powered future isn't something that simply happens to us. It's something we build, and with AWS, it's closer than you think.
+
+Build agents at scale
+
+Key Takeaways
+
+Introducing Amazon Ergo, a fast, cost-effective frontier open-weights model for software engineering and agentic workflows.
+
+Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements.
+
+AWS is also launching Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances, built on NVIDIA’s Vera Rubin architecture, to help customers train and run the largest frontier AI models.
+
+AWS is announcing AWS Greenlight in preview, a first-of-its-kind automated reasoning service that keeps agents within bounds and on task, so companies can trust them with their most complex work.
+
+AWS is announcing Amazon Bedrock Gateway and smart routing in Amazon Bedrock, both in gated preview, to help companies more closely manage their AI costs.
+
+We're entering a world of billions of AI agents, working alongside us and on our behalf to get things done faster and with less effort. Agents already account for most traffic on the public internet and that share is growing daily, bringing with it a new kind of pressure. Where a person might wait 30 seconds for a server to start, an agent expects it in milliseconds. Keeping up requires a combination of capacity, inference, and trust, and AWS delivers all three.
+
+It all starts with capacity, and the massive-scale infrastructure AI needs to run. AWS is designing its own chips and rethinking its supply chain to get that compute to customers faster: in a typical week, we deliver tens of thousands of servers and are installing an AI chip every 14 seconds.
+
+That capacity matters because demand for inference —the compute required for every step of an agent's reasoning and execution—is exploding, as companies set agents bigger goals that take longer to complete. More than 300,000 organizations now run inference on Amazon Bedrock , making it the fastest-growing multi-billion-dollar service in AWS history.
+
+You can build the most intelligent, capable agents in the world, but it only counts if you can trust those agents to act as intended. AWS takes an approach called 'trust in depth', giving each agent only the access its job needs, tracing every action back to who took it and who approved it, setting rules an agent can’t work its way around, and giving compliance teams the evidence regulators and boards ask for. Underpinning this is automated reasoning, which uses mathematical proof to guarantee an agent stays within its limits.
+
+Capacity, inference, and trust are the foundation the agent era runs on, and you'll find all three on AWS.
+
+Introducing Amazon Ergo, a fast, cost-effective frontier open-weights model for software engineering and agentic workflows
+
+Amazon Ergo , an agentic reasoning model built to help get real work done. Ergo is designed to be the fastest, and lowest cost model for enterprise agents and software development. It is also available as an open-weights model and runs at over 400 output tokens per second on Amazon Bedrock, where it is served on AWS Trainium3, and will be available in Kiro today.
+
+Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements
+
+Amazon introduced Trainium3SR , a new system that pairs Trainium3 with a new SRAM-based chip to make AI inference faster and more power efficient. Amazon is launching six new Graviton5 instances and Nitro v7, bringing better price-performance to the everyday workloads that run on the cloud. Amazon also shared that Trainium4, announced last year, is already exceeding its performance goals ahead of a 2027 launch.
+
+New Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances
+
+AWS is also launching Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances , built on NVIDIA’s Vera Rubin architecture, to help customers train and run the largest frontier AI models. P7-VeraRubin UltraServers offer the highest GPU performance in EC2 for AI training and inference.
+
+AWS Greenlight lets organizations trust AI agents with their most complex work
+
+AWS is announcing AWS Greenlight in preview , a first-of-its-kind automated reasoning service that keeps agents within bounds and on task, so companies can trust them with their most complex work. Organizations define the rules their agents must follow using natural language and AWS Greenlight uses automated reasoning to turn them into deterministic rules that get followed every time. The accuracy that AWS Greenlight provides to agents means they can be trusted with even high-stakes tasks.
+
+Amazon Bedrock Gateway lets customers govern model requests in one place and smart routing matches each request to a model suited to the task to reduce costs.
+
+AWS is announcing Amazon Bedrock Gateway and smart routing in Amazon Bedrock, both in gated preview, to help companies more closely manage their AI costs. With Bedrock Gateway, companies can set a dollar spending limit for each user, group, or AWS Identity and Access Management (IAM) role. Once a limit is reached, requests stop before they reach a model. Teams can raise or add to a limit as needed, with every change recorded in AWS CloudTrail, and each response shows how much budget is left. Smart routing sends each request to the best-fit model within a model family, routing more difficult tasks to larger frontier models and simpler requests to more cost-efficient models. Learn more about Amazon Bedrock Gateway and smart routing are now available in gated preview .
+
+All other building agents at scale launches
+
+AI Cost Governance
+
+Amazon Bedrock AgentCore payments supports agentic e-commerce
+
+Amazon Bedrock AgentCore adds cost visibility
+
+Simplified external tool integration for Amazon Bedrock AgentCore
+
+Claude Managed Agents for Amazon Bedrock
+
+Amazon Bedrock Gateway
+
+AWS AI Factories brings Anthropic's Claude models on-premises
+
+Amazon CloudWatch Observations
+
+CloudWatch Omni agent experiments and agent cost
+
+Cost-Optimized Agents
+
+Forward Deployed Engineering (FDE) Competency
+
+Data foundation for agents
+
+Key Takeaways
+
+Amazon Athena is now powered by DuckDB, making it the first AWS analytics service built on this technology. DuckDB SQL is also becoming the universal language for AWS analytics.
+
+AWS Context creates a living map of how a company’s data connects and how it is related.
+
+Agents are changing how organizations use their data. For years, data tools were built around people. A person asks a question, waits for an answer, looks at a dashboard, thinks for a moment and maybe asks another question. It's slow and steady, like reading a book one page at a time. Agents, however, flip through an entire library at once: firing off dozens of questions, reading answers in a split second, and coming right back with dozens more.
+
+This new, relentless pace places far greater demands on the tools and underlying data agents rely on. To be effective, they need four things from a data foundation:
+
+Simple access to all the data through one consistent language, so they don't trip over a number of different interfaces.
+
+Speed , with answers in milliseconds instead of minutes.
+
+Efficiency , so they don't burn through tokens.
+
+Context , so they can understand how all the different pieces of an organization's data relate to one another.
+
+As agents become power users of data, the traditional approach to analytics no longer fits, and the everyday systems they rely on must change to keep pace. That's why AWS is sharing a new data foundation, built to power the next generation of analytics.
+
+AWS goes all in on DuckDB to power analytics for the agentic era
+
+AWS announced that Amazon Athena is now powered by DuckDB , making it the first AWS analytics service built on this technology. Available in preview, Athena brings the speed and simplicity of DuckDB to a fully managed AWS analytics service, so customers can query data stored in Amazon S3 without setting up or maintaining a separate database or infrastructure. As that happens, DuckDB becomes the universal engine for AWS analytics and DuckDB SQL its universal language. This means customers and their agents can write a query once and run it wherever the job fits best. DuckDB is also coming to Amazon EMR, where it will run alongside the tools customers already use. It will also be built directly into Amazon Redshift, with more services to follow throughout 2027.
+
+AWS Context now generally available with free graph creation
+
+AWS developed AWS Context , which creates a living map of how a company’s data connects and how it is related. It connects to data and documents where they already live and maps the business terms, rules, and policies agents need to work effectively. Instead of searching various isolated sources, agents query the graph and draw from only what’s relevant to the user and the task, so they reach the right answer faster and at lower cost. Because context is critical to customer success, AWS is making it free to create and store context graphs across AWS database and analytics services, including Amazon Aurora, Amazon RDS, Amazon DynamoDB, Amazon Athena, Amazon Redshift, and Amazon S3 Tables. Learn more about AWS context .
+
+All other launches for data foundation for agents
+
+Amazon Aurora PostgreSQL integration with S3 Tables
+
+Amazon Aurora data group
+
+Amazon Aurora database branching
+
+Amazon Aurora database cluster group
+
+AWS Context
+
+AWS GDC adds discovery support for Snowflake Horizon and Databricks Unity Catalog
+
+AWS Glue Data Catalog (GDC) semantic context and search
+
+Remove the price dimension for S3 Metadata live inventory tables
+
+Amazon S3 Files now supports mounting from agents outside your VPC
+
+SageMaker AI Catalog
+
+Security in the agentic era
+
+Key Takeaways
+
+AWS announced three new capabilities of AWS Continuum, its autonomous security service that continuously discovers, prioritizes, validates, and remediates security risks at machine speed.
+
+For AWS, security is priority zero. It’s one of the main reasons why banks, insurers, governments, and other heavily regulated organizations around the world trust AWS with their most sensitive workloads.
+
+In the agentic AI era, securing sensitive workloads is more important than ever, with agents now able to find flaws in software faster than ever before (including those that have gone unnoticed for years) and attackers able to move almost instantly.
+
+When faced with attacks of increasing velocity and volume, many security teams don't know where to start. But the answer is simple: you can't fight a machine-speed problem with human-speed tools. So when attackers use agents, defenders need agents too.
+
+AWS is releasing new, AI-powered services and features that put agents in defenders' hands, so customers can meet machine-speed attacks with machine-speed defense.
+
+AWS Continuum now provides end-to-end security for AI agents and software at machine speed
+
+AWS announced three new capabilities of AWS Continuum , its autonomous security service that continuously discovers, prioritizes, validates, and remediates security risks at machine speed. Continuum combines the latest frontier models, including Anthropic’s Mythos and OpenAI’s GPT-6 Cyber, with a deep understanding of a customer’s environment to provide powerful and context-aware AI protection. It also learns from AWS’s advanced threat detection network, which processes 200 billion events each minute. The new capabilities help companies keep vulnerable and malicious packages out of their software supply chains, detect and respond to validated threats against live applications, and discover and secure AI agents running in their environments. Learm more about AWS Continuum for agents , AWS Continuum for threats , AWS Continuum unified agentic experience , AWS Continuum unification into penetration testing , and AWS Continuum for Software Supply Chain .
+
+All other agentic security launches
+
+AWS Continuum for agents
+
+AWS Continuum for threats
+
+AWS Continuum unified agentic experience
+
+AWS Continuum unification into
+penetration testing
+
+AWS Continuum for Software Supply Chain
+
+AWS IAM for agents
+
+AWS Assurance
+
+EKS Workload Identity
+
+Developer tools
+
+Key Takeaways
+
+AWS Amplify brings together everything a developer needs to launch apps that scale, so they can focus on growing their business instead of juggling vendors.
+
+AWS is introducing shared Kiro Crew, so one developer’s progress moves the whole team forward.
+
+Project C2 combines agentic AI with automated reasoning to spot the rare bugs the most advanced models miss, finding over 800 bugs across 22 popular pieces of open source software.
+
+A decade ago, writing over 100,000 lines of code would have been a career high for many developers. Today, using AI coding agents, a developer can produce hundreds of thousands of lines of code in less than a year—taking on projects that once needed a whole team.
+
+Every developer today is on their own journey to understand how to get the most out of coding agents. Amazon describes this new way of working as "frontier engineering," where the developer's role is more about designing how agents build the software than writing the code line by line themselves.
+
+As we move toward a world powered by AI agents and shaped by this frontier engineering approach, AWS is offering developers a range of new tools to help deliver high-quality code and get from idea to live application faster and more easily than ever.
+
+AWS Amplify: Launch in under a minute, scale to millions
+
+AWS is introducing the new AWS Amplify , which brings together everything a developer needs to launch apps that scale, so they can focus on growing their business instead of juggling vendors. Amplify is designed for agents from the start, with safety features that let developers move quickly without putting their apps at risk. Amplify is built on the same AWS infrastructure trusted by the world’s largest enterprises and fastest-growing startups, so developers can launch apps confidently from day one and scale to millions of users. Getting started is free, and flat-rate pricing with spend controls makes it easy to manage costs.
+
+Kiro launches a shared, self-learning AI workspace to help teams ship software faster
+
+AWS is introducing shared Kiro Crew , so one developer’s progress moves the whole team forward. A team can work from one shared crew with the same memory, skills, and schedules, and the corrections an individual makes are turned into skills for everyone. Teams can assign their crew responsibilities, like reviewing code or updating dependencies, that it will perform based on team preferences. If the crew hits a problem or does something wrong, anyone on the team can take over or correct the approach, so the team is never stuck waiting for someone to come online to keep a project moving.
+
+Project C2: new AWS technique spots the rare bugs the most advanced models miss
+
+We’re sharing details of a new approach to finding bugs, being tested at AWS, that combines agentic AI with the precision of automated reasoning, a field of computer science that uses mathematical logic to prove, disprove, or analyze system behaviors. We’ve tested this approach on 22 popular pieces of open source software and found over 800 bugs spanning everything from complex race conditions to thread-safety issues. So others can benefit, we are launching Project C2 , which opens access to this technique to a limited number of customers, with plans to expand as we get companies onboarded.
+
+All other launches for developers
+
+Open-source Terraform for Amazon Connect Customer
+
+Premium images in ECR Public
+
+AWS Transform for mainframe modernization build agent
+
+AI for every team
+
+Key Takeaways
+
+AWS announced several updates to AWS Quick, including AI-native productivity tools, industry-specific customizations, a new collaboration with HP, integration with Kiro, and more.
+
+Amazon Connect Customer is introducing new agentic capabilities that help businesses predict what customers need before they ask, stay with their problem until it's fully resolved across every team involved, and see where AI is working well and where a human should step in.
+
+Agents are reshaping how work gets done. AWS sees three sources of agents in every organization: 1) agents companies build themselves, 2) agents from partners (almost 6,000 agents and tools are already available in AWS Marketplace), and 3) agents built by AWS in areas where Amazon has deep, hard-won expertise. Agents built by AWS are being deployed at scale by millions of end users around the world, including AWS Quick for everyday work, Amazon Connect for industry solutions, AWS Transform for modernization, Kiro for software development, and AWS Continuum for security—all of which were tested inside Amazon before they reached customers.
+
+Whether you build your own, bring in a partner’s, or use an agent built by AWS, the promise is the same: once securely connected to your work data, an agent rapidly learns about your projects, colleagues, and priorities, surfaces what matters most, and acts on your behalf to get work done faster.
+
+Businesses in industries ranging from automotive to financial services, media and entertainment to retail, and telecoms to manufacturing, are now putting agents to work across finance, legal, HR, sales, engineering, and marketing to accelerate innovation.
+
+As agents become a bigger part of everyone’s work life, AWS is offering a range of new tools to help organizations turn everyone into a builder and drive more results for their end customers.
+
+AWS Quick’s new AI-native productivity tools transform how work gets done
+
+AWS announced several updates to AWS Quick , including AI-native productivity tools, industry-specific customizations, a new collaboration with HP, integration with Kiro, and more. Combined, these updates reduce the churn of switching between apps by integrating Quick with more of the tools, devices, and systems employees use every day, turning Quick into the place where people and agents get work done together. Companies like 3M, Allianz, BMW Group, EchoStar, GoDaddy, Hyundai, Mondelez, and New York Life already use Quick to move from asking questions to getting the job done, with agents that research, analyze, and take action. Learn more about how AWS Quick’s new AI-native productivity tools transform how work gets done , AWS Quick Assist , AWS Quick AI for productivity (Quick Docs) , AWS Quick Industry solutions , and AWS Quick and Kiro integration and a shared license .
+
+Amazon Connect Customer adds new AI capabilities to tackle complex support cases
+
+Amazon Connect Customer is introducing new agentic capabilities that help businesses predict what customers need before they ask, stay with their problem until it's fully resolved across every team involved, and see where AI is working well and where a human should step in. These new features help businesses build customer service that solves problems, not just responds to them. Learn more about Amazon Connect Customer's new AI capabilities and review the Amazon Connect Customer product page and documentation .
+
+All other launches for agents
+
+Amazon Connect Customer AI case assistance
+
+Amazon Connect Customer now offers an AI-driven experience in the agent workspace
+
+Amazon Connect Customer enables embed step-by-step guides on your website
+
+Evaluation scores for self-service AI agents in Amazon Connect Customer
+
+Manager assist for Amazon Connect Customer
+
+AWS Ops Agent cross team incident management
+
+AWS Ops Agent code change risk analysis
+
+AWS Ops Agent directed mitigation plans
+
+AWS Ops Agent specialist capabilities
+
+AWS Ops Agent for FinOps
+
+AWS Ops Agent for networking
+
+AWS Ops Agent provides Well-Architected optimization
+
+AWS Quick Assist
+
+AWS Quick AI for productivity (Quick Docs)
+
+AWS Quick Industry solutions
+
+AWS Quick and Kiro integration and a shared license
+
+AWS Quick for legal teams
+
+Agentic capabilities in WorkSpaces
+
+AWS Payments Manager
+
+Real-time data integration in the agent workspace
+
+Multicloud Placement Advisor (MPA)
+
+Customer and partner innovation
+
+Key Takeaways
+
+AWS and Anthropic expand partnership to help even more organizations expand their use of AI.
+
+AWS and OpenAI are announcing an expansion to their partnership aimed at helping organizations navigate the changing security landscape and work with forward deployed engineers from both OpenAI and AWS to launch new innovations.
+
+Allianz puts AI agents in the hands of every employee with AWS.
+
+Cox Automotive builds its own AI across a 29,000-person company on AWS.
+
+Delta Air Lines builds safeguards into every AI agent.
+
+Disney's newest robotic characters decide for themselves what to say and do, powered by AWS.
+
+DoorDash uses AWS to teach its delivery robot the rules of the road.
+
+Marriott is using AI to bring hospitality into its next century.
+
+MUFG is putting AI to work for every employee with AWS.
+
+Partners work with AWS to evolve how AI is delivered and bought.
+
+TUI puts AI in the hands of its developers and employees.
+
+Salesforce brings trusted business context to the AI tools where teams work.
+
+Splunk reinvents security operations with AI agents on AWS.
+
+AI agents are past the pilot stage. They now handle work that companies can't afford to get wrong, and at re:Invent, AWS customers and partners showed what that looks like at scale. Three shifts stand out:
+
+First, companies are building trust into AI agents from the start. They're giving every agent its own identity, with no more access than the person it's working for, and making sure every action is logged and monitored.
+
+Second, AI is reaching every employee, from insurance claims handlers to sales teams, so the people closest to the work can build the tools they need.
+
+Third, AI is moving beyond the screen and into the physical world. It's helping delivery robots learn the rules of the road and bringing theme park characters to life.
+
+The numbers back it up. Tens of thousands of customers now use Amazon Bedrock AgentCore, and in the third quarter of 2026 they deployed twice as many agents with it as in the previous three quarters combined.
+
+Those shifts are also changing what customers expect from their software and professional services providers. As work moves to AI assistants and agents, customers expect their software and data to show up where they are, carrying the right context, permissions, and guardrails. They want to pay for results, not just access, and to buy as easily as they build. To meet these needs, AWS Partners are working with AWS to reimagine how they deliver and go to market: bringing their data and expertise into the flow of work, turning services into repeatable outcomes, and reaching customers through AWS Marketplace.
+
+AWS and Anthropic expand partnership to help even more organizations expand their use of AI
+
+AWS and Anthropic today announced an expanded collaboration to help customers use Claude on AWS. AWS AI Factories now delivers Claude models on-premises through Amazon Bedrock, with inference running inside customers' own data centers for the first time. AWS and Anthropic are also introducing Claude Managed Agents for Amazon Bedrock, so customers can build agents that run within their own AWS environment. Both offerings help customers use Claude for their most sensitive workloads, using AWS infrastructure and the controls they already trust.
+
+AWS and OpenAI partner to help enterprises secure, build, and scale AI
+
+AWS and OpenAI are announcing an expansion to their partnership aimed at helping organizations navigate the changing security landscape and work with forward deployed engineers from both OpenAI and AWS to launch new innovations. AWS and OpenAI are helping organizations find and fix vulnerabilities faster with OpenAI's latest cyber model, GPT-6 Cyber, on Amazon Bedrock with up to $25 million in AWS credits for eligible customers to use these models, and AWS Continuum integrated with Daybreak. Customers like AlphaSense, Amgen, Autodesk, Box, and JPMorgan Chase are all using OpenAI models on Amazon Bedrock to transform their companies with AI.
+
+Allianz puts AI agents in the hands of every employee with AWS
+
+The world's most valuable insurance brand launched its AI assistant, AllianzGPT, globally on AWS Quick in just a few months. About 100,000 employees use it to build and share AI agents, making it one of the largest AWS Quick deployments. Every AI application has an owner and a risk assessment, and Amazon Bedrock keeps Allianz's data in its own environment. Learn more about how AllianzGPT Evolved into the Group's Standard AI Platform .
+
+Cox Automotive builds its own AI across a 29,000-person company on AWS
+
+Cox Automotive, the business behind Autotrader and Kelley Blue Book, chose AWS and standardized on Amazon Bedrock, Amazon Bedrock AgentCore, and AWS Quick. Teams in every business function now build their own apps, agents, and flows. Across its 8,000-member team, agentic-first development delivers products 40% faster. Learn more .
+
+Delta Air Lines builds safeguards into every AI agent
+
+Delta Air Lines built safeguards for its AI agents before launching any of them. Just as every flight runs through a checklist before takeoff, Delta wanted every agent checked and accountable before it goes live. With AWS Professional Services, Delta built those controls once on Amazon Bedrock AgentCore, so each new agent arrives with them in place. Next, Delta plans to use AWS Greenlight to bring the benefits of autonomous agents to the travel experience. Learn more .
+
+Disney's newest robotic characters decide for themselves what to say and do, powered by AWS
+
+Meet the Anzellans , three small Star Wars characters from Walt Disney Imagineering R&D. Older Audio-Animatronics figures repeat the same show every time. These characters notice guests in real time and choose how to react, with no puppeteer controlling them. AI on AWS handles the real-time decisions, and Imagineers write every line and personality quirk. Learn more .
+
+DoorDash uses AWS to teach its delivery robot the rules of the road
+
+DoorDash has run on AWS since its first order in 2013, and today it also uses AWS to train Dot, its all-electric delivery robot . Dot has made about 50,000 deliveries on public roads. DoorDash tests every software update against about 5.5 million scenarios built from real driving data, which used to take two weeks and now takes about two and a half days. Learn more about how DoorDash is using AWS to teach a delivery robot the rules of the road .
+
+MUFG is putting AI to work for every employee with AWS
+
+Japan's largest financial group is giving every employee AI tools for daily work and software development. At MUFG Bank, AI agents built with AWS map business processes from thousands of pages of documentation and automate 90% of the tasks. The bank is also building a 2,500-seat contact center on Amazon Customer Connect, where AI learns from every conversation to help human agents step in. Learn more .
+
+TUI puts AI in the hands of its developers and employees
+
+At TUI, one of Europe's leading leisure, travel, and tourism companies, about 1,800 developers now use Kiro, with productivity gains of around 30%, rising to more than 60% where teams have built their own agent definitions. Onboarding time for new team members has fallen from 45 days to as little as four days. Beyond engineering, about 1,400 employees in finance, marketing, commercial, product, and customer teams started using AWS Quick in under two months to build their own agents and automations, all in one governed environment on AWS. Learn more about how TUI puts agentic AI to work across its business with AWS Quick and Kiro .
+
+Marriott is using AI to bring hospitality into its next century
+
+As Marriott nears its 100th anniversary, the global hotel company is using AI to serve guests, hotel owners, and associates better, without losing the human connection at the center of its business. Its Ask Bonvoy feature lets travelers search for hotels by describing what they want in their own words. Marriott built it using Amazon Bedrock, with privacy, security, and responsible AI standards built in from the start. Guests ask everything from whether a hotel suits their family to what coffee it serves. Four months in, those questions are helping Marriott understand which details matter most when guests choose where to stay. Learn more .
+
+Partners work with AWS to evolve how AI is delivered and bought
+
+AI is changing what customers need from partners, how it's delivered, and how it's paid for. Presidio, once focused mostly on managed resale, used Amazon Bedrock to reinvent its own business first, unlocking more than $15 million in productivity gains and adding $7 million in incremental gross profit. It turned that experience into Presidio Lighthouse, its AI advisory group, and new services such as Argus, which uses AI agents to analyze code and helped one global manufacturer fix more than 100 vulnerabilities. PwC is similarly leveraging Amazon Bedrock AgentCore and AWS Quick to help clients transform with AI, while incorporating Amazon Connect into its managed services solutions and building on AWS Transform and Amazon Kiro to advance its AI-native delivery tools and accelerators. Through its new Intelligent Cloud Group with AWS, PwC is helping clients such as Norfolk Southern scale AI and drive measurable business value. Results like these are why customers increasingly want to pay for outcomes, not hours. AWS is adapting, with outcome-based pricing in AWS Marketplace and more partner funding tied to customer results. Learn more about AWS Partner programs.
+
+Salesforce brings trusted business context to the AI tools where teams work
+
+New Salesforce, Tableau, and Informatica plugins bring trusted business context, data, and actions into AWS Quick. Sellers can automate workflows using Salesforce customer data and actions, while teams across the enterprise can get reliable answers grounded in Tableau’s governed metrics and Informatica’s trusted data, without switching applications. In Slack, AWS agents help engineering teams investigate incidents, develop fixes, and collaborate on approvals. The integrations build on a broad relationship that spans unified data, AI agents, contact centers, and AWS Marketplace, where Salesforce has passed $8 billion in sales, adding $3 billion in under a year. Learn more .
+
+Splunk reinvents security operations with AI agents on AWS
+
+Splunk SecOps on AWS works with security data where it already lives, so customers don't have to move it into Splunk first. It combines Splunk's threat expertise with AI agents built on Amazon Bedrock that investigate threats at machine speed. That means analysts spend less time on alerts and more time on decisions. Learn more about Splunk SecOps on AWS .
+
+Other launches for customers and partners
+
+Amazon launches Discovery Labs to find new materials faster
+
+ANZ completes major cloud data transformation on AWS to improve customer experiences
+
+Big C takes agentic AI from online to in-store floor with AWS, cutting fresh food waste by up to 5% in early pilots
+
+Bodø/Glimt Selects AWS to Enhance Fan Experiences and Team Performance Analytics
+
+ClickHouse Expands AWS Collaboration with a $1.5 Billion-Plus Agreement to Scale Its Unified Enterprise AI Data Stack
+
+Cisco Launches Security Operations Solution with AWS for the Agentic Era
+
+Creality Uses AI Agents on AWS to Triple R&D Efficiency and Cut Development Cycles from Weeks to Days
+
+CrowdStrike Expands Strategic Collaboration with AWS Through Multi-Billion-Dollar Commitment to Secure AI at Global Scale
+
+Cyera Signs Strategic Collaboration Agreement with AWS to Help Enterprises Secure AI Agents
+
+Deloitte Expands AWS Collaboration to Help Enterprises Rebuild Their Core Systems for AI
+
+Deerfield Management and AWS Accelerate AI-Driven Healthcare Innovation and Care Delivery
+
+AWS Marketplace helps humans and agents buy, deploy, and transact
+
+LSEG Risk Intelligence expands World-Check One cloud
+
+Manufacturers scale Industrial Intelligence faster with Schneider Electric Open Software-Defined Automation on AWS
+
+Minfy and AWS Target Enterprise Transformation through AI & Cloud led Industry Platforms
+
+Mirae Asset Securities Makes Accessing Product Information Faster and More Trustworthy with AWS
+
+Move agentic AI into production with AWS Forward Deployed Engineering Competency Partners
+
+Morningstar collaborates with AWS to bring data intelligence to AI via MCP
+
+PwC to Close the Gap Between AI Investment and AI Value through Expanded Collaboration with AWS
+
+Robopoet Uses AWS to Power AI Companion Fuzozo and Accelerate Global Expansion
+
+Salesforce and AWS bring trusted business context to the AI tools where teams work
+
+SailPoint Collaborates with AWS to Secure and Govern AI Agent Identities in Real-time
+
+Stary Builds an AI-Powered Video Production Platform on AWS, Boosts Short-Drama Production Efficiency 4x
+
+Thailand's The Mall Group Gives Employees Policy Answers 90% Faster with an AI Agent Built on AWS
+
+Therabody Launches is AI Shopping Assistant with AWS to Deliver Personalized, Science-Backed Recommendations
+
+Transamerica Expands Relationship with AWS to Scale Responsible AI Capabilities
+
+Westcon-Comstor becomes an AWS distributor for Sub-Saharan Africa
+
+Wingstop relies on AWS to shave minutes and troubleshoot the Super Bowl rush
+
+More news announced at AWS re:Invent 2026
+
+Alongside all the news listed above, here's everything else announced at re:Invent:
+
+Amazon EBS Adaptive Volumes
+
+Amazon EC2 at the edge
+
+AWS Backup support for on-premises and self-managed workloads
+
+DRS - EBS multi-AZ (MAZ) integration
+
+EBS TRIM Support
+
+Amazon EMR system tables
+
+Graviton workers on AWS Glue ETL
+
+AWS Glue 6.1
+
+Multi-AZ Volumes
+
+Redshift Serverless with express configuration
+
+Amazon SageMaker Unified Studio system tables
+
+Intelligent-tiering is default storage class for Amazon S3
+
+S3 Tables metrics in S3 Storage Lens
+
+GetPart API for Amazon S3
+
+Amazon S3 Tables PutRows
+
+TIPv2 for EMR
+
+TIPv2/TCI for Amazon Redshift
+
+TIPv2/TCI integration for SMUS
+
+TIPv2/TCI for Lake Formation
+
+Latest stories from AWS re:Invent
+
+AWS and OpenAI partner to help enterprises secure, build, and scale AI
+
+AWS and Anthropic extend partnership to help even more organizations expand their use of AI
+
+Amazon launches Discovery Labs to find new materials faster
+
+Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements
+
+Related Tags
+
+AWS
+
+re:Invent
+
+Technology
+
+Artificial Intelligence
+
+Innovation
+
+Share
+
+More Amazon News
+Previous slide
+
+1 / 1 Next slide
+
+Introducing Amazon Ergo
+
+AWS
+
+Dec. 1, 2026
+
+AWS Greenlight lets organizations trust AI agents with their most complex work
+
+AWS
+
+Dec. 1, 2026
+
+AWS Continuum now provides end-to-end security for AI agents and software at machine speed
+
+AWS
+
+Dec. 1, 2026
+
+AWS goes all in on DuckDB to power analytics for the agentic era
+
+AWS
+
+Dec. 1, 2026
+
+AWS Context now generally available with free graph creation
+
+AWS
+
+Dec. 1, 2026
+
+New cost controls and smart routing in Amazon Bedrock give companies even more confidence to scale AI in production
+
+AWS
+
+Dec. 1, 2026
+
+Launch in under a minute, scale to millions with AWS Amplify
+
+AWS
+
+Nov. 30, 2026
+
+Project C2: new AWS technique spots the rare bugs the most advanced models miss
+
+AWS
+
+Nov. 30, 2026
+
+Scroll to top button
+
+Amazon News Press Center
+
+Amazon.com
+
+Investor Resources
+
+Country & Language: EN
+
+Careers
+
+Site Map More from Amazon
+
+Amazon.com Conditions of Use Amazon Privacy Policy © 1996- 2026 Amazon.com, Inc. or its affiliates
+
+## Enlaces de la página
+- News — https://www.aboutamazon.com/amazon-news-today
+- Stores and Shopping — https://www.aboutamazon.com/stores-amazon-shopping-news
+- AWS — https://www.aboutamazon.com/amazon-aws-news
+- Devices — https://www.aboutamazon.com/amazon-news-devices-kindle-alexa
+- Entertainment — https://www.aboutamazon.com/entertainment-news
+- Artificial Intelligence — https://www.aboutamazon.com/artificial-intelligence-ai-news
+- Workplace — https://www.aboutamazon.com/amazons-workplace-culture
+- Sustainability — https://www.aboutamazon.com/sustainability-company-reports-news-updates
+- Community — https://www.aboutamazon.com/amazon-relief-fund-news-community
+- International — https://www.aboutamazon.com/international-news
+- AWS re:Invent — https://www.aboutamazon.com/aws-reinvent-news-updates
+- Holiday — https://www.aboutamazon.com/news/tag/holiday
+- About Us — https://www.aboutamazon.com/about-us
+- What We Do — https://www.aboutamazon.com/what-we-do
+- Working at Amazon — https://www.aboutamazon.com/workplace
+- Leadership Principles — https://www.aboutamazon.com/about-us/leadership-principles
+- Shareholder Letters — https://www.aboutamazon.com/about-us/shareholder-letters
+- Reports — https://www.aboutamazon.com/about-us/amazon-reports
+- Artificial Intelligence — https://www.aboutamazon.com/what-we-do/artificial-intelligence-ai
+- Amazon's Custom Chips — https://www.aboutamazon.com/what-we-do/amazon-custom-chips
+- Our Impact — https://www.aboutamazon.com/impact
+- Jobs and Economic Impact — https://www.aboutamazon.com/impact/economy/growth
+- Community — https://www.aboutamazon.com/impact/community
+- Sustainability — https://www.aboutamazon.com/planet
+- Small Businesses — https://www.aboutamazon.com/impact/small-businesses
+- Affordability — https://www.aboutamazon.com/impact/affordability
+- Building Skills for the Future — https://www.aboutamazon.com/impact/amazon-future-ready
+- Our Data Center Approach — https://www.aboutamazon.com/impact/data-centers
+- Subscribe — https://www.aboutamazon.com/subscribe?utm_source=homepage&utm_medium=subscribe_page
+- Amazon Ergo — https://www.aboutamazon.com/amazon-ergo
+- Trainium3SR — https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip
+- AWS Greenlight — https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents
+- Amazon Bedrock Gateway — https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs
+- Amazon Athena is now powered by DuckDB — https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries
+- AWS Amplify — https://www.aboutamazon.com/news/aws/what-is-aws-amplify
+- Kiro Crew — https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise
+- Project C2 — https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss
+- AWS Context — https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation
+- AWS Continuum — https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents
+- AWS Quick — https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work
+- Amazon Connect Customer — https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities
+- AWS — https://www.aboutamazon.com/what-we-do/amazon-web-services
+- inference — https://www.aboutamazon.com/news/aws/aws-ceo-ai-inference-transforms-developer-capabilities
+- AWS AI Factories now delivers Claude models — https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents
+- AWS and OpenAI are announcing an expansion to their partnership — https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
+- Learn more — https://press.aboutamazon.com/aws/2026/12/in-the-skies-and-on-the-road-companies-are-putting-ai-agents-to-work-where-trust-and-accuracy-are-non-negotiable
+- Learn more — https://press.aboutamazon.com/2026/11/meet-the-anzellans-inside-imagineering-r-ds-newest-robotic-characters
+- Dot, its all-electric delivery robot — https://www.aboutamazon.com/stories/doordash-aws-autonomous-delivery-robot
+- Learn more — https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption
+- TUI puts agentic AI to work across its business with AWS Quick and Kiro — https://press.aboutamazon.com/aws/2026/11/tui-puts-agentic-ai-to-work-across-its-business-with-aws-quick-and-kiro
+- Amazon launches Discovery Labs to find new materials faster — https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research
+- ANZ completes major cloud data transformation on AWS to improve customer experiences — https://press.aboutamazon.com/aws/2026/11/anz-completes-major-cloud-data-transformation-strengthening-data-foundations-to-improve-customer-experiences
+- Big C takes agentic AI from online to in-store floor with AWS, cutting fresh food waste by up to 5% in early pilots — https://press.aboutamazon.com/aws/2026/11/big-c-takes-agentic-ai-from-online-to-in-store-floor-with-aws-cutting-fresh-food-waste-by-up-to-5-in-early-pilots
+- Bodø/Glimt Selects AWS to Enhance Fan Experiences and Team Performance Analytics — https://press.aboutamazon.com/aws/2026/11/bod%C3%B8-glimt-selects-aws-to-enhance-fan-experiences-and-team-performance-analytics
+- Cisco Launches Security Operations Solution with AWS for the Agentic Era — https://press.aboutamazon.com/aws/2026/11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era
+- Creality Uses AI Agents on AWS to Triple R&D Efficiency and Cut Development Cycles from Weeks to Days — https://press.aboutamazon.com/aws/2026/12/creality-uses-ai-agents-on-aws-to-triple-r-d-efficiency-and-cut-development-cycles-from-weeks-to-days
+- Deerfield Management and AWS Accelerate AI-Driven Healthcare Innovation and Care Delivery — https://press.aboutamazon.com/aws/2026/11/deerfield-management-announces-collaboration-with-aws-to-accelerate-ai-driven-healthcare-innovation-and-care-delivery
+- LSEG Risk Intelligence expands World-Check One cloud — https://press.aboutamazon.com/aws/2026/11/lseg-risk-intelligence-expands-world-check-one-cloud-infrastructure-in-apac-with-singapore-deployment
+- Manufacturers scale Industrial Intelligence faster with Schneider Electric Open Software-Defined Automation on AWS — https://press.aboutamazon.com/aws/2026/11/manufacturers-can-scale-industrial-intelligence-faster-with-schneider-electric-open-software-defined-automation-on-aws
+- Minfy and AWS Target Enterprise Transformation through AI & Cloud led Industry Platforms — https://press.aboutamazon.com/aws/2026/11/minfy-and-aws-extend-their-strategic-collaboration-agreement-globally-to-2031-targeting-enterprise-transformation-through-ai-cloud-led-industry-platforms
+- Mirae Asset Securities Makes Accessing Product Information Faster and More Trustworthy with AWS — https://press.aboutamazon.com/aws/2026/11/mirae-asset-securities-makes-accessing-product-information-faster-and-more-trustworthy-with-aws
+- Morningstar collaborates with AWS to bring data intelligence to AI via MCP — https://press.aboutamazon.com/aws/2026/11/morningstar-clients-can-now-access-independent-investment-research-and-data-through-aws-quick
+- Robopoet Uses AWS to Power AI Companion Fuzozo and Accelerate Global Expansion — https://press.aboutamazon.com/aws/2026/11/%E2%80%8BRobopoet-Uses-AWS-to-Power-AI-Companion-Fuzozo-and-Accelerate-Global-Expansion
+- Stary Builds an AI-Powered Video Production Platform on AWS, Boosts Short-Drama Production Efficiency 4x — https://press.aboutamazon.com/aws/2026/12/stary-builds-an-ai-powered-video-production-platform-on-aws-boosts-short-drama-production-efficiency-4x
+- Thailand's The Mall Group Gives Employees Policy Answers 90% Faster with an AI Agent Built on AWS — https://press.aboutamazon.com/aws/2026/12/thailands-the-mall-group-gives-employees-policy-answers-90-faster-with-an-ai-agent-built-on-aws
+- Therabody Launches is AI Shopping Assistant with AWS to Deliver Personalized, Science-Backed Recommendations — https://press.aboutamazon.com/aws/2026/10/therabody-launches-ai-shopping-assistant-jason-with-aws-to-deliver-personalized-science-backed-recommendations-for-every-body
+- Transamerica Expands Relationship with AWS to Scale Responsible AI Capabilities — https://press.aboutamazon.com/aws/2026/11/transamerica-expands-strategic-relationship-with-aws-to-scale-responsible-ai-capabilities
+- AWS and OpenAI partner to help enterprises secure, build, and scale AI — https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai?utm_medium=trending_module
+- AWS and Anthropic extend partnership to help even more organizations expand their use of AI — https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents?utm_medium=trending_module
+- Amazon launches Discovery Labs to find new materials faster — https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research?utm_medium=trending_module
+- Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements — https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip?utm_medium=trending_module
+- AWS — https://www.aboutamazon.com/news/tag/aws
+- re:Invent — https://www.aboutamazon.com/news/tag/re:invent
+- Technology — https://www.aboutamazon.com/news/tag/technology
+- Artificial Intelligence — https://www.aboutamazon.com/news/tag/artificial-intelligence
+- Innovation — https://www.aboutamazon.com/news/tag/innovation
+- AWS — https://www.aboutamazon.com/news/aws
+- Amazon News — https://www.aboutamazon.com/news
+- Press Center — https://press.aboutamazon.com/
+- Investor Resources — https://ir.aboutamazon.com/
+- Site Map — https://www.aboutamazon.com/site-map
+- More from Amazon — https://www.aboutamazon.com/more-from-amazon

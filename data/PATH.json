@@ -10524,7 +10524,7 @@
    "n_ventas": 14,
    "ventas_con_plan": 62406107.96,
    "compradores": [],
-   "desde": "2026-06-01"
+   "desde": "2026-06-02"
   },
   "operaciones": [
    {
@@ -12345,30 +12345,22 @@
  "precio": {
   "minimo_52s": 9.2,
   "maximo_52s": 19.84,
-  "beta": 1.0880724,
-  "valor": 12.09,
-  "cierre_anterior": 12.65,
+  "beta": 0.6159073,
+  "valor": 11.98,
+  "cierre_anterior": 12.27,
   "moneda": "USD",
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-02",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
  "consenso_automatico": {
-  "periodo": "2026-11-01",
+  "periodo": "2026-12-01",
   "compra_fuerte": 3,
   "compra": 5,
   "mantener": 18,
   "venta": 2,
   "venta_fuerte": 0,
   "historial": [
-   {
-    "periodo": "2026-08-01",
-    "compra_fuerte": 2,
-    "compra": 7,
-    "mantener": 18,
-    "venta": 1,
-    "venta_fuerte": 0
-   },
    {
     "periodo": "2026-09-01",
     "compra_fuerte": 2,
@@ -12392,6 +12384,14 @@
     "mantener": 18,
     "venta": 2,
     "venta_fuerte": 0
+   },
+   {
+    "periodo": "2026-12-01",
+    "compra_fuerte": 3,
+    "compra": 5,
+    "mantener": 18,
+    "venta": 2,
+    "venta_fuerte": 0
    }
   ],
   "fuente": "Finnhub · recomendaciones de analistas",
@@ -12401,15 +12401,23 @@
   "fuente": "Finnhub · calendario de resultados y sorpresas",
   "url": "https://finnhub.io/docs/api/earnings-calendar",
   "proximos": {
-   "fecha": "2027-03-09",
+   "fecha": "2026-12-03",
    "hora": "tras el cierre",
    "hora_codigo": "amc",
-   "trimestre": 4,
+   "trimestre": 3,
    "anio": 2027,
-   "bpa_estimado": 0.3043,
-   "ingresos_estimados": 530914080
+   "bpa_estimado": 0.1954,
+   "ingresos_estimados": 451950780
   },
   "sorpresas": [
+   {
+    "periodo": "2025-12-31",
+    "trimestre": 3,
+    "anio": 2026,
+    "bpa_real": 0.16,
+    "bpa_estimado": 0.149,
+    "sorpresa_pct": 7.3826
+   },
    {
     "periodo": "2026-03-31",
     "trimestre": 4,
@@ -12433,19 +12441,59 @@
     "bpa_real": 0.15,
     "bpa_estimado": 0.1517,
     "sorpresa_pct": -1.1206
-   },
-   {
-    "periodo": "2026-12-31",
-    "trimestre": 3,
-    "anio": 2027,
-    "bpa_real": 0.11,
-    "bpa_estimado": 0.1954,
-    "sorpresa_pct": -43.7052
    }
   ]
  },
  "presentaciones_sec": [],
  "noticias": [
+  {
+   "titular": "UiPath Gears Up For Q3 Print; Here Are The Recent Forecast Changes From Wall Street's Most Accurate Analysts",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63783742/uipath-gears-up-for-q3-print-here-are-the-recent-forecast-changes-from-wall-streets-most-accurate-analysts",
+   "fecha": "2026-12-02",
+   "resumen": "UiPath reports Q3 earnings Dec. 3; analysts expect EPS of 19¢ and revenue of $443M. Recent analysts mostly cut price targets.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=9a4169ae60f73b2a81ffd6b1524a45bbfba4c5ee46b5737be376c46d2034400a"
+  },
+  {
+   "titular": "UiPath to Participate at Upcoming Investor Conferences",
+   "url": "https://ir.uipath.com/news/detail/484/uipath-to-participate-at-upcoming-investor-conferences",
+   "fecha": "2026-12-01",
+   "resumen": "",
+   "medio": "UiPath (sala de prensa)",
+   "tipo": "nota_prensa",
+   "via": "Sala de prensa de la compañía"
+  },
+  {
+   "titular": "UiPath to Participate at Upcoming Investor Conferences – Company Announcement",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWVhjYXo4OVhVOFlQS3MweTliamQyTzhseU1TNTVRNWp1V0prNlk1aHVYQzZMZzRaajFmZkExQlVKSWpvMXR2OEFqcV9nSDVwcC1vM2xoXzQ1VGhBbzZ1UVd0M2dBaEJnWl9IeTF6Z0UyaVpCdDhCa2ZuZEh2Sm56LVN1aWZMNnRjUUlMaUZfelE3NDBQZ21VeldYb2Y4YWtJN3BYTjVR?oc=5",
+   "fecha": "2026-12-01",
+   "resumen": "",
+   "medio": "Financial Times",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Should You Buy UiPath While It's Under $13? The Answer Might Surprise You.",
+   "medio": "Yahoo Finance",
+   "url": "https://www.fool.com/investing/2026/12/01/should-you-buy-uipath-while-it-s-under-usd13-the-answer-might-surprise-you/",
+   "fecha": "2026-12-01",
+   "resumen": "UiPath's growth has slowed and analysts keep cutting price targets, but the company's numbers show a profitable, cash-rich business.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=08de93ebc370f49a3a43df25e78c898daa9b53f522b1ecfde9be42bcc6f60e60"
+  },
+  {
+   "titular": "Global Document AI Market Report - 2026 Edition: Size, Share, Trends and Forecast to 2030 Featuring Profiles of ABBYY, Tungsten Automation, Hyperscience, Rossum, UiPath, Microsoft, Google, AWS",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/global-document-ai-market-report-145900728.html",
+   "fecha": "2026-12-01",
+   "resumen": "Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Global Document AI Market - 2026 Edition\" has been added to ResearchAndMarkets.com's offering. The global Document AI market is projected to grow from US$3.0B in 2025 to US$8.8B by 2030, representing a 24.0% CAGR over 2026-2030, accordin",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=063721e1156a6fd02c120312f64ee798fa7b8c0ee804c5e360dbfbbc17b7c203"
+  },
   {
    "titular": "Salesforce Could Swing By $17.3 Billion After Earnings",
    "medio": "Benzinga",
@@ -12552,16 +12600,6 @@
    "url_finnhub": "https://finnhub.io/api/news?id=a15ae1a176ff94a0240f7e2b4551e1328c886c6bbd7630e1d53c79261da9beb5"
   },
   {
-   "titular": "UiPath vs. Palantir Technologies: Which AI Automation Platform Makes a Better Stock Buy for 2027?",
-   "medio": "Yahoo Finance",
-   "url": "https://www.fool.com/coverage/better-buy/2026/11/22/uipath-vs-palantir-technologies-which-ai-automation-platform-makes-a-better-stock-buy-for-2027/",
-   "fecha": "2026-11-22",
-   "resumen": "UiPath and Palantir post very different growth profiles, but their valuations tell an even sharper story for investors weighing 2027 exposure.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=8f661f716b8184e306fa834d1f54d758453eb1f748a84a68558b601fc54f90ae"
-  },
-  {
    "titular": "Jim Cramer Rejects UiPath Despite Cheap Valuation, Backs Affirm",
    "medio": "Benzinga",
    "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/11/63467987/jim-cramer-rejects-uipath-despite-cheap-valuation-backs-affirm",
@@ -12570,46 +12608,6 @@
    "tipo": "prensa",
    "via": "Finnhub",
    "url_finnhub": "https://finnhub.io/api/news?id=3cbd481c54d7bb0b0bc23088771c0844e28151be29d47e77ccd0687a83482d78"
-  },
-  {
-   "titular": "ServiceNow vs. UiPath: Which Technology Stock Is a Better Buy for 2027?",
-   "medio": "Yahoo Finance",
-   "url": "https://www.fool.com/coverage/better-buy/2026/11/19/servicenow-vs-uipath-which-technology-stock-is-a-better-buy-for-2027/",
-   "fecha": "2026-11-19",
-   "resumen": "ServiceNow's revenue top $15 billion while UiPath trades at a lower forward multiple, but the gap between the two growth stories may matter more than price.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=725de81059a5ff404c5f583f6693ed75c0399be521e63cbd02238c4aff9983cd"
-  },
-  {
-   "titular": "UiPath's ARR Nears $2 Billion: Can It Sustain the Growth Momentum?",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/uipaths-arr-nears-2-billion-172700842.html",
-   "fecha": "2026-11-19",
-   "resumen": "PATH's ARR climbs 12.5% to $1.94 billion in Q2 fiscal 2027, with annual gains accelerating. Can wider enterprise deployments sustain the momentum?",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=cd9fba52edf63e604b43c4e57d13e4b3d09488679fd67b9b611fa56652503865"
-  },
-  {
-   "titular": "Why Did Netskope Stock Move?",
-   "medio": "Yahoo Finance",
-   "url": "https://www.trefis.com/stock/ntsk/articles/626890/why-did-netskope-stock-move/2026-11-19",
-   "fecha": "2026-11-19",
-   "resumen": "Today’s big story: Could Anthropic Stock Fall 25.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=005164a8b375322a6e2f37aebab31e38f9f9aaf815c09408136763edb3613a8a"
-  },
-  {
-   "titular": "Axon Enterprise vs. UiPath: Which Industrials Stock Is a Better Buy for 2027?",
-   "medio": "Yahoo Finance",
-   "url": "https://www.fool.com/coverage/better-buy/2026/11/19/axon-enterprise-vs-uipath-which-industrials-stock-is-a-better-buy-for-2027/",
-   "fecha": "2026-11-19",
-   "resumen": "Axon's law enforcement ecosystem faces off against UiPath's AI-driven automation push, but the valuation gap between the two may be the deciding factor.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=42f14f98bce57bc24ff46877c48b2c2f75cf70e56fbde5f3031985faba7566e3"
   },
   {
    "titular": "Slow Decisions Cost Majority of US Manufacturers and Distributors 4% of Annual Revenue, New Research Reveals",
@@ -12777,12 +12775,12 @@
    "url": "https://stocktwits.com/symbol/PATH",
    "mensajes": 30,
    "alcistas": 13,
-   "bajistas": 2,
-   "pct_alcista": 87,
-   "seguidores": 33182,
-   "desde": "2026-11-30",
-   "hasta": "2026-11-30",
-   "fecha": "2026-12-01"
+   "bajistas": 4,
+   "pct_alcista": 76,
+   "seguidores": 33176,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-02",
+   "fecha": "2026-12-02"
   }
  },
  "noticias_fuentes": {
@@ -12795,7 +12793,7 @@
   "proveedores": {
    "Finnhub": {
     "ok": true,
-    "titulares": 40
+    "titulares": 44
    },
    "Google News": {
     "ok": true,
@@ -12807,7 +12805,7 @@
    },
    "Yahoo Finance": {
     "ok": true,
-    "titulares": 16
+    "titulares": 17
    },
    "Marketaux": {
     "ok": true,
@@ -12829,14 +12827,6 @@
  },
  "historico_precio": {
   "serie": [
-   [
-    "2021-08-27",
-    64.97
-   ],
-   [
-    "2021-08-30",
-    64.55
-   ],
    [
     "2021-08-31",
     63.2
@@ -18108,18 +18098,26 @@
    [
     "2026-11-30",
     12.09
+   ],
+   [
+    "2026-12-01",
+    12.27
+   ],
+   [
+    "2026-12-02",
+    11.97
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-02",
   "ajuste": "splits"
  },
- "generado": "2026-12-01T00:09:15+00:00",
+ "generado": "2026-12-02T18:18:08+00:00",
  "peers": {
   "fuente_lista": "manual",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "propia": {
    "ingresos": 1720858000,
    "crecimiento": 14.98,
@@ -18137,13 +18135,13 @@
    "informe": "10-Q",
    "informe_fecha": "2026-09-08",
    "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000050/0001734722-26-000050-index.htm",
-   "precio": 12.09,
-   "capitalizacion": 6323227170.0,
-   "ev": 5039237170.0,
-   "per": 17.47,
-   "precio_ventas": 3.67,
-   "ev_ebitda": 28.16,
-   "rentabilidad_fcf": 5.74,
+   "precio": 11.98,
+   "capitalizacion": 6265695740.0,
+   "ev": 4981705740.0,
+   "per": 17.31,
+   "precio_ventas": 3.64,
+   "ev_ebitda": 27.84,
+   "rentabilidad_fcf": 5.79,
    "deuda_neta_ebitda": -7.18,
    "ticker": "PATH",
    "nombre": "UiPath",
@@ -18177,13 +18175,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-28",
     "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/0001373715-26-000096-index.htm",
-    "precio": 90.68,
-    "capitalizacion": 94125840000.0,
-    "ev": 97042840000.0,
-    "per": 65.14,
-    "precio_ventas": 6.1,
-    "ev_ebitda": 35.16,
-    "rentabilidad_fcf": 5.05,
+    "precio": 89.71,
+    "capitalizacion": 93118980000.0,
+    "ev": 96035980000.0,
+    "per": 64.44,
+    "precio_ventas": 6.03,
+    "ev_ebitda": 34.8,
+    "rentabilidad_fcf": 5.1,
     "deuda_neta_ebitda": 1.06
    },
    {
@@ -18213,13 +18211,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-08-27",
     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/0001108524-26-000190-index.htm",
-    "precio": 193.56,
-    "capitalizacion": 159299880000.0,
-    "ev": 187184880000.0,
-    "per": 16.49,
-    "precio_ventas": 3.63,
-    "ev_ebitda": 14.79,
-    "rentabilidad_fcf": 9.51,
+    "precio": 192.46,
+    "capitalizacion": 158394580000.0,
+    "ev": 186279580000.0,
+    "per": 16.39,
+    "precio_ventas": 3.6,
+    "ev_ebitda": 14.72,
+    "rentabilidad_fcf": 9.57,
     "deuda_neta_ebitda": 2.2
    },
    {
@@ -18249,13 +18247,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-28",
     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
-    "precio": 487.2,
-    "capitalizacion": 3618041985734.4,
-    "ev": 3589013985734.4,
-    "per": 25.37,
-    "precio_ventas": 10.44,
-    "ev_ebitda": 17.45,
-    "rentabilidad_fcf": 1.66,
+    "precio": 474.52,
+    "capitalizacion": 3523877838815.04,
+    "ev": 3494849838815.04,
+    "per": 24.71,
+    "precio_ventas": 10.17,
+    "ev_ebitda": 16.99,
+    "rentabilidad_fcf": 1.7,
     "deuda_neta_ebitda": -0.14
    },
    {
@@ -18285,13 +18283,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-20",
     "url": "https://www.sec.gov/Archives/edgar/data/1013857/000101385726000058/0001013857-26-000058-index.htm",
-    "precio": 29.33,
-    "capitalizacion": 4800251774.849999,
-    "ev": 4490540774.849999,
-    "per": 16.29,
-    "precio_ventas": 2.75,
-    "ev_ebitda": 24.07,
-    "rentabilidad_fcf": 9.21,
+    "precio": 29.93,
+    "capitalizacion": 4898449901.85,
+    "ev": 4588738901.85,
+    "per": 16.62,
+    "precio_ventas": 2.8,
+    "ev_ebitda": 24.59,
+    "rentabilidad_fcf": 9.03,
     "deuda_neta_ebitda": -1.66
    },
    {
@@ -18321,13 +18319,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-05",
     "url": "https://www.sec.gov/Archives/edgar/data/1441683/000144168326000061/0001441683-26-000061-index.htm",
-    "precio": 54.93,
-    "capitalizacion": 3927495000.0,
-    "ev": 4037948000.0,
+    "precio": 56.83,
+    "capitalizacion": 4063345000.0,
+    "ev": 4173798000.0,
     "per": null,
-    "precio_ventas": 4.66,
-    "ev_ebitda": 142.87,
-    "rentabilidad_fcf": 0.98,
+    "precio_ventas": 4.82,
+    "ev_ebitda": 147.67,
+    "rentabilidad_fcf": 0.95,
     "deuda_neta_ebitda": 3.91
    },
    {
@@ -18357,13 +18355,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-09-02",
     "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828026059943/0001628280-26-059943-index.htm",
-    "precio": 46.22,
-    "capitalizacion": 7797452660.0,
-    "ev": 7570961660.0,
+    "precio": 52.42,
+    "capitalizacion": 8843411260.0,
+    "ev": 8616920260.0,
     "per": null,
-    "precio_ventas": 7.39,
+    "precio_ventas": 8.38,
     "ev_ebitda": null,
-    "rentabilidad_fcf": 2.74,
+    "rentabilidad_fcf": 2.42,
     "deuda_neta_ebitda": null
    }
   ]

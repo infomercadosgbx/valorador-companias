@@ -3,7 +3,7 @@
  "ticker": "AGX",
  "nombre": "Argan",
  "cik": "0000100591",
- "color": null,
+ "color": "#4CA827",
  "monograma": "AR",
  "unidades": "USD salvo BPA (USD/acción) y acciones (número)",
  "sec": {
@@ -10528,7 +10528,7 @@
    "n_ventas": 12,
    "ventas_con_plan": 0,
    "compradores": [],
-   "desde": "2026-06-01"
+   "desde": "2026-06-02"
   },
   "operaciones": [
    {
@@ -11671,30 +11671,22 @@
  "precio": {
   "minimo_52s": 252.875,
   "maximo_52s": 805.75,
-  "beta": 0.7264797,
-  "valor": 309.81,
-  "cierre_anterior": 295.28,
+  "beta": 0.69579196,
+  "valor": 318.35,
+  "cierre_anterior": 309.12,
   "moneda": "USD",
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
  "consenso_automatico": {
-  "periodo": "2026-11-01",
+  "periodo": "2026-12-01",
   "compra_fuerte": 1,
   "compra": 7,
-  "mantener": 3,
-  "venta": 1,
+  "mantener": 4,
+  "venta": 0,
   "venta_fuerte": 0,
   "historial": [
-   {
-    "periodo": "2026-08-01",
-    "compra_fuerte": 1,
-    "compra": 5,
-    "mantener": 4,
-    "venta": 0,
-    "venta_fuerte": 0
-   },
    {
     "periodo": "2026-09-01",
     "compra_fuerte": 1,
@@ -11717,6 +11709,14 @@
     "compra": 7,
     "mantener": 3,
     "venta": 1,
+    "venta_fuerte": 0
+   },
+   {
+    "periodo": "2026-12-01",
+    "compra_fuerte": 1,
+    "compra": 7,
+    "mantener": 4,
+    "venta": 0,
     "venta_fuerte": 0
    }
   ],
@@ -11772,6 +11772,38 @@
  },
  "presentaciones_sec": [],
  "noticias": [
+  {
+   "titular": "Is Argan Inc (AGX) Overvalued After 4.7% Rally? GF Value Says Overvalued",
+   "url": "https://www.gurufocus.com/news/9233961/is-argan-inc-agx-overvalued-after-47-rally-gf-value-says-overvalued",
+   "fecha": "2026-12-02",
+   "resumen": "Argan Inc (AGX) shares rose 4.7% to $309.12, extending a 14.0% gain over the past week. The stock remains down 10.2% over the past month a",
+   "medio": "gurufocus.com",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.505,
+    "etiqueta": "Alcista"
+   }
+  },
+  {
+   "titular": "Argan (AGX) Stock May Trade At A Premium Following Q3 Results Due",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/argan-agx-stock-may-trade-011541804.html",
+   "fecha": "2026-12-02",
+   "resumen": "Argan has delivered an extremely strong multi year share price run, and the latest swing higher has many investors asking whether the current US$309.12 quote still lines up with the cash the business can generate. With expectations building around upcoming results, the real issue",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=53ee1acd14744104ca4a04c0ca98409b8826d97be9decda15c8230d0c699e977"
+  },
+  {
+   "titular": "Here's What Investors Must Know Ahead of Argan's Q3 Earnings Release",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/heres-investors-must-know-ahead-145600729.html?.tsrc=rss",
+   "fecha": "2026-12-02",
+   "resumen": "AGX heads into its earnings release with strong growth expectations, as rising power demand, data center expansion and project execution support its outlook.",
+   "medio": "Yahoo Finance",
+   "tipo": "prensa",
+   "via": "RSS de Yahoo Finance"
+  },
   {
    "titular": "Piper Sandler Upgrades Argan to Neutral from Underweight",
    "medio": "Fintel",
@@ -11932,26 +11964,6 @@
    "url_finnhub": "https://finnhub.io/api/news?id=94f46da68203514d079e5e250bdc9f5b760d1cc273bcde9b84c3f3b1ca38d473"
   },
   {
-   "titular": "United Rentals Climbs 17% in 6 Months: Should You Buy the Stock?",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/united-rentals-climbs-17-6-152100029.html",
-   "fecha": "2026-11-19",
-   "resumen": "URI stock gains from broad infrastructure demand, record rental revenues and strategic acquisitions, while strong cash flow and shareholder returns support its growth outlook.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=329a976aee34c9f88fce77cabb9fbffa3ad2eeea993e35c85b8c3ab0ae0ffc3c"
-  },
-  {
-   "titular": "Argan, Inc. to Announce Third Quarter Fiscal 2027 Results and Host Conference Call on Thursday, December 3, 2026",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/argan-inc-announce-third-quarter-133000106.html",
-   "fecha": "2026-11-19",
-   "resumen": "ARLINGTON, Va., November 19, 2026--Argan, Inc. (NYSE: AGX) (\"Argan\" or the \"Company\") today announced that the Company will release its third quarter fiscal 2027 financial results after the market closes on Thursday, December 3, 2026.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=aaf219bfd0e6a3fb86394e4cda82fd2d9426716ccafb79ef78801fa9b7098224"
-  },
-  {
    "titular": "Argan: Backlog Uncertainty Warrants Caution",
    "url": "https://seekingalpha.com/article/4969017-argan-backlog-uncertainty-warrants-caution",
    "fecha": "2026-11-17",
@@ -12038,32 +12050,44 @@
    "url_finnhub": "https://finnhub.io/api/news?id=4f1510de96ff099bd6a162175f7e77687a855ea9d44ab8002679e6dc8f8a7e5b"
   }
  ],
- "noticias_sentimiento": null,
+ "noticias_sentimiento": {
+  "puntuacion": 0.196,
+  "etiqueta": "Algo alcista",
+  "noticias": 3,
+  "fuente": "Alpha Vantage / Marketaux (puntuación media de las noticias del último mes)"
+ },
  "redes": {
   "stocktwits": {
    "fuente": "StockTwits (API pública)",
    "url": "https://stocktwits.com/symbol/AGX",
    "mensajes": 30,
-   "alcistas": 4,
+   "alcistas": 5,
    "bajistas": 4,
-   "pct_alcista": 50,
-   "seguidores": 1959,
-   "desde": "2026-10-22",
-   "hasta": "2026-12-01",
-   "fecha": "2026-12-01"
+   "pct_alcista": 56,
+   "seguidores": 1968,
+   "desde": "2026-10-28",
+   "hasta": "2026-12-02",
+   "fecha": "2026-12-02"
   }
  },
  "noticias_fuentes": {
-  "medios_sectoriales": [],
-  "alias": [],
+  "medios_sectoriales": [
+   "Utility Dive",
+   "Construction Dive",
+   "ENR"
+  ],
+  "alias": [
+   "Gemma Power Systems",
+   "Argan Inc"
+  ],
   "proveedores": {
    "Finnhub": {
     "ok": true,
-    "titulares": 37
+    "titulares": 38
    },
    "Google News": {
     "ok": true,
-    "titulares": 22
+    "titulares": 23
    },
    "Seeking Alpha": {
     "ok": true,
@@ -12075,7 +12099,7 @@
    },
    "Marketaux": {
     "ok": true,
-    "titulares": 2
+    "titulares": 3
    },
    "RSS de medios": {
     "ok": true,
@@ -12089,10 +12113,6 @@
  },
  "historico_precio": {
   "serie": [
-   [
-    "2021-08-30",
-    45.39
-   ],
    [
     "2021-08-31",
     46.3
@@ -17367,19 +17387,23 @@
    ],
    [
     "2026-12-01",
-    309.8
+    309.12
+   ],
+   [
+    "2026-12-02",
+    318.72
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "ajuste": "splits"
  },
- "generado": "2026-12-01T19:21:22+00:00",
+ "generado": "2026-12-02T18:20:12+00:00",
  "peers": {
   "fuente_lista": "Finnhub (misma industria)",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "propia": {
    "ingresos": 1188133000,
    "crecimiento": 29.02,
@@ -17397,13 +17421,13 @@
    "informe": "10-Q",
    "informe_fecha": "2026-09-02",
    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/0001104659-26-104745-index.htm",
-   "precio": 309.81,
-   "capitalizacion": 4346585350.02,
-   "ev": 3798696350.0200005,
-   "per": 24.24,
-   "precio_ventas": 3.66,
-   "ev_ebitda": 20.53,
-   "rentabilidad_fcf": 12.55,
+   "precio": 318.35,
+   "capitalizacion": 4466400200.700001,
+   "ev": 3918511200.700001,
+   "per": 24.91,
+   "precio_ventas": 3.76,
+   "ev_ebitda": 21.18,
+   "rentabilidad_fcf": 12.22,
    "deuda_neta_ebitda": -2.96,
    "ticker": "AGX",
    "nombre": "Argan",
@@ -17437,14 +17461,50 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-24",
     "url": "https://www.sec.gov/Archives/edgar/data/67215/000006721526000050/0000067215-26-000050-index.htm",
-    "precio": 186.91,
-    "capitalizacion": 5573902921.2,
-    "ev": 8189917921.2,
-    "per": 17.45,
-    "precio_ventas": 0.74,
-    "ev_ebitda": 9.77,
-    "rentabilidad_fcf": 4.78,
+    "precio": 196.68,
+    "capitalizacion": 5865257217.6,
+    "ev": 8481272217.6,
+    "per": 18.36,
+    "precio_ventas": 0.78,
+    "ev_ebitda": 10.12,
+    "rentabilidad_fcf": 4.54,
     "deuda_neta_ebitda": 3.12
+   },
+   {
+    "ticker": "GVA",
+    "nombre": "Granite Construction",
+    "cik": "0000861459",
+    "calculado": "2026-12-02",
+    "soportada": true,
+    "version": 3,
+    "logo": "logos/GVA.png",
+    "industria": "Construction",
+    "web": "https://www.graniteconstruction.com/",
+    "pais": "US",
+    "ingresos": 5300038000,
+    "crecimiento": 25.11,
+    "margen_bruto": 16.08,
+    "margen_operativo": 7.45,
+    "margen_neto": -4.99,
+    "margen_fcf": 8.36,
+    "beneficio_neto": -264621000,
+    "ebitda": 582676000,
+    "fcf": 443155000,
+    "caja": 512373000,
+    "deuda": 1556025000,
+    "acciones": 44130293,
+    "periodo_fin": "2026-09-30",
+    "informe": "10-Q",
+    "informe_fecha": "2026-10-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/861459/000086145926000042/0000861459-26-000042-index.htm",
+    "precio": 131.78,
+    "capitalizacion": 5815490011.54,
+    "ev": 6859142011.54,
+    "per": null,
+    "precio_ventas": 1.1,
+    "ev_ebitda": 11.77,
+    "rentabilidad_fcf": 7.62,
+    "deuda_neta_ebitda": 1.79
    },
    {
     "ticker": "TPC",
@@ -17473,13 +17533,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-04",
     "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000220/0000077543-26-000220-index.htm",
-    "precio": 98.36,
-    "capitalizacion": 5170698348.12,
-    "ev": 4463290348.12,
-    "per": 36.68,
+    "precio": 98.17,
+    "capitalizacion": 5160710215.89,
+    "ev": 4453302215.89,
+    "per": 36.61,
     "precio_ventas": 0.83,
-    "ev_ebitda": 11.25,
-    "rentabilidad_fcf": 13.01,
+    "ev_ebitda": 11.23,
+    "rentabilidad_fcf": 13.03,
     "deuda_neta_ebitda": -1.78
    },
    {
@@ -17509,50 +17569,14 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-28",
     "url": "https://www.sec.gov/Archives/edgar/data/700923/000070092326000052/0000700923-26-000052-index.htm",
-    "precio": 298.94,
-    "capitalizacion": 4654498191.5199995,
-    "ev": 4844258191.5199995,
-    "per": 24.09,
-    "precio_ventas": 1.08,
-    "ev_ebitda": 14.18,
-    "rentabilidad_fcf": 2.95,
+    "precio": 304.55,
+    "capitalizacion": 4741845936.400001,
+    "ev": 4931605936.400001,
+    "per": 24.54,
+    "precio_ventas": 1.1,
+    "ev_ebitda": 14.43,
+    "rentabilidad_fcf": 2.89,
     "deuda_neta_ebitda": 0.56
-   },
-   {
-    "ticker": "ROAD",
-    "nombre": "Construction Partners",
-    "cik": "0001718227",
-    "calculado": "2026-12-01",
-    "soportada": true,
-    "version": 3,
-    "logo": "logos/ROAD.png",
-    "industria": "Construction",
-    "web": "https://www.constructionpartners.net",
-    "pais": "US",
-    "ingresos": 3674112000,
-    "crecimiento": 30.64,
-    "margen_bruto": 15.21,
-    "margen_operativo": 8.19,
-    "margen_neto": 3.87,
-    "margen_fcf": 4.4,
-    "beneficio_neto": 142148000,
-    "ebitda": null,
-    "fcf": 161822000,
-    "caja": 132887000,
-    "deuda": 1895734000,
-    "acciones": 56269949,
-    "periodo_fin": "2026-09-30",
-    "informe": "10-K",
-    "informe_fecha": "2026-11-24",
-    "url": "https://www.sec.gov/Archives/edgar/data/1718227/000162828026075744/0001628280-26-075744-index.htm",
-    "precio": 77.42,
-    "capitalizacion": 4356419451.58,
-    "ev": 6119266451.58,
-    "per": 30.65,
-    "precio_ventas": 1.19,
-    "ev_ebitda": null,
-    "rentabilidad_fcf": 3.71,
-    "deuda_neta_ebitda": null
    },
    {
     "ticker": "ECG",
@@ -17581,50 +17605,50 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-06",
     "url": "https://www.sec.gov/Archives/edgar/data/2015845/000201584526000061/0002015845-26-000061-index.htm",
-    "precio": 86.8,
-    "capitalizacion": 4432369088.0,
-    "ev": 4734523088.0,
-    "per": 15.32,
-    "precio_ventas": 0.95,
-    "ev_ebitda": 11.18,
-    "rentabilidad_fcf": 5.35,
+    "precio": 92.6,
+    "capitalizacion": 4728541216.0,
+    "ev": 5030695216.0,
+    "per": 16.34,
+    "precio_ventas": 1.01,
+    "ev_ebitda": 11.88,
+    "rentabilidad_fcf": 5.02,
     "deuda_neta_ebitda": 0.71
    },
    {
-    "ticker": "LGN",
-    "nombre": "Legence",
-    "cik": "0002052568",
+    "ticker": "ROAD",
+    "nombre": "Construction Partners",
+    "cik": "0001718227",
     "calculado": "2026-12-01",
     "soportada": true,
     "version": 3,
-    "logo": "logos/LGN.png",
+    "logo": "logos/ROAD.png",
     "industria": "Construction",
-    "web": "https://www.wearelegence.com/",
+    "web": "https://www.constructionpartners.net",
     "pais": "US",
-    "ingresos": 4348330000,
-    "crecimiento": 83.19,
-    "margen_bruto": 19.07,
-    "margen_operativo": 3.67,
-    "margen_neto": 1.04,
-    "margen_fcf": 6.86,
-    "beneficio_neto": 45105000,
-    "ebitda": 296561000,
-    "fcf": 298340000,
-    "caja": 340778000,
-    "deuda": 1029753000,
-    "acciones": 77811000,
+    "ingresos": 3674112000,
+    "crecimiento": 30.64,
+    "margen_bruto": 15.21,
+    "margen_operativo": 8.19,
+    "margen_neto": 3.87,
+    "margen_fcf": 4.4,
+    "beneficio_neto": 142148000,
+    "ebitda": null,
+    "fcf": 161822000,
+    "caja": 132887000,
+    "deuda": 1895734000,
+    "acciones": 56269949,
     "periodo_fin": "2026-09-30",
-    "informe": "10-Q",
-    "informe_fecha": "2026-11-12",
-    "url": "https://www.sec.gov/Archives/edgar/data/2052568/000205256826000036/0002052568-26-000036-index.htm",
-    "precio": 38.64,
-    "capitalizacion": 3006617040.0,
-    "ev": 3695592040.0,
-    "per": 66.66,
-    "precio_ventas": 0.69,
-    "ev_ebitda": 12.46,
-    "rentabilidad_fcf": 9.92,
-    "deuda_neta_ebitda": 2.32
+    "informe": "10-K",
+    "informe_fecha": "2026-11-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1718227/000162828026075744/0001628280-26-075744-index.htm",
+    "precio": 76.06,
+    "capitalizacion": 4279892320.94,
+    "ev": 6042739320.940001,
+    "per": 30.11,
+    "precio_ventas": 1.16,
+    "ev_ebitda": null,
+    "rentabilidad_fcf": 3.78,
+    "deuda_neta_ebitda": null
    }
   ]
  },

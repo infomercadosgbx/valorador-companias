@@ -3,7 +3,7 @@
  "ticker": "BE",
  "nombre": "Bloom Energy",
  "cik": "0001664703",
- "color": null,
+ "color": "#66B360",
  "monograma": "BE",
  "unidades": "USD salvo BPA (USD/acción) y acciones (número)",
  "sec": {
@@ -10020,50 +10020,16 @@
    "etiqueta": "PropertyPlantAndEquipmentNet"
   },
   {
-   "nivel": "info",
-   "codigo": "salto_raro",
-   "mensaje": "Ingresos 4T21: +71% frente a 3T21. Revisa el informe.",
-   "concepto": "ingresos",
-   "periodo": "4T21",
-   "historico": true
-  },
-  {
-   "nivel": "info",
-   "codigo": "salto_raro",
-   "mensaje": "Ingresos 1T22: -42% frente a 4T21. Revisa el informe.",
-   "concepto": "ingresos",
-   "periodo": "1T22",
-   "historico": true
-  },
-  {
-   "nivel": "info",
-   "codigo": "salto_raro",
-   "mensaje": "Ingresos 4T22: +62% frente a 3T22. Revisa el informe.",
-   "concepto": "ingresos",
-   "periodo": "4T22",
-   "historico": true
-  },
-  {
-   "nivel": "info",
-   "codigo": "salto_raro",
-   "mensaje": "Ingresos 1T23: -41% frente a 4T22. Revisa el informe.",
-   "concepto": "ingresos",
-   "periodo": "1T23",
-   "historico": true
-  },
-  {
    "nivel": "aviso",
    "codigo": "salto_raro",
-   "mensaje": "Ingresos 4T24: +76% frente a 3T24. Revisa el informe.",
+   "mensaje": "Ingresos 2T26: +168% frente a 2T25 (mismo trimestre del año anterior; compañía estacional). Revisa el informe.",
    "concepto": "ingresos",
-   "periodo": "4T24"
+   "periodo": "2T26"
   },
   {
-   "nivel": "aviso",
-   "codigo": "salto_raro",
-   "mensaje": "Ingresos 1T25: -42% frente a 4T24. Revisa el informe.",
-   "concepto": "ingresos",
-   "periodo": "1T25"
+   "nivel": "info",
+   "codigo": "estacional",
+   "mensaje": "Compañía estacional: los saltos de ingresos se comparan con el mismo trimestre del año anterior y el 4T derivado solo se contrasta con el 3T (ratio 0,25–4)."
   }
  ],
  "bonos": {
@@ -10951,7 +10917,7 @@
    "n_ventas": 22,
    "ventas_con_plan": 44466714.18,
    "compradores": [],
-   "desde": "2026-06-01"
+   "desde": "2026-06-02"
   },
   "operaciones": [
    {
@@ -12313,30 +12279,22 @@
  "precio": {
   "minimo_52s": 75.7,
   "maximo_52s": 351.28,
-  "beta": 3.8566642,
-  "valor": 230.93,
-  "cierre_anterior": 192.42,
+  "beta": -1.0486623,
+  "valor": 228.84,
+  "cierre_anterior": 227.22,
   "moneda": "USD",
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
  "consenso_automatico": {
-  "periodo": "2026-11-01",
+  "periodo": "2026-12-01",
   "compra_fuerte": 7,
-  "compra": 17,
-  "mantener": 15,
+  "compra": 19,
+  "mantener": 13,
   "venta": 1,
   "venta_fuerte": 0,
   "historial": [
-   {
-    "periodo": "2026-08-01",
-    "compra_fuerte": 6,
-    "compra": 18,
-    "mantener": 13,
-    "venta": 1,
-    "venta_fuerte": 0
-   },
    {
     "periodo": "2026-09-01",
     "compra_fuerte": 7,
@@ -12358,6 +12316,14 @@
     "compra_fuerte": 7,
     "compra": 17,
     "mantener": 15,
+    "venta": 1,
+    "venta_fuerte": 0
+   },
+   {
+    "periodo": "2026-12-01",
+    "compra_fuerte": 7,
+    "compra": 19,
+    "mantener": 13,
     "venta": 1,
     "venta_fuerte": 0
    }
@@ -12415,6 +12381,105 @@
  "presentaciones_sec": [],
  "noticias": [
   {
+   "titular": "S&P 500 Premarket Losers on Dec. 2, 2026",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/CIEN/Chartmill-59406-SP-500-Premarket-Losers-on-Dec-2-2026",
+   "fecha": "2026-12-02",
+   "resumen": "S&P 500 premarket losers on Dec. 2, 2026 include Marvell, NetApp, Lumentum, Okta, and Sandisk, with declines compared with their latest closing prices.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=6df4de8983afc2515bc21fd3dbd3903e45795ecf0205f4b774653aecdf983764"
+  },
+  {
+   "titular": "Elon Musk Says SpaceX, Nvidia’s New AI Supercomputer Will Outperform Vera Rubin: ‘Performance Is Significantly Higher’",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/63780468/elon-musk-says-orbital-data-center-platform-co-developed-by-spacex-nvidia-promises-significantly-higher-performance-than-vera-rubin-youll-see",
+   "fecha": "2026-12-02",
+   "resumen": "Elon Musk says SpaceX and Nvidia&#39;s jointly-developed solar-powered Kyber Galaxy AI platform will outperform Vera Rubin.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=a0b7fb397f2894e93e51f6bf3d3a256915d60faae496a859ee4ae03577045177"
+  },
+  {
+   "titular": "Ross Gerber Calls Bloom Energy ‘Critical’ as Elon Musk Targets 10 GW for SpaceX’s AI Ambitions",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/63779794/ross-gerber-hails-spacexs-bloom-energy-deal-for-the-24-billion-starbase-data-center-power-plant-critical-to-the-ai-buildout",
+   "fecha": "2026-12-02",
+   "resumen": "Ross Gerber called SpaceX’s Bloom Energy deal to power its $24B Texas AI data center critical to Elon Musk’s AI ambitions.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=883bfc9ce6f0f056bdbb4f16eb1cf3901ece99752dfaf7b92d75084fc6e51e3d"
+  },
+  {
+   "titular": "Why Bloom Energy's Rocket Launch Is Likely To Falter",
+   "url": "https://seekingalpha.com/article/4973970-why-bloom-energys-rocket-launch-is-likely-to-falter?source=feed_symbol_BE",
+   "fecha": "2026-12-02",
+   "resumen": "",
+   "medio": "Seeking Alpha",
+   "tipo": "prensa",
+   "via": "RSS de Seeking Alpha"
+  },
+  {
+   "titular": "What Triggered Bloom Energy Stock's Move?",
+   "medio": "Yahoo Finance",
+   "url": "https://www.trefis.com/stock/be/articles/630640/what-triggered-bloom-energy-stock-s-move/2026-12-02",
+   "fecha": "2026-12-02",
+   "resumen": "Bloom Energy stock rose 18.1% on Tuesday, December 1, its second gain of about 18% in two sessions, while the S&P 500 added 0.8%. Bloom had no earnings report or SEC filing on either day. The lift came from SpaceX, which has proposed installing Bloom's fuel cells at a data center",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=68a25f6552e6d4cf1f6855956398c2edfb93d9ab733c52543bbfd5060b211002"
+  },
+  {
+   "titular": "Bloom Energy’s 138% Growth Attacks the Real AI Bottleneck—While Vertiv Just Cools What Already Has Power",
+   "medio": "Yahoo Finance",
+   "url": "https://247wallst.com/investing/2026/12/02/bloom-energys-138-growth-attacks-the-real-ai-bottleneck-while-vertiv-just-cools-what-already-has-power/",
+   "fecha": "2026-12-02",
+   "resumen": "Two AI infrastructure stocks beat estimates and raised guidance, yet only one solves the problem that stalls data centers before a single server turns on. A new SpaceX report shows which company sits first in line, and what could still trip it up.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=f8735046ee5801c78ceb155501ec1980bb0cf9387cbb9feaf0cd50576379a608"
+  },
+  {
+   "titular": "Bloom Energy’s 2027 Bull Case: A 4.3GW SpaceX Catalyst Could Turn Today’s ~$220 Price Into $350",
+   "medio": "Yahoo Finance",
+   "url": "https://247wallst.com/investing/2026/12/02/bloom-energys-2027-bull-case-a-4-3gw-spacex-catalyst-could-turn-todays-220-price-into-350/",
+   "fecha": "2026-12-02",
+   "resumen": "A regulatory filing sent Bloom Energy shares soaring in a single day, yet the stock still sits below its peak. What would it take for the fuel cell maker to climb much higher, and what could derail the run?",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=2d44739f88191c3f756c236f9e71c14a0e43f0967e1fbf69be2304909c5caddd"
+  },
+  {
+   "titular": "Quanta Jumped 9%. Who Wins From The Permitting Bill?",
+   "medio": "Yahoo Finance",
+   "url": "https://www.trefis.com/stock/pwr/articles/630375/quanta-jumped-9-who-wins-from-the-permitting-bill/2026-12-02",
+   "fecha": "2026-12-02",
+   "resumen": "Today's big story: Why Is The Fed Worried About Inflation.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=499eafd96936c011b1c0663c434a7aac0054b528e0dcc2819df90a3c4b042515"
+  },
+  {
+   "titular": "Oklo Soars 19% in a Week, NuScale Up 9%, as Nuclear Stocks Shrug Off BofA’s Target Cuts. Time to Buy?",
+   "medio": "Yahoo Finance",
+   "url": "https://www.tikr.com/blog/oklo-soars-21-in-a-week-nuscale-up-9-1-as-nuclear-stocks-shrug-off-bofas-target-cuts-time-to-buy?ref=yahoofinance&tlnk=yf-261202-3r672hv5&.tsrc=rss",
+   "fecha": "2026-12-02",
+   "resumen": "Key TakeawaysOklo rose 19% in the past week as nuclear stocks, NuScale Power among them, bounced back from a selloff. BofA halved its Oklo price target to $40 from $80 on a one-year delay to the Aurora reactor.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=ba2f0393fb6e0e45b62df91e399d678323e2e02de8413426a5bdcc54dcf41c58"
+  },
+  {
+   "titular": "Bloom Energy Just Gained 43% in a Week. Is SpaceX’s 4.3GW Plan Really That Good?",
+   "medio": "Yahoo Finance",
+   "url": "https://www.tikr.com/blog/bloom-energy-just-gained-47-in-a-week-is-spacexs-4-3gw-plan-really-that-good?ref=yahoofinance&tlnk=yf-261202-6r7cw263&.tsrc=rss",
+   "fecha": "2026-12-02",
+   "resumen": "Key TakeawaysBloom Energy shares rose 43% in a week, mostly after a report that SpaceX plans to power a Texas AI data center with about 4. 3GW of Bloom fuel cells.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=31c96382ffbf72ab4bf5154849a7cfe7b7aeccbb5813c9c34b743e09e8053996"
+  },
+  {
    "titular": "Bloom Energy Teaming With SpaceX: Why I See Upside Into 2027",
    "url": "https://seekingalpha.com/article/4973504-bloom-energy-teaming-with-spacex-why-i-see-upside-into-2027",
    "fecha": "2026-12-01",
@@ -12441,6 +12506,76 @@
    }
   },
   {
+   "titular": "S&P 500 Top Gainers and Losers in Today's US Session",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/CNC/Chartmill-59363-SP-500-Top-Gainers-and-Losers-in-Todays-US-Session",
+   "fecha": "2026-12-01",
+   "resumen": "S&P 500 top movers today: Bloom Energy led gainers at 20.06%, while Cardinal Health led losers at -5.59% during the US session.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=c997f9dfcc57f9b5ecdaa3f222caeb1b5fff43edeeec9880d7643fe607b32da7"
+  },
+  {
+   "titular": "Most Active S&P 500 Stocks in Today's US Session",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/F/Chartmill-59361-Most-Active-SP-500-Stocks-in-Todays-US-Session",
+   "fecha": "2026-12-01",
+   "resumen": "Ford led volume among most-active S&P 500 stocks, while Bloom Energy rose 19.24% and Marvell, Super Micro, Robinhood, Norwegian Cruise and Palantir gained.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=db716d055dcd64066457e845640b778c364345eb7b0e0f003ca09df4f43291f9"
+  },
+  {
+   "titular": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/LII/Chartmill-59357-SP-500-Top-Movers-Todays-US-Session-Gainers-and-Losers",
+   "fecha": "2026-12-01",
+   "resumen": "S&P 500 top movers for today's US session: Bloom Energy leads gainers at 17.05%, while Universal Health Services posts the steepest decline at 5.08%.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=0c36e0e70f01d34102d61d5ae28acad775476e128a52d89c899cedd70fa7e380"
+  },
+  {
+   "titular": "S&P 500 Gap Movers: Up and Down Stocks on December 1, 2026",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/CNC/Chartmill-59355-SP-500-Gap-Movers-Up-and-Down-Stocks-on-December-1-2026",
+   "fecha": "2026-12-01",
+   "resumen": "S&P 500 gap-up and gap-down stocks from the December 1, 2026 session, including notable price gaps and session moves.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=425f42ec18855a322a682a5c59966c29d98917213da673a9e801c16e7ac6bc22"
+  },
+  {
+   "titular": "QUICK SPARK: Bloom Energy Stock Gets SpaceX Lift — Up 39% in Two Days",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/63765549/bloom-energy-stock-spacex-fuel-cells-two-day-surge",
+   "fecha": "2026-12-01",
+   "resumen": "Bloom Energy&#39;s two-day surge of 38.8% on SpaceX fuel-cell plans is its largest since November 2024, leaving the ICLN clean energy ETF far behind.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=49f1eeebfe638cb7ab85efb2846074bba4d1e09fd96939119cd533a7774fb63f"
+  },
+  {
+   "titular": "Jefferies Maintains Hold on Bloom Energy, Lowers Price Target to $227",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/news/26/12/63765298/jefferies-maintains-hold-bloom-energy-lowers-price-target-227",
+   "fecha": "2026-12-01",
+   "resumen": "Jefferies  analyst Julien Dumoulin-Smith   maintains Bloom Energy (NYSE:BE) with a Hold and lowers the price target from $242 to $227.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=773b4157867d27b207bc1acf6e4b4c6a41b5ded7a38fe373deee32734e157058"
+  },
+  {
+   "titular": "Nasdaq 100 Rises as Bloom Energy Soars 17%: Stock Market Today",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/63760491/stock-market-today-nvidia-bloom-energy-spacex-oil-yields",
+   "fecha": "2026-12-01",
+   "resumen": "Nvidia led chipmakers higher and Bloom Energy jumped on a SpaceX data-center filing, while the 10-year yield climbed back above 5%.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=8c5b88506718978e9bdf511f062a2d398590a9d24d44bfd0f95c2df28496152b"
+  },
+  {
    "titular": "S&P 500 Premarket Movers: Gainers and Losers",
    "medio": "ChartMill",
    "url": "https://www.chartmill.com/news/CPRT/Chartmill-59351-SP-500-Premarket-Movers-Gainers-and-Losers",
@@ -12451,81 +12586,14 @@
    "url_finnhub": "https://finnhub.io/api/news?id=be68aa7204fec75c13dd11e76a9937d8aa4cc82b22a297545aecea5c709c1f7e"
   },
   {
-   "titular": "Bloom Energy Bulls Vs. Bears: How Much Of The SpaceX Deal Is In The Stock?",
+   "titular": "Crude Oil Rises Sharply; ISM Manufacturing PMI Tops Estimates",
    "medio": "Benzinga",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63743467/bloom-energy-bulls-vs-bears",
+   "url": "https://www.benzinga.com/markets/market-summary/26/12/63757044/crude-oil-rises-sharply-ism-manufacturing-pmi-tops-estimates",
    "fecha": "2026-12-01",
-   "resumen": "Bloom Energy stock jumps on a report SpaceX may use its fuel cells for a $24B Texas AI data center, but valuation risks remain.",
+   "resumen": "U.S. stocks rose Tuesday, led by Nasdaq’s 0.98% gain. Energy climbed, staples fell; AI-linked shares surged, while oil jumped 4.7%.",
    "tipo": "prensa",
    "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=448cfc45788807dc6a264ec9230bf4e745fb7dafb345f28a58229df64ff9ca56"
-  },
-  {
-   "titular": "12 Industrials Stocks Moving In Tuesday's Pre-Market Session",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63737589/12-industrials-stocks-moving-tuesday-s-pre-market-session",
-   "fecha": "2026-12-01",
-   "resumen": "Gainers\n\nLichen International (NASDAQ:LICN) shares rose 57.0% to $2.12 during Tuesday&#39;s pre-market session. \nCompower (NASDAQ:SGLY) stock rose 12.42% to $3.89. The market value of their outstanding shares is at $1.9",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=667d48aca5ccec8eb9e50fae3b1b1b01dea0cec238bf7c5a4cd80c80a50817d0"
-  },
-  {
-   "titular": "Elon Musk Says SpaceX Declined Eminent Domain, 'Pressure Tactics' to Buy Texas Homes for Starship Facility as Few Residents Held Out: ‘True’",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/space/26/12/63736432/elon-musk-says-spacex-declined-eminent-domain-pressure-tactics-to-buy-texas-homes-for-starship-facility-as-few-residents-held-out-true",
-   "fecha": "2026-12-01",
-   "resumen": "Elon Musk says SpaceX rejected eminent domain and pressure tactics as some Boca Chica homeowners refused to sell properties.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=3ccb17cf52fa2149f1857550ea21e17e93012cb8056b58b702e79b9734811925"
-  },
-  {
-   "titular": "Why Is Bloom Energy Stock Soaring Tuesday?",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63735661/why-is-bloom-energy-stock-soaring-tuesday",
-   "fecha": "2026-12-01",
-   "resumen": "Bloom Energy (BE) stock climbs nearly 7% premarket after reports SpaceX plans to deploy 4.3 GW of its fuel cells in Texas.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=e969fc5c49ac6bb71aed0202e09bfb85995033f2ccd7fef406026707e49789dd"
-  },
-  {
-   "titular": "Elon Musk Says SpaceX’s Starbase AI Supercomputer Could Require 8–10 GW of Power, More Than Double Earlier Plans",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/markets/tech/26/12/63735600/elon-musk-says-spacexs-starbase-ai-supercomputer-could-require-8-10-gw-of-power-more-than-double-earlier-plans",
-   "fecha": "2026-12-01",
-   "resumen": "Elon Musk says SpaceX’s Starbase AI complex could generate 8–10 GW, exceeding planned 4.3 GW as the $24B Texas project expands.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=bf25e1998fcd5de49c3b7618d7504c3fed4fe06661fc4c51dadfbeeb80cf34c1"
-  },
-  {
-   "titular": "Bloom Energy Stock Surges as SpaceX Potential Points to ‘Transformational Growth’",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2JqdGphY3ptOHVNLTdMQVZNbGZ3NGtKcXlGbi1ZSjhTaVBBbGJvWUhSVDF0SzZZOW9pSjE0UTB1VzhtOVd6clZyUnRMRUw3ZDNmU2lkcmowTS1NbnZfb2hIRzM2QlY0WWNSY3V5TWZVcXhITmxIMnhEQlA5S1VIWU05azQySzFuc0E?oc=5",
-   "fecha": "2026-12-01",
-   "resumen": "",
-   "medio": "Barron's",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today’s Market",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBTFVqZHRjQUMyQV9ycnZxa0k2SVhFSGhESHRsRXB0OUpJMWFabmJFYUotNnIxTTRuZXUyeEU5ZzBPcFBDNF9WYXpXbEJsYXBycnZtWDJNSlZITVhDMFFDbGs2WnU?oc=5",
-   "fecha": "2026-12-01",
-   "resumen": "",
-   "medio": "Barron's",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Calls of the day: JPMorgan, Citi, Palantir, Bloom Energy and Live Nation",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNmpEdTVFblVqTzlBdU9KbG52UnQ1YlpWa0RFVHhpZG1qNXhxeWprWWJtcXNYZTRtbXRNMWJrbk5fTER5N29jZ3VNWE4yVmc3MzM2MFJxMlB4OEJaNFlUbzEtWDZ1blBxd3lFLXhjQW4wdGxEeVhvRENwd1JpdzNzZjRMREYwQnB2VVRkZkYzc2otUExnQm96ZVg1S1d0c2VaZWl5YUgxYmVtdkFnQmVTWA?oc=5",
-   "fecha": "2026-12-01",
-   "resumen": "",
-   "medio": "CNBC",
-   "tipo": "prensa",
-   "via": "Google News"
+   "url_finnhub": "https://finnhub.io/api/news?id=16cb2baa7d08a91db33baae8aff756ff3801bf3af58ea30e6152369d291e6871"
   },
   {
    "titular": "Bloom Energy zooms on report SpaceX to use fuel cells at Texas AI data center",
@@ -12533,6 +12601,15 @@
    "fecha": "2026-12-01",
    "resumen": "",
    "medio": "Reuters",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Bloom Energy Stock Surges as SpaceX Potential Points to ‘Transformational Growth’",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2JqdGphY3ptOHVNLTdMQVZNbGZ3NGtKcXlGbi1ZSjhTaVBBbGJvWUhSVDF0SzZZOW9pSjE0UTB1VzhtOVd6clZyUnRMRUw3ZDNmU2lkcmowTS1NbnZfb2hIRzM2QlY0WWNSY3V5TWZVcXhITmxIMnhEQlA5S1VIWU05azQySzFuc0E?oc=5",
+   "fecha": "2026-12-01",
+   "resumen": "",
+   "medio": "Barron's",
    "tipo": "prensa",
    "via": "Google News"
   },
@@ -12555,158 +12632,47 @@
    "via": "Google News"
   },
   {
-   "titular": "Stock Movers: Nvidia, Bloom Energy, Strategy",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaWgzMmJuNnpjWVV1SFdONlFSWEIwYk1tNm52QVFsTTRRWG9zS0tHVG9nX2Z0Y29RVHN2V1d1WW95Z2stclI4YUFiMjAybHEtQUk1c0dsd3J4bzdmWGh0dlBqNThBYzQtU1FReWpLZUthblJfSTE2MWRLajdfOHBKVnZwZkNIWldpUTY5TF9lak9uNDhLMnJrRWNoSFdlQQ?oc=5",
+   "titular": "Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today’s Market",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBTFVqZHRjQUMyQV9ycnZxa0k2SVhFSGhESHRsRXB0OUpJMWFabmJFYUotNnIxTTRuZXUyeEU5ZzBPcFBDNF9WYXpXbEJsYXBycnZtWDJNSlZITVhDMFFDbGs2WnU?oc=5",
    "fecha": "2026-12-01",
-   "resumen": "",
-   "medio": "Bloomberg",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Bloom Energy soars to top S&P leaderboard as investors cheer possible SpaceX deal",
-   "url": "https://seekingalpha.com/symbol/BE/news?source=feed_symbol_BE",
-   "fecha": "2026-12-01",
-   "resumen": "",
-   "medio": "Seeking Alpha",
-   "tipo": "prensa",
-   "via": "RSS de Seeking Alpha"
-  },
-  {
-   "titular": "Bloom Energy jumps 17% as SpaceX plans 4.3GW fuel-cell installation",
-   "medio": "Yahoo Finance",
-   "url": "https://www.proactiveinvestors.com/companies/news/1102760/bloom-energy-jumps-17-as-spacex-plans-4-3gw-fuel-cell-installation-1102760.html",
-   "fecha": "2026-12-01",
-   "resumen": "Bloom Energy Corporation (NYSE:BE), the United States fuel-cell maker, jumped 17% to $225.36, up $32.94, in Tuesday trading after SpaceX Corp (NASDAQ:SPCX) disclosed plans to install 4.3 gigawatts of its systems at a Texas data centre. The proposed installation would power a $24 ",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=96023d5b159b7f1e83c44772dca0abc2459b04c9f80b7a710a1c42f0f73b695c"
-  },
-  {
-   "titular": "Why FuelCell Energy Exploded Higher Today",
-   "medio": "Yahoo Finance",
-   "url": "https://www.fool.com/investing/2026/12/01/why-fuelcell-energy-exploded-higher-today/",
-   "fecha": "2026-12-01",
-   "resumen": "SpaceX just gave Bloom Energy stock a big boost. So why buy FuelCell Energy instead?",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=264f2505cc2439b20039c708de3e3ed7bcb2352de44f2460235fb1e67d047b21"
-  },
-  {
-   "titular": "Stock Market Midday, Dec. 1: Markets Edge Higher as Stocks Attempt Recovery From Worst November Since 2008",
-   "medio": "Yahoo Finance",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/",
-   "fecha": "2026-12-01",
-   "resumen": "Wall Street is starting December on a positive note, with AI-related stocks leading gains, although rising Treasury yields and uncertainty around interest rates remain key concerns for investors.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=65b9845c7ca016b657696631cb913ab71d62ac6736e37b1d70c352e194bba633"
-  },
-  {
-   "titular": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html",
-   "fecha": "2026-12-01",
-   "resumen": "With Jensen Huang on Capitol Hill answering for his ties to alleged Chinese asset Alice Wong, Barron's markets reporter Jacob Sonenshine joins Yahoo Finance's Pras Subramanian and the 8:30 team to lay out the real risks to Nvidia shareholders, why a basket of chip stocks beats be",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=24a327789b0bed1ef0be4d779808ea0d781d98e6e4f851fe178b1a7f8a2f2c66"
-  },
-  {
-   "titular": "Why Bloom Energy Exploded Higher Today",
-   "medio": "Yahoo Finance",
-   "url": "https://www.fool.com/investing/2026/12/01/why-bloom-energy-exploded-higher-today/",
-   "fecha": "2026-12-01",
-   "resumen": "SpaceX just gave Bloom Energy stock a big boost.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=b892c4a8b33b43a855e9e99963b8b0e4383a77fe60b60269e4414ebb524e1225"
-  },
-  {
-   "titular": "Bloom Energy Stock: What Triggered Monday's Jump?",
-   "medio": "Yahoo Finance",
-   "url": "https://www.trefis.com/stock/be/articles/630111/bloom-energy-stock-what-triggered-monday-s-jump/2026-12-01",
-   "fecha": "2026-12-01",
-   "resumen": "Bloom Energy stock rose about 18% on Monday, November 30, 2026, closing at $192.42, while the S&P 500 gained 0.7%. The gain came on news about Bloom itself. SpaceX plans to use Bloom's fuel cells to power an AI data center in Texas, and UBS kept its buy rating the same day. For a",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=67b0333d6f18f3a02998942df8e8e9592db1c2b08bea78a531747fc152ec7cbd"
-  },
-  {
-   "titular": "After-Hours Movers: Nov. 30 Gainers and Losers",
-   "medio": "ChartMill",
-   "url": "https://www.chartmill.com/news/VICR/Chartmill-59321-After-Hours-Movers-Nov-30-Gainers-and-Losers",
-   "fecha": "2026-11-30",
-   "resumen": "After-hours movers for Nov. 30: Vaxcyte and Gelteq led gainers, while Focus Universal and PS International Group led losers in extended trading.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=de2167684771c7963888fc59e9258d3bc0de74efcac6419444888c09971fcbd7"
-  },
-  {
-   "titular": "Anthropic, Bloom Energy, Alphabet, Summit Therapeutics and Palo Alto Networks: Why These 5 Stocks Are on Investors' Radars Today",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/markets/equities/26/11/63732258/anthropic-bloom-energy-alphabet-summit-therapeutics-and-palo-alto-networks-why-these-5-stocks-are-on-investors-radars-today",
-   "fecha": "2026-11-30",
-   "resumen": "The Dow Jones Industrial Average rose 0.10% to 50,823.73, while the S&amp;P 500 gained 0.65% to 7,344.73.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=5f2a5199f78d0c6e72e86ef0e40c1c2877ae6716850f57f3ccd7410e3cb8cbe2"
-  },
-  {
-   "titular": "S&P 500 Top Movers: Gainers and Losers in Today's US Session",
-   "medio": "ChartMill",
-   "url": "https://www.chartmill.com/news/LULU/Chartmill-59319-SP-500-Top-Movers-Gainers-and-Losers-in-Todays-US-Session",
-   "fecha": "2026-11-30",
-   "resumen": "S&P 500 top movers in today's US session: Western Digital and Palo Alto Networks lead gainers, while Lululemon and Las Vegas Sands lead decliners.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=96e611dac858b5b4608fe8f0dc03b8d8cf265663ff4f38fd3809da11c26e05c9"
-  },
-  {
-   "titular": "S&P 500 Gap Movers for November 30, 2026",
-   "medio": "ChartMill",
-   "url": "https://www.chartmill.com/news/HSY/Chartmill-59313-SP-500-Gap-Movers-for-November-30-2026",
-   "fecha": "2026-11-30",
-   "resumen": "S&P 500 gap movers on November 30, 2026 included technology and storage gap-ups, while retail, consumer, and media names led gap-downs.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=2819425bec27b491cd63db490072e4aef05fc67bd145b602d87e9e345a8bbb42"
-  },
-  {
-   "titular": "Cramer’s Stop Trading: Bloom Energy",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/video/2026/11/30/crameras-stop-trading-bloom-energy.html",
-   "fecha": "2026-11-30",
-   "resumen": "CNBC's Jim Cramer discloses what he sees with this energy stock.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=b61d7ad11d2f3e367420ded32d929e84b849d095f629fa0e8d0e57e3bb7ccb3a"
-  },
-  {
-   "titular": "Stock Market Today: Bargain Hunters Hand Wall Street Its Best Week Since April 2025, but Nvidia (NVDA) Can't Shake Its China Problem",
-   "medio": "ChartMill",
-   "url": "https://www.chartmill.com/news/AMZN/Chartmill-59286-stock-market-today-best-week-since-april-2025-nvidia-china-blackwell-2026-11-27",
-   "fecha": "2026-11-30",
-   "resumen": "A shortened post-Thanksgiving session capped a 5.5% weekly gain for the S&P 500. Amazon, Meta and memory names led the AI rebound, Nvidia lagged on a China data-center report, gold and silver bounced, and OPEC+ postponed its 2027 quota decision.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=4dbe78bda26e92e01ea44e4a63110d32ac6801d7483488faf6436b3354bda222"
-  },
-  {
-   "titular": "SpaceX to Use Bloom Energy Systems at Huge Texas Data Center",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHRnLXRNbC1Qb0hhYUNoekMxbHRabG1vcGdPMFZzSmRqNVVpcWtrdGRpUm5fb0s3MWNEazFXU19seUdmUGlkRWtDSnlUUjB0UU1rVEhJbktiazQyVXpzUF9pQTBmejdDeVRGVHlLWGFhNk9zNk04aDVva1h1RWViODlKZmdndzB6VWhmNXVpdkRhUVZSOE9MWFoyYm04aU5GZmMtNFNZbmoyMnlWUUZ2bVQ1R0I?oc=5",
-   "fecha": "2026-11-30",
-   "resumen": "",
-   "medio": "Bloomberg",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Bloom Energy Stock Is Down 53% From Record High. Wall Street Is Ready to Pounce.",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00Zzh6SlhXWnVESHZNZkVXUHB3NEFwV1NvUEhkbFI1VDM1dU9xTzN5SHJtTDd1M0g2d3c3ejB0Z0NaQ1RxRTBfdGhIRGdjdWE5VzhKVU9FMktBSHlkRDBvclVRVnd3dEpYS1EwRnE4OGNaQQ?oc=5",
-   "fecha": "2026-11-30",
    "resumen": "",
    "medio": "Barron's",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Stock Movers: Bloom Energy, SpaceX, Cerebras",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX01tM0RoS0NzcDlLQjY3djdlemVvVTBlTy10ZDdWdTF4OVZwTjRQVFAxUDNhSkdtUG1SRWdkTE5icEZPZmJ6Zl9LbFZDVE8wUUYxZmxPX3ItQnNEV00waVd2ZmtFaV9CbF9NVlVCN09YZkN2VVVWV2pBdVdkblZNU2xEVjdoS0dSSkJveEpyUkJpWEpGX3FWdWFDN1dsUQ?oc=5",
+   "fecha": "2026-12-01",
+   "resumen": "",
+   "medio": "Bloomberg",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Calls of the day: JPMorgan, Citi, Palantir, Bloom Energy and Live Nation",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNmpEdTVFblVqTzlBdU9KbG52UnQ1YlpWa0RFVHhpZG1qNXhxeWprWWJtcXNYZTRtbXRNMWJrbk5fTER5N29jZ3VNWE4yVmc3MzM2MFJxMlB4OEJaNFlUbzEtWDZ1blBxd3lFLXhjQW4wdGxEeVhvRENwd1JpdzNzZjRMREYwQnB2VVRkZkYzc2otUExnQm96ZVg1S1d0c2VaZWl5YUgxYmVtdkFnQmVTWA?oc=5",
+   "fecha": "2026-12-01",
+   "resumen": "",
+   "medio": "CNBC",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Inside Edge Capital's Todd Gordon on why he likes Bloom Energy",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnc0c3RQdXdMbVBEMlN6UXl6Vzhncy13aFRmT2Yyd1drRHlqR2M5RkxOTDRxYk5ZQVVVdEM0UjNpbm1jd3ZVVXY3TGtDV3lDVE5FMWVJbVVLcVpoRmVHaVVkajBVX0hXeUg1Tnh3X1kzby00NWozQVdGRUVOZ1ZQSVJueEZZTXlILWpXaDM0V3ozNnFnNXQyV3I5cFZLNlc0dW1tSEZZdw?oc=5",
+   "fecha": "2026-12-01",
+   "resumen": "",
+   "medio": "CNBC",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Stock Movers: Bloom Energy, Cerebras, Marvell",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeUJ2dy1lRW00bFNGdmk2WnFtOGJEN2VkQ0ZCUDU1NUpGMllUSVltWnBJb1loRjJOTVA0ejZlT0s3YjBSZ3FSaDVVYTUxYnNuSUpqSDZuZWdGSUhGd3E2MXlxbURRb3VQb21zOTRTNDBxd3l3Qy1sUjBZenFCX2ZldGQxbjdaX0t0Sk5SVnh2RGhIQlpmaEpEdHVhZjNSa2s?oc=5",
+   "fecha": "2026-12-01",
+   "resumen": "",
+   "medio": "Bloomberg",
    "tipo": "prensa",
    "via": "Google News"
   }
@@ -12720,15 +12686,20 @@
    "alcistas": 17,
    "bajistas": 1,
    "pct_alcista": 94,
-   "seguidores": 40206,
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "fecha": "2026-12-01"
+   "seguidores": 40438,
+   "desde": "2026-12-02",
+   "hasta": "2026-12-02",
+   "fecha": "2026-12-02"
   }
  },
  "noticias_fuentes": {
-  "medios_sectoriales": [],
-  "alias": [],
+  "medios_sectoriales": [
+   "Utility Dive",
+   "Data Center Dynamics"
+  ],
+  "alias": [
+   "Bloom Energy Corp"
+  ],
   "proveedores": {
    "Finnhub": {
     "ok": true,
@@ -12736,7 +12707,7 @@
    },
    "Google News": {
     "ok": true,
-    "titulares": 24
+    "titulares": 51
    },
    "Seeking Alpha": {
     "ok": true,
@@ -12744,7 +12715,7 @@
    },
    "Yahoo Finance": {
     "ok": true,
-    "titulares": 15
+    "titulares": 13
    },
    "Marketaux": {
     "ok": true,
@@ -12762,10 +12733,6 @@
  },
  "historico_precio": {
   "serie": [
-   [
-    "2021-08-30",
-    21.47
-   ],
    [
     "2021-08-31",
     21.42
@@ -18040,19 +18007,23 @@
    ],
    [
     "2026-12-01",
-    230.81
+    227.22
+   ],
+   [
+    "2026-12-02",
+    228.62
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "ajuste": "splits"
  },
- "generado": "2026-12-01T19:43:19+00:00",
+ "generado": "2026-12-02T18:22:19+00:00",
  "peers": {
   "fuente_lista": "Finnhub (misma industria)",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "propia": {
    "ingresos": 3810940000,
    "crecimiento": 112.2,
@@ -18070,13 +18041,13 @@
    "informe": "10-Q",
    "informe_fecha": "2026-10-22",
    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/0001628280-26-066931-index.htm",
-   "precio": 230.93,
-   "capitalizacion": 68275999190.770004,
-   "ev": 68268746190.770004,
-   "per": 130.56,
-   "precio_ventas": 17.92,
-   "ev_ebitda": 109.86,
-   "rentabilidad_fcf": 0.64,
+   "precio": 228.84,
+   "capitalizacion": 67658076710.76,
+   "ev": 67650823710.76001,
+   "per": 129.38,
+   "precio_ventas": 17.75,
+   "ev_ebitda": 108.87,
+   "rentabilidad_fcf": 0.65,
    "deuda_neta_ebitda": -0.01,
    "ticker": "BE",
    "nombre": "Bloom Energy",
@@ -18110,13 +18081,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-28",
     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/0001996810-26-000163-index.htm",
-    "precio": 801.05,
-    "capitalizacion": 212019563719.3,
-    "ev": 198081563719.3,
-    "per": 20.45,
-    "precio_ventas": 4.81,
-    "ev_ebitda": 46.54,
-    "rentabilidad_fcf": 8.07,
+    "precio": 813.95,
+    "capitalizacion": 215433897870.7,
+    "ev": 201495897870.7,
+    "per": 20.78,
+    "precio_ventas": 4.89,
+    "ev_ebitda": 47.34,
+    "rentabilidad_fcf": 7.94,
     "deuda_neta_ebitda": -3.27
    },
    {
@@ -18146,12 +18117,12 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-12",
     "url": "https://www.sec.gov/Archives/edgar/data/2080126/000208012626000046/0002080126-26-000046-index.htm",
-    "precio": 22.93,
-    "capitalizacion": 6284425100.0,
-    "ev": 6665849100.0,
-    "per": 52.34,
-    "precio_ventas": 3.89,
-    "ev_ebitda": 22.71,
+    "precio": 23.01,
+    "capitalizacion": 6306350700.0,
+    "ev": 6687774700.0,
+    "per": 52.52,
+    "precio_ventas": 3.9,
+    "ev_ebitda": 22.79,
     "rentabilidad_fcf": 1.93,
     "deuda_neta_ebitda": 1.3
    },
@@ -18182,7 +18153,7 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-12",
     "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/0001193125-26-456659-index.htm",
-    "precio": 9.66
+    "precio": 9.48
    },
    {
     "ticker": "SMR",
@@ -18211,9 +18182,9 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-05",
     "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/0001822966-26-000091-index.htm",
-    "precio": 3.93,
-    "capitalizacion": 1613101421.6100001,
-    "ev": 679710421.6100001,
+    "precio": 3.89,
+    "capitalizacion": 1596683086.53,
+    "ev": 663292086.53,
     "per": null,
     "precio_ventas": null,
     "ev_ebitda": null,
@@ -18246,9 +18217,9 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-12",
     "url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526458698/0001193125-26-458698-index.htm",
-    "precio": 6.62,
-    "capitalizacion": 318912032.26,
-    "ev": -229828967.74,
+    "precio": 7.5,
+    "capitalizacion": 361305172.5,
+    "ev": -187435827.5,
     "per": null,
     "precio_ventas": null,
     "ev_ebitda": null,
@@ -18282,13 +18253,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-05",
     "url": "https://www.sec.gov/Archives/edgar/data/1137091/000162828026071065/0001628280-26-071065-index.htm",
-    "precio": 40.07,
-    "capitalizacion": 924232581.5,
-    "ev": 853091581.5,
-    "per": 13.17,
+    "precio": 40.14,
+    "capitalizacion": 925847163.0,
+    "ev": 854706163.0,
+    "per": 13.19,
     "precio_ventas": 1.37,
-    "ev_ebitda": 7.98,
-    "rentabilidad_fcf": 11.3,
+    "ev_ebitda": 8.0,
+    "rentabilidad_fcf": 11.28,
     "deuda_neta_ebitda": -0.67
    }
   ]

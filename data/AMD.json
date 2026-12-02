@@ -3,7 +3,7 @@
  "ticker": "AMD",
  "nombre": "Advanced Micro Devices",
  "cik": "0000002488",
- "color": null,
+ "color": "#2563EB",
  "monograma": "AM",
  "unidades": "USD salvo BPA (USD/acción) y acciones (número)",
  "sec": {
@@ -11878,7 +11878,7 @@
    "n_ventas": 148,
    "ventas_con_plan": 211853814.16,
    "compradores": [],
-   "desde": "2026-06-01"
+   "desde": "2026-06-02"
   },
   "operaciones": [
    {
@@ -18261,30 +18261,22 @@
  "precio": {
   "minimo_52s": 188.22,
   "maximo_52s": 658.52,
-  "beta": 2.6632917,
-  "valor": 464.48,
-  "cierre_anterior": 427.78,
+  "beta": -0.022960803,
+  "valor": 464.71,
+  "cierre_anterior": 463.7,
   "moneda": "USD",
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
  "consenso_automatico": {
-  "periodo": "2026-11-01",
+  "periodo": "2026-12-01",
   "compra_fuerte": 17,
-  "compra": 33,
-  "mantener": 10,
+  "compra": 34,
+  "mantener": 8,
   "venta": 0,
   "venta_fuerte": 0,
   "historial": [
-   {
-    "periodo": "2026-08-01",
-    "compra_fuerte": 16,
-    "compra": 32,
-    "mantener": 10,
-    "venta": 0,
-    "venta_fuerte": 0
-   },
    {
     "periodo": "2026-09-01",
     "compra_fuerte": 17,
@@ -18306,6 +18298,14 @@
     "compra_fuerte": 17,
     "compra": 33,
     "mantener": 10,
+    "venta": 0,
+    "venta_fuerte": 0
+   },
+   {
+    "periodo": "2026-12-01",
+    "compra_fuerte": 17,
+    "compra": 34,
+    "mantener": 8,
     "venta": 0,
     "venta_fuerte": 0
    }
@@ -18373,64 +18373,205 @@
  ],
  "noticias": [
   {
-   "titular": "Supermicro Rises on Tech Rally, Unveils 2.95PB Storage Server and Ramps DCBBS Production",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63742403/supermicro-rises-on-tech-rally-unveils-2-95pb-storage-server-and-ramps-dcbbs-production",
-   "fecha": "2026-12-01",
-   "resumen": "Super Micro Computer Inc. (NASDAQ: SMCI) shares are trading higher Tuesday following two product announcements and a broader tech rally.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=a3357915cf1ea442da282bad8ade2a0a9f227a5a7ddb8294385028412959774e"
-  },
-  {
-   "titular": "Nvidia CEO Huang Says Company Has Complied With All Export Controls; Has Not Sold Restricted Chips To Any Customer It Believed Was Diverting Or Would Divert Chips To China; Megaspeed Did Not Divert Chips To China, To The Best Of My Knowledge",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/12/63741073/nvidia-ceo-huang-says-company-has-complied-all-export-controls-has-not-sold-restricted-chips-any-cus",
-   "fecha": "2026-12-01",
-   "resumen": "My responsibility is to explain my judgment, acknowledge those risks, and help the government make informed decisions &#39;America must win the global AI competition’Company has not sold restricted chips to ChinaNever",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=8c0005ffcdc5c00de35cb51784685867bfe26a6ddb9756c4aa8b77e0ba198ac7"
-  },
-  {
-   "titular": "Nvidia CEO Huang Says Restricting U.S. Suppliers To China Can Give Companies Such As Huawei A Protected Home Market To Build Out Scale; There Are Earnest Policy Debates On How America Can Win The AI Race, Including Its Approach To China And Open Models",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/12/63740916/nvidia-ceo-huang-says-restricting-u-s-suppliers-china-can-give-companies-such-huawei-protected-home-",
-   "fecha": "2026-12-01",
-   "resumen": "– Statement ahead of Congressional hearing ",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=f82e2b11ee8a6e294d8f8cbf4291ce11df066c7ee40a00e6c05427927ee0276f"
-  },
-  {
-   "titular": "What's Going On With NVIDIA, AMD, Broadcom Stocks Tuesday?",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/markets/tech/26/12/63739531/what-is-going-on-with-nvidia-amd-broadcom-stocks-tuesday",
-   "fecha": "2026-12-01",
-   "resumen": "NVIDIA, AMD, Broadcom shares climb premarket as SOXX and SMH gain nearly 3% in a broad semiconductor recovery.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=8826faa7e320740bf97c0f2d5ab58f34626a9ff4cc14061468f4e08af83d566b"
-  },
-  {
-   "titular": "Stock Market Today: Tech Rebound Rolls On and the Musk Merger Talk Heats Up, but November Still Ends in the Red",
+   "titular": "Stock Market Today: Chips Rally on Jensen Huang's Defense, but Lawmakers Call It \"Willful Blindness\"",
    "medio": "ChartMill",
-   "url": "https://www.chartmill.com/news/WDC/Chartmill-59323-stock-market-today-tech-rebound-tesla-spacex-merger-november-loss-2026-11-30",
-   "fecha": "2026-12-01",
-   "resumen": "The Nasdaq added 1.5% on the last day of November as AI, chip and cybersecurity stocks kept recovering. Tesla rose on a report that a SpaceX merger is near, Anthropic jumped despite delaying a new model, and all three major indices still closed the month lower.",
+   "url": "https://www.chartmill.com/news/AMZN/Chartmill-59377-stock-market-today-chip-rally-nvidia-huang-hearing-willful-blindness-marvell-yields-2026-12-01",
+   "fecha": "2026-12-02",
+   "resumen": "Chip stocks led the Nasdaq higher as Nvidia's CEO denied sharing sensitive information in a congressional hearing. Marvell guided above expectations, job openings hit their highest level since May 2024, the 10-year yield climbed above 5% and oil jumped almost 5% after new attacks",
    "tipo": "prensa",
    "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=0e0796e1fc3983c4aec46943864280d1e322b58cc18c7e73ffc8ad9877c13e78"
+   "url_finnhub": "https://finnhub.io/api/news?id=ceb40db30928993028b20af789eca729bc46325640f60e3d3b746da1d4fca65c"
   },
   {
-   "titular": "Why Is NVIDIA Stock Surging Tuesday?",
+   "titular": "What's Going On With AMD, Intel, and Broadcom Stocks Wednesday?",
    "medio": "Benzinga",
-   "url": "https://www.benzinga.com/markets/tech/26/12/63736750/why-is-nvidia-stock-surging-tuesday",
-   "fecha": "2026-12-01",
-   "resumen": "NVIDIA (NVDA) stock climbs 4.6% premarket on reports of a potential U.S. government stake and major AI, space, and quantum deals.",
+   "url": "https://www.benzinga.com/markets/tech/26/12/63783443/whats-going-on-with-amd-intel-and-broadcom-stocks-wednesday",
+   "fecha": "2026-12-02",
+   "resumen": "AMD, Intel, and Broadcom stocks fell 2%–4% premarket as NVIDIA congressional scrutiny sparked fears of tighter China chip curbs.",
    "tipo": "prensa",
    "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=cbde57628d6485da5752f338a8b57b65ed8bb3a902bb7c152a0b700e0ef8cedb"
+   "url_finnhub": "https://finnhub.io/api/news?id=5cf2f9dd0d5c73440546f552346d75b2b65611dbe4695ccc5493ceff2fed65d1"
+  },
+  {
+   "titular": "Why Is Micron Technology Stock Falling Wednesday?",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/63781490/why-is-micron-technology-stock-falling-wednesday-2",
+   "fecha": "2026-12-02",
+   "resumen": "Micron Technology (NASDAQ: MU) falls over 3% premarket as NVIDIA scrutiny triggers a broader semiconductor sell-off.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=8cb9a4512b5140184514bd3852cf966fce96f0b20b3730ac66cd74c3f0d4637f"
+  },
+  {
+   "titular": "HPE, AMD Expand AI Infrastructure Collaboration With Helios Rack, Networking, Agentic AIOps, Storage And Four New EPYC-Powered ProLiant Gen13 Servers",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/news/26/12/63780144/hpe-amd-expand-ai-infrastructure-collaboration-helios-rack-networking-agentic-aiops-storage-and-four",
+   "fecha": "2026-12-02",
+   "resumen": "Expanded partnership adds validated networking, agentic AIOps, and inference-optimized storage for rack-scale architectures, including AMD CPUsAMD Helios™ AI Rack by HPE is available with modular software for operations",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=043068d7f294ef20f061fac95fd5f4b78a6e74aaec5b1bfdb5df7ec3854b544f"
+  },
+  {
+   "titular": "Nasdaq Surges Over 300 Points Amid AI Strength: Investor Sentiment Improves, But Greed Index Remains In ‘Fear’ Zone",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/market-summary/26/12/63779658/nasdaq-surges-over-300-points-amid-ai-strength-investor-sentiment-improves-but-greed-index-remains-in-fear-zone",
+   "fecha": "2026-12-02",
+   "resumen": "Markets rose on AI gains led by Nvidia and AMD, but CNN’s Fear &amp; Greed Index improved to 35, remaining in Fear after November losses.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=ba4302f89bd62ed02c18179527b8a898e9687707b2c3fd13ae094388660fa301"
+  },
+  {
+   "titular": "AMD Stock Price | Advanced Micro Devices Inc. Stock Quote (U.S.: Nasdaq)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sWUh3WlFTdGdDNXFqSTc0YWJLcGJjZjRFSjVGVjIzNnhUOXhlRGl2ejdJQnJmQ3dQa0RieDB2Zkd4ZzVzVFpMN1ItRUhwNUFkekFEOG9zODdWYXM?oc=5",
+   "fecha": "2026-12-02",
+   "resumen": "",
+   "medio": "MarketWatch",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "AMD, HPE expand rack-scale collaboration for AI infrastructure",
+   "url": "https://seekingalpha.com/symbol/AMD/news?source=feed_symbol_AMD",
+   "fecha": "2026-12-02",
+   "resumen": "",
+   "medio": "Seeking Alpha",
+   "tipo": "prensa",
+   "via": "RSS de Seeking Alpha"
+  },
+  {
+   "titular": "Advanced Micro Devices (AMD) Expands AI Push With Helios Rack And New EPYC Servers",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-expands-171339512.html",
+   "fecha": "2026-12-02",
+   "resumen": "Advanced Micro Devices (NasdaqGS:AMD) and Hewlett Packard Enterprise announced an expanded AI infrastructure partnership featuring the new AMD Helios AI Rack. The collaboration includes modular AI software and an enlarged HPE server portfolio powered by 6th Gen AMD EPYC processor",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=629477f56fd2b15e112c3413ae0a766c489b5a94a69ffae62760ba824bf9bf6c"
+  },
+  {
+   "titular": "Astera Labs Chairman's Stock Sale Plan Rattles Investors",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-chairmans-stock-sale-171136023.html",
+   "fecha": "2026-12-02",
+   "resumen": "Strong business fundamentals are taking a backseat to sentiment.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=37cdad6c8668efd8ddf1a46349304d6501c3b595353ee8ff91919b7411f886a3"
+  },
+  {
+   "titular": "Chip Stocks Just Had Their Best Start to December Since 1997",
+   "medio": "Yahoo Finance",
+   "url": "https://247wallst.com/investing/2026/12/02/chip-stocks-just-had-their-best-start-to-december-since-1997/",
+   "fecha": "2026-12-02",
+   "resumen": "Semiconductors just posted a December opener that hasn't been matched since 1997, and that year's story ended badly. Before you buy the rebound through SOXX or SMH, check what the next three weeks of earnings and hearings could do to it.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=93b13df5bbc76518530ced8825098ba45ebd87c4d0d6f4008c241bcfc89e5566"
+  },
+  {
+   "titular": "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?",
+   "medio": "Yahoo Finance",
+   "url": "https://247wallst.com/investing/2026/12/02/intel-is-down-58-from-its-52-week-high-is-intc-stock-destined-to-double-in-2027/",
+   "fecha": "2026-12-02",
+   "resumen": "Intel's custom chip business has exploded from $200 million to over $5 billion, yet Wall Street's targets and a looming server shortage cap the upside. What would it take for 2027 to break the ceiling?",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=5df782822833b465bbc09b77779301a1851280d68e9bb7b7a7f5e46eabc1a2e9"
+  },
+  {
+   "titular": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html",
+   "fecha": "2026-12-02",
+   "resumen": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Amazon's (AMZN) blossoming AI chip business and whether it can become a legitimate competitor to Nvidia (NVDA).",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=28a811aff76273cf350cdc0c53db7e7fd4477a7a42bf4126e773d73034ae00b6"
+  },
+  {
+   "titular": "Fidelity Runs a Momentum ETF for the Same 0.15% Fee as MTUM. It Has Less Than $1 Billion to MTUM’s More Than $15 Billion",
+   "medio": "Yahoo Finance",
+   "url": "https://247wallst.com/investing/etf/2026/12/02/fidelity-runs-a-momentum-etf-for-the-same-0-15-fee-as-mtum-it-has-less-than-1-billion-to-mtums-more-than-15-billion/",
+   "fecha": "2026-12-02",
+   "resumen": "Two momentum funds charge identical fees, yet investors pour billions into one and barely notice the other. A closer look at what sits inside each portfolio, and what small size can cost you, might change which one you trust.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=1130f46d713e351592a565478a2b9974a79fc29ab2af70e66aa27b52771b8f89"
+  },
+  {
+   "titular": "Advanced Micro Devices (AMD) Stock Looks Significantly Overvalued: A Full Valuation Analysis",
+   "url": "https://www.gurufocus.com/news/9233631/advanced-micro-devices-amd-stock-looks-significantly-overvalued-a-full-valuation-analysis",
+   "fecha": "2026-12-01",
+   "resumen": "Advanced Micro Devices Inc (AMD) closed at $463.7 per share on December 01, 2026, posting a daily gain of 8.4%. Over the past three months, the stock has…",
+   "medio": "gurufocus.com",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.586,
+    "etiqueta": "Alcista"
+   }
+  },
+  {
+   "titular": "Marvell: Why The AI Industry Needs It More Than Ever (Rating Upgrade)",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4973768-marvell-why-the-ai-industry-needs-it-more-than-ever-rating-upgrade",
+   "fecha": "2026-12-01",
+   "resumen": "Marvell expects Q4 Data Center revenue to more than double and FY'28 revenue to exceed $20 billion, supported by ASICs and branded interconnects.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=efd962d57779422153dee6936029a31c6a25af39f2fb8b4346307b9a84a9a5d6"
+  },
+  {
+   "titular": "S&P 500 Top Gainers and Losers in Today's US Session",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/CNC/Chartmill-59363-SP-500-Top-Gainers-and-Losers-in-Todays-US-Session",
+   "fecha": "2026-12-01",
+   "resumen": "S&P 500 top movers today: Bloom Energy led gainers at 20.06%, while Cardinal Health led losers at -5.59% during the US session.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=c997f9dfcc57f9b5ecdaa3f222caeb1b5fff43edeeec9880d7643fe607b32da7"
+  },
+  {
+   "titular": "$1000 Invested In Advanced Micro Devices 10 Years Ago Would Be Worth This Much Today",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/news/26/12/63777606/1000-invested-advanced-micro-devices-10-years-ago-would-be-worth-much-today",
+   "fecha": "2026-12-01",
+   "resumen": "Advanced Micro Devices (NASDAQ:AMD) has outperformed the market over the past 10 years by 34.8% on an annualized basis producing an average annual return of 47.6%. Currently, Advanced Micro Devices has a market",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=f69954cd4935eb06cf8a7c366e0d634c05128dc127b729156d1f90f4dee510db"
+  },
+  {
+   "titular": "December Gets Off To A Much Better Start",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4973759-december-gets-off-to-much-better-start",
+   "fecha": "2026-12-01",
+   "resumen": "S&P 500 Index and Dow Jones Industrial Average reclaim 200-day moving average (DMA)",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=838a2dfef7cc9dbf18aa41d576182c7163d789ec2dfb0f90fe3614c6bfb5cc68"
+  },
+  {
+   "titular": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/LII/Chartmill-59357-SP-500-Top-Movers-Todays-US-Session-Gainers-and-Losers",
+   "fecha": "2026-12-01",
+   "resumen": "S&P 500 top movers for today's US session: Bloom Energy leads gainers at 17.05%, while Universal Health Services posts the steepest decline at 5.08%.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=0c36e0e70f01d34102d61d5ae28acad775476e128a52d89c899cedd70fa7e380"
+  },
+  {
+   "titular": "Waymo Turns to AMD Computing Power as Robotaxi Fleet Grows",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/private-markets/26/12/63772565/waymo-turns-to-amd-computing-power-as-robotaxi-fleet-grows",
+   "fecha": "2026-12-01",
+   "resumen": "Waymo has selected AMD’s embedded x86 processors in a multiyear partnership to power key computing functions in its autonomous driving system.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=41b82fed349ddc8316f1cd6472c7225a8ace08b78252078d0e49901a307b0828"
   },
   {
    "titular": "Waymo Taps AMD Chips to Power Its Autonomous Driving System",
@@ -18451,17 +18592,8 @@
    "via": "Google News"
   },
   {
-   "titular": "AMD Stock Price | Advanced Micro Devices Inc. Stock Quote (U.S.: Nasdaq)",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sWUh3WlFTdGdDNXFqSTc0YWJLcGJjZjRFSjVGVjIzNnhUOXhlRGl2ejdJQnJmQ3dQa0RieDB2Zkd4ZzVzVFpMN1ItRUhwNUFkekFEOG9zODdWYXM?oc=5",
-   "fecha": "2026-12-01",
-   "resumen": "",
-   "medio": "MarketWatch",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Waymo partners with AMD to power ambitious expansion plans",
-   "url": "https://seekingalpha.com/symbol/AMD/news?source=feed_symbol_AMD",
+   "titular": "Advanced Micro Devices, Inc. (AMD) Presents At 30th Annual UBS Global Technology And AI Conference Transcript",
+   "url": "https://seekingalpha.com/article/4973644-advanced-micro-devices-inc-amd-presents-at-30th-annual-ubs-global-technology-and-ai?source=feed_symbol_AMD",
    "fecha": "2026-12-01",
    "resumen": "",
    "medio": "Seeking Alpha",
@@ -18478,64 +18610,14 @@
    "via": "RSS de Seeking Alpha"
   },
   {
-   "titular": "Mark Zuckerberg Wants 6 Gigawatts of AMD Chips Which is Why I Can’t Stop Buying the Stock",
-   "medio": "Yahoo Finance",
-   "url": "https://247wallst.com/investing/2026/12/01/mark-zuckerberg-wants-6-gigawatts-of-amd-chips-which-is-why-i-cant-stop-buying-the-stock/",
+   "titular": "Stock Market Today: Tech Rebound Rolls On and the Musk Merger Talk Heats Up, but November Still Ends in the Red",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/WDC/Chartmill-59323-stock-market-today-tech-rebound-tesla-spacex-merger-november-loss-2026-11-30",
    "fecha": "2026-12-01",
-   "resumen": "AMD dropped 15% in a month, and one investor treated it as a sale. Behind the buying sits a rare bet on what the biggest AI spenders want from their chip suppliers, plus a few risks that could still sting.",
+   "resumen": "The Nasdaq added 1.5% on the last day of November as AI, chip and cybersecurity stocks kept recovering. Tesla rose on a report that a SpaceX merger is near, Anthropic jumped despite delaying a new model, and all three major indices still closed the month lower.",
    "tipo": "prensa",
    "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=8c44214ffd57ce11b58c6fb6b41cf84bd22ad085ffc0483700a673c5623b3fae"
-  },
-  {
-   "titular": "Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today’s Market",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/m/8be73f57-9ca2-377e-b2e3-a519524dad17/nvidia%2C-cerebras%2C-bloom.html",
-   "fecha": "2026-12-01",
-   "resumen": "Nvidia rises following a report that President Donald Trump is serious about the U.S. government taking a stake in the chipmaker.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=a2500cdc46e34aa9b57b2463ff40ac2d0255041ff273c39eb16b33950fa98156"
-  },
-  {
-   "titular": "AMD shares surge 8% as Waymo taps chipmaker for autonomous driving platform",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/ai/articles/amd-shares-surge-8-waymo-173312349.html",
-   "fecha": "2026-12-01",
-   "resumen": "Investing.com -- Advanced Micro Devices Inc (NASDAQ:AMD) shares jumped nearly 8% on Tuesday after the chipmaker secured a multiyear agreement to supply embedded processors for Alphabet Inc (NASDAQ:GOOGL) subsidiary Waymo’s autonomous driving platform. The deal, bolstered by a bro",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=e14e381ed446a647a27a202bc162b93488111b93105f91e3173a25ba518a70cd"
-  },
-  {
-   "titular": "Nvidia vs AMD: What's the Better Chip Stock to Buy Before the End of 2026?",
-   "medio": "Yahoo Finance",
-   "url": "https://www.fool.com/investing/2026/12/01/nvidia-vs-amd-what-s-the-better-chip-stock-to-buy-before-the-end-of-2026/",
-   "fecha": "2026-12-01",
-   "resumen": "Both of these chip stocks have been struggling of late, but one is clearly a much better buy than the other.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=9a7a78a09c1d34bc7fc92ca123a1a2bbcae87fb7016893ff7f8572e09ceb9a99"
-  },
-  {
-   "titular": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html",
-   "fecha": "2026-12-01",
-   "resumen": "With Jensen Huang on Capitol Hill answering for his ties to alleged Chinese asset Alice Wong, Barron's markets reporter Jacob Sonenshine joins Yahoo Finance's Pras Subramanian and the 8:30 team to lay out the real risks to Nvidia shareholders, why a basket of chip stocks beats be",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=24a327789b0bed1ef0be4d779808ea0d781d98e6e4f851fe178b1a7f8a2f2c66"
-  },
-  {
-   "titular": "Stock Market Run-up Builds Thanks to an AI Rebound and Rising Oil",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/m/a509568f-93f9-3904-8b6f-473a931af908/stock-market-run-up-builds.html",
-   "fecha": "2026-12-01",
-   "resumen": "Today's stock market rally is gaining steam.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=bcd7216e746b362b9a527d48fd18c0b1ef84a1400236ea0b51f87c0cf6fbd367"
+   "url_finnhub": "https://finnhub.io/api/news?id=0e0796e1fc3983c4aec46943864280d1e322b58cc18c7e73ffc8ad9877c13e78"
   },
   {
    "titular": "Advanced Micro Devices (AMD) is Officially the #13 Stock Among Hedge Funds",
@@ -18561,62 +18643,6 @@
    "url_finnhub": "https://finnhub.io/api/news?id=4dd1a1d0411d43302ab68c72f10a31b7e0452fdc10c3ea8dec595243a3fa89a9"
   },
   {
-   "titular": "'Nvidia’s Next Test: Some Servers Pile Up, Rental Rates Slide' - The Information",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/11/63716874/nvidia-s-next-test-some-servers-pile-rental-rates-slide-information",
-   "fecha": "2026-11-30",
-   "resumen": "https://www.theinformation.com/articles/nvidias-next-test-servers-pile-up-rental-rates-slide",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=2ff5488e1fa0aca7f2a268068d3cdc3a70aeac04813c291a1cefe85e0a6519e7"
-  },
-  {
-   "titular": "How We'll Know Chip Stocks Bottomed In 2027",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4973187-how-well-know-chip-stocks-bottomed-in-2027",
-   "fecha": "2026-11-30",
-   "resumen": "The bull case for SOXX: its trailing look-through P/E reset to 25.4x from 43.2x; a Q1 2027 bottom could form if hyperscaler spending holds.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=f4657379721a052895e5d9c864009927c0a1284e27e5151c0387890a2763c89c"
-  },
-  {
-   "titular": "AMD: The Sell-Off Is Getting Interesting",
-   "url": "https://seekingalpha.com/article/4972045-amd-the-sell-off-is-getting-interesting?source=feed_symbol_AMD",
-   "fecha": "2026-11-25",
-   "resumen": "",
-   "medio": "Seeking Alpha",
-   "tipo": "prensa",
-   "via": "RSS de Seeking Alpha"
-  },
-  {
-   "titular": "AMD Stock Shows the Market Has Stopped Making Sense After Huang’s Dramatic Return",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZFZiUXAwenUzWFNOTXVsanB4ZEdoeU1nMFozQTF5T0NNRnZGZG1UVnhuWXFwb3Rhc2ZlU1h5dVc1aXUydlcxdEl3ZUZGY2p5MzBQUEZGSzNWb1ZkZ2tDQnh4NTJLX2FJUUtfSmVvQllMY3FESV9uc0g5Z25fTlpBV2FHMjhJY3M?oc=5",
-   "fecha": "2026-11-24",
-   "resumen": "",
-   "medio": "Barron's",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "AMD After The Selloff: A 26x P/E With A Server Business Set To Double",
-   "url": "https://seekingalpha.com/article/4971575-amd-after-the-selloff-a-26x-p-e-with-a-server-business-set-to-double?source=feed_symbol_AMD",
-   "fecha": "2026-11-24",
-   "resumen": "",
-   "medio": "Seeking Alpha",
-   "tipo": "prensa",
-   "via": "RSS de Seeking Alpha"
-  },
-  {
-   "titular": "Here's where we stand on AMD shares after Jensen Huang's return to Nvidia",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaTN3YnRUa0JOZUxWXzhPTlUtZmkzU1NrSmZzamgtTHBYdFNOSHdyYy1nUlg3ZWU1U29jVjBXTVEwbjJKNVpCVl9VUDlzMzR5ZWxNLWhDYVBQOWdrOVljOUNBOEw1dnNHWG5ZVFVObEJzeFB0aF96ZGtyNzRTV3l3NTJwRWdFc1VMdlZKSFB5b2J4WlhXNy11dUtwTmFwZjBBTHdLaER0LVNZMzRiSUI4eFhZZFBjUXdydkZzRTlHaGw?oc=5",
-   "fecha": "2026-11-23",
-   "resumen": "",
-   "medio": "CNBC",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
    "titular": "8-K a la SEC: Cambio de estatutos",
    "medio": "SEC · 8-K (oficial)",
    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm",
@@ -18624,15 +18650,6 @@
    "resumen": "Comunicación oficial de la compañía. Items: 5.03.",
    "oficial": true,
    "tipo": "prensa"
-  },
-  {
-   "titular": "Nvidia’s soap opera could be AMD’s big opportunity. Here’s why I’m buying",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVE5KOHVIeDZjZ0k0ZEtSYkk2SUNFOGdZNldnNG1mZDFZZmViVDRyY3loZG8yeDREUmpTelByT3NYeXdTOEV0eEZCaVFPOEMtdklVd2Q0RS1rNERIbl92V2xCVExqaXNkYTNUakMxSDVmTWctb0tyMFRwZy1iaTJ4Ti10ZDBEN1pwZGlN?oc=5",
-   "fecha": "2026-11-17",
-   "resumen": "",
-   "medio": "CNBC",
-   "tipo": "prensa",
-   "via": "Google News"
   },
   {
    "titular": "8-K/A a la SEC: Venta de acciones no registrada",
@@ -18651,15 +18668,6 @@
    "resumen": "Comunicación oficial de la compañía. Items: 2.02, 7.01.",
    "oficial": true,
    "tipo": "prensa"
-  },
-  {
-   "titular": "AMD has been crushed into earnings. Here’s one way to trade it",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUTkwNkpvdTJyX05fdUJGY0ZvZUtuTnhtTXJzM1FIQ3U5T2JxVG1pVVRiWTlVVFg4X3J1aURPWEI5X1pMZGFjQktfUjJoUnF3bTMyMFI0WGVIbmVINXktSmJEQ0duV2R1cEtoRzNNR2ZYcllPbjNGU3VJNWtVeGdXV2NCSHZnTmlPSms1ZF9HWVdfVWdhY1R1UWFVejNoQdIBowFBVV95cUxQb0MtZXNHNHRfaGVjU1RuNlRJTUxnZnFER0N1czM5NTM2NS11TmpLVFRPTV96R05iSFZqZmE1ZVZMU1NKRWlQeXVRSHlqY2N2RWlmdEM0UkJ1MU11OTF6LUZMQWVzMmhBc2o2SzRqU3lwQnBDLWJyUnotbVRTVERTMHV3SjFlSS13SUxKeU03ZVBtNmJuTWtiWi1hVlN2VU44NHo4?oc=5",
-   "fecha": "2026-11-03",
-   "resumen": "",
-   "medio": "CNBC",
-   "tipo": "prensa",
-   "via": "Google News"
   }
  ],
  "noticias_sentimiento": null,
@@ -18668,13 +18676,13 @@
    "fuente": "StockTwits (API pública)",
    "url": "https://stocktwits.com/symbol/AMD",
    "mensajes": 30,
-   "alcistas": 15,
+   "alcistas": 14,
    "bajistas": 1,
-   "pct_alcista": 94,
-   "seguidores": 570343,
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "fecha": "2026-12-01"
+   "pct_alcista": 93,
+   "seguidores": 570356,
+   "desde": "2026-12-02",
+   "hasta": "2026-12-02",
+   "fecha": "2026-12-02"
   }
  },
  "noticias_fuentes": {
@@ -18692,15 +18700,15 @@
    },
    "Google News": {
     "ok": true,
-    "titulares": 60
+    "titulares": 66
    },
    "Seeking Alpha": {
     "ok": true,
-    "titulares": 19
+    "titulares": 20
    },
    "Yahoo Finance": {
     "ok": true,
-    "titulares": 12
+    "titulares": 8
    },
    "Marketaux": {
     "ok": true,
@@ -18718,10 +18726,6 @@
  },
  "historico_precio": {
   "serie": [
-   [
-    "2021-08-30",
-    111.32
-   ],
    [
     "2021-08-31",
     110.72
@@ -23996,19 +24000,23 @@
    ],
    [
     "2026-12-01",
-    464.48
+    463.7
+   ],
+   [
+    "2026-12-02",
+    464.5
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "ajuste": "splits"
  },
- "generado": "2026-12-01T19:42:05+00:00",
+ "generado": "2026-12-02T18:21:24+00:00",
  "peers": {
   "fuente_lista": "Finnhub (misma industria)",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "propia": {
    "ingresos": 45436000000,
    "crecimiento": 41.87,
@@ -24026,12 +24034,12 @@
    "informe": "10-Q",
    "informe_fecha": "2026-11-04",
    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/0000002488-26-000191-index.htm",
-   "precio": 464.48,
-   "capitalizacion": 761787726344.48,
-   "ev": 753090726344.48,
-   "per": 99.99,
+   "precio": 464.71,
+   "capitalizacion": 762164946412.21,
+   "ev": 753467946412.21,
+   "per": 100.03,
    "precio_ventas": 16.77,
-   "ev_ebitda": 90.58,
+   "ev_ebitda": 90.63,
    "rentabilidad_fcf": 0.93,
    "deuda_neta_ebitda": -1.05,
    "ticker": "AMD",
@@ -24066,13 +24074,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-08-26",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.htm",
-    "precio": 157.18,
-    "capitalizacion": 3788038000000.0,
-    "ev": 3798961000000.0,
-    "per": 19.64,
-    "precio_ventas": 12.5,
-    "ev_ebitda": 18.88,
-    "rentabilidad_fcf": 3.35,
+    "precio": 152.21,
+    "capitalizacion": 3668261000000.0,
+    "ev": 3679184000000.0,
+    "per": 19.02,
+    "precio_ventas": 12.11,
+    "ev_ebitda": 18.28,
+    "rentabilidad_fcf": 3.46,
     "deuda_neta_ebitda": 0.05
    },
    {
@@ -24102,13 +24110,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-09-10",
     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/0001730168-26-000080-index.htm",
-    "precio": 344.61,
-    "capitalizacion": 1645040587777.6501,
-    "ev": 1680484587777.6501,
-    "per": 42.99,
-    "precio_ventas": 18.46,
-    "ev_ebitda": 38.68,
-    "rentabilidad_fcf": 2.4,
+    "precio": 342.89,
+    "capitalizacion": 1636829944409.8499,
+    "ev": 1672273944409.8499,
+    "per": 42.78,
+    "precio_ventas": 18.37,
+    "ev_ebitda": 38.49,
+    "rentabilidad_fcf": 2.41,
     "deuda_neta_ebitda": 0.82
    },
    {
@@ -24138,13 +24146,13 @@
     "informe": "10-K",
     "informe_fecha": "2026-10-09",
     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
-    "precio": 731.72,
-    "capitalizacion": 827884992684.64,
-    "ev": 787242992684.64,
-    "per": 9.74,
-    "precio_ventas": 6.22,
-    "ev_ebitda": 7.23,
-    "rentabilidad_fcf": 7.12,
+    "precio": 734.09,
+    "capitalizacion": 830566465697.0801,
+    "ev": 789924465697.0801,
+    "per": 9.77,
+    "precio_ventas": 6.24,
+    "ev_ebitda": 7.26,
+    "rentabilidad_fcf": 7.1,
     "deuda_neta_ebitda": -0.37
    },
    {
@@ -24174,13 +24182,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-30",
     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/0000050863-26-000191-index.htm",
-    "precio": 62.61,
-    "capitalizacion": 332772150000.0,
-    "ev": 328901150000.0,
+    "precio": 61.31,
+    "capitalizacion": 325862650000.0,
+    "ev": 321991650000.0,
     "per": null,
-    "precio_ventas": 5.56,
-    "ev_ebitda": 22.87,
-    "rentabilidad_fcf": 1.13,
+    "precio_ventas": 5.44,
+    "ev_ebitda": 22.39,
+    "rentabilidad_fcf": 1.16,
     "deuda_neta_ebitda": -0.27
    },
    {
@@ -24210,13 +24218,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-23",
     "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/0000097476-26-000169-index.htm",
-    "precio": 295.58,
-    "capitalizacion": 270092230003.28,
-    "ev": 275505230003.28,
-    "per": 37.97,
-    "precio_ventas": 13.01,
-    "ev_ebitda": 25.88,
-    "rentabilidad_fcf": 2.71,
+    "precio": 287.72,
+    "capitalizacion": 262909995319.52002,
+    "ev": 268322995319.52002,
+    "per": 36.96,
+    "precio_ventas": 12.66,
+    "ev_ebitda": 25.21,
+    "rentabilidad_fcf": 2.78,
     "deuda_neta_ebitda": 0.51
    },
    {
@@ -24246,13 +24254,13 @@
     "informe": "10-K",
     "informe_fecha": "2026-11-04",
     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/0000804328-26-000128-index.htm",
-    "precio": 170.92,
-    "capitalizacion": 182884400000.0,
-    "ev": 189816400000.0,
-    "per": 13.42,
-    "precio_ventas": 4.24,
-    "ev_ebitda": 18.45,
-    "rentabilidad_fcf": 4.73,
+    "precio": 167.87,
+    "capitalizacion": 179620900000.0,
+    "ev": 186552900000.0,
+    "per": 13.18,
+    "precio_ventas": 4.17,
+    "ev_ebitda": 18.13,
+    "rentabilidad_fcf": 4.82,
     "deuda_neta_ebitda": 0.67
    }
   ]
