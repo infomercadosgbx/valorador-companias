@@ -3,168 +3,215 @@
  "esquema": 1,
  "ticker": "MRVL",
  "nombre": "Marvell Technology",
- "color": null,
+ "color": "#0D9488",
  "monograma": "MT",
  "logo": "logos/MRVL.png",
  "periodo": "3T27",
  "periodo_fin": "2026-10-31",
- "fecha_resultados": "2026-11-02",
- "estado": "provisional",
- "fuente_cifras": "Nota de resultados (8-K, Exhibit 99.1), provisional hasta el 10-Q",
+ "fecha_resultados": "2026-12-01",
+ "estado": "definitivo",
+ "fuente_cifras": "SEC EDGAR · 10-Q (XBRL)",
  "informe": {
-  "accn_8k": "0001193125-26-442714",
-  "url_8k": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/0001193125-26-442714-index.htm",
-  "url_nota": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm",
+  "accn_8k": "0001104659-26-133339",
+  "url_8k": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/0001104659-26-133339-index.htm",
+  "url_nota": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
   "anexos": [
    {
     "tipo": "EX-99.1",
-    "descripcion": "",
-    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm"
-   },
-   {
-    "tipo": "EX-99.2",
-    "descripcion": "",
-    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex992.htm"
+    "descripcion": "EXHIBIT 99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm"
    }
   ],
-  "periodico": null
+  "periodico": {
+   "formulario": "10-Q",
+   "fecha_presentacion": "2026-12-01",
+   "url_indice": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.htm",
+   "url_documento": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+  }
  },
  "tabla": [
   {
    "concepto": "ingresos",
    "nombre": "Ingresos",
    "tipo": "total",
-   "reportado": null,
+   "reportado": {
+    "valor": 3155200000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.htm",
+    "fecha_presentacion": "2026-12-01",
+    "etiqueta": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+    "periodo": "3T27",
+    "periodo_inicio": "2026-08-02",
+    "periodo_fin": "2026-10-31",
+    "formulario": "10-Q"
+   },
+   "estimado": {
+    "valor": 3220033175,
+    "fuente": "Finnhub · consenso del 2026-12-01",
+    "url": "https://finnhub.io/docs/api/earnings-calendar"
+   },
+   "dif_pct": -2.01,
+   "resultado": "Miss",
+   "anio_anterior": 2074500000,
+   "interanual_pct": 52.09
+  },
+  {
+   "concepto": "segmento",
+   "nombre": "Reportable Segment",
+   "tipo": "segmento",
+   "reportado": {
+    "valor": 2739300000.0,
+    "fuente": "SEC EDGAR · 10-Q (XBRL, segmentos)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.htm",
+    "fecha_presentacion": "2026-12-01",
+    "periodo": "3T27",
+    "etiqueta": "mrvl:ReportableSegmentMember"
+   },
    "estimado": null,
    "dif_pct": null,
    "resultado": null,
-   "anio_anterior": 2074500000,
-   "interanual_pct": null
+   "anio_anterior": 2006100000.0,
+   "interanual_pct": 36.55,
+   "pendiente": null
   },
   {
    "concepto": "beneficio_operativo",
    "nombre": "Beneficio operativo (EBIT)",
    "tipo": "total",
-   "reportado": null,
+   "reportado": {
+    "valor": 643900000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.htm",
+    "fecha_presentacion": "2026-12-01",
+    "etiqueta": "us-gaap:OperatingIncomeLoss",
+    "periodo": "3T27",
+    "periodo_inicio": "2026-08-02",
+    "periodo_fin": "2026-10-31",
+    "formulario": "10-Q"
+   },
    "estimado": null,
    "dif_pct": null,
    "resultado": null,
    "anio_anterior": 357800000,
-   "interanual_pct": null
+   "interanual_pct": 79.96
   },
   {
    "concepto": "beneficio_neto",
    "nombre": "Beneficio neto",
    "tipo": "total",
-   "reportado": null,
+   "reportado": {
+    "valor": 693100000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.htm",
+    "fecha_presentacion": "2026-12-01",
+    "etiqueta": "us-gaap:NetIncomeLoss",
+    "periodo": "3T27",
+    "periodo_inicio": "2026-08-02",
+    "periodo_fin": "2026-10-31",
+    "formulario": "10-Q"
+   },
    "estimado": null,
    "dif_pct": null,
    "resultado": null,
    "anio_anterior": 1901300000,
-   "interanual_pct": null
+   "interanual_pct": -63.55
   },
   {
    "concepto": "bpa_diluido",
    "nombre": "BPA diluido",
    "tipo": "total",
-   "reportado": null,
-   "estimado": null,
-   "dif_pct": null,
-   "resultado": null,
+   "reportado": {
+    "valor": 0.75,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.htm",
+    "fecha_presentacion": "2026-12-01",
+    "etiqueta": "us-gaap:EarningsPerShareDiluted",
+    "periodo": "3T27",
+    "periodo_inicio": "2026-08-02",
+    "periodo_fin": "2026-10-31",
+    "formulario": "10-Q"
+   },
+   "estimado": {
+    "valor": 1.1133,
+    "fuente": "Finnhub · consenso del 2026-12-01",
+    "url": "https://finnhub.io/docs/api/earnings-calendar"
+   },
+   "dif_pct": -0.3,
+   "resultado": "Miss",
    "anio_anterior": 2.2,
-   "interanual_pct": null
+   "interanual_pct": -65.91,
+   "comparable": {
+    "valor": 1.11,
+    "fuente": "Finnhub · BPA real en la base del consenso",
+    "url": "https://finnhub.io/docs/api/earnings-calendar"
+   },
+   "nota": "El consenso se refiere al BPA ajustado (1,11 $ según Finnhub); el contable (GAAP) es 0,75 $."
   }
  ],
- "guia": null,
+ "guia": {
+  "items": [
+   {
+    "concepto": "ingresos",
+    "min": 3900000000.0,
+    "max": 3900000000.0,
+    "medio": 3900000000.0,
+    "texto": "Net revenue is expected to be $3.900 billion +/- 5%.",
+    "estimado": {
+     "valor": 3821705614,
+     "fuente": "Finnhub · consenso del trimestre siguiente (2026-12-02)",
+     "url": "https://finnhub.io/docs/api/earnings-calendar"
+    },
+    "dif_pct": 2.05,
+    "resultado": "Beat"
+   }
+  ],
+  "texto": [
+   "Net revenue is expected to be $3.900 billion +/- 5%.",
+   "GAAP gross margin is expected to be 55.3% to 56.3%."
+  ],
+  "titulo": "Fourth Quarter of Fiscal 2027 Financial Outlook",
+  "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (texto original)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+  "texto_es": [
+   null,
+   null
+  ]
+ },
  "reaccion": {
   "hora": "tras el cierre",
-  "hora_supuesta": true,
-  "fecha_antes": "2026-11-02",
-  "cierre_antes": 171.41,
+  "hora_supuesta": false,
+  "fecha_antes": "2026-12-01",
+  "cierre_antes": 153.67,
   "fuente": "Twelve Data (API oficial, plan gratuito)",
-  "fecha_despues": "2026-11-03",
-  "cierre_despues": 171.97,
-  "variacion_pct": 0.33,
-  "provisional": false
+  "provisional": true,
+  "fuera_de_hora": {
+   "fuente": "Alpaca Markets (API oficial, plan gratuito) · SIP con 15 min de retraso",
+   "url": "https://docs.alpaca.markets/docs/historical-stock-data-1",
+   "volumen": 14948108,
+   "after_hours": {
+    "precio": 145.7899,
+    "hora_utc": "2026-12-02T00:55:00Z",
+    "hora_ny": "2026-12-01 19:55",
+    "sesion": "after-hours",
+    "variacion_pct": -5.13
+   },
+   "ultimo": {
+    "precio": 141.24,
+    "hora_utc": "2026-12-02T11:00:00Z",
+    "hora_ny": "2026-12-02 06:00",
+    "sesion": "premercado",
+    "variacion_pct": -8.09
+   }
+  },
+  "variacion_pct": -8.09,
+  "cierre_despues": 141.24,
+  "fecha_despues": "2026-12-02",
+  "fuente_despues": "Alpaca Markets (API oficial, plan gratuito) · SIP con 15 min de retraso",
+  "sesion_despues": "premercado",
+  "hora_despues_ny": "2026-12-02 06:00"
  },
  "cotizacion": {
   "serie": [
-   [
-    "2025-11-03",
-    90.37
-   ],
-   [
-    "2025-11-04",
-    87.59
-   ],
-   [
-    "2025-11-05",
-    92.9
-   ],
-   [
-    "2025-11-06",
-    93.33
-   ],
-   [
-    "2025-11-07",
-    90.92
-   ],
-   [
-    "2025-11-10",
-    93.23
-   ],
-   [
-    "2025-11-11",
-    89.33
-   ],
-   [
-    "2025-11-12",
-    89.33
-   ],
-   [
-    "2025-11-13",
-    87.52
-   ],
-   [
-    "2025-11-14",
-    86.45
-   ],
-   [
-    "2025-11-17",
-    83.45
-   ],
-   [
-    "2025-11-18",
-    78.68
-   ],
-   [
-    "2025-11-19",
-    81.32
-   ],
-   [
-    "2025-11-20",
-    76.68
-   ],
-   [
-    "2025-11-21",
-    77.45
-   ],
-   [
-    "2025-11-24",
-    83.79
-   ],
-   [
-    "2025-11-25",
-    83.43
-   ],
-   [
-    "2025-11-26",
-    87.72
-   ],
-   [
-    "2025-11-28",
-    89.4
-   ],
    [
     "2025-12-01",
     91.1
@@ -1096,14 +1143,90 @@
    [
     "2026-11-03",
     171.97
+   ],
+   [
+    "2026-11-04",
+    159.8
+   ],
+   [
+    "2026-11-05",
+    133.55
+   ],
+   [
+    "2026-11-06",
+    141.2
+   ],
+   [
+    "2026-11-09",
+    154.6
+   ],
+   [
+    "2026-11-10",
+    154.39
+   ],
+   [
+    "2026-11-11",
+    168.8
+   ],
+   [
+    "2026-11-12",
+    164.45
+   ],
+   [
+    "2026-11-13",
+    156.76
+   ],
+   [
+    "2026-11-16",
+    145.36
+   ],
+   [
+    "2026-11-17",
+    148.74
+   ],
+   [
+    "2026-11-18",
+    145.54
+   ],
+   [
+    "2026-11-19",
+    138.47
+   ],
+   [
+    "2026-11-20",
+    122.28
+   ],
+   [
+    "2026-11-23",
+    144.74
+   ],
+   [
+    "2026-11-24",
+    131.57
+   ],
+   [
+    "2026-11-25",
+    130.93
+   ],
+   [
+    "2026-11-27",
+    140.54
+   ],
+   [
+    "2026-11-30",
+    144.93
+   ],
+   [
+    "2026-12-01",
+    153.67
    ]
   ],
-  "precio": 171.97,
-  "fecha_precio": "2026-11-03",
-  "capitalizacion": 150800493000.0,
+  "precio": 153.67,
+  "fecha_precio": "2026-12-01",
+  "capitalizacion": 134952993999.99998,
   "minimo_12m": 73.73,
   "maximo_12m": 316.43,
-  "variacion_12m_pct": 90.3,
+  "variacion_12m_pct": 68.68,
   "fuente": "Twelve Data (API oficial, plan gratuito)"
  },
  "desglose": {
@@ -1114,7 +1237,7 @@
     "valor": 2171500000.0,
     "anio_anterior": 1490500000.0,
     "interanual_pct": 45.69,
-    "peso_pct": null,
+    "peso_pct": 68.8,
     "margen_operativo_pct": null,
     "margen_operativo_ya_pct": null
    },
@@ -1124,7 +1247,7 @@
     "valor": 567800000.0,
     "anio_anterior": 515600000.0,
     "interanual_pct": 10.12,
-    "peso_pct": null,
+    "peso_pct": 18.0,
     "margen_operativo_pct": null,
     "margen_operativo_ya_pct": null
    }
@@ -1136,19 +1259,109 @@
     "valor": 2739300000.0,
     "anio_anterior": 2006100000.0,
     "interanual_pct": 36.55,
-    "peso_pct": null,
+    "peso_pct": 86.8,
     "margen_operativo_pct": null,
     "margen_operativo_ya_pct": null
    }
   ]
  },
- "estrella": null,
+ "estrella": {
+  "nombre": "Reportable Segment",
+  "miembro": "mrvl:ReportableSegmentMember",
+  "elegido": "automático",
+  "serie": [
+   {
+    "periodo": "2T25",
+    "periodo_fin": "2024-05-04",
+    "valor": 1160900000.0,
+    "run_rate": 4643600000.0,
+    "interanual_pct": null,
+    "margen_operativo_pct": null
+   },
+   {
+    "periodo": "3T25",
+    "periodo_fin": "2024-08-03",
+    "valor": 1272900000.0,
+    "run_rate": 5091600000.0,
+    "interanual_pct": null,
+    "margen_operativo_pct": null
+   },
+   {
+    "periodo": "4T25",
+    "periodo_fin": "2024-11-02",
+    "valor": 1516100000.0,
+    "run_rate": 6064400000.0,
+    "interanual_pct": null,
+    "margen_operativo_pct": null
+   },
+   {
+    "periodo": "1T26",
+    "periodo_fin": "2025-02-01",
+    "valor": 1817400000.0,
+    "run_rate": 7269600000.0,
+    "interanual_pct": null,
+    "margen_operativo_pct": null
+   },
+   {
+    "periodo": "2T26",
+    "periodo_fin": "2025-05-03",
+    "valor": 1895300000.0,
+    "run_rate": 7581200000.0,
+    "interanual_pct": 63.26,
+    "margen_operativo_pct": null
+   },
+   {
+    "periodo": "3T26",
+    "periodo_fin": "2025-08-02",
+    "valor": 2006100000.0,
+    "run_rate": 8024400000.0,
+    "interanual_pct": 57.6,
+    "margen_operativo_pct": null
+   },
+   {
+    "periodo": "4T26",
+    "periodo_fin": "2025-11-01",
+    "valor": 2074500000.0,
+    "run_rate": 8298000000.0,
+    "interanual_pct": 36.83,
+    "margen_operativo_pct": null
+   },
+   {
+    "periodo": "4T26",
+    "periodo_fin": "2026-01-31",
+    "valor": 2218700000.0,
+    "run_rate": 8874800000.0,
+    "interanual_pct": 22.08,
+    "margen_operativo_pct": null
+   },
+   {
+    "periodo": "2T27",
+    "periodo_fin": "2026-05-02",
+    "valor": 2417800000.0,
+    "run_rate": 9671200000.0,
+    "interanual_pct": 27.57,
+    "margen_operativo_pct": null
+   },
+   {
+    "periodo": "3T27",
+    "periodo_fin": "2026-08-01",
+    "valor": 2739300000.0,
+    "run_rate": 10957200000.0,
+    "interanual_pct": 36.55,
+    "margen_operativo_pct": null
+   },
+   {
+    "periodo": "3T27",
+    "periodo_fin": "2026-10-31",
+    "valor": 3155200000.0,
+    "run_rate": 12620800000.0,
+    "interanual_pct": 52.09,
+    "margen_operativo_pct": null
+   }
+  ]
+ },
  "margenes": {
   "trimestral": [
-   {
-    "periodo": "3T24",
-    "margen_pct": -10.31
-   },
    {
     "periodo": "4T24",
     "margen_pct": -2.33
@@ -1192,17 +1405,16 @@
    {
     "periodo": "2T27",
     "margen_pct": 16.78
+   },
+   {
+    "periodo": "3T27",
+    "margen_pct": 20.41
    }
   ]
  },
  "dentro": {
-  "periodo": "2T27",
+  "periodo": "3T27",
   "ingresos": [
-   {
-    "periodo": "2T25",
-    "valor": 1272900000,
-    "interanual_pct": -5.07
-   },
    {
     "periodo": "3T25",
     "valor": 1516100000,
@@ -1242,17 +1454,14 @@
     "periodo": "2T27",
     "valor": 2739300000,
     "interanual_pct": 36.55
+   },
+   {
+    "periodo": "3T27",
+    "valor": 3155200000,
+    "interanual_pct": 52.09
    }
   ],
   "caja": [
-   {
-    "periodo": "2T26",
-    "beneficio_neto": 194800000,
-    "caja_operativa": 461600000,
-    "capex": 47500000,
-    "fcf": 414100000,
-    "conversion_pct": 237.0
-   },
    {
     "periodo": "3T26",
     "beneficio_neto": 1901300000,
@@ -1284,6 +1493,14 @@
     "capex": 126700000,
     "fcf": 478800000,
     "conversion_pct": 197.0
+   },
+   {
+    "periodo": "3T27",
+    "beneficio_neto": 693100000,
+    "caja_operativa": 775500000,
+    "capex": 181500000,
+    "fcf": 594000000,
+    "conversion_pct": 112.0
    }
   ],
   "capex_solo_anual": false,
@@ -1291,68 +1508,84 @@
    {
     "clave": "coste_ventas",
     "nombre": "Coste de ventas",
-    "valor": 1283700000,
-    "pct": 46.9,
-    "pct_ya": 49.6
+    "valor": 1487900000,
+    "pct": 47.2,
+    "pct_ya": 48.4
    },
    {
     "clave": "investigacion_desarrollo",
     "nombre": "I+D",
-    "valor": 741100000,
-    "pct": 27.1,
-    "pct_ya": 25.9
+    "valor": 777900000,
+    "pct": 24.7,
+    "pct_ya": 24.7
    },
    {
     "clave": "gastos_generales",
     "nombre": "Comerciales, generales y admin.",
-    "valor": 257600000,
-    "pct": 9.4,
-    "pct_ya": 9.6
+    "valor": 245600000,
+    "pct": 7.8,
+    "pct_ya": 9.2
    },
    {
     "clave": "remuneracion_acciones",
     "nombre": "Remuneración en acciones (incluida arriba)",
-    "valor": 326200000,
-    "pct": 11.9,
-    "pct_ya": 7.7
+    "valor": 299400000,
+    "pct": 9.5,
+    "pct_ya": 7.3
    }
   ],
   "accionista": {
    "recompras": 200000000,
-   "recompras_ya": 200000000,
-   "recompras_12m": 1900100000,
+   "recompras_ya": 1300000000,
+   "recompras_12m": 800100000,
    "dividendos": 53900000,
-   "dividendos_12m": 209300000,
-   "acciones_diluidas": 921200000,
-   "acciones_diluidas_ya": 870400000,
-   "acciones_var_pct": 5.84,
-   "remuneracion_acciones": 326200000,
-   "remuneracion_pct_ingresos": 11.9,
-   "retorno_sobre_caja_pct": 122.0,
+   "dividendos_12m": 212400000,
+   "acciones_diluidas": 922300000,
+   "acciones_diluidas_ya": 863700000,
+   "acciones_var_pct": 6.78,
+   "remuneracion_acciones": 299400000,
+   "remuneracion_pct_ingresos": 9.5,
+   "retorno_sobre_caja_pct": 56.0,
    "retorno_base": "flujo de caja libre"
   },
   "fuente": "SEC EDGAR · XBRL (10-Q/10-K)",
-  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/0001835632-26-000025-index.htm",
-  "fecha_presentacion": "2026-08-28"
+  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.htm",
+  "fecha_presentacion": "2026-12-01"
  },
  "cita": {
-  "cita": "AI infrastructure is undergoing a fundamental architectural shift toward optical connectivity, creating an opportunity that comes along once in a generation",
-  "quien": "Matt Murphy, Chairman and CEO of Marvell",
+  "cita": "Marvell delivered record third-quarter fiscal 2027 revenue of $3.155 billion, up 52% year over year, driven by continued strong demand across our Data Center portfolio, where revenue growth accelerated to 75% year over year",
+  "quien": "Matt Murphy, Marvell’s Chairman and CEO",
   "cita_es": null
  },
  "destacados": null,
  "lectura": null,
  "estimaciones": {
-  "foto": null,
+  "foto": {
+   "fecha_resultados": "2026-12-01",
+   "evolucion": [
+    {
+     "fecha": "2026-12-01",
+     "bpa": 1.1133,
+     "ingresos": 3220033175
+    }
+   ]
+  },
   "manual": false
  },
- "avisos": [
-  "No se encontró en la nota: ingresos, beneficio operativo (ebit), beneficio neto, bpa diluido. Llegará con el 10-Q."
- ],
- "_calendario_finnhub": null,
- "_cifras_nota": {},
+ "avisos": [],
+ "_calendario_finnhub": {
+  "fecha": "2026-12-01",
+  "hora": "amc",
+  "trimestre": 3,
+  "anio": 2027,
+  "bpa_estimado": 1.1133,
+  "ingresos_estimados": 3220033175,
+  "bpa_real": 1.11,
+  "ingresos_reales": 3155200000
+ },
+ "_cifras_nota": null,
  "traduccion": {
-  "pendientes": 1,
+  "pendientes": 3,
   "completa": false,
   "fuente": "Glosario automático y i18n/notas_es.json (revisión tras resultados)"
  }
