@@ -1,0 +1,1220 @@
+{
+ "ticker": "AGX",
+ "creada": "2026-12-03",
+ "alcance": "completa",
+ "urgente": true,
+ "motivo": "Alta de Argan",
+ "informe_accn": "0001104659-26-104735",
+ "resumen": "Alta completa de Argan con el 10-Q y la nota del 2T27 (trimestre a 31-jul-2026), el 10-K del ejercicio 2026, el proxy 2026, la transcripción de la llamada (Earnings Whispers) y la web de Gemma. Argan construye centrales de gas de ciclo combinado: 2T27 récord (384 M$, +61,5%; beneficio 53,3 M$), sin deuda y con 1.028 M$ en caja e inversiones, pero la cartera baja de 2.929 a 2.518 M$ sin contratos grandes nuevos, el margen bruto se modera (25% → 19,3%) e Industrial tuvo sobrecostes. Los resultados del 3T27 salen hoy, 3-dic, tras el cierre: no estaban publicados al preparar esto (búsqueda en Business Wire y la web). Movimientos ≥5% de los últimos 10 días: −9,1% el 20-nov (jornada de ventas en valores de energía para IA; GE Vernova −7%, sin noticia propia de Argan), +9,8% el 23-nov (sin causa encontrada), −8,2% el 24-nov (JP Morgan baja su objetivo de 785 a 700 $ manteniendo comprar) y +4,5% el 25-nov (Piper Sandler sube a neutral, objetivo 274 $). Sin hechos posteriores al 10-Q que cambien caja, deuda o acciones (no hay ajustes_posteriores). 0 correos de prensa en Gmail. No se pudieron abrir www.arganinc.com (noticias e inversores) ni la página de Yahoo del 24-nov. Ojo para el DCF: data/AGX.json → balance.caja (547,9 M$) solo suma efectivo y depósitos; no incluye 480,6 M$ en letras del Tesoro disponibles para la venta (total 1.028,4 M$ según la nota). Consenso en manual/: 567,80 $ de media (274–700 $, 5 analistas, TipRanks, 30-nov).\nPara tu DCF: ingresos de 12 meses 1.188 M$ (ejercicio 2026: 945 M$, +8,1%; 1S27 +56,5%), margen bruto 20,9%, operativo 15,4% y neto 15,1% en 12 meses (2T27: bruto 19,3%, EBITDA ajustado 18,2%), capex ~1% de las ventas; sin guía numérica: ventas del ejercicio 2027 «significativamente» por encima de 945 M$ y 3T27 plano frente al 2T27; consenso de Finnhub para el 3T27 366 M$ y BPA 3,19 $; objetivo medio 567,80 $.",
+ "fuentes": [
+  {
+   "t": "Nota de resultados 2T27 (8-K, Ex. 99.1)",
+   "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104735/agx-20260902xex99d1.htm"
+  },
+  {
+   "t": "10-Q 2T27",
+   "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm"
+  },
+  {
+   "t": "10-K ejercicio 2026",
+   "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926035216/agx-20260131x10k.htm"
+  },
+  {
+   "t": "DEF 14A 2026",
+   "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926045998/agx-20260610xdef14a.htm"
+  },
+  {
+   "t": "Transcripción de la llamada 2T27 (Earnings Whispers)",
+   "u": "https://www.earningswhispers.com/transcript/AGX/Q22027"
+  },
+  {
+   "t": "Anuncio de la fecha de resultados del 3T27 (Business Wire, vía Finviz)",
+   "u": "https://finviz.com/news/425233/argan-inc-to-announce-third-quarter-fiscal-2027-results-and-host-conference-call-on-thursday-december-3-2026"
+  },
+  {
+   "t": "Gemma Power Systems · What We Do",
+   "u": "https://www.gemmapower.com/what-we-do"
+  },
+  {
+   "t": "Gemma Power Systems · Historia",
+   "u": "https://www.gemmapower.com/who-we-are/history"
+  },
+  {
+   "t": "Power Technology · CPV Basin Ranch (Gemma, EPC)",
+   "u": "https://www.power-technology.com/news/cpv-1350mw-gas-power-plant/"
+  },
+  {
+   "t": "TipRanks · consenso de precio objetivo",
+   "u": "https://www.tipranks.com/stocks/agx/forecast"
+  }
+ ],
+ "cambios": [
+  {
+   "campo": "meta.sector",
+   "valor": "Ingeniería y construcción de centrales eléctricas (EPC)",
+   "tipo": "hecho",
+   "porque": "El 10-Q la define como empresa de ingeniería y construcción con tres segmentos (Power, Industrial y Teledata); Power es el 78,4% de las ventas del 2T27.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "meta.hq",
+   "valor": "Arlington, Virginia",
+   "tipo": "hecho",
+   "porque": "Sede de la compañía (nota de resultados, «ARLINGTON, VA»).",
+   "fuente": {
+    "t": "Nota de resultados 2T27 (8-K, Ex. 99.1)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104735/agx-20260902xex99d1.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "meta.founded",
+   "valor": "1961 (sociedad de Delaware); su filial principal, Gemma Power Systems, nació en 1997 y la compró en 2006",
+   "tipo": "hecho",
+   "porque": "El 10-K fecha la constitución en mayo de 1961; la web de Gemma da 1997 como fundación y 2006 como compra por Argan.",
+   "fuente": {
+    "t": "10-K ejercicio 2026 · Item 1 y gemmapower.com · Historia",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926035216/agx-20260131x10k.htm",
+    "d": "26-mar-2026"
+   }
+  },
+  {
+   "campo": "meta.employees",
+   "valor": "1.409 (31-ene-2026, incluido el personal de obra)",
+   "tipo": "hecho",
+   "porque": "Cifra del 10-K («1,409 employees, which includes craft and non-craft labor»). En la llamada del 2T27 la dirección dijo que la plantilla está en máximos.",
+   "fuente": {
+    "t": "10-K ejercicio 2026 (a 31-ene-2026) · Item 1 y 1A",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926035216/agx-20260131x10k.htm",
+    "d": "26-mar-2026"
+   }
+  },
+  {
+   "campo": "meta.nextEarnings",
+   "valor": "3-dic-2026 (3T27, tras el cierre; llamada a las 17:00 ET)",
+   "tipo": "hecho",
+   "porque": "Fecha anunciada por la compañía el 19-nov-2026; coincide con data/AGX.json → resultados_previstos.",
+   "fuente": {
+    "t": "Anuncio de la fecha de resultados del 3T27 (Business Wire, vía Finviz)",
+    "u": "https://finviz.com/news/425233/argan-inc-to-announce-third-quarter-fiscal-2027-results-and-host-conference-call-on-thursday-december-3-2026",
+    "d": "19-nov-2026"
+   }
+  },
+  {
+   "campo": "overview.thesis",
+   "valor": "Constructor llave en mano (EPC) de centrales de gas de ciclo combinado, un mercado con pocos contratistas con experiencia, sin deuda y con 1.028 M$ en caja e inversiones. Lo mueve la demanda de electricidad de los centros de datos y su capacidad para reponer la cartera con nuevos contratos. El riesgo principal: depende de pocos proyectos grandes a precio fijo, y la cartera ha bajado de 2.929 a 2.518 M$ en seis meses.",
+   "tipo": "texto",
+   "porque": "Tesis inicial a partir del 10-Q del 2T27 (cartera, caja, segmentos) y del apartado Market Outlook.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "overview.summary",
+   "valor": "Argan construye centrales eléctricas para otros: diseña (con ingenierías asociadas), compra los equipos y levanta la planta hasta dejarla en marcha (EPC), sobre todo ciclos combinados de gas en EE. UU. a través de Gemma Power Systems, y en Irlanda y Reino Unido a través de Atlantic Projects Company (APC). Power fue el 78,4% de las ventas del 2T27.\nTiene otros dos negocios más pequeños: Industrial (The Roberts Company), que monta y mantiene plantas industriales en el Sureste de EE. UU. y fabrica tuberías y depósitos a presión, ahora también para centros de datos; y Teledata (SMC y, desde el 31-jul-2026, ValCor), que instala y repara redes eléctricas y de datos.\nEn el 2T27 (trimestre a 31-jul-2026) facturó 384 M$ (+61,5%) y ganó 53,3 M$, ambos récord. La cartera de pedidos es de 2.518 M$ (~80% gas, según la llamada) y no tiene deuda.",
+   "tipo": "hecho",
+   "porque": "Resumen del negocio con el 10-Q (Nota 1 y MD&A) y la nota de resultados del 2T27.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "overview.keyFacts",
+   "valor": [
+    {
+     "k": "Ingresos 2T27",
+     "v": "384 M$ (+61,5%); Power 301 M$ (+52,9%)"
+    },
+    {
+     "k": "Ingresos últimos 12 meses",
+     "v": "1.188 M$ (ejercicio 2026, a ene-26: 945 M$, +8,1%)"
+    },
+    {
+     "k": "Margen bruto 2T27",
+     "v": "19,3% (Power 22,4%; Industrial 7,3%; Teledata 16,6%)"
+    },
+    {
+     "k": "Beneficio neto 2T27",
+     "v": "53,3 M$ (+51,1%); BPA diluido 3,76 $"
+    },
+    {
+     "k": "Cartera de pedidos (31-jul-26)",
+     "v": "2.518 M$ (2.929 M$ a 31-ene-26); ~48% se facturará en 12 meses"
+    },
+    {
+     "k": "Caja e inversiones / deuda",
+     "v": "1.028 M$ / 0 M$; liquidez neta (fondo de maniobra) 440 M$"
+    },
+    {
+     "k": "Flujo de caja libre 12 meses",
+     "v": "546 M$ (46% de las ventas), inflado por anticipos de clientes (627 M$ de pasivos por contratos)"
+    },
+    {
+     "k": "Dividendo",
+     "v": "0,50 $ por trimestre (2 $ al año)"
+    },
+    {
+     "k": "Analistas",
+     "v": "8 de 12 recomiendan comprar (Finnhub, dic-26); objetivo medio 567,80 $ (TipRanks, 30-nov)"
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Cifras del 10-Q y de la nota del 2T27, que coinciden con data/AGX.json (ingresos 383.976 miles $, 12 meses 1.188.133 miles $, caja operativa 555,2 M$ y capex 9,5 M$ en 12 meses).",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "overview.catalysts",
+   "valor": [
+    {
+     "d": "3-dic-26",
+     "t": "Resultados del 3T27 tras el cierre (llamada a las 17:00 ET): nuevos contratos, cartera, margen de Industrial y puesta en marcha de la fábrica de Farmville (Carolina del Norte). Consenso de Finnhub: 366 M$ de ingresos y BPA de 3,19 $."
+    },
+    {
+     "d": "abr-27 a dic-27",
+     "t": "«Un puñado» de nuevos proyectos que la dirección espera firmar en 7 a 15 meses desde la llamada del 2-sep-2026, sobre todo ciclos combinados de gas."
+    },
+    {
+     "d": "31-may-27",
+     "t": "Vence la línea de crédito de 35 M$ con Bank of America (sin disponer; sirve sobre todo para cartas de crédito)."
+    },
+    {
+     "d": "fin de 2027",
+     "t": "Fin previsto de la central de biocombustible Tarbert (300 MW, Irlanda)."
+    },
+    {
+     "d": "2028",
+     "t": "Fin previsto de Sandow Lakes (1,2 GW, Texas), la central de 860 MW en ERCOT, el ciclo combinado de 700 MW en EE. UU. y la central de 170 MW en County Meath (Irlanda)."
+    },
+    {
+     "d": "2029",
+     "t": "Fin previsto del ciclo combinado de 1,4 GW en Ward County (Texas)."
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Fechas de terminación de cada proyecto del 10-Q (Project Backlog), fecha de resultados anunciada y plazo de nuevas adjudicaciones de la llamada.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "business.model",
+   "valor": "Cobra por construir centrales y plantas industriales, casi siempre con contratos a precio fijo (el resto, por administración). Gana el margen entre lo pactado y lo que le cuesta la obra: si estima bien y ejecuta bien, el margen sube al final del proyecto; si hay sobrecostes, los asume.\nLos clientes pagan por adelantado según avanza la obra: a 31-jul-2026 tenía 627 M$ de anticipos (pasivos por contratos), por eso genera mucha caja cuando crece la cartera y la devuelve cuando se acaba. Esa caja, más las garantías de la matriz, le permite conseguir fianzas para obras grandes (~900 M$ de obligaciones afianzadas). La caja e inversiones (1.028 M$, en letras del Tesoro y depósitos) aportaron 8,8 M$ de intereses en el 2T27.\nGemma prefiere hacer con su propio personal la mayor parte de la obra y subcontrata a empresas locales cuando conviene.",
+   "tipo": "hecho",
+   "porque": "10-Q (Notas 2, 3, 8 y Liquidez) y web de Gemma (What We Do).",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "business.customers",
+   "valor": "Productores independientes de energía, eléctricas, fabricantes de equipos de generación y grandes consumidores de electricidad (Power); promotores de centros de datos e industria petroquímica, biofarmacéutica, papelera y química del Sureste de EE. UU. (Industrial); empresas y administraciones estatales y federales del Atlántico Medio y Nueva Inglaterra (Teledata). Muy concentrado: cuatro clientes de Power supusieron el 15%, 15%, 13% y 13% de las ventas del 2T27.",
+   "tipo": "hecho",
+   "porque": "10-Q, Nota 1 (clientes por segmento) y Nota 15 (concentración).",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "business.customerTypes",
+   "valor": [
+    {
+     "n": "Productores independientes y promotores de centrales de gas (EE. UU.)",
+     "d": "Ciclos combinados en Texas (Sandow Lakes 1,2 GW, 1,4 GW en Ward County, 860 MW en ERCOT) y otro de 700 MW: cuatro centrales de gas en marcha.",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+     "f": "sep-2026",
+     "fu": "10-Q 2T27 · Project Backlog"
+    },
+    {
+     "n": "Eléctricas en Irlanda y Reino Unido",
+     "d": "Central de biocombustible Tarbert (300 MW) y central de 170 MW en County Meath; Irlanda y Reino Unido facturaron 60,3 M$ en el 2T27 (23,5 M$ un año antes).",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+     "f": "sep-2026",
+     "fu": "10-Q 2T27 · Nota 2 y Project Backlog"
+    },
+    {
+     "n": "Centros de datos",
+     "d": "Contrato de nov-2025 para fabricar ~2.000 depósitos horizontales a presión para almacenamiento térmico y refrigeración de centros de datos; nueva fábrica en Farmville (Carolina del Norte).",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+     "f": "sep-2026",
+     "fu": "10-Q 2T27 · Industrial Segment Project Backlog"
+    },
+    {
+     "n": "Industria del Sureste de EE. UU.",
+     "d": "Montaje, paradas de mantenimiento y emergencias para plantas petroquímicas, biofarmacéuticas, papeleras y químicas; fabricación de tuberías y depósitos a presión.",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+     "f": "sep-2026",
+     "fu": "10-Q 2T27 · Nota 1"
+    },
+    {
+     "n": "Redes eléctricas y de datos (Teledata)",
+     "d": "Empresas y administraciones estatales y federales del Atlántico Medio; con ValCor (31-jul-2026) suma clientes de defensa y aeroespacial en Nueva Inglaterra.",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+     "f": "sep-2026",
+     "fu": "10-Q 2T27 · Notas 1 y 14"
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Tipos de cliente con su respaldo en el 10-Q del 2T27.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "business.clients",
+   "valor": {
+    "nota": "Muy concentrada: cada central es un contrato de cientos de millones con un solo dueño. En el 2T27 cuatro clientes de Power sumaron el 56% de las ventas; en el ejercicio 2026, tres clientes el 50%. La compañía no nombra a sus clientes en los informes; los nombres salen de notas de prensa del proyecto y de la llamada.",
+    "kpis": [
+     {
+      "k": "Clientes de más del 10%",
+      "v": "4 (15%, 15%, 13% y 13%)",
+      "d": "2T27, todos de Power (10-Q, Nota 15)"
+     },
+     {
+      "k": "Cartera de pedidos",
+      "v": "2.518 M$",
+      "d": "31-jul-2026; ~48% se facturará en 12 meses"
+     },
+     {
+      "k": "Gas en la cartera",
+      "v": "~80%",
+      "d": "renovables ~11% e industrial ~8% (llamada del 2T27)"
+     },
+     {
+      "k": "Proyectos simultáneos",
+      "v": "10–12",
+      "d": "capacidad que citó la dirección en la llamada del 2T27"
+     }
+    ],
+    "conocidos": [
+     {
+      "n": "Sandow Lakes Energy Co. (SLEC)",
+      "t": "",
+      "sector": "Generación eléctrica",
+      "cifra": "1,2 GW",
+      "d": "Ciclo combinado en Lee County (Texas), con dos turbinas Siemens Energy SGT6-9000HL; aviso para empezar en abr-2025 y fin previsto en 2028.",
+      "u": "https://www.gasprocessingnews.com/news/2025/04/argan-inc-s-gemma-power-systems-to-proceed-on-epc-contract-for-12-gw-natural-gas-power-project-in-texas-us/",
+      "f": "abr-2025",
+      "fu": "Gas Processing News · Sandow Lakes"
+     },
+     {
+      "n": "Competitive Power Ventures (CPV)",
+      "t": "",
+      "sector": "Generación eléctrica",
+      "cifra": "1,35–1,4 GW",
+      "d": "CPV Basin Ranch, ciclo combinado en Ward County (Texas) con turbinas de GE Vernova; aviso completo para empezar en oct-2025 y operación prevista en 2029.",
+      "u": "https://www.power-technology.com/news/cpv-1350mw-gas-power-plant/",
+      "f": "nov-2025",
+      "fu": "Power Technology · CPV Basin Ranch"
+     },
+     {
+      "n": "SSE Thermal",
+      "t": "SSE",
+      "sector": "Eléctrica (Reino Unido e Irlanda)",
+      "cifra": "300 MW",
+      "d": "Central Tarbert Next Generation (County Kerry, Irlanda), que funcionará con biocombustible (aceite vegetal hidrotratado); fin previsto a finales de 2027.",
+      "u": "https://www.earningswhispers.com/transcript/AGX/Q22027",
+      "f": "sep-2026",
+      "fu": "Llamada 2T27 · Earnings Whispers"
+     },
+     {
+      "n": "Trumbull Energy Center",
+      "t": "",
+      "sector": "Generación eléctrica",
+      "cifra": "950 MW",
+      "d": "Ciclo combinado en Lordstown (Ohio), terminado en el 1T27.",
+      "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+      "f": "sep-2026",
+      "fu": "10-Q 2T27 · Project Backlog"
+     }
+    ]
+   },
+   "tipo": "hecho",
+   "porque": "Concentración del 10-Q (Nota 15) y del 10-K; composición de la cartera y capacidad de la llamada; nombres de clientes de notas de prensa de proyecto y de la llamada.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "business.segments",
+   "valor": [
+    {
+     "n": "Power (centrales eléctricas)",
+     "v": 927
+    },
+    {
+     "n": "Industrial (The Roberts Company)",
+     "v": 237
+    },
+    {
+     "n": "Teledata (SMC y ValCor)",
+     "v": 24
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Ingresos de los últimos 12 meses (ago-25 a jul-26) de data/AGX.json → segmentos: ejercicio a ene-26 más 1S27 menos 1S26 (Power 756,5 + 527,9 − 357,3; Industrial 167,6 + 134,5 − 65,2; Teledata 20,6 + 12,6 − 8,9). Suman 1.188 M$, igual que el total.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "business.segNote",
+   "valor": "Ingresos de los últimos 12 meses (ago-25 a jul-26), en M$. Power incluye Gemma (EE. UU.) y APC (Irlanda y Reino Unido); en el 2T27 Irlanda y Reino Unido facturaron 60,3 M$. Industrial ha doblado ventas (+111% en el 2T27) por más obra en planta y fabricación de depósitos, pero con margen bruto del 7,3% por sobrecostes en proyectos ajenos a centros de datos. Teledata incorpora ValCor desde el 31-jul-2026.",
+   "tipo": "hecho",
+   "porque": "10-Q, Nota 16 y MD&A.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "business.quality",
+   "valor": [
+    {
+     "n": "Márgenes",
+     "s": 4,
+     "note": "Margen bruto del 20,9% y operativo del 15,4% en 12 meses, altos para una constructora; Power al 22,4% en el 2T27, Industrial solo al 7,3%."
+    },
+    {
+     "n": "Retorno sobre capital",
+     "s": 4,
+     "note": "Beneficio de 179 M$ en 12 meses sobre 507 M$ de patrimonio y apenas 23 M$ de inmovilizado; casi no necesita capital propio porque los clientes adelantan el pago."
+    },
+    {
+     "n": "Conversión en caja",
+     "s": 4,
+     "note": "Caja operativa de 555 M$ en 12 meses frente a 179 M$ de beneficio, pero buena parte son anticipos (627 M$) que se devuelven en obra cuando los proyectos avanzan."
+    },
+    {
+     "n": "Recurrencia de ingresos",
+     "s": 2,
+     "note": "Proyecto a proyecto: la cartera de 2.518 M$ da visibilidad de uno a tres años, pero hay que reponerla con contratos nuevos."
+    },
+    {
+     "n": "Diversificación",
+     "s": 2,
+     "note": "Cuatro clientes suman el 56% de las ventas del 2T27, Power es el 78% y ~80% de la cartera es gas."
+    },
+    {
+     "n": "Balance",
+     "s": 4,
+     "note": "Sin deuda y con 1.028 M$ de caja e inversiones; parte de esa caja son anticipos de clientes y sostiene la capacidad de afianzar obras."
+    }
+   ],
+   "tipo": "texto",
+   "porque": "Puntuaciones iniciales con las cifras del 10-Q y de data/AGX.json (ninguna se mueve más de un punto desde la plantilla).",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "business.phase",
+   "valor": 2,
+   "tipo": "texto",
+   "porque": "Fase de expansión: ingresos +56,5% en el 1S27 con la cartera de gas en plena obra.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "business.phaseNote",
+   "valor": "En expansión: tras años de 400–600 M$ de ventas, el auge de las centrales de gas la ha llevado a 1.188 M$ en 12 meses (+56,5% en el 1S27). El reto ahora es reponer la cartera, que baja (2.929 → 2.518 M$) porque se factura más rápido de lo que se firman contratos grandes.",
+   "tipo": "texto",
+   "porque": "Serie de ingresos de data/AGX.json y cartera del 10-Q.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "moat.width",
+   "valor": "Estrecho",
+   "tipo": "texto",
+   "porque": "Sin cambio frente a la plantilla: ventaja real de experiencia y balance, pero cada contrato se licita y no hay ingresos recurrentes.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "moat.trend",
+   "valor": "Estable",
+   "tipo": "texto",
+   "porque": "Sin cambio: la escasez de contratistas con experiencia la favorece, pero el ciclo de adjudicaciones es incierto.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "moat.note",
+   "valor": "La ventaja está en la experiencia y el balance. Construir un ciclo combinado de 1 GW a precio fijo exige historial, equipos de obra propios y capacidad para dar fianzas y garantías de la matriz; el 10-Q habla de un número limitado de contratistas EPC con experiencia, de turbinas con plazos de entrega muy largos y de escasez de mano de obra especializada. Gemma trabaja desde 1997 y en 2019 ya había entregado más de 15 GW. Su límite es la capacidad: unos 10–12 proyectos a la vez, y compite con grandes contratistas mundiales y nacionales que el 10-K no nombra.",
+   "tipo": "texto",
+   "porque": "10-Q (Market Outlook y Liquidez), 10-K (competencia) y web de Gemma.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "moat.sources",
+   "valor": [
+    {
+     "n": "Efecto red",
+     "s": 1,
+     "note": "No aplica: cada central se contrata por separado y el precio se negocia proyecto a proyecto.",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926035216/agx-20260131x10k.htm",
+     "f": "mar-2026",
+     "fu": "10-K AF26 · Item 1 (competencia)"
+    },
+    {
+     "n": "Costes de cambio",
+     "s": 2,
+     "note": "Una vez dada la orden de empezar, cambiar de contratista es inviable; entre proyectos el cliente vuelve a licitar. Gemma apoya a promotores desde la fase de desarrollo y varias de esas colaboraciones han acabado en el contrato EPC.",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+     "f": "sep-2026",
+     "fu": "10-Q 2T27 · Development Financing"
+    },
+    {
+     "n": "Activos intangibles",
+     "s": 3,
+     "note": "Historial: más de 15 GW entregados en EE. UU. (dato de 2019) y las dos primeras turbinas Siemens clase H de eje único instaladas en el país (2015).",
+     "u": "https://www.gemmapower.com/who-we-are/history",
+     "f": "dic-2026",
+     "fu": "gemmapower.com · Historia"
+    },
+    {
+     "n": "Ventaja de costes",
+     "s": 3,
+     "note": "Hace con personal propio la mayor parte de la obra y tiene gastos generales bajos (4,5% de las ventas en el 2T27).",
+     "u": "https://www.gemmapower.com/what-we-do",
+     "f": "dic-2026",
+     "fu": "gemmapower.com · What We Do"
+    },
+    {
+     "n": "Escala eficiente",
+     "s": 3,
+     "note": "Pocos contratistas EPC con experiencia, turbinas y transformadores con plazos largos y mano de obra escasa: un mercado con la oferta limitada. Su caja sostiene la capacidad de fianzas que exigen las obras grandes.",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+     "f": "sep-2026",
+     "fu": "10-Q 2T27 · Market Outlook"
+    }
+   ],
+   "tipo": "texto",
+   "porque": "Cada fuente con su respaldo oficial (SEC o web de Gemma).",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "moat.comps",
+   "valor": [
+    {
+     "n": "Grandes contratistas EPC mundiales y nacionales",
+     "threat": 4,
+     "note": "El 10-K cita empresas públicas y privadas grandes y bien capitalizadas, incluidas globales, como su competencia en Power (no las nombra)."
+    },
+    {
+     "n": "Constructoras regionales",
+     "threat": 2,
+     "note": "Compiten en obras menores de Power y en Industrial y Teledata."
+    },
+    {
+     "n": "Contratistas industriales y talleres de fabricación",
+     "threat": 3,
+     "note": "Rivales de The Roberts Company en montaje, mantenimiento y fabricación de depósitos, incluidos los de centros de datos."
+    },
+    {
+     "n": "Contratistas de redes (Dycom, MYR Group y similares)",
+     "threat": 2,
+     "note": "Mucho mayores en redes eléctricas y de telecomunicaciones (Dycom: 7.485 M$ de ventas en 12 meses, +44,7%); Teledata es solo el 2% de las ventas de Argan."
+    }
+   ],
+   "tipo": "texto",
+   "porque": "Tipos de competidor del 10-K, Item 1; cifra de Dycom de data/AGX.json → peers (10-Q del 24-nov-2026).",
+   "fuente": {
+    "t": "10-K ejercicio 2026 (a 31-ene-2026) · Item 1 y 1A",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926035216/agx-20260131x10k.htm",
+    "d": "26-mar-2026"
+   }
+  },
+  {
+   "campo": "growth.score",
+   "valor": 4,
+   "tipo": "texto",
+   "porque": "Sube un punto desde la plantilla: ingresos +56,5% en el 1S27 y +29% en 12 meses; no es 5 porque la cartera baja y no hay guía numérica.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "growth.scoreNote",
+   "valor": "Crecimiento muy fuerte mientras se construyen las cuatro centrales de gas de EE. UU. (1S27: +56,5%; Power +47,7% e Industrial +106%). La dirección espera ventas del ejercicio 2027 «significativamente» por encima de las del 2026, pero avisó de un 3T27 con poco crecimiento frente al 2T27. El crecimiento de 2028 en adelante depende de firmar nuevas centrales: la cartera ha bajado un 14% en seis meses.",
+   "tipo": "texto",
+   "porque": "10-Q (MD&A) y llamada del 2T27.",
+   "fuente": {
+    "t": "Transcripción de la llamada 2T27 (Earnings Whispers)",
+    "u": "https://www.earningswhispers.com/transcript/AGX/Q22027",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "growth.tam",
+   "valor": "Construcción de nueva generación eléctrica en EE. UU., Irlanda y Reino Unido. Según el 10-Q, la demanda de electricidad en EE. UU. está en máximos de 20 años por los centros de datos de IA, el coche eléctrico y la relocalización industrial, y las centrales que se cierran superan a las nuevas; los operadores de red piden más potencia gestionable y el gas seguirá siendo clave. La compañía no publica una cifra de mercado.",
+   "tipo": "hecho",
+   "porque": "10-Q, Market Outlook.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "growth.guidance",
+   "valor": "Sin guía numérica. En la llamada del 2T27 (2-sep-2026): ingresos del ejercicio 2027 «significativamente» por encima de los 945 M$ del 2026; poco crecimiento secuencial en el 3T27 porque el 2T27 adelantó obra; Industrial bajará desde el nivel del 2T27 el resto del año y su margen seguirá por debajo de lo normal uno o dos trimestres; la fábrica de Farmville aportará unos 10 M$ o más por trimestre más adelante; Teledata podría casi duplicar ventas frente al ejercicio 2026; y «un puñado» de nuevos proyectos en 7–15 meses. Nueva guía hoy, 3-dic, con el 3T27.",
+   "tipo": "hecho",
+   "porque": "Comentarios de la dirección en la llamada del 2T27.",
+   "fuente": {
+    "t": "Transcripción de la llamada 2T27 (Earnings Whispers)",
+    "u": "https://www.earningswhispers.com/transcript/AGX/Q22027",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "growth.drivers",
+   "valor": [
+    {
+     "n": "Ciclos combinados de gas en EE. UU.",
+     "impact": 5,
+     "h": "2026–2029",
+     "st": "en marcha",
+     "k": "4 centrales de gas en EE. UU. (más de 4,1 GW); Power +52,9% en el 2T27",
+     "peso": "Power: 78,4% de las ventas del 2T27",
+     "d": "Sandow Lakes (1,2 GW), 1,4 GW en Ward County y 860 MW en Texas, y un ciclo combinado de 700 MW, todos en subida de obra y con fin entre 2028 y 2029.",
+     "ev": "Ingresos y margen bruto de Power por trimestre (22,4% en el 2T27).",
+     "r": "Contratos a precio fijo: sobrecostes o retrasos de equipos recaen en Argan.",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm"
+    },
+    {
+     "n": "Nuevas adjudicaciones",
+     "impact": 4,
+     "h": "abr-2027 a dic-2027",
+     "st": "por confirmar",
+     "k": "Cartera 2.518 M$ (−14% en seis meses); «un puñado» de proyectos esperados en 7–15 meses",
+     "peso": "Decide las ventas de 2028 en adelante",
+     "d": "Muchas consultas de promotores, sobre todo para ciclos combinados y también ciclos simples. Los promotores aún cierran contratos de venta de energía, permisos, gas, turbinas y financiación.",
+     "ev": "Avisos para empezar (NTP) nuevos y cartera en cada trimestre.",
+     "r": "El calendario lo controlan los clientes; la dirección dijo que el siguiente contrato puede llegar en un trimestre o en un año.",
+     "u": "https://www.earningswhispers.com/transcript/AGX/Q22027"
+    },
+    {
+     "n": "Depósitos para centros de datos (Industrial)",
+     "impact": 3,
+     "h": "2027",
+     "st": "en marcha",
+     "k": "Contrato de ~125 M$ y ~2.000 depósitos; fábrica de Farmville prevista en el 3T27",
+     "peso": "Industrial: 19,8% de las ventas del 2T27",
+     "d": "Fabricación de depósitos a presión para almacenamiento térmico y refrigeración de centros de datos. La dirección espera más pedidos de ese cliente y +10 M$ o más por trimestre cuando arranque la fábrica.",
+     "ev": "Puesta en marcha de Farmville y cartera de Industrial (209,6 M$ a 31-jul-26).",
+     "r": "Margen de Industrial del 7,3% en el 2T27 por sobrecostes en otros proyectos.",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm"
+    },
+    {
+     "n": "Irlanda y Reino Unido (APC)",
+     "impact": 3,
+     "h": "2026–2028",
+     "st": "en marcha",
+     "k": "60,3 M$ en el 2T27 (23,5 M$ un año antes)",
+     "peso": "16% de las ventas del 2T27",
+     "d": "Central de biocombustible Tarbert (300 MW, fin a finales de 2027) y central de 170 MW en County Meath (fin en 2028).",
+     "ev": "Ventas en Irlanda y Reino Unido (10-Q, Nota 2).",
+     "r": "Pleito con EP en Reino Unido por un proyecto rescindido en 2024.",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm"
+    },
+    {
+     "n": "Teledata y compras pequeñas",
+     "impact": 1,
+     "h": "2027",
+     "st": "en marcha",
+     "k": "Teledata 6,6 M$ (+39,5%) en el 2T27; ValCor comprada por ~9,4 M$",
+     "peso": "1,8% de las ventas",
+     "d": "ValCor (Connecticut) amplía Teledata a Nueva Inglaterra y a clientes de defensa y aeroespacial.",
+     "ev": "Ventas de Teledata frente a ~20,6 M$ del ejercicio 2026.",
+     "r": "Margen y escala pequeños; no mueve el conjunto.",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm"
+    },
+    {
+     "n": "Rendimiento de la caja",
+     "impact": 2,
+     "h": "continuo",
+     "st": "en marcha",
+     "k": "8,8 M$ de intereses en el 2T27 (5,5 M$ un año antes)",
+     "peso": "13% del beneficio antes de impuestos del 2T27",
+     "d": "Más de 1.000 M$ invertidos en letras del Tesoro, depósitos y fondos monetarios.",
+     "ev": "Otros ingresos en la cuenta de resultados.",
+     "r": "Baja si caen los tipos de interés o si se consumen los anticipos.",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm"
+    }
+   ],
+   "tipo": "texto",
+   "porque": "Motores con el estado de cada proyecto del 10-Q y la llamada del 2T27.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "mgmt.call",
+   "valor": {
+    "periodEnd": "2026-07-31",
+    "q": "2T27 (trimestre a 31-jul-2026)",
+    "date": "2-sep-2026",
+    "doc": "Nota de resultados (8-K, Ex. 99.1) y llamada con analistas",
+    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104735/agx-20260902xex99d1.htm",
+    "nota": "Nota de prensa y llamada del 2-sep-2026 (transcripción de Earnings Whispers). Los resultados del 3T27 salen hoy, 3-dic-2026, tras el cierre (llamada a las 17:00 ET): no estaban publicados al preparar esta propuesta.",
+    "dir": [
+     "David Watson (CEO): trimestre récord con 384 M$ de ventas, 53 M$ de beneficio y 70 M$ de EBITDA ajustado.",
+     "Power creció un 53% hasta 301 M$ con margen bruto del 22%; tras el cierre terminó el último de los proyectos solares y de baterías del Medio Oeste.",
+     "Ve oportunidades en los tres segmentos y quiere «los proyectos adecuados, con los socios adecuados, en las geografías adecuadas»; es selectivo con las muchas consultas que recibe."
+    ],
+    "ret": [
+     "Cartera de 2.518 M$ frente a 2.929 M$ en enero: se facturaron 675 M$ en el semestre y entraron más de 260 M$ por ampliaciones y obras pequeñas, sin contratos grandes.",
+     "Industrial con margen bruto del 7,3% por peores estimaciones en un par de proyectos ajenos a centros de datos; seguirá bajo uno o dos trimestres.",
+     "El margen bruto consolidado baja (25% en el 4T26, 21% en el 1T27 y 19,3% en el 2T27) porque más ventas vienen de proyectos en fase temprana."
+    ],
+    "guia": [
+     "Ventas del ejercicio 2027 «significativamente» por encima de las del 2026 (945 M$); 3T27 con poco crecimiento frente al 2T27.",
+     "«Un puñado» de nuevos proyectos en los próximos 7–15 meses, sobre todo ciclos combinados.",
+     "Fábrica de Farmville terminada en el 3T27; +10 M$ o más por trimestre más adelante."
+    ],
+    "cap": [
+     "Sin deuda; caja e inversiones de 1.028 M$ y liquidez neta de 440 M$.",
+     "Dividendo de 0,50 $ por trimestre; autorización de recompra ampliada a 200 M$ (77,97 M$ pendientes a 31-jul-2026).",
+     "Compra de ValCor por ~9,4 M$ (8,0 M$ en efectivo) el 31-jul-2026."
+    ]
+   },
+   "tipo": "hecho",
+   "porque": "Resumen de la nota y la llamada del 2T27.",
+   "fuente": {
+    "t": "Transcripción de la llamada 2T27 (Earnings Whispers)",
+    "u": "https://www.earningswhispers.com/transcript/AGX/Q22027",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "mgmt.people",
+   "valor": [
+    {
+     "n": "David H. Watson",
+     "role": "Presidente y consejero delegado",
+     "since": "ago-2022",
+     "note": "En la compañía desde oct-2015. Vendió 11.873 acciones (~7,8 M$) el 15 y 16-jun-2026, fuera de plan 10b5-1."
+    },
+    {
+     "n": "Joshua S. Baugher",
+     "role": "Vicepresidente sénior, director financiero y tesorero",
+     "since": "sep-2024",
+     "note": ""
+    },
+    {
+     "n": "Charles E. Collins IV",
+     "role": "Consejero delegado de Gemma Power Systems y director ejecutivo de APC",
+     "since": "nov-2021",
+     "note": "Dirige APC desde sep-2024."
+    },
+    {
+     "n": "Sean Terrell",
+     "role": "Consejero delegado del segmento Industrial",
+     "since": "may-2025",
+     "note": ""
+    },
+    {
+     "n": "William F. Leimkuhler",
+     "role": "Presidente del consejo",
+     "since": "ago-2022",
+     "note": ""
+    },
+    {
+     "n": "William F. Griffin Jr.",
+     "role": "Consejero; cofundador de Gemma (1997)",
+     "since": "",
+     "note": "Fue consejero delegado de Gemma hasta 2019. Vendió 100.000 acciones entre el 12 y el 22-jun-2026 (~69,2 M$), fuera de plan 10b5-1."
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Cargos y fechas del proxy 2026 y de la web de Gemma; ventas de los formularios 4 (data/AGX.json → directivos).",
+   "fuente": {
+    "t": "DEF 14A 2026 (junta del 10-jun-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926045998/agx-20260610xdef14a.htm",
+    "d": "2026"
+   }
+  },
+  {
+   "campo": "mgmt.note",
+   "valor": "Equipo de casa: el CEO lleva en el grupo desde 2015 y el de Gemma, desde 2021, y el presidente del consejo es independiente. Gestión conservadora del capital: sin deuda, mucha caja para dar fianzas, dividendo creciente (de 0,375 a 0,50 $ por trimestre en 2025) y recompras moderadas. Punto a vigilar: entre el 12-jun y el 31-jul-2026, con la acción cerca de máximos, consejeros y directivos vendieron por ~87,6 M$ (100.000 acciones del cofundador de Gemma, William Griffin), ninguna dentro de un plan 10b5-1; desde entonces no hay compras.",
+   "tipo": "texto",
+   "porque": "Proxy 2026, 10-Q (Nota 13) y formularios 4 de data/AGX.json.",
+   "fuente": {
+    "t": "Formulario 4 de William F. Griffin Jr. (jun-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000138412326000004/0001384123-26-000004-index.htm",
+    "d": "jun-2026"
+   }
+  },
+  {
+   "campo": "mgmt.scores",
+   "valor": [
+    {
+     "n": "Alineación con el accionista",
+     "s": 3,
+     "note": "Consejeros y directivos tienen el 2,99%; ventas por ~87,6 M$ en jun–jul-2026 sin plan 10b5-1."
+    },
+    {
+     "n": "Asignación de capital",
+     "s": 3,
+     "note": "Prudente: sin deuda, dividendos y recompras moderadas, compras pequeñas. Mantiene mucha caja (necesaria para fianzas), con poco retorno para el accionista."
+    },
+    {
+     "n": "Credibilidad y ejecución",
+     "s": 4,
+     "note": "Power por encima del 22% de margen bruto tres trimestres seguidos y Trumbull y los proyectos solares terminados; Industrial falla en estimaciones."
+    },
+    {
+     "n": "Gobierno corporativo",
+     "s": 3,
+     "note": "Presidente del consejo independiente y una sola clase de acciones."
+    },
+    {
+     "n": "Transparencia",
+     "s": 3,
+     "note": "Detalla cada proyecto de la cartera y su fecha de fin, pero no da guía numérica ni nombra clientes."
+    }
+   ],
+   "tipo": "texto",
+   "porque": "Puntuaciones iniciales (ninguna se mueve más de un punto) con el proxy, el 10-Q y la llamada.",
+   "fuente": {
+    "t": "DEF 14A 2026 (junta del 10-jun-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926045998/agx-20260610xdef14a.htm",
+    "d": "2026"
+   }
+  },
+  {
+   "campo": "mgmt.alloc",
+   "valor": {
+    "label": "Uso de la caja 1S27 (feb–jul-2026, M$)",
+    "items": [
+     {
+      "n": "Liquidación de acciones a empleados (impuestos retenidos)",
+      "v": 28.1
+     },
+     {
+      "n": "Dividendos",
+      "v": 14.0
+     },
+     {
+      "n": "Recompras",
+      "v": 9.6
+     },
+     {
+      "n": "Compra de ValCor",
+      "v": 8.0
+     },
+     {
+      "n": "Capex",
+      "v": 7.7
+     }
+    ]
+   },
+   "tipo": "hecho",
+   "porque": "Estado de flujos de caja del 10-Q (seis meses a 31-jul-2026).",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "mgmt.vote",
+   "valor": {
+    "label": "Poder de voto (%)",
+    "items": [
+     {
+      "n": "BlackRock",
+      "v": 7.36
+     },
+     {
+      "n": "Vanguard",
+      "v": 6.64
+     },
+     {
+      "n": "Consejeros y directivos (11 personas)",
+      "v": 2.99
+     },
+     {
+      "n": "Resto de accionistas",
+      "v": 83.01
+     }
+    ]
+   },
+   "tipo": "hecho",
+   "porque": "Tabla de propiedad del proxy 2026; una sola clase de acciones (una acción, un voto).",
+   "fuente": {
+    "t": "DEF 14A 2026 (junta del 10-jun-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926045998/agx-20260610xdef14a.htm",
+    "d": "2026"
+   }
+  },
+  {
+   "campo": "risks",
+   "valor": [
+    {
+     "n": "Concentración en pocos clientes y proyectos",
+     "cat": "Comercial",
+     "p": 4,
+     "i": 4,
+     "note": "Cuatro clientes de Power sumaron el 56% de las ventas del 2T27 (15%, 15%, 13% y 13%); un retraso o una cancelación pesa mucho en las cuentas."
+    },
+    {
+     "n": "Reponer la cartera",
+     "cat": "Comercial",
+     "p": 3,
+     "i": 4,
+     "note": "Cartera de 2.518 M$ frente a 2.929 M$ en enero, sin contratos grandes nuevos en el semestre; la dirección espera «un puñado» en 7–15 meses pero no da fechas."
+    },
+    {
+     "n": "Sobrecostes en contratos a precio fijo",
+     "cat": "Operativo",
+     "p": 3,
+     "i": 4,
+     "note": "Casi todo es precio fijo y algunos contratos garantizan plazos y rendimiento con penalizaciones; Industrial ya cayó al 7,3% de margen bruto por peores estimaciones."
+    },
+    {
+     "n": "Ciclo de demanda eléctrica y centros de datos",
+     "cat": "Mercado",
+     "p": 3,
+     "i": 4,
+     "note": "El 10-Q cita moratorias a nuevos centros de datos en varios estados; un frenazo del gasto en IA retrasaría centrales (el 20-nov-2026 la acción cayó un 9,1% en una jornada de ventas en valores de energía para IA)."
+    },
+    {
+     "n": "Mano de obra especializada y capacidad",
+     "cat": "Operativo",
+     "p": 3,
+     "i": 3,
+     "note": "Compite por soldadores y personal de obra con centros de datos, semiconductores y GNL; puede llevar 10–12 proyectos a la vez."
+    },
+    {
+     "n": "Turbinas, equipos y aranceles",
+     "cat": "Operativo",
+     "p": 3,
+     "i": 3,
+     "note": "Plazos de entrega de turbinas y transformadores muy largos y aranceles al acero y aluminio: encarecen y retrasan obras."
+    },
+    {
+     "n": "Permisos, interconexión y gasoductos",
+     "cat": "Regulatorio",
+     "p": 3,
+     "i": 3,
+     "note": "Riesgo nuevo en el 10-K del ejercicio 2026: retrasos en permisos y conexiones a la red pueden aplazar proyectos y la cartera."
+    },
+    {
+     "n": "Pleito en Reino Unido (EP)",
+     "cat": "Legal",
+     "p": 2,
+     "i": 2,
+     "note": "Contrato rescindido en 2024; reclama el cobro de una carta de crédito de 9,8 M$ y 25,1 M$ facturables; EP ha presentado reconvención."
+    },
+    {
+     "n": "Fianzas y garantías de cumplimiento",
+     "cat": "Financiero",
+     "p": 2,
+     "i": 3,
+     "note": "~900 M$ de obligaciones afianzadas y 104,3 M$ de otras fianzas; si un proyecto fallara, Argan respondería con su caja."
+    }
+   ],
+   "tipo": "texto",
+   "porque": "Riesgos del 10-K del ejercicio 2026 (Item 1A, con los 10 nuevos de data/AGX.json → riesgos_10k) y cifras del 10-Q (Notas 8, 9 y 15).",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "verdict.summary",
+   "valor": "Argan es hoy uno de los pocos contratistas con experiencia para construir ciclos combinados de gas en EE. UU., y lo hace con márgenes altos para su sector, sin deuda y con más de 1.000 M$ en caja e inversiones. Las cuatro centrales de Texas y la de 700 MW sostienen las ventas hasta 2028–2029, y Farmville abre un negocio de depósitos para centros de datos. La duda está en el ritmo de nuevos contratos: la cartera baja, el margen se modera según los proyectos están en fase temprana e Industrial ha tenido sobrecostes. Los resultados del 3T27 (hoy, 3-dic) dirán si llegan nuevas adjudicaciones. Recomendación y precio de compra: los fija el usuario.",
+   "tipo": "texto",
+   "porque": "Lectura de conjunto con el 10-Q, la nota y la llamada del 2T27.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "verdict.bull",
+   "valor": [
+    "Pocos contratistas con experiencia en ciclos combinados y una demanda eléctrica en máximos de 20 años",
+    "Cuatro centrales de gas en EE. UU. (más de 4,1 GW) en plena obra hasta 2028–2029",
+    "Sin deuda, 1.028 M$ en caja e inversiones y anticipos de clientes que financian la obra",
+    "Margen bruto de Power por encima del 22% tres trimestres seguidos",
+    "Nuevo negocio de depósitos para centros de datos con la fábrica de Farmville",
+    "Dividendo de 2 $ al año y recompras con 78 M$ pendientes de autorización"
+   ],
+   "tipo": "texto",
+   "porque": "Hechos del 10-Q y la llamada del 2T27.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "verdict.bear",
+   "valor": [
+    "Cuatro clientes suman el 56% de las ventas: un retraso o una cancelación pesa mucho",
+    "La cartera baja (2.929 → 2.518 M$) sin contratos grandes nuevos en seis meses",
+    "Contratos a precio fijo: Industrial ya ha sufrido sobrecostes (margen del 7,3%)",
+    "Dependencia del ciclo de centrales de gas y del gasto en centros de datos (moratorias en varios estados)",
+    "La caja operativa de 12 meses está inflada por anticipos que se consumirán al avanzar las obras",
+    "Ventas de consejeros y directivos por ~87,6 M$ entre junio y julio de 2026, sin plan 10b5-1"
+   ],
+   "tipo": "texto",
+   "porque": "Riesgos con P×I ≥ 12 (concentración, cartera, precio fijo, ciclo de demanda) y hechos del 10-Q.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "verdict.watch",
+   "valor": [
+    "Nuevos avisos para empezar (NTP) y cartera en los resultados del 3T27 (3-dic-2026) y siguientes",
+    "Margen bruto de Power (≥22%) y vuelta de Industrial a márgenes normales",
+    "Puesta en marcha de Farmville y nuevos pedidos de depósitos para centros de datos",
+    "Pasivos por contratos (627 M$) y caja operativa cuando terminen las centrales",
+    "Moratorias a centros de datos y aranceles al acero y a los equipos",
+    "Liberación de la provisión de 10,3 M$ sobre créditos fiscales del Reino Unido (posible en 12 meses)"
+   ],
+   "tipo": "texto",
+   "porque": "Indicadores del 10-Q (Notas 2 y 11) y de la llamada.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "sources.ir",
+   "valor": "https://arganinc.com/investor-center-2/",
+   "tipo": "texto",
+   "porque": "Sección de inversores de la web oficial (la versión con «www» no abre desde aquí).",
+   "fuente": {
+    "t": "arganinc.com · Investor Center",
+    "u": "https://arganinc.com/investor-center-2/",
+    "d": "3-dic-2026"
+   }
+  },
+  {
+   "campo": "sources.docs",
+   "valor": [
+    {
+     "cat": "Resultados trimestrales",
+     "t": "Nota de resultados del 2T27 (8-K, Ex. 99.1)",
+     "d": "02-sep-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104735/agx-20260902xex99d1.htm"
+    },
+    {
+     "cat": "Formularios SEC",
+     "t": "10-Q del 2T27 (trimestre a 31-jul-2026)",
+     "d": "02-sep-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm"
+    },
+    {
+     "cat": "Formularios SEC",
+     "t": "10-K del ejercicio 2026 (a 31-ene-2026)",
+     "d": "26-mar-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926035216/agx-20260131x10k.htm"
+    },
+    {
+     "cat": "Formularios SEC",
+     "t": "Proxy (DEF 14A) de la junta de 2026",
+     "d": "2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926045998/agx-20260610xdef14a.htm"
+    },
+    {
+     "cat": "Transcripciones",
+     "t": "Llamada de resultados del 2T27 (Earnings Whispers)",
+     "d": "02-sep-2026",
+     "u": "https://www.earningswhispers.com/transcript/AGX/Q22027"
+    },
+    {
+     "cat": "Calendario",
+     "t": "Anuncio de la fecha de resultados del 3T27 (Business Wire, vía Finviz)",
+     "d": "19-nov-2026",
+     "u": "https://finviz.com/news/425233/argan-inc-to-announce-third-quarter-fiscal-2027-results-and-host-conference-call-on-thursday-december-3-2026"
+    },
+    {
+     "cat": "Web de la compañía",
+     "t": "Gemma Power Systems: servicios (EPC, mantenimiento, desarrollo)",
+     "d": "dic-2026",
+     "u": "https://www.gemmapower.com/what-we-do"
+    },
+    {
+     "cat": "Web de la compañía",
+     "t": "Gemma Power Systems: historia",
+     "d": "dic-2026",
+     "u": "https://www.gemmapower.com/who-we-are/history"
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Documentos oficiales usados en el alta.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "sources.news",
+   "valor": [
+    {
+     "t": "Piper Sandler Upgrades Argan to Neutral, Raises Price Target to $274 (25-nov-2026)",
+     "src": "Benzinga",
+     "u": "https://www.benzinga.com/news/26/11/63621139/piper-sandler-upgrades-argan-neutral-raises-price-target-274"
+    },
+    {
+     "t": "Why Argan (AGX) Stock Is Down 10.1% Today: JP Morgan Cut Its Target (24-nov-2026)",
+     "src": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/why-argan-agx-stock-down-170052528.html"
+    },
+    {
+     "t": "Argan: Backlog Uncertainty Warrants Caution (17-nov-2026)",
+     "src": "Seeking Alpha",
+     "u": "https://seekingalpha.com/article/4969017-argan-backlog-uncertainty-warrants-caution"
+    },
+    {
+     "t": "Argan: The Misunderstood Sell-Off (11-nov-2026)",
+     "src": "Seeking Alpha",
+     "u": "https://seekingalpha.com/article/4966332-argan-the-misunderstood-sell-off"
+    },
+    {
+     "t": "Why Argan Stock Swooned by Almost 8% Today (9-sep-2026)",
+     "src": "The Motley Fool",
+     "u": "https://www.fool.com/investing/2026/09/09/why-argan-stock-swooned-by-almost-8-today/"
+    },
+    {
+     "t": "AGX Falls 28.1% in a Month as Backlog and Margin Risks Come Into Focus (8-sep-2026)",
+     "src": "Nasdaq (Zacks)",
+     "u": "https://www.nasdaq.com/articles/agx-falls-281-month-backlog-and-margin-risks-come-focus"
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Noticias de la ventana con enlace al artículo original (no de Finnhub).",
+   "fuente": {
+    "t": "Nasdaq (Zacks), 8-sep-2026",
+    "u": "https://www.nasdaq.com/articles/agx-falls-281-month-backlog-and-margin-risks-come-focus",
+    "d": "8-sep-2026"
+   }
+  },
+  {
+   "campo": "social.pulse",
+   "valor": [
+    {
+     "p": "StockTwits",
+     "s": 0,
+     "note": "Tono dividido: 5 mensajes alcistas y 4 bajistas de 30 entre el 28-oct y el 2-dic (56% alcistas), antes de los resultados del 3-dic y tras caer desde los máximos de junio."
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Medición automática de StockTwits en data/AGX.json → redes (solo tono).",
+   "fuente": {
+    "t": "StockTwits (API pública), en data/AGX.json",
+    "u": "https://stocktwits.com/symbol/AGX",
+    "d": "2-dic-2026"
+   }
+  },
+  {
+   "campo": "social.pulseFuente",
+   "valor": "StockTwits (API pública), 2-dic-2026",
+   "tipo": "hecho",
+   "porque": "Origen de la medición de tono.",
+   "fuente": {
+    "t": "StockTwits (API pública), en data/AGX.json",
+    "u": "https://stocktwits.com/symbol/AGX",
+    "d": "2-dic-2026"
+   }
+  },
+  {
+   "campo": "meta.asOf",
+   "valor": "3-dic-2026",
+   "tipo": "hecho",
+   "porque": "Alta completa revisada con el último 10-Q y la última nota de resultados.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  },
+  {
+   "campo": "meta.repasoFondo",
+   "valor": "3-dic-2026",
+   "tipo": "hecho",
+   "porque": "Repaso a fondo de las 10 pestañas en el alta.",
+   "fuente": {
+    "t": "10-Q 2T27 (trimestre a 31-jul-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  }
+ ],
+ "avisos_resueltos": [
+  {
+   "codigo": "deuda_asumida_cero",
+   "nivel": "aviso",
+   "mensaje": "Deuda financiera: no hay ninguna etiqueta vigente; se asume 0.",
+   "comprobacion": "Argan no tiene deuda financiera: la Nota 7 del 10-Q dice que a 31-jul-2026 y a 31-ene-2026 no había nada dispuesto de la línea de crédito de 35 M$ con Bank of America (solo una carta de crédito de 0,5 M$), y la nota de resultados afirma «the Company had no debt». El pasivo de 894,1 M$ son proveedores (115,2 M$), gastos devengados (135,9 M$, con 10,9 M$ de arrendamientos), anticipos de clientes (627,0 M$), impuestos diferidos (3,1 M$) y otros no corrientes (13,0 M$). La deuda 0 es correcta.",
+   "fuente": {
+    "t": "10-Q 2T27 · Nota 7 (Financing Arrangements) y nota de resultados",
+    "u": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/agx-20260731x10q.htm",
+    "d": "2-sep-2026"
+   }
+  }
+ ]
+}
