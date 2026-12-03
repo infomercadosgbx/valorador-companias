@@ -407,7 +407,7 @@
    20.8,
    18.2,
    15.6,
-   13.0,
+   13,
    10.4
   ],
   "m1": 16.3,
@@ -418,7 +418,7 @@
   "capex": 6.7,
   "capex5": 4.5,
   "nwc": 5,
-  "tax": 15.0,
+  "tax": 15,
   "wacc": 9,
   "tg": 3,
   "exit": 12,
@@ -1392,17 +1392,16 @@
  ],
  "avisos_aprobados": [
   {
-   "id": "salto_raro.Ingresos #T#: +#% frente a #T# (mismo trimestre del año anterior; compañía estac",
+   "id": "salto_raro.Ingresos #T#: +#% frente a #T# Revisa el informe.",
    "fecha": "2026-12-03",
-   "nivel": "aviso",
-   "mensaje": "Ingresos 2T26: +168% frente a 2T25 (mismo trimestre del año anterior; compañía estacional). Revisa el informe.",
-   "por": "robot",
-   "comprobacion": "Crecimiento real, no error de etiqueta. Ingresos por contratos con clientes: 1.060,7 M$ en 2T26 frente a 396,3 M$ en 2T25 (+167,7%; total con arrendamientos 1.065,4 M$ según la nota del 3T26). Lo explica el producto: 935,4 M$ frente a 296,6 M$ (×3,2). El 10-Q del 3T26 atribuye la subida del producto (+198,2% en 9M26, 2.662,4 M$) a nuevas aceptaciones y entregas de contratos por la demanda de «tiempo hasta la electricidad» de grandes centros de datos; la tendencia sigue en el 3T26 (+138,1%), así que no es un pico aislado.",
-   "fuente": {
-    "t": "10-Q 3T26 (MD&A: Revenue) y nota de resultados 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
+   "nivel": "info",
+   "mensaje": "Ingresos 4T21: +71% frente a 3T21. Revisa el informe."
+  },
+  {
+   "id": "salto_raro.Ingresos #T#: -#% frente a #T# Revisa el informe.",
+   "fecha": "2026-12-03",
+   "nivel": "info",
+   "mensaje": "Ingresos 1T22: -42% frente a 4T21. Revisa el informe."
   }
  ]
 }
