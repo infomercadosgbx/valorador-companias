@@ -2,7 +2,6 @@
  "ticker": "BE",
  "creada": "2026-12-03",
  "alcance": "completa",
- "urgente": true,
  "motivo": "Alta de Bloom Energy",
  "informe_accn": "0001628280-26-066890",
  "resumen": "Alta completa de Bloom Energy con el 10-K 2025, el 10-Q y la nota del 3T26 (22-oct), la transcripción de la llamada (Motley Fool) y la web oficial (Oracle, Brookfield, centros de datos). Bloom vende pilas de combustible de óxido sólido para generar electricidad en el sitio y vive un hipercrecimiento por los centros de datos de IA: ingresos del 3T26 de 1.235,8 M$ (+138,1%), margen operativo del 18,2%, beneficio neto de 249,0 M$ y guía 2026 elevada por tercera vez a 4.400–4.600 M$ (+122%). El gran riesgo es la concentración (dos clientes, 43% y 26% de los ingresos del 3T26), seguido de permisos, financiación de los proyectos y una caja operativa negativa en el trimestre (−27,1 M$). ALARMA: la acción subió un +18,0% el 30-nov y un +18,1% el 1-dic porque Bloomberg (30-nov) informó de una solicitud de permiso de SpaceX, fechada el 13-nov, que prevé 4,3 GW de pilas de Bloom para un centro de IA en Starbase (Texas), con obras desde el 31-dic-2026. NO es un hecho oficial de Bloom: no hay 8-K ni nota de prensa (la última del 25-nov es de patrocinio) y ni Bloom ni SpaceX han confirmado un pedido; va solo a «Qué vigilar» y a los catalizadores como no confirmado. Otros movimientos ≥5% de los últimos 10 días: −15,3% el 20-nov (venta general de infraestructura de IA, sin noticia propia, Trefis), +18,1% el 23-nov (rebote de la IA tras la vuelta de Jensen Huang a Nvidia; Oracle dijo tener la financiación para su contrato con OpenAI, Motley Fool), −7,0% el 24-nov y +6,6% el 27-nov sin causa propia encontrada. Aviso «salto_raro» del 2T26 explicado (ventas de producto ×3,2). Sin ajustes posteriores (el 10-Q no recoge hechos posteriores). Gmail: 1 correo de Morningstar leído, sin relación. Sin fuente oficial para fecha de alta de Simon Edwards ni para el poder de voto (no se propone mgmt.vote). Consenso en manual/: 292,63 $ de media (182–351 $, 21 analistas, TipRanks, 1-dic-2026); Jefferies, mantener, de 242 a 227 $ (1-dic).\nPara tu DCF: ingresos 12 meses 3.811 M$ (2025: 2.002 M$), margen bruto 32,5%, operativo 14,9% y FCF 11,5% en 12 meses (3T26: 33,8% bruto y 18,2% operativo); guía 2026 de 4.400–4.600 M$ (+122%), beneficio operativo no GAAP 960–1.030 M$ (~22%) y BPA no GAAP 3,10–3,40 $; capex 9M26 231 M$; acciones 295,7 M (324,3 M diluidas); consenso 292,63 $.",
@@ -62,131 +61,6 @@
  ],
  "cambios": [
   {
-   "campo": "meta.sector",
-   "valor": "Equipos eléctricos · generación eléctrica en el sitio (pilas de combustible)",
-   "tipo": "hecho",
-   "porque": "SIC 3620 (Electrical Industrial Apparatus) y descripción del negocio del 10-Q.",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "meta.hq",
-   "valor": "San José, California",
-   "tipo": "hecho",
-   "porque": "Sede según la nota de resultados (San Jose, Calif.).",
-   "fuente": {
-    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "meta.founded",
-   "valor": "2001",
-   "tipo": "hecho",
-   "porque": "KR Sridhar cofundó Ion America en 2001, que después pasó a ser Bloom Energy.",
-   "fuente": {
-    "t": "bloomenergy.com · KR Sridhar",
-    "u": "https://www.bloomenergy.com/team/board-kr-sridhar/",
-    "d": "dic-2026"
-   }
-  },
-  {
-   "campo": "meta.employees",
-   "valor": "2.214 (dic-25)",
-   "tipo": "hecho",
-   "porque": "10-K 2025, Item 1: 2.214 empleados a tiempo completo (1.752 en EE. UU., 395 en India).",
-   "fuente": {
-    "t": "10-K 2025",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
-    "d": "9-feb-2026"
-   }
-  },
-  {
-   "campo": "meta.nextEarnings",
-   "valor": "3-feb-2027",
-   "tipo": "hecho",
-   "porque": "Fecha estimada del calendario de resultados (data/BE.json → resultados_previstos, Finnhub); la compañía aún no la ha anunciado.",
-   "fuente": {
-    "t": "data/BE.json · resultados previstos (Finnhub)",
-    "u": "https://finnhub.io/docs/api/earnings-calendar",
-    "d": "2-dic-2026"
-   }
-  },
-  {
-   "campo": "overview.thesis",
-   "valor": "Bloom fabrica pilas de combustible de óxido sólido que dan electricidad en el propio emplazamiento en semanas, no en años: la falta de red para los centros de datos de IA ha disparado sus ventas (+138% en el 3T26; guía 2026 de +122%) y ya gana dinero. El riesgo principal es la concentración: dos clientes suman el 69% de los ingresos del trimestre, y la demanda depende del ritmo de inversión en IA, de los permisos y de la financiación de los proyectos.",
-   "tipo": "texto",
-   "porque": "Tesis de alta con la nota y el 10-Q del 3T26 (sin precio de la acción).",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "overview.summary",
-   "valor": "Fabrica en EE. UU. (Fremont, California, y Delaware) el Bloom Energy Server, una pila de combustible de óxido sólido que convierte gas natural, biogás o hidrógeno en electricidad sin combustión, y el electrolizador Bloom Electrolyzer para producir hidrógeno.\nVende sobre todo equipos (87% de los ingresos del 3T26), más instalación, mantenimiento de la flota y algo de venta de electricidad. Sus clientes son centros de datos (Oracle, AEP, Brookfield, Equinix, CoreWeave), industria y comercio, y eléctricas; casi todo se vende en compra directa (99%).",
-   "tipo": "hecho",
-   "porque": "Descripción del 10-Q (MD&A: Overview y Purchase Alternatives), cifras de la nota y clientes de bloomenergy.com.",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "overview.keyFacts",
-   "valor": [
-    {
-     "k": "Ingresos 3T26",
-     "v": "1.235,8 M$ (+138,1%); producto 1.073,6 M$ (+179,4%)"
-    },
-    {
-     "k": "Ingresos últimos 12 meses",
-     "v": "3.811 M$ (2025: 2.002 M$)"
-    },
-    {
-     "k": "Margen bruto 3T26",
-     "v": "33,8% (+453 pb); no GAAP 34,5%"
-    },
-    {
-     "k": "Beneficio operativo 3T26",
-     "v": "225,4 M$ (18,2% de margen); no GAAP 285,7 M$ (23,1%)"
-    },
-    {
-     "k": "Beneficio neto 3T26",
-     "v": "249,0 M$ (atribuible 250,3 M$; BPA diluido 0,78 $)"
-    },
-    {
-     "k": "Caja operativa / capex 9M26",
-     "v": "272,9 M$ / 231,3 M$ (3T26: −27,1 M$ / 153,5 M$)"
-    },
-    {
-     "k": "Guía 2026",
-     "v": "Ingresos 4.400–4.600 M$ (+122% en el punto medio); beneficio operativo no GAAP 960–1.030 M$"
-    },
-    {
-     "k": "Caja / deuda (sep-26)",
-     "v": "2.486,7 M$ / 2.479,4 M$ (casi todo, bonos convertibles al 0% con vencimiento en 2030)"
-    },
-    {
-     "k": "Concentración 3T26",
-     "v": "Dos clientes: 43% y 26% de los ingresos"
-    }
-   ],
-   "tipo": "hecho",
-   "porque": "Cifras de data/BE.json (SEC) y de la nota de resultados del 3T26.",
-   "fuente": {
-    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
    "campo": "overview.catalysts",
    "valor": [
     {
@@ -216,29 +90,13 @@
     "t": "10-Q 3T26",
     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
     "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "business.model",
-   "valor": "Vende el Bloom Energy Server: módulos de pilas de combustible de óxido sólido que se instalan junto al cliente y producen electricidad continua a partir de gas natural, biogás o hidrógeno, sin combustión. Bloom fabrica, entrega y pone en marcha; la instalación la hacen cada vez más contratistas certificados (modelo «solo consultoría» en grandes emplazamientos). Cobra por el equipo cuando el cliente lo acepta (87% de los ingresos del 3T26), por la instalación (7%), por contratos de mantenimiento de largo plazo (5%) y por venta de electricidad (1%). El 99% de los ingresos del 3T26 fue compra directa (incluye PPA de terceros y canales internacionales). Ofrece salida en corriente continua para centros de datos de 800 V y se puede reubicar.",
-   "tipo": "hecho",
-   "porque": "10-Q 3T26 (MD&A: Overview, Installation, Purchase Alternatives) y bloomenergy.com · Data Center Power.",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "business.customers",
-   "valor": "Centros de datos de IA (hiperescala, neoclouds y colocation), industria y comercio, y eléctricas. Muy concentrado: en el 3T26 dos clientes suman el 43% y el 26% de los ingresos (el segundo es parte vinculada); en 9M26, el 43% y el 23%. «Cliente» puede ser un vehículo de financiación del proyecto (marco con Brookfield) y no el usuario final. EE. UU. supone el 97% de los ingresos del 3T26.",
-   "tipo": "hecho",
-   "porque": "10-Q 3T26, Nota 1 (Concentration of Risk).",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "No cuadra: la fecha «2027» de la liberación de la provisión fiscal no está en el 10-Q (solo «periodos futuros») y el inicio de obras de SpaceX «31-dic-2026» no aparece en ninguna fuente localizable."
+   },
+   "fallo_verificacion": "No cuadra: la fecha «2027» de la liberación de la provisión fiscal no está en el 10-Q (solo «periodos futuros») y el inicio de obras de SpaceX «31-dic-2026» no aparece en ninguna fuente localizable.",
+   "procesado": "2026-12-03"
   },
   {
    "campo": "business.customerTypes",
@@ -285,7 +143,13 @@
     "t": "10-Q 3T26",
     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
     "d": "22-oct-2026"
-   }
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "No cuadra: «Brookfield prevé hasta 5.000 M$ en cinco años»: ni su nota de prensa ni el 10-Q dan el plazo de cinco años (el resto de entradas sí cuadra)."
+   },
+   "fallo_verificacion": "No cuadra: «Brookfield prevé hasta 5.000 M$ en cinco años»: ni su nota de prensa ni el 10-Q dan el plazo de cinco años (el resto de entradas sí cuadra).",
+   "procesado": "2026-12-03"
   },
   {
    "campo": "business.clients",
@@ -357,35 +221,13 @@
     "t": "10-Q 3T26",
     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
     "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "business.segments",
-   "valor": [
-    {
-     "n": "Producto",
-     "v": 1073.6
-    },
-    {
-     "n": "Instalación",
-     "v": 84.9
-    },
-    {
-     "n": "Servicio",
-     "v": 67.6
-    },
-    {
-     "n": "Electricidad",
-     "v": 9.8
-    }
-   ],
-   "tipo": "hecho",
-   "porque": "Ingresos del 3T26 por tipo (10-Q, Nota 3; Electricidad incluye 4,8 M$ de contratos con arrendamiento).",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "No localizable: Nebius 300 MW en Nueva Jersey con primer bloque casi listo en oct-26 (llamada) no aparece en ninguna fuente accesible (resto de cifras cuadra con 10-Q)."
+   },
+   "fallo_verificacion": "No localizable: Nebius 300 MW en Nueva Jersey con primer bloque casi listo en oct-26 (llamada) no aparece en ninguna fuente accesible (resto de cifras cuadra con 10-Q).",
+   "procesado": "2026-12-03"
   },
   {
    "campo": "business.segNote",
@@ -396,217 +238,13 @@
     "t": "10-Q 3T26",
     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
     "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "business.quality",
-   "valor": [
-    {
-     "n": "Márgenes",
-     "s": 3,
-     "note": "Bruto 33,8% y operativo 18,2% en el 3T26 (12 meses: 32,5% y 14,9%); la instalación pierde dinero (−5%)."
-    },
-    {
-     "n": "Retorno sobre capital",
-     "s": 3,
-     "note": "Beneficio neto de 521,5 M$ en 9M26 sobre 1.932,9 M$ de patrimonio, pero arrastra 3.470,7 M$ de pérdidas acumuladas; apenas paga impuestos por las pérdidas pasadas."
-    },
-    {
-     "n": "Conversión en caja",
-     "s": 2,
-     "note": "Caja operativa de 272,9 M$ en 9M26 frente a 521,5 M$ de beneficio; en el 3T26 fue −27,1 M$ por 430,3 M$ más de activos contractuales. FCF de 9M26 de ~42 M$."
-    },
-    {
-     "n": "Recurrencia de ingresos",
-     "s": 2,
-     "note": "El 87% es venta de equipos, que depende de aceptaciones de proyectos; servicio (5,5%) y electricidad son recurrentes."
-    },
-    {
-     "n": "Diversificación",
-     "s": 1,
-     "note": "Dos clientes suman el 69% de los ingresos del 3T26; EE. UU. es el 97%."
-    },
-    {
-     "n": "Balance",
-     "s": 4,
-     "note": "Caja de 2.486,7 M$ frente a 2.479,4 M$ de deuda, casi toda en convertibles al 0% hasta nov-2030; línea de crédito de 510 M$ sin usar."
-    }
-   ],
-   "tipo": "texto",
-   "porque": "Puntuaciones a partir de data/BE.json y del 10-Q del 3T26.",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "business.phase",
-   "valor": 1,
-   "tipo": "texto",
-   "porque": "Hipercrecimiento: +138% en el 3T26 y guía de +122% en 2026.",
-   "fuente": {
-    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "business.phaseNote",
-   "valor": "En hipercrecimiento por la demanda de electricidad de los centros de datos de IA: ingresos +138,1% en el 3T26 y guía 2026 de +122%, tras pasar a beneficio operativo en 2024. Invierte en capacidad (capex de 231 M$ en 9M26, unas cuatro veces el de 2025) y el capital circulante absorbe buena parte del beneficio.",
-   "tipo": "texto",
-   "porque": "Nota de resultados, 10-Q y llamada del 3T26.",
-   "fuente": {
-    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "moat.width",
-   "valor": "Estrecho",
-   "tipo": "texto",
-   "porque": "Tecnología propia y velocidad de entrega con contratos de varios GW, pero con competidores de turbinas y motores y pocos clientes.",
-   "fuente": {
-    "t": "10-K 2025",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
-    "d": "9-feb-2026"
-   }
-  },
-  {
-   "campo": "moat.trend",
-   "valor": "Mejorando",
-   "tipo": "texto",
-   "porque": "Acuerdos marco de varios GW (Oracle, AEP, Brookfield) y margen bruto del producto al alza (38% en el 3T26 frente a 35%).",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "moat.note",
-   "valor": "Su ventaja es técnica y de plazo: una pila de óxido sólido propia (380 patentes activas en EE. UU. y 252 fuera) que se fabrica en serie y entrega electricidad en el sitio en semanas (55 días a Oracle) cuando la red tarda años. Eso le ha dado contratos marco de varios GW con Oracle, AEP y Brookfield. El foso es estrecho: compite con turbinas, motores de gas y otras tecnologías, y sus clientes pueden cambiar de proveedor en el siguiente proyecto.",
-   "tipo": "texto",
-   "porque": "10-K 2025 (patentes y competencia) y nota de Oracle de abr-26.",
-   "fuente": {
-    "t": "10-K 2025",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
-    "d": "9-feb-2026"
-   }
-  },
-  {
-   "campo": "moat.sources",
-   "valor": [
-    {
-     "n": "Activos intangibles",
-     "s": 3,
-     "note": "Tecnología de óxido sólido propia: 380 patentes activas y 183 solicitudes en EE. UU.; 252 patentes y 416 solicitudes fuera.",
-     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
-     "f": "feb-2026",
-     "fu": "10-K 2025 · Item 1"
-    },
-    {
-     "n": "Ventaja de costes",
-     "s": 3,
-     "note": "Velocidad de entrega: sistema operativo para Oracle en 55 días frente a 90 previstos; la red tarda años.",
-     "u": "https://www.bloomenergy.com/news/bloom-energy-and-oracle-expand-strategic-partnership-to-deploy-up-to-2-8-gw-to-accelerate-ai-infrastructure-build-out/",
-     "f": "abr-2026",
-     "fu": "bloomenergy.com · Oracle 2,8 GW"
-    },
-    {
-     "n": "Escala eficiente",
-     "s": 3,
-     "note": "Fábricas en Fremont y Delaware en ampliación por tramos; capex de 231 M$ en 9M26 y menos coste de material, mano de obra y gastos generales por la automatización.",
-     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-     "f": "oct-2026",
-     "fu": "10-Q 3T26 · MD&A"
-    },
-    {
-     "n": "Costes de cambio",
-     "s": 2,
-     "note": "Contratos de mantenimiento de la flota de hasta 25 años, pero cada nuevo proyecto se vuelve a licitar.",
-     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-     "f": "oct-2026",
-     "fu": "10-Q 3T26 · Nota 3"
-    },
-    {
-     "n": "Efecto red",
-     "s": 1,
-     "note": "No aplica: es un fabricante de equipos."
-    }
-   ],
-   "tipo": "texto",
-   "porque": "Fuentes de ventaja con su documento oficial.",
-   "fuente": {
-    "t": "10-K 2025",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
-    "d": "9-feb-2026"
-   }
-  },
-  {
-   "campo": "moat.comps",
-   "valor": [
-    {
-     "n": "Turbinas de gas pequeñas y ciclos combinados",
-     "threat": 4,
-     "note": "Principal alternativa para grandes centros de datos (p. ej., las turbinas de la solicitud de SpaceX en Texas); el 10-K las cita como competencia directa."
-    },
-    {
-     "n": "Motores alternativos de gas",
-     "threat": 3,
-     "note": "Generación en el sitio barata y conocida; el 10-K los cita como competencia."
-    },
-    {
-     "n": "Red eléctrica y eléctricas",
-     "threat": 3,
-     "note": "Si la conexión a la red se acelera, la ventaja de plazo de Bloom pierde valor."
-    },
-    {
-     "n": "Solar y eólica con baterías",
-     "threat": 2,
-     "note": "Más baratas por MWh, pero sin suministro continuo sin almacenamiento grande."
-    },
-    {
-     "n": "Pequeños reactores nucleares (SMR)",
-     "threat": 2,
-     "note": "Competencia a largo plazo para la carga continua; el 10-K los incluye entre sus competidores."
-    },
-    {
-     "n": "Otras pilas de combustible (PEM, carbonato fundido, ácido fosfórico)",
-     "threat": 2,
-     "note": "Mismas ventajas de emisiones; el 10-K las cita como competencia."
-    }
-   ],
-   "tipo": "texto",
-   "porque": "Categorías de competidores del 10-K 2025 (Item 1, Competition).",
-   "fuente": {
-    "t": "10-K 2025",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
-    "d": "9-feb-2026"
-   }
-  },
-  {
-   "campo": "growth.score",
-   "valor": 4.5,
-   "tipo": "texto",
-   "porque": "Ingresos +138% en el 3T26 y guía 2026 de +122%, con margen operativo en alza; la nota no llega a 5 por la concentración y la falta de guía 2027. (Sube más de un punto desde la plantilla: lo decide el usuario).",
-   "fuente": {
-    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "growth.scoreNote",
-   "valor": "Crece a más del doble: +138,1% en el 3T26 y guía 2026 de 4.400–4.600 M$ (+122% en el punto medio), elevada por tercera vez en el año. Lo empujan los centros de datos de IA (Oracle, Brookfield, AEP, neoclouds). Frenos: dos clientes suman el 69% de los ingresos, permisos y financiación de los proyectos, y aún no hay guía para 2027.",
-   "tipo": "texto",
-   "porque": "Nota y llamada del 3T26.",
-   "fuente": {
-    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
-    "d": "22-oct-2026"
-   }
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "No cuadra: el 10-Q atribuye la caída de electricidad en 9M sobre todo a la liquidación única de un contrato en 2025, y solo en el 3T al cierre y repotenciación de sitios; el texto da solo esta última causa."
+   },
+   "fallo_verificacion": "No cuadra: el 10-Q atribuye la caída de electricidad en 9M sobre todo a la liquidación única de un contrato en 2025, y solo en el 3T al cierre y repotenciación de sitios; el texto da solo esta última causa.",
+   "procesado": "2026-12-03"
   },
   {
    "campo": "growth.tam",
@@ -617,7 +255,13 @@
     "t": "bloomenergy.com · Brookfield 5.000 M$",
     "u": "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership/",
     "d": "13-oct-2025"
-   }
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "No localizable: el 35% en 2035 (encuesta) no aparece en la fuente citada ni en resúmenes de la llamada (el 25% en 2030, los 100 GW y la flota de 1,5 GW sí cuadran)."
+   },
+   "fallo_verificacion": "No localizable: el 35% en 2035 (encuesta) no aparece en la fuente citada ni en resúmenes de la llamada (el 25% en 2030, los 100 GW y la flota de 1,5 GW sí cuadran).",
+   "procesado": "2026-12-03"
   },
   {
    "campo": "growth.guidance",
@@ -628,7 +272,13 @@
     "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
     "d": "22-oct-2026"
-   }
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "No localizable: el comentario del director financiero sobre unas pocas entregas cerca del fin de año no aparece en fuentes accesibles, y el 32% de guía inicial solo en un resumen secundario de la llamada (resto cuadra con la nota)."
+   },
+   "fallo_verificacion": "No localizable: el comentario del director financiero sobre unas pocas entregas cerca del fin de año no aparece en fuentes accesibles, y el 32% de guía inicial solo en un resumen secundario de la llamada (resto cuadra con la nota).",
+   "procesado": "2026-12-03"
   },
   {
    "campo": "growth.drivers",
@@ -707,7 +357,13 @@
     "t": "10-Q 3T26",
     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
     "d": "22-oct-2026"
-   }
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "No cuadra: «hasta 5.000 M$ en cinco años» sin plazo en las fuentes y Nebius 300 MW no localizado (el resto cuadra)."
+   },
+   "fallo_verificacion": "No cuadra: «hasta 5.000 M$ en cinco años» sin plazo en las fuentes y Nebius 300 MW no localizado (el resto cuadra).",
+   "procesado": "2026-12-03"
   },
   {
    "campo": "mgmt.call",
@@ -743,292 +399,13 @@
     "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
     "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "mgmt.people",
-   "valor": [
-    {
-     "n": "KR Sridhar",
-     "role": "Fundador, presidente y consejero delegado",
-     "since": "2001",
-     "note": "Cofundó Ion America (hoy Bloom) en 2001; antes dirigió el Space Technologies Laboratory de la Universidad de Arizona y trabajó para el programa Mars de la NASA."
-    },
-    {
-     "n": "Simon Edwards",
-     "role": "Director financiero",
-     "since": "",
-     "note": "Firma el 10-Q del 3T26 como director financiero."
-    },
-    {
-     "n": "Aman Joshi",
-     "role": "Director comercial",
-     "since": "",
-     "note": "Vendió acciones de forma periódica en 2026; la del 16-nov, fuera de plan 10b5-1."
-    },
-    {
-     "n": "Satish Chitoori",
-     "role": "Director de operaciones",
-     "since": "",
-     "note": "Adoptó un plan de venta 10b5-1 el 31-ago-2026 (hasta 10.000 acciones; 10-Q, Item 5)."
-    },
-    {
-     "n": "Maciej Kurzymski",
-     "role": "Director de contabilidad",
-     "since": "",
-     "note": "Firma el 10-Q del 3T26."
-    }
-   ],
-   "tipo": "hecho",
-   "porque": "Firmas del 10-Q, formularios 4 (data/BE.json → directivos) y web de la compañía.",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "mgmt.note",
-   "valor": "Fundador al frente desde 2001 y presidente a la vez. Desde el 2-jun-2026 los directivos han hecho 22 ventas en mercado por 48,2 M$ (44,5 M$ con plan 10b5-1) y ninguna compra; la mayor, del consejero John Chambers (55.000 acciones a 297,69 $, operación del 28-may presentada el 3-jun). Sridhar donó 300.000 acciones el 31-ago y conserva unos 2,28 M. La remuneración en acciones sube con fuerza (173,5 M$ en 9M26, +72,6%). Desde mayo de 2026 hay una sola clase de acciones.",
-   "tipo": "texto",
-   "porque": "Formularios 4 (data/BE.json → directivos) y 10-Q del 3T26 (remuneración en acciones y nota 2 del balance sobre la clase única de acciones).",
-   "fuente": {
-    "t": "SEC · formularios 4 (data/BE.json)",
-    "u": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1664703&type=4&dateb=&owner=include&count=40",
-    "d": "17-nov-2026"
-   }
-  },
-  {
-   "campo": "mgmt.scores",
-   "valor": [
-    {
-     "n": "Alineación con el accionista",
-     "s": 3,
-     "note": "Fundador al mando, pero ventas continuas de directivos (48,2 M$ desde jun-26) y remuneración en acciones de 173,5 M$ en 9M26."
-    },
-    {
-     "n": "Asignación de capital",
-     "s": 4,
-     "note": "Refinanció la deuda con 2.500 M$ de convertibles al 0% y amplía capacidad por tramos según la demanda."
-    },
-    {
-     "n": "Credibilidad y ejecución",
-     "s": 4,
-     "note": "Ha subido la guía de 2026 tres veces y ha batido el BPA estimado en los últimos cuatro trimestres."
-    },
-    {
-     "n": "Gobierno corporativo",
-     "s": 3,
-     "note": "El fundador es presidente y consejero delegado; desde may-26, una sola clase de acciones."
-    },
-    {
-     "n": "Transparencia",
-     "s": 3,
-     "note": "Explica la concentración y los riesgos de permisos y financiación, pero no da la cifra de cartera de pedidos."
-    }
-   ],
-   "tipo": "texto",
-   "porque": "Puntuaciones con el 10-Q, la nota, la llamada y los formularios 4.",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "mgmt.alloc",
-   "valor": {
-    "label": "Uso de la caja, 9M26 (M$)",
-    "items": [
-     {
-      "n": "Capex",
-      "v": 231
-     },
-     {
-      "n": "Recompras",
-      "v": 0
-     },
-     {
-      "n": "Dividendos (filial)",
-      "v": 1
-     },
-     {
-      "n": "Amortización de deuda y obligaciones",
-      "v": 19
-     }
-    ]
    },
-   "tipo": "hecho",
-   "porque": "10-Q 3T26 (Cash Flow Analysis): capex 231,3 M$, dividendos 0,9 M$, devolución de obligaciones de financiación 17,2 M$ y deuda 1,3 M$; sin recompras.",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "risks",
-   "valor": [
-    {
-     "n": "Concentración de clientes",
-     "cat": "Operativo",
-     "p": 4,
-     "i": 4,
-     "note": "Dos clientes suman el 43% y el 26% de los ingresos del 3T26 (el segundo, parte vinculada) y el 70% de las cuentas por cobrar está en tres."
-    },
-    {
-     "n": "Frenazo de la inversión en IA",
-     "cat": "Mercado",
-     "p": 3,
-     "i": 5,
-     "note": "Riesgo nuevo del 10-K 2025: la mezcla de clientes de IA crece; una desaceleración real o percibida de la IA reduciría pedidos. El 20-nov-2026 la acción cayó un 15% en una venta general de valores de infraestructura de IA, sin noticia propia."
-    },
-    {
-     "n": "Oposición a los centros de datos y permisos",
-     "cat": "Regulación",
-     "p": 4,
-     "i": 4,
-     "note": "Moratoria de Nueva York (jul-26) y medidas similares en otros estados; incluso proyectos con pilas de Bloom sufren retrasos en permisos de aire, que retrasan la venta al financiador."
-    },
-    {
-     "n": "Financiación de los centros de datos",
-     "cat": "Financiero",
-     "p": 3,
-     "i": 4,
-     "note": "Hiperescala, neoclouds y colocation se endeudan más y se ven con más riesgo de crédito: proyectos cancelados o presión sobre precios (10-Q)."
-    },
-    {
-     "n": "Competencia de turbinas, motores y otras tecnologías",
-     "cat": "Competencia",
-     "p": 3,
-     "i": 4,
-     "note": "Turbinas pequeñas, ciclos combinados, motores de gas, renovables con baterías, SMR y otras pilas (10-K)."
-    },
-    {
-     "n": "Dilución por convertibles y remuneración en acciones",
-     "cat": "Financiero",
-     "p": 4,
-     "i": 3,
-     "note": "Los bonos al 0% de 2030 (2.500 M$) convierten a 194,97 $ por acción: hasta 19,55 M de acciones nuevas; la remuneración en acciones fue de 173,5 M$ en 9M26."
-    },
-    {
-     "n": "Caja atada en capital circulante",
-     "cat": "Financiero",
-     "p": 3,
-     "i": 3,
-     "note": "Activos contractuales de 858,6 M$ y existencias de 927,7 M$ en sep-26; caja operativa de −27,1 M$ en el 3T26."
-    },
-    {
-     "n": "Aranceles, materias primas y fletes",
-     "cat": "Operativo",
-     "p": 3,
-     "i": 3,
-     "note": "Aranceles del 10–12,5% desde jul-26, acero y aluminio aparte, y fletes encarecidos por Oriente Medio; recuperó 37,2 M$ de aranceles IEEPA."
-    },
-    {
-     "n": "Incentivos fiscales (ITC)",
-     "cat": "Regulación",
-     "p": 2,
-     "i": 3,
-     "note": "La financiación de los proyectos depende de los créditos fiscales a la inversión de la OBBBA y de su desarrollo normativo."
-    },
-    {
-     "n": "Garantías de rendimiento de la flota",
-     "cat": "Operativo",
-     "p": 2,
-     "i": 3,
-     "note": "Pagos potenciales restantes de 466,1 M$ (tope 847,2 M$); pagó 21,3 M$ en 9M26 por degradación."
-    },
-    {
-     "n": "Informes bajistas",
-     "cat": "Mercado",
-     "p": 2,
-     "i": 2,
-     "note": "Un vendedor en corto publicó el 8-jul-2026 un informe sobre su cadena de suministro; Bloom rechazó sus conclusiones."
-    }
-   ],
-   "tipo": "texto",
-   "porque": "Riesgos del 10-K 2025 (Item 1A; data/BE.json → riesgos_10k) y del MD&A y notas del 10-Q del 3T26.",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "verdict.summary",
-   "valor": "Bloom ha pasado de perder dinero a ganar 521,5 M$ en nueve meses porque vende lo que más escasea a los centros de datos de IA: electricidad disponible en semanas. La guía de 2026 (+122%) y los acuerdos de varios GW con Oracle, Brookfield y AEP dan visibilidad, y el balance está tranquilo (caja ≈ deuda, convertibles al 0% hasta 2030). En contra pesan la concentración extrema (dos clientes, 69% de los ingresos), la dependencia del ciclo de inversión en IA, los permisos y la financiación de los proyectos, y una caja operativa que no sigue al beneficio. El supuesto pedido de SpaceX (4,3 GW) no está confirmado.",
-   "tipo": "texto",
-   "porque": "Lectura de conjunto con el 10-Q, la nota y la llamada del 3T26.",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "verdict.bull",
-   "valor": [
-    "Ingresos +138% en el 3T26 y guía 2026 de +122%, elevada tres veces",
-    "Acuerdos marco de varios GW: Oracle (hasta 2,8 GW), AEP (hasta 1 GW) y Brookfield (hasta 5.000 M$)",
-    "Ya es rentable: margen operativo del 18,2% en el 3T26 y margen bruto del producto del 38%",
-    "Caja de 2.486,7 M$ y deuda casi toda al 0% hasta 2030",
-    "Entrega en semanas (55 días a Oracle) cuando la red tarda años"
-   ],
-   "tipo": "texto",
-   "porque": "Hechos de la nota, el 10-Q y las notas de prensa.",
-   "fuente": {
-    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "verdict.bear",
-   "valor": [
-    "Dos clientes suman el 69% de los ingresos del 3T26",
-    "Depende del ritmo de inversión en IA: el 20-nov cayó un 15% en una venta general del sector",
-    "Financiación más difícil para hiperescala, neoclouds y colocation",
-    "Competencia de turbinas, motores de gas y otras tecnologías",
-    "Posible dilución: 19,55 M de acciones por los convertibles y remuneración en acciones de 173,5 M$ en 9M26",
-    "La caja operativa no sigue al beneficio (−27,1 M$ en el 3T26)"
-   ],
-   "tipo": "texto",
-   "porque": "Riesgos con P×I ≥ 12 y hechos del 10-Q.",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "verdict.watch",
-   "valor": [
-    "Si Bloom o SpaceX confirman un pedido para Starbase (la solicitud de permiso habla de 4,3 GW)",
-    "Permisos de aire y moratorias a los centros de datos en varios estados",
-    "Resultados del 4T26 (3-feb-2027, estimada): 1.348–1.548 M$ de ingresos implícitos y primera guía 2027",
-    "Concentración: peso de los dos grandes clientes y nuevos clientes con nombre",
-    "Conversión del beneficio en caja (activos contractuales y existencias)",
-    "Ventas de directivos y remuneración en acciones"
-   ],
-   "tipo": "texto",
-   "porque": "Lo que puede mover la tesis en los próximos meses.",
-   "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
-  },
-  {
-   "campo": "sources.ir",
-   "valor": "https://investor.bloomenergy.com",
-   "tipo": "texto",
-   "porque": "Web de relación con inversores citada en la nota de resultados.",
-   "fuente": {
-    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
-    "d": "22-oct-2026"
-   }
+   "verificacion": {
+    "ok": false,
+    "nota": "No localizable: «la cartera de pedidos crece más rápido que los ingresos» no aparece en fuentes accesibles (transcripción de Motley Fool no abierta); el resto de cifras cuadra con nota y 10-Q."
+   },
+   "fallo_verificacion": "No localizable: «la cartera de pedidos crece más rápido que los ingresos» no aparece en fuentes accesibles (transcripción de Motley Fool no abierta); el resto de cifras cuadra con nota y 10-Q.",
+   "procesado": "2026-12-03"
   },
   {
    "campo": "sources.docs",
@@ -1088,7 +465,13 @@
     "t": "10-Q 3T26",
     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
     "d": "22-oct-2026"
-   }
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "No localizable: la URL de la transcripción de Motley Fool no aparece en ninguna búsqueda (solo copia en nasdaq.com); el resto de enlaces SEC y de la compañía cuadran."
+   },
+   "fallo_verificacion": "No localizable: la URL de la transcripción de Motley Fool no aparece en ninguna búsqueda (solo copia en nasdaq.com); el resto de enlaces SEC y de la compañía cuadran.",
+   "procesado": "2026-12-03"
   },
   {
    "campo": "sources.news",
@@ -1135,74 +518,94 @@
     "t": "Yahoo Finance",
     "u": "https://finance.yahoo.com/markets/stocks/article/bloom-energy-stock-jumps-on-report-that-spacex-plans-fuel-cells-for-texas-ai-data-center-154726987.html",
     "d": "1-dic-2026"
-   }
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "No localizable: las URL de Yahoo Finance (SpaceX), The Inference y Fool del 4-nov no se pudieron confirmar (Trefis, Fool 23-nov, 24/7 Wall St. y Benzinga sí)."
+   },
+   "fallo_verificacion": "No localizable: las URL de Yahoo Finance (SpaceX), The Inference y Fool del 4-nov no se pudieron confirmar (Trefis, Fool 23-nov, 24/7 Wall St. y Benzinga sí).",
+   "procesado": "2026-12-03"
   },
   {
-   "campo": "social.pulse",
+   "campo": "meta.sector",
+   "valor": "Equipos eléctricos · generación eléctrica en el sitio (pilas de combustible)",
+   "tipo": "hecho",
+   "porque": "SIC 3620 (Electrical Industrial Apparatus) y descripción del negocio del 10-Q.",
+   "fuente": {
+    "t": "10-Q 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+    "d": "22-oct-2026"
+   },
+   "verificacion": {
+    "ok": true,
+    "nota": "SIC 3620 en data/BE.json y descripción del 10-Q (MD&A) cuadran."
+   },
+   "procesado": "2026-12-03"
+  },
+  {
+   "campo": "business.quality",
    "valor": [
     {
-     "p": "StockTwits",
+     "n": "Márgenes",
+     "s": 3,
+     "note": "Bruto 33,8% y operativo 18,2% en el 3T26 (12 meses: 32,5% y 14,9%); la instalación pierde dinero (−5%)."
+    },
+    {
+     "n": "Retorno sobre capital",
+     "s": 3,
+     "note": "Beneficio neto de 521,5 M$ en 9M26 sobre 1.932,9 M$ de patrimonio, pero arrastra 3.470,7 M$ de pérdidas acumuladas; apenas paga impuestos por las pérdidas pasadas."
+    },
+    {
+     "n": "Conversión en caja",
+     "s": 2,
+     "note": "Caja operativa de 272,9 M$ en 9M26 frente a 521,5 M$ de beneficio; en el 3T26 fue −27,1 M$ por 430,3 M$ más de activos contractuales. FCF de 9M26 de ~42 M$."
+    },
+    {
+     "n": "Recurrencia de ingresos",
+     "s": 2,
+     "note": "El 87% es venta de equipos, que depende de aceptaciones de proyectos; servicio (5,5%) y electricidad son recurrentes."
+    },
+    {
+     "n": "Diversificación",
      "s": 1,
-     "note": "Muy alcista: 94% de mensajes alcistas (17 frente a 1) el 2-dic-2026, tras la noticia de SpaceX."
+     "note": "Dos clientes suman el 69% de los ingresos del 3T26; EE. UU. es el 97%."
     },
     {
-     "p": "Reddit",
-     "s": null,
-     "note": "Sin medir."
-    },
-    {
-     "p": "X",
-     "s": null,
-     "note": "Sin medir."
-    },
-    {
-     "p": "YouTube",
-     "s": null,
-     "note": "Sin medir."
+     "n": "Balance",
+     "s": 4,
+     "note": "Caja de 2.486,7 M$ frente a 2.479,4 M$ de deuda, casi toda en convertibles al 0% hasta nov-2030; línea de crédito de 510 M$ sin usar."
     }
    ],
-   "tipo": "hecho",
-   "porque": "data/BE.json → redes.stocktwits (2-dic-2026). Solo tono.",
-   "fuente": {
-    "t": "StockTwits (API pública)",
-    "u": "https://stocktwits.com/symbol/BE",
-    "d": "2-dic-2026"
-   }
-  },
-  {
-   "campo": "meta.asOf",
-   "valor": "3-dic-2026",
-   "tipo": "hecho",
-   "porque": "Repaso completo de alta con el último 10-Q y la nota del 3T26.",
+   "tipo": "texto",
+   "porque": "Puntuaciones a partir de data/BE.json y del 10-Q del 3T26.",
    "fuente": {
     "t": "10-Q 3T26",
     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
     "d": "22-oct-2026"
-   }
+   },
+   "verificacion": {
+    "ok": true,
+    "nota": "Puntuaciones sustentadas: márgenes, 521,5 M$, 3.470,7 M$ de pérdidas, 272,9 M$ caja operativa, 2.486,7/2.479,4, línea de 510 M$ en 10-Q/nota/data."
+   },
+   "espera_usuario": "Cambio grande de puntuación: [Diversificación].s pasa de 3 a 1",
+   "procesado": "2026-12-03"
   },
   {
-   "campo": "meta.repasoFondo",
-   "valor": "3-dic-2026",
-   "tipo": "hecho",
-   "porque": "Repaso a fondo de alta (apartado 0 bis).",
+   "campo": "growth.score",
+   "valor": 4.5,
+   "tipo": "texto",
+   "porque": "Ingresos +138% en el 3T26 y guía 2026 de +122%, con margen operativo en alza; la nota no llega a 5 por la concentración y la falta de guía 2027. (Sube más de un punto desde la plantilla: lo decide el usuario).",
    "fuente": {
-    "t": "10-Q 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
     "d": "22-oct-2026"
-   }
-  }
- ],
- "avisos_resueltos": [
-  {
-   "codigo": "salto_raro",
-   "nivel": "aviso",
-   "mensaje": "Ingresos 2T26: +168% frente a 2T25 (mismo trimestre del año anterior; compañía estacional). Revisa el informe.",
-   "comprobacion": "Crecimiento real, no error de etiqueta. Ingresos por contratos con clientes: 1.060,7 M$ en 2T26 frente a 396,3 M$ en 2T25 (+167,7%; total con arrendamientos 1.065,4 M$ según la nota del 3T26). Lo explica el producto: 935,4 M$ frente a 296,6 M$ (×3,2). El 10-Q del 3T26 atribuye la subida del producto (+198,2% en 9M26, 2.662,4 M$) a nuevas aceptaciones y entregas de contratos por la demanda de «tiempo hasta la electricidad» de grandes centros de datos; la tendencia sigue en el 3T26 (+138,1%), así que no es un pico aislado.",
-   "fuente": {
-    "t": "10-Q 3T26 (MD&A: Revenue) y nota de resultados 3T26",
-    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
-    "d": "22-oct-2026"
-   }
+   },
+   "verificacion": {
+    "ok": true,
+    "nota": "Puntuación 4,5 sustentada por +138% y guía +122%; sube más de un punto (la decide el usuario según el propio cambio)."
+   },
+   "espera_usuario": "Cambio grande de puntuación:  pasa de 3 a 4.5",
+   "procesado": "2026-12-03"
   }
  ]
 }
