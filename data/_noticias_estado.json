@@ -38,7 +38,7 @@
    "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFtRWQ==",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 17,
+   "titulares": 22,
    "error": null
   },
   "prnewswire": {
@@ -77,9 +77,9 @@
    "medio": "The Register",
    "url": "https://www.theregister.com/headlines.atom",
    "tipo": "sectorial",
-   "ok": true,
-   "titulares": 50,
-   "error": null
+   "ok": false,
+   "titulares": 0,
+   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
   },
   "digiday": {
    "medio": "Digiday",
@@ -326,7 +326,7 @@
    "url": "https://e00-expansion.uecdn.es/rss/empresas.xml",
    "tipo": "prensa",
    "ok": true,
-   "titulares": 49,
+   "titulares": 50,
    "error": null
   },
   "cincodias": {
@@ -334,7 +334,7 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada",
    "tipo": "prensa",
    "ok": true,
-   "titulares": 89,
+   "titulares": 95,
    "error": null
   },
   "constructiondive": {
@@ -368,6 +368,14 @@
    "ok": true,
    "titulares": 1,
    "error": null
+  },
+  "sala:AGX": {
+   "medio": "Sala de prensa de Argan",
+   "url": "gnews:site:arganinc.com/news",
+   "tipo": "nota_prensa",
+   "ok": false,
+   "titulares": 0,
+   "error": "https://news.google.com/rss/search?q=site%3Aarganinc.com%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen: feed vacío"
   }
  },
  "apis": [
@@ -377,5 +385,5 @@
   "Marketaux"
  ],
  "puente_google": null,
- "generado": "2026-12-02T18:23:39+00:00"
+ "generado": "2026-12-03T21:13:31+00:00"
 }
