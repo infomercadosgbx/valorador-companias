@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-03
+
+_Lo útil hoy: la SEC (lecturas/ con 10-Q, notas de resultados, S-4 y 425 de MRVL, S-3ASR de AMD), las webs oficiales de las compañías nuevas y TipRanks para el consenso. Ruido: titulares de Yahoo/Finnhub y la sala de prensa de Moderna (PDF sin título). Fallaron gurufocus (pendiente GOOGL), Benzinga/financefeeds (causa de la subida de BE), arganinc.com/news y la transcripción de Motley Fool de MRVL._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 1, MarketWatch 0, Morningstar 0, CNBC 0, Reuters 0, FT 0, Investing 1, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 112, Google News 25, Seeking Alpha 10, Yahoo Finance 3, Marketaux 10, Medios (prensa, sector y agencias) 9.
+- **Fuentes con fallo** (nº de compañías): ninguna.
+- **Compañías con señal para la revisión de internet:** APP (1 publicación(es) en la sala de prensa de la compañía); GOOGL (2 nota(s) de prensa o noticia(s) sectorial(es), 2 publicación(es) en la sala de prensa de la compañía); AMZN (1 nota(s) de prensa o noticia(s) sectorial(es), 1 publicación(es) en la sala de prensa de la compañía); AVGO (resultados el 2026-12-09); PATH (1 publicación(es) en la sala de prensa de la compañía, resultados el 2026-12-03); ORCL (1 nota(s) de prensa o noticia(s) sectorial(es)); MRVL (resultados presentados el 2026-12-01); AGX (resultados el 2026-12-03).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 5 | 4 | 0 | 0 | 0 | 1 | 0 | 78 % alc. | — | 0 |
+| GOOGL | 27 | 12 | 5 | 2 | 0 | 2 | 4 | 50 % alc. | — | 0 |
+| RDDT | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 69 % alc. | — | 1 |
+| AMZN | 27 | 12 | 6 | 3 | 0 | 0 | 2 | 92 % alc. | — | 0 |
+| VST | 9 | 5 | 2 | 1 | 1 | 0 | 0 | 100 % alc. | — | 0 |
+| AVGO | 14 | 10 | 1 | 1 | 0 | 1 | 1 | 100 % alc. | — | 0 |
+| PEP | 8 | 5 | 2 | 0 | 1 | 0 | 0 | 83 % alc. | — | 1 |
+| PATH | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 76 % alc. | — | 0 |
+| ORCL | 11 | 6 | 4 | 0 | 0 | 1 | 0 | 33 % alc. | — | 0 |
+| MRNA | 8 | 3 | 2 | 0 | 0 | 2 | 0 | 67 % alc. | — | 1 |
+| MRVL | 19 | 14 | 2 | 1 | 0 | 2 | 0 | 91 % alc. | — | 0 |
+| AGX | 3 | 1 | 0 | 0 | 1 | 1 | 0 | 56 % alc. | — | 0 |
+| MLM | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 80 % alc. | — | 0 |
+| AMD | 13 | 11 | 1 | 1 | 0 | 0 | 0 | 93 % alc. | — | 0 |
+| BE | 10 | 9 | 0 | 1 | 0 | 0 | 0 | 94 % alc. | — | 0 |
+| META | 20 | 18 | 0 | 0 | 0 | 0 | 2 | 55 % alc. | — | 1 |
+
 ## 2026-12-01
 
 _Lo útil salió de las webs oficiales en lecturas/ (re:Invent de AWS, blog de Google con Gemini 4 Neon, 10-Q de Broadcom), de AWS What's New (Quick Docs) y de búsquedas web (Reuters vía MarketScreener para la subida de Alphabet del 30-nov; TipRanks, MarketBeat y WallStreetZen para el consenso). Gmail solo trajo boletines generales (myFT, Investing) sin alertas que nombren a GOOGL, AMZN o AVGO; ruido en Finnhub (ChartMill, Benzinga) y en la sala de prensa de Moderna (PDF sin título). No se pudieron leer GuruFocus (error del sitio) ni aboutamazon.com/news/aws/aws-quick-ai-for-work (límite de peticiones): quedan en lecturas pendientes._
