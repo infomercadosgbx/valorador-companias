@@ -1,0 +1,1105 @@
+# fuente: Aceleradores de IA a medida
+# url: https://www.marvell.com/products/custom-ai-accelerators.html
+# copiado: 2026-12-03T22:16Z
+# hash: 500673fa15fab5d0
+
+AI Accelerators | AI Accelerators for Hyperscale AI Workloads
+
+Close
+
+Close
+
+﻿
+
+Skip to content
+
+PRODUCTS
+
+COMPANY
+
+SUPPORT
+
+English
+
+中文 (Chinese)
+
+日本語 (Japanese)
+
+Login
+
+PRODUCTS
+
+COMPANY
+
+SUPPORT
+
+Login
+
+English
+
+中文 (Chinese)
+
+日本語 (Japanese)
+
+PRODUCTS
+
+Interconnect
+
+PAM DSPs
+
+DCI Optical Modules
+
+Coherent DSPs
+
+Coherent-lite DSPs
+
+AEC DSPs
+
+PCIe and Ethernet Retimers
+
+Linear Drivers
+
+Transimpedance Amplifiers
+
+Data Center Switching
+
+Ethernet Switches
+
+PCIe Switches
+
+Networking and Security
+
+Enterprise Switches
+
+BASE-T PHY Transceivers
+
+High-speed PHYs
+
+Ethernet Controllers
+
+Data Processing Units
+
+Hardware Security Modules
+
+Memory and Storage
+
+CXL
+
+Storage Accelerators
+
+SSD Controllers
+
+HDD
+
+Fibre Channel
+
+Custom
+
+AI Accelerators
+
+Network Interfaces
+
+Memory
+
+Co-processors
+
+Security
+
+COMPANY
+
+Our Company
+
+About
+
+Careers
+
+Sustainability
+
+Investors
+
+Leadership
+
+Media
+
+Blog
+
+Events
+
+Newsroom
+
+Videos
+
+Contact
+
+Contact Us
+
+Locations
+
+Sales
+
+Support
+
+SUPPORT
+
+Support by Product
+
+Custom ASIC
+
+Data Processing Units
+
+Ethernet Controllers
+
+Fibre Channel
+
+Ethernet PHYs
+
+Security Solutions
+
+Storage
+
+Ethernet Switches
+
+Tools & Resources
+
+Customer Portal Login
+
+Public Document Library
+
+Public Driver Downloads
+
+Product Security Center
+
+Interconnect
+
+PAM DSPs
+
+DCI Optical Modules
+
+Coherent DSPs
+
+Coherent-lite DSPs
+
+AEC DSPs
+
+PCIe and Ethernet Retimers
+
+Linear Drivers
+
+Transimpedance Amplifiers
+
+Data Center Switching
+
+Ethernet Switches
+
+PCIe Switches
+
+Networking and Security
+
+Enterprise Switches
+
+BASE-T PHY Transceivers
+
+High-speed PHYs
+
+Ethernet Controllers
+
+Data Processing Units
+
+Hardware Security Modules
+
+Memory and Storage
+
+CXL
+
+Storage Accelerators
+
+SSD Controllers
+
+HDD
+
+Fibre Channel
+
+Custom
+
+AI Accelerators
+
+Network Interfaces
+
+Memory
+
+Co-processors
+
+Security
+
+Our Company
+
+About
+
+Careers
+
+Sustainability
+
+Investors
+
+Leadership
+
+Media
+
+Blog
+
+Events
+
+Newsroom
+
+Videos
+
+Contact
+
+Contact Us
+
+Locations
+
+Sales
+
+Support
+
+Watch the latest
+
+Marvell Essential Technology Videos
+
+WATCH NOW
+
+Support by Product
+
+Custom ASIC
+
+Data Processing Units
+
+Ethernet Controllers
+
+Fibre Channel
+
+Ethernet PHYs
+
+Security Solutions
+
+Storage
+
+Ethernet Switches
+
+Tools & Resources
+
+Customer Portal Login
+
+Public Document Library
+
+Public Driver Downloads
+
+Product Security Center
+
+Custom AI Accelerators
+
+XPUs for hyperscale AI workloads
+
+Products
+
+AI Accelerators
+
+Overview
+
+Technology Building Blocks
+
+Key Features
+
+Resources
+
+FAQ
+
+For massive AI workloads, purpose-built silicon consistently outperforms general-purpose architectures. Custom AI accelerators (XPUs) maximize performance-per-watt, expand usable memory per socket, and give hyperscalers unprecedented control over data center economics.
+
+Marvell co-designs XPUs around specific workload and deployment requirements, combining customer-developed compute with Marvell IP across interconnect, memory, and packaging, supported by implementation expertise from architecture through production.
+
+The accelerator is designed from a system perspective, balancing memory bandwidth, die partitioning, package architecture, scale-up connectivity, and rack-level requirements within a broader multi-vendor ecosystem.
+
+Learn more about the foundational technologies behind Marvell custom silicon solutions in our Custom Silicon IP portfolio .
+
+Technology building blocks for AI accelerator design
+
+Serializer-Deserializer (SerDes)
+
+Die-to-Die (D2D)
+
+Dense SRAM
+
+Advanced Packaging
+
+Custom AI Accelerators - Serializer-Deserializer (SerDes)
+
+Support high-bandwidth accelerator I/O
+
+Support high-bandwidth accelerator I/O
+
+AI accelerators require high-speed interfaces to connect with scale-up fabrics, retimers, copper links, and optical systems. Marvell SerDes technology provides the electrical foundation for high-bandwidth accelerator connectivity.
+
+High-speed roadmap: production-proven 224G SerDes, with 448G technology for future bandwidth requirements.
+
+Reach options: support for board, backplane, copper cable, and optical connectivity requirements.
+
+Proven reliability: deep experience in signal integrity, bit error rate, power, and channel optimization.
+
+This helps hyperscalers match accelerator I/O to the bandwidth, reach, and power requirements of the system.
+
+Custom AI Accelerators - Die-to-Die (D2D)
+
+Connect compute, memory, and I/O across multiple dies
+
+Connect compute, memory, and I/O across multiple dies
+
+Scaling multi-die accelerators requires massive bandwidth between compute, memory, and I/O dies without exhausting power budgets or die-edge real estate. Marvell's 2nm D2D IP addresses both constraints.
+
+Massive bandwidth density: achieves over 30 Tbps/mm (more than 3X the density of UCIe at equivalent speeds), with 64 Gbps per wire bidirectional signaling.
+
+Exceptional power savings: delivers up to 75% lower interface power under normal workloads and up to 42% lower at peak.
+
+Built-in resilience: Features redundant lanes and automatic lane repair for maximum reliability.
+
+By reducing the power and area required to move data between dies, Marvell die-to-die technology gives architects greater flexibility to partition accelerator functions across the package.
+
+Custom AI Accelerators - Dense SRAM
+
+Use more of the die for compute and high-bandwidth memory
+
+Use more of the die for compute and high-bandwidth memory
+
+AI accelerators require substantial on-chip memory, but SRAM can consume significant die area and standby power. Marvell dense SRAM gives architects flexibility in how silicon and power are allocated across compute, memory, and workload-specific functions.
+
+High capacity and speed: supports up to 6 Gb of high-speed SRAM operating at up to 3.75 GHz.
+
+Area efficiency: recovers up to 15% of the total 2nm die area compared with standard implementations.
+
+Lower standby power: reduces standby power by up to 66% versus standard on-chip SRAM at equivalent density.
+
+By reducing on-chip memory overhead, Marvell dense SRAM can free area and power for additional compute, larger memory capacity, or other accelerator-specific features.
+
+Custom AI Accelerators - Scale Out
+
+Integrate larger multi-die accelerators
+
+Integrate larger multi-die accelerators
+
+Reticle limits mean a single monolithic die can no longer hold enough compute, memory, and I/O for a frontier accelerator. Package architecture directly affects bandwidth, power delivery, thermals, yield, test, manufacturability, and supply. Marvell advanced packaging assembles multiple optimized dies into one accelerator that behaves as a single system.
+
+Multi-die integration at scale: 2.5D, 3.5D, and 3D options, including 3D SOIC on N2P and N3P nodes, holding up to 16x more compute cores than a conventional monolithic package.
+
+Integrated optics and advanced power delivery: enables co-packaged optics as bandwidth and reach exceed practical copper limits. Advanced power delivery shortens the path between voltage regulation and compute silicon, reducing losses and helping support higher-density accelerator packages.
+
+Partnerships and supply flexibility: a proven path from advanced foundry packaging to qualified OSAT and RDL alternatives, backed by relationships across substrate, component, and memory suppliers.
+
+Marvell makes packaging a first-order design choice, helping hyperscalers integrate more compute and memory while balancing performance, manufacturing, and supply.
+
+Previous
+
+Next
+
+Why hyperscalers build with Marvell
+
+Workload-optimized architecture
+
+Optimize the accelerator around your specific workloads, with the architectural control and proprietary IP that merchant silicon cannot provide.
+
+Improve performance across the rack
+
+Define accelerator I/O with an understanding of scale-up fabrics, network interfaces, switching, copper, and optical connectivity across the larger compute system.
+
+Predictable execution
+
+Simulation, design verification, hardware emulation, shift-left and system-level test, reliability testing, and package qualification reduce risk on extremely expensive devices and target first-silicon success.
+
+Adopt advanced technology with greater confidence
+
+Build on working 2nm silicon, advanced IP, and production-qualified packaging, with development extending to TSMC A14 for future accelerator generations.
+
+Scale from tapeout to volume
+
+Relationships beyond TSMC across OSATs, substrates, components, and memory, plus the scale to qualify and ramp faster. In one program, Marvell removed about a month from a 10 to 12-month schedule.
+
+A multi-generation architecture partner
+
+Engage Marvell architecture and engineering teams before the design is fixed, as a continuous technical partnership across program generations.
+
+Resources
+
+Press Release
+
+Marvell Delivers Advanced Packaging Platform for Custom AI Accelerators
+
+Learn More
+
+Blog
+
+Marvell and NVIDIA to Provide Custom Solutions for Advanced AI Infrastructure
+
+Learn More
+
+Blog
+
+Custom Compute in the AI Era
+
+Learn More
+
+Turn Custom Silicon Investment into a Lasting Infrastructure Advantage
+
+Capture the performance, power, and economic benefits of custom silicon with a partner that connects architecture, proven technology, manufacturing, supply and volume execution from the start.
+
+Learn More
+
+AI Accelerators FAQs
+
+What is a custom AI accelerator (XPU)?
+
+A workload-optimized compute engine that Marvell co-designs with a single hyperscaler, built as a multi-die system in a package. It integrates your IP with Marvell foundational IP, surrounded by high-bandwidth memory, dense on-chip SRAM, and high-speed I/O.
+
+Is a custom AI accelerator the same as a custom ASIC?
+
+A custom AI accelerator is a type of custom ASIC. A custom ASIC is application-specific silicon designed for one customer and one purpose rather than sold as a general-purpose part. For AI, that custom ASIC takes the form of an XPU, the accelerator at the center of the AI server, co-designed to a hyperscaler's specific workload
+
+Why are hyperscalers developing custom AI accelerators?
+
+Hyperscalers operate AI workloads at volumes where architecture choices can materially affect performance, power, and economics. Custom XPUs allow compute, precision, memory hierarchy, I/O, and packaging to be aligned with defined workload and deployment requirements.
+
+How can hyperscalers preserve their own compute differentiation?
+
+Customer-developed compute can remain central to the accelerator. Marvell can provide selected chiplets, IP, packaging, implementation, and production expertise around that differentiated compute architecture.
+
+How does Marvell engage in an AI accelerator program?
+
+Marvell can support design-to-spec, co-development, or a combination of both. This allows different parts of the accelerator to use different engagement models based on technical ownership, integration complexity, and customer priorities.
+
+Why is early architecture engagement important?
+
+Memory hierarchy, die partitioning, I/O, power, and packaging affect one another. Early engagement allows these decisions to be evaluated together before physical boundaries and interfaces are fixed.
+
+How does the Marvell process roadmap support AI accelerators?
+
+Marvell has demonstrated working TSMC 2nm silicon and developed 2nm technologies such as dense SRAM and high-bandwidth D2D. Development also extends to TSMC A14 for future accelerator generations.
+
+How does Marvell support multi-die accelerator design?
+
+Marvell combines D2D, SerDes, dense SRAM, advanced packaging, physical implementation, power, thermal, test, and manufacturing expertise to help integrate compute, memory, and I/O across multiple dies.
+
+How does Marvell help with rack-level performance?
+
+Accelerator I/O is considered in the context of scale-up fabrics, network interfaces, switching, copper links, and optical connectivity. This helps align the accelerator with the system where it must operate.
+
+What happens after tapeout?
+
+The accelerator moves through silicon bring-up, characterization, manufacturing test, package qualification, reliability testing, yield improvement, and production qualification. Marvell also helps coordinate supply dependencies such as HBM, substrates, packaging, and test capacity.
+
+How does Marvell reduce program risk?
+
+Through depth in verification and test: simulation, design verification, hardware emulation, DFT, shift-left test development, reliability testing, and package qualification. System-level test confirms the device performs its intended function in your system, which is distinct from manufacturing test.
+
+Contact Us
+
+We believe better partnerships help to build better technologies. Let’s connect and see what we can design together!
+
+TALK TO US
+
+FIRST NAME
+
+LAST NAME
+
+EMAIL
+
+Please enter a valid email.
+
+PHONE NUMBER
+
+Continue
+
+ZIP CODE
+
+COMPANY
+
+Country
+
+Please select
+
+USA
+
+Afghanistan
+
+Albania
+
+Algeria
+
+American Samoa
+
+Andorra
+
+Angola
+
+Anguilla
+
+Antarctica
+
+Antigua and Barbuda
+
+Argentina
+
+Armenia
+
+Aruba
+
+Australia
+
+Austria
+
+Azerbaijan
+
+Bahamas
+
+Bahrain
+
+Bangladesh
+
+Barbados
+
+Belarus
+
+Belgium
+
+Belize
+
+Benin
+
+Bermuda
+
+Bhutan
+
+Bolivia
+
+Bosnia and Herzegovina
+
+Botswana
+
+Bouvet Island
+
+Brazil
+
+Brunei
+
+Bulgaria
+
+Burkina Faso
+
+Burundi
+
+Cambodia
+
+Cameroon
+
+Canada
+
+Cape Verde
+
+Cayman Islands
+
+Central African Republic
+
+Chad
+
+Chile
+
+China
+
+Christmas Island
+
+Cocos (Keeling) Islands
+
+Colombia
+
+Comoros
+
+Congo
+
+Cook Islands
+
+Costa Rica
+
+Croatia
+
+Cuba
+
+Cyprus
+
+Czech Republic
+
+Democratic Republic of the Congo
+
+Denmark
+
+Djibouti
+
+Dominica
+
+Dominican Republic
+
+East Timor
+
+Ecuador
+
+Egypt
+
+El Salvador
+
+Equatorial Guinea
+
+Eritrea
+
+Estonia
+
+Ethiopia
+
+Falkland Islands
+
+Faroe Islands
+
+Fiji
+
+Finland
+
+France
+
+French
+
+French Polynesia
+
+Gabon
+
+Gambia
+
+Georgia
+
+Germany
+
+Ghana
+
+Gibraltar
+
+Greece
+
+Greenland
+
+Grenada
+
+Guadeloupe
+
+Guam
+
+Guatemala
+
+Guinea
+
+Guinea-Bissau
+
+Guyana
+
+Haiti
+
+Honduras
+
+Hungary
+
+Iceland
+
+India
+
+Indonesia
+
+Iran
+
+Iraq
+
+Ireland
+
+Israel
+
+Italy
+
+Ivory Coast
+
+Jamaica
+
+Japan
+
+Jordan
+
+Kazakhstan
+
+Kenya
+
+Kiribati
+
+Korea, North
+
+Korea, South
+
+Kuwait
+
+Kyrgyzstan
+
+Laos
+
+Latvia
+
+Lebanon
+
+Lesotho
+
+Liberia
+
+Libya
+
+Liechtenstein
+
+Lithuania
+
+Luxembourg
+
+Macau
+
+Macedonia
+
+Madagascar
+
+Malawi
+
+Malaysia
+
+Maldives
+
+Mali
+
+Malta
+
+Marshall Islands
+
+Martinique
+
+Mauritania
+
+Mauritius
+
+Mayotte
+
+Mexico
+
+Micronesia
+
+Moldova
+
+Monaco
+
+Mongolia
+
+Montenegro
+
+Montserrat
+
+Morocco
+
+Mozambique
+
+Myanmar
+
+Namibia
+
+Nauru
+
+Nepal
+
+Netherlands
+
+New Caledonia
+
+New Zealand
+
+Nicaragua
+
+Niger
+
+Nigeria
+
+Niue
+
+Norfolk Island
+
+Norway
+
+Oman
+
+Pakistan
+
+Palau
+
+Panama
+
+Papua New Guinea
+
+Paraguay
+
+Peru
+
+Philippines
+
+Poland
+
+Portugal
+
+Puerto Rico
+
+Qatar
+
+Reunion
+
+Romania
+
+Russia
+
+Rwanda
+
+Saint Lucia
+
+Samoa
+
+San Marino
+
+Sao Tome and Principe
+
+Saudi Arabia
+
+Senegal
+
+Serbia
+
+Seychelles
+
+Sierra Leone
+
+Singapore
+
+Slovakia
+
+Slovenia
+
+Solomon Islands
+
+Somalia
+
+South Africa
+
+Spain
+
+Sri Lanka
+
+St. Helena
+
+Sudan
+
+Suriname
+
+Svalbard
+
+Swaziland
+
+Sweden
+
+Switzerland
+
+Syria
+
+Taiwan
+
+Tajikistan
+
+Tanzania
+
+Thailand
+
+Togo
+
+Tokelau
+
+Tonga
+
+Trinidad and Tobago
+
+Tunisia
+
+Turkey
+
+Turkmenistan
+
+Tuvalu
+
+Uganda
+
+Ukraine
+
+United Arab Emirates
+
+United Kingdom
+
+Uruguay
+
+US Virgin Islands
+
+Uzbekistan
+
+Vanuatu
+
+Venezuela
+
+Vietnam
+
+Yemen
+
+Zambia
+
+Zimbabwe
+
+TELL US ABOUT IT
+
+Spoken to a distributor yet?
+
+Please select
+Yes
+No
+
+By clicking Submit, you agree to Marvell's
+Terms of Service and
+Privacy Policy .
+
+SUBMIT
+
+Thank You for Your Interest
+
+We will be in touch with you soon!
+
+Company
+
+Awards
+
+Industry Associations
+
+The Marvell Code
+
+Trade Compliance
+
+Trademarks
+
+Support
+
+Customer Portal Login
+
+Driver Downloads
+
+FAQs
+
+Marvell Concern Line
+
+Support by Product
+
+Careers
+
+Jobs at Marvell
+
+University Recruiting
+
+Worldwide
+
+English
+
+中文 (Chinese)
+
+日本語 (Japanese)
+
+Copyright © 2026 Marvell, All rights reserved.
+
+Terms of Use
+
+Privacy Policy
+
+Contact
+
+## Enlaces de la página
+- English — https://www.marvell.com/products/custom-ai-accelerators.html
+- 中文 (Chinese) — https://cn.marvell.com/
+- 日本語 (Japanese) — https://jp.marvell.com/
+- Login — https://www.marvell.com/portal
+- PAM DSPs — https://www.marvell.com/products/pam-dsp.html
+- DCI Optical Modules — https://www.marvell.com/products/optical-modules.html
+- Coherent DSPs — https://www.marvell.com/products/coherent-dsp.html
+- Coherent-lite DSPs — https://www.marvell.com/products/coherent-lite-dsp.html
+- AEC DSPs — https://www.marvell.com/products/aec-dsps.html
+- PCIe and Ethernet Retimers — https://www.marvell.com/products/pcie-ethernet-retimers.html
+- Linear Drivers — https://www.marvell.com/products/linear-driver.html
+- Transimpedance Amplifiers — https://www.marvell.com/products/transimpedance-amplifiers.html
+- Ethernet Switches — https://www.marvell.com/products/data-center-switches.html
+- PCIe Switches — https://www.marvell.com/products/pcie-switches.html
+- Enterprise Switches — https://www.marvell.com/products/enterprise-switches.html
+- BASE-T PHY Transceivers — https://www.marvell.com/products/base-t-phy-transceivers.html
+- High-speed PHYs — https://www.marvell.com/products/high-speed-phys.html
+- Ethernet Controllers — https://www.marvell.com/products/ethernet-adapters-and-controllers.html
+- Data Processing Units — https://www.marvell.com/products/data-processing-units.html
+- Hardware Security Modules — https://www.marvell.com/products/hardware-security-modules.html
+- CXL — https://www.marvell.com/products/cxl.html
+- Storage Accelerators — https://www.marvell.com/products/system-solutions.html
+- SSD Controllers — https://www.marvell.com/products/ssd-controllers.html
+- HDD — https://www.marvell.com/products/hdd.html
+- Fibre Channel — https://www.marvell.com/products/fibre-channel-adapters-and-controllers.html
+- Network Interfaces — https://www.marvell.com/products/custom-network-interface-solutions.html
+- Memory — https://www.marvell.com/products/custom-memory-solutions.html
+- Co-processors — https://www.marvell.com/products/custom-co-processors.html
+- Security — https://www.marvell.com/products/custom-security-solutions.html
+- About — https://www.marvell.com/company.html
+- Careers — https://www.marvell.com/company/careers.html
+- Sustainability — https://www.marvell.com/company/sustainability.html
+- Investors — https://investor.marvell.com/?src=main
+- Leadership — https://www.marvell.com/company/leadership/executive-team.html
+- Blog — https://www.marvell.com/blogs.html
+- Events — https://www.marvell.com/company/events.html
+- Newsroom — https://www.marvell.com/company/newsroom.html
+- Videos — https://videos.marvell.com/
+- Contact Us — https://www.marvell.com/company/contact.html
+- Locations — https://www.marvell.com/company/offices.html
+- Sales — https://www.marvell.com/company/sales.html
+- Support — https://www.marvell.com/support.html
+- Custom ASIC — https://www.marvell.com/support/custom-asic.html
+- Data Processing Units — https://www.marvell.com/support/data-processing-units.html
+- Ethernet Controllers — https://www.marvell.com/support/ethernet-adapters-and-controllers.html
+- Fibre Channel — https://www.marvell.com/support/fibre-channel-adapters.html
+- Ethernet PHYs — https://www.marvell.com/support/phy-transceivers.html
+- Security Solutions — https://www.marvell.com/support/security-solutions.html
+- Storage — https://www.marvell.com/support/storage.html
+- Ethernet Switches — https://www.marvell.com/support/switching.html
+- Public Document Library — https://www.marvell.com/support/doc-library.html
+- Public Driver Downloads — https://www.marvell.com/support/downloads.html
+- Product Security Center — https://www.marvell.com/product-security-incident-reporting.html
+- Products — https://www.marvell.com/products.html
+- Custom Silicon IP portfolio — https://www.marvell.com/ai-data-center/custom-silicon.html
+- Learn More — https://www.marvell.com/company/newsroom/marvell-delivers-advanced-packaging-platform-custom-ai-accelerators.html
+- Learn More — https://www.marvell.com/company/newsroom/marvell-nvidia-provide-to-custom-solutions-advanced-ai-infrastructure.html
+- Learn More — https://www.marvell.com/blogs/custom-compute-in-th-ai-era.html
+- Terms of Service — https://www.marvell.com/terms-of-use.html
+- Privacy Policy — https://www.marvell.com/landing/privacy-statement-old.html
+- Awards — https://www.marvell.com/company/awards.html
+- Industry Associations — https://www.marvell.com/company/industry_associations.html
+- The Marvell Code — https://www.marvell.com/code-of-business-conduct-and-ethics.html
+- Trade Compliance — https://www.marvell.com/company/trade-compliance.html
+- Trademarks — https://www.marvell.com/company/trademarks.html
+- FAQs — https://www.marvell.com/support/faq.html
+- University Recruiting — https://www.marvell.com/company/careers/university-recruiting.html
+- English — https://www.marvell.com/
+- Privacy Policy — https://www.marvell.com/privacy-statement.html

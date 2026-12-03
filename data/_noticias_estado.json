@@ -6,7 +6,7 @@
    "url": "https://www.nextplatform.com/feed/",
    "tipo": "sectorial",
    "ok": true,
-   "titulares": 85,
+   "titulares": 84,
    "error": null
   },
   "dcd": {
@@ -38,7 +38,7 @@
    "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFtRWQ==",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 22,
+   "titulares": 26,
    "error": null
   },
   "prnewswire": {
@@ -77,9 +77,9 @@
    "medio": "The Register",
    "url": "https://www.theregister.com/headlines.atom",
    "tipo": "sectorial",
-   "ok": false,
-   "titulares": 0,
-   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
+   "ok": true,
+   "titulares": 50,
+   "error": null
   },
   "digiday": {
    "medio": "Digiday",
@@ -206,7 +206,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Abroadcom.com%2Fcompany%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 8,
+   "titulares": 6,
    "error": null
   },
   "sala:PEP": {
@@ -214,7 +214,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Apepsico.com%2Fnewsroom+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 3,
+   "titulares": 4,
    "error": null
   },
   "sala:PATH": {
@@ -238,7 +238,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Amodernatx.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 21,
+   "titulares": 19,
    "error": null
   },
   "cnbc_mercados": {
@@ -376,6 +376,46 @@
    "ok": false,
    "titulares": 0,
    "error": "https://news.google.com/rss/search?q=site%3Aarganinc.com%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen: feed vacío"
+  },
+  "sala:MRVL": {
+   "medio": "Sala de prensa de Marvell Technology",
+   "url": "gnews:site:marvell.com/company/newsroom",
+   "tipo": "nota_prensa",
+   "ok": false,
+   "titulares": 0,
+   "error": "https://news.google.com/rss/search?q=site%3Amarvell.com%2Fcompany%2Fnewsroom+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen: feed vacío"
+  },
+  "sala:MLM": {
+   "medio": "Sala de prensa de Martin Marietta Materials",
+   "url": "https://ir.martinmarietta.com/rss/news-releases.xml",
+   "tipo": "nota_prensa",
+   "ok": false,
+   "titulares": 0,
+   "error": "https://ir.martinmarietta.com/rss/news-releases.xml: HTTPError: HTTP Error 403: Forbidden"
+  },
+  "sala:AMD": {
+   "medio": "Sala de prensa de Advanced Micro Devices",
+   "url": "https://news.google.com/rss/search?q=site%3Anewsroom.amd.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+   "tipo": "nota_prensa",
+   "ok": true,
+   "titulares": 6,
+   "error": null
+  },
+  "sala:BE": {
+   "medio": "Sala de prensa de Bloom Energy",
+   "url": "https://investor.bloomenergy.com/rss/pressrelease.aspx",
+   "tipo": "nota_prensa",
+   "ok": true,
+   "titulares": 10,
+   "error": null
+  },
+  "sala:META": {
+   "medio": "Sala de prensa de Meta Platforms",
+   "url": "https://about.fb.com/feed/",
+   "tipo": "nota_prensa",
+   "ok": true,
+   "titulares": 10,
+   "error": null
   }
  },
  "apis": [
@@ -385,5 +425,5 @@
   "Marketaux"
  ],
  "puente_google": null,
- "generado": "2026-12-03T21:13:31+00:00"
+ "generado": "2026-12-03T22:16:02+00:00"
 }

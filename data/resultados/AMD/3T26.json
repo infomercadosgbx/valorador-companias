@@ -193,7 +193,7 @@
   "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (texto original)",
   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
   "texto_es": [
-   null
+   "Para el cuarto trimestre de 2026, AMD prevé unos ingresos de unos 17.000 M$, ±3%. El punto medio de la horquilla supone un crecimiento interanual de alrededor del 66% y un aumento de alrededor del 27% frente al trimestre anterior. Se espera un margen bruto no GAAP de alrededor del 55%."
   ]
  },
  "reaccion": {
@@ -1508,7 +1508,7 @@
  "cita": {
   "cita": "We delivered a record quarter with revenue exceeding the high end of our guidance as Data Center segment sales nearly doubled year-over-year",
   "quien": "Data Center segment sales nearly doubled year-over-year,”",
-  "cita_es": null
+  "cita_es": "Hemos logrado un trimestre récord, con ingresos por encima del máximo de nuestra guía, porque las ventas del segmento Data Center casi se duplicaron frente al año anterior"
  },
  "destacados": {
   "titulo": "Recent Highlights",
@@ -1525,20 +1525,51 @@
    "AMD announced an agreement to acquire World Labs , bringing leading model research expertise to AMD to help shape superintelligence infrastructure and strengthen the open ecosystem."
   ],
   "texto_es": [
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
+   "Las soluciones y el software de AMD impulsan a escala la infraestructura de superinteligencia:",
+   "Anthropic, Meta, Microsoft, OpenAI y Oracle Cloud Infrastructure ejecutan modelos y cargas de trabajo en las primeras soluciones a escala de rack AMD Helios ™, con GPU AMD Instinct MI450 Series y CPU AMD EPYC de 6ª generación.",
+   "HPE anunció que Vultr desplegará los primeros sistemas AMD Helios by HPE.",
+   "Oracle Cloud Infrastructure anunció que sus instancias de computación en la nube OCI Compute E7 usarán CPU AMD EPYC de 6ª generación, para aplicaciones empresariales y los servicios de CPU que rodean a los modelos.",
+   "AMD presentó la arquitectura de referencia AMD Helion, un diseño abierto y flexible para construir sistemas agénticos a escala de rack que permite a los clientes ajustar la combinación de CPU y GPU según sus cargas de trabajo.",
+   "Se lanzó AMD ROCm™ 10, que lleva a las plataformas de AMD experiencias para desarrolladores nativas de IA con ROCm.AI, junto con mejoras de rendimiento y bibliotecas, compiladores, frameworks, herramientas y soporte de modelos actualizados.",
+   "La EuroHPC JU eligió GPU AMD Instinct MI430X y procesadores AMD EPYC de 6ª generación para el superordenador LUMI-AI.",
+   "Google Cloud y Microsoft anunciaron la disponibilidad general de instancias en la nube optimizadas para almacenamiento con CPU AMD EPYC de 5ª generación.",
+   "AMD amplía sus capacidades en toda la pila de la superinteligencia mediante adquisiciones estratégicas:",
+   "AMD anunció un acuerdo para comprar World Labs, que aporta a AMD experiencia puntera en investigación de modelos para ayudar a dar forma a la infraestructura de superinteligencia y reforzar el ecosistema abierto."
   ],
   "cabecera_es": null
  },
- "lectura": null,
+ "lectura": {
+  "estado": "propuesta",
+  "fuente": "Propuesta pendiente de revisar (Claude, tras los resultados)",
+  "q": "3T26 (cierre 26-sep-2026)",
+  "date": "3-nov-2026",
+  "doc": "Nota de resultados (8-K, Exhibit 99.1) y llamada con analistas",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+  "nota": "Resumen de la nota de resultados y de la transcripción de la llamada (The Motley Fool, 4-nov-2026). La dirección no da la cifra de ingresos de GPU.",
+  "dir": [
+   "Lisa Su: trimestre récord, por encima del máximo de la guía, con el centro de datos casi duplicándose (+97%); la demanda de Instinct y EPYC se refuerza y espera que el crecimiento se acelere en el 4T con Helios y Venice.",
+   "MI455X se envía en volumen y el 3T26 fue el primer trimestre con racks Helios facturados; Venice empezó a facturarse y las nubes lanzarán instancias a principios de 2027.",
+   "Jean Hu: ingresos +45% y BPA ajustado +74% (2,09 $), apalancamiento operativo por el peso del centro de datos.",
+   "Compras de World Labs (modelos) y Taalas (silicio de inferencia) para cubrir toda la pila de IA."
+  ],
+  "ret": [
+   "La demanda supera a la oferta: está asegurando obleas, sustratos, encapsulado y memoria; la memoria HBM y otros componentes se encarecen (parte se comparte con los clientes).",
+   "Juegos cae un 40% (consolas y gráficas) y la dirección prevé que el mercado de PC caiga más de un 10% en 2027.",
+   "Cargo de 1.097 M$ por la revalorización de los warrants de clientes; la dirección espera que estos cargos aumenten y varíen con la cotización.",
+   "FCF de solo 554 M$ por el aumento de existencias (11.463 M$) y de cuentas a cobrar."
+  ],
+  "guia": [
+   "4T26: ingresos de ~17.000 M$ ±3% (+66%) y margen bruto ajustado ~55%.",
+   "Centro de datos ~+50% trimestral; Cliente y Juegos −20% o más; Embebidos +10% o más.",
+   "Gastos operativos ajustados ~3.750 M$, tipo fiscal ajustado del 13% y ~1.670 M de acciones diluidas.",
+   "2027: ingresos más de +80%, centro de datos más del 80% de las ventas."
+  ],
+  "cap": [
+   "Caja e inversiones a corto de 15.776 M$ y deuda de 7.079 M$ tras emitir 4.750 M$ en bonos en agosto y devolver 875 M$.",
+   "Capex de 648 M$ en el trimestre (1.845 M$ en 9 meses); recompras de 221 M$ en 9 meses y 9.200 M$ aún autorizados.",
+   "Compromisos para apoyar a socios: 6.175 M$ de capacidad de nube, 13.300 M$ de arrendamientos aún no iniciados y 8.500 M$ de garantías; inversiones comprometidas de hasta 5.100 M$."
+  ]
+ },
  "estimaciones": {
   "foto": null,
   "manual": false
@@ -1556,8 +1587,8 @@
  },
  "_cifras_nota": null,
  "traduccion": {
-  "pendientes": 12,
-  "completa": false,
+  "pendientes": 0,
+  "completa": true,
   "fuente": "Glosario automático y i18n/notas_es.json (revisión tras resultados)"
  }
 }

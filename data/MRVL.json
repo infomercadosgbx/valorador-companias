@@ -11228,14 +11228,30 @@
   "fuente": "SEC EDGAR · formularios 4",
   "resumen": {
    "compras_mercado": 0,
-   "ventas_mercado": 25532495.1,
+   "ventas_mercado": 27036895.1,
    "n_compras": 0,
-   "n_ventas": 16,
-   "ventas_con_plan": 24599273.6,
+   "n_ventas": 17,
+   "ventas_con_plan": 26103673.6,
    "compradores": [],
-   "desde": "2026-06-02"
+   "desde": "2026-06-03"
   },
   "operaciones": [
+   {
+    "fecha": "2026-12-01",
+    "codigo": "S",
+    "tipo": "Venta en mercado",
+    "acciones": 10000.0,
+    "precio": 150.44,
+    "importe": 1504400.0,
+    "sentido": "venta",
+    "tras_operacion": 192800.0,
+    "clase": "Common Stock",
+    "persona": "Koopmans Chris",
+    "cargo": "President and COO",
+    "plan_10b5_1": true,
+    "fecha_presentacion": "2026-12-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026076881/0001628280-26-076881-index.htm"
+   },
    {
     "fecha": "2026-11-16",
     "codigo": "S",
@@ -12742,6 +12758,31 @@
    }
   ],
   "operaciones_por_filing": [
+   {
+    "accn": "0001628280-26-076881",
+    "fecha_presentacion": "2026-12-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026076881/0001628280-26-076881-index.htm",
+    "personas": [
+     {
+      "nombre": "Koopmans Chris",
+      "cargo": "President and COO"
+     }
+    ],
+    "plan_10b5_1": true,
+    "operaciones": [
+     {
+      "fecha": "2026-12-01",
+      "codigo": "S",
+      "tipo": "Venta en mercado",
+      "acciones": 10000.0,
+      "precio": 150.44,
+      "importe": 1504400.0,
+      "sentido": "venta",
+      "tras_operacion": 192800.0,
+      "clase": "Common Stock"
+     }
+    ]
+   },
    {
     "accn": "0001628280-26-075833",
     "fecha_presentacion": "2026-11-24",
@@ -14383,7 +14424,7 @@
     ]
    }
   ],
-  "n_formularios": 44
+  "n_formularios": 45
  },
  "riesgos_10k": {
   "version": 4,
@@ -14427,11 +14468,11 @@
  "precio": {
   "minimo_52s": 70.685,
   "maximo_52s": 329.88,
-  "beta": 0.33703566,
-  "valor": 153.82,
-  "cierre_anterior": 153.67,
+  "beta": 2.3202507,
+  "valor": 161.45,
+  "cierre_anterior": 153.92,
   "moneda": "USD",
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
@@ -14530,6 +14571,24 @@
   {
    "formulario": "425",
    "descripcion": "comunicación sobre una fusión",
+   "fecha_presentacion": "2026-12-03",
+   "accn": "0001104659-26-133996",
+   "url_indice": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133996/0001104659-26-133996-index.htm",
+   "url_documento": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133996/tm2630233d8_425.htm",
+   "fuente": "SEC EDGAR · 425"
+  },
+  {
+   "formulario": "425",
+   "descripcion": "comunicación sobre una fusión",
+   "fecha_presentacion": "2026-12-02",
+   "accn": "0001104659-26-133817",
+   "url_indice": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133817/0001104659-26-133817-index.htm",
+   "url_documento": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133817/tm2630233d7_425.htm",
+   "fuente": "SEC EDGAR · 425"
+  },
+  {
+   "formulario": "425",
+   "descripcion": "comunicación sobre una fusión",
    "fecha_presentacion": "2026-12-01",
    "accn": "0001104659-26-133394",
    "url_indice": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133394/0001104659-26-133394-index.htm",
@@ -14616,27 +14675,117 @@
    "url_indice": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526443876/0001193125-26-443876-index.htm",
    "url_documento": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526443876/d178787d425.htm",
    "fuente": "SEC EDGAR · 425"
-  },
-  {
-   "formulario": "425",
-   "descripcion": "comunicación sobre una fusión",
-   "fecha_presentacion": "2026-11-02",
-   "accn": "0001193125-26-443872",
-   "url_indice": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526443872/0001193125-26-443872-index.htm",
-   "url_documento": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526443872/d165279d425.htm",
-   "fuente": "SEC EDGAR · 425"
-  },
-  {
-   "formulario": "425",
-   "descripcion": "comunicación sobre una fusión",
-   "fecha_presentacion": "2026-11-02",
-   "accn": "0001193125-26-443860",
-   "url_indice": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526443860/0001193125-26-443860-index.htm",
-   "url_documento": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526443860/d30592d425.htm",
-   "fuente": "SEC EDGAR · 425"
   }
  ],
  "noticias": [
+  {
+   "titular": "Marvell: Growth Is Ramping Up, The Story Is Getting Better (Rating Upgrade)",
+   "url": "https://seekingalpha.com/article/4974459-marvell-growth-is-ramping-up-the-story-is-getting-better-rating-upgrade",
+   "fecha": "2026-12-03",
+   "resumen": "The bull case for Marvell Technology, Inc.: fiscal Q3 revenue beat estimates by 0.3% and earnings by less than 1%, with accelerating growth and a positive outlook.",
+   "medio": "Seeking Alpha",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.927,
+    "etiqueta": "Alcista"
+   }
+  },
+  {
+   "titular": "Marvell Raises Fiscal 2028 Revenue Guidance to $18.0 Billion to $20.0 Billion on Dec. 1",
+   "url": "https://www.gurufocus.com/news/9237270/marvell-raises-fiscal-2028-revenue-guidance-to-180-billion-to-200-billion-on-dec-1",
+   "fecha": "2026-12-03",
+   "resumen": "Marvell Technology Inc (MRVL) on Tuesday, Dec. 1 raised its fiscal 2028 revenue guidance to $18.0 billion to $20.0 billion, up from about $18.0 billion…",
+   "medio": "gurufocus.com",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.089,
+    "etiqueta": "Neutral"
+   }
+  },
+  {
+   "titular": "Marvell Technology: An Early Christmas Gift",
+   "url": "https://seekingalpha.com/article/4974432-marvell-technology-an-early-christmas-gift?source=feed_symbol_MRVL",
+   "fecha": "2026-12-03",
+   "resumen": "",
+   "medio": "Seeking Alpha",
+   "tipo": "prensa",
+   "via": "RSS de Seeking Alpha"
+  },
+  {
+   "titular": "The Biggest AI Opportunity of 2027 Might Not Be Where You Think",
+   "medio": "Yahoo Finance",
+   "url": "https://247wallst.com/investing/2026/12/03/the-biggest-ai-opportunity-of-2027-might-not-be-where-you-think/",
+   "fecha": "2026-12-03",
+   "resumen": "While investors chase GPUs, a quieter chipmaker supplies the connective tech those processors depend on. Analysts see big upside, but the stock has been shaky, and reaching a lofty 2027 target demands a lot to go right.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=11f7255291e784c9e5739e16fd1df243ea48f7e75f6448ba5ca9551117df935f"
+  },
+  {
+   "titular": "Marvell (MRVL) Stock Fair Value Falls As Analysts Weigh AI Outlook And Lumentum Deal",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-mrvl-stock-fair-value-181101016.html",
+   "fecha": "2026-12-03",
+   "resumen": "The latest analyst update for Marvell Technology trims the Fair Value estimate from about US$310.89 to roughly US$285.94, pointing to a reset in where some models place the stock over the long term. This shift sits within a wider spread of Street views, with recent price targets ",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=32a48f571cfe18b087a5120431f148bf38597681769d71c04d8be39bba15309e"
+  },
+  {
+   "titular": "Lumentum Soars 6% With Marvell as Chip Rally and STMicro’s Photonics Deal Lift AI Optics",
+   "medio": "Yahoo Finance",
+   "url": "https://www.tikr.com/blog/lumentum-soars-6-with-marvell-as-chip-rally-and-stmicros-photonics-deal-lift-ai-optics?ref=yahoofinance&tlnk=yf-261203-73327pr2&.tsrc=rss",
+   "fecha": "2026-12-03",
+   "resumen": "Key TakeawaysLumentum shares rose 6% today with Marvell, which agreed last month to buy it in an all-stock deal, as chip stocks rallied. With a fixed exchange ratio, Marvell’s stock now sets Lumentum’s price.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=01ccc85c459642a7dd704e594201838990822308083b3d117ae7fb1023ecde71"
+  },
+  {
+   "titular": "Marvell’s $80 Billion Target Already “Assumes a Significant Moderation” in Hyperscaler Capex. Time to Buy?",
+   "medio": "Yahoo Finance",
+   "url": "https://www.tikr.com/blog/marvells-80-billion-target-already-assumes-a-significant-moderation-in-hyperscaler-capex-time-to-buy?ref=yahoofinance&tlnk=yf-261203-6fjc9cm4&.tsrc=rss",
+   "fecha": "2026-12-03",
+   "resumen": "Key TakeawaysMarvell raised its fiscal 2028 revenue outlook to over $22 billion, but the stock ended the next day flat. Marvell’s long-range targets of $80 billion of revenue and EPS above $30 in fiscal 2031 already assume hyperscaler capex growth slows sharply from 2028.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=cb7c75d58bae5aa58cf0cab903cb44b3bf8dd67105fe609f93cd8313abc8ef6d"
+  },
+  {
+   "titular": "Lumentum and Applied Optoelectronics Rise 6% as STMicroelectronics Buys a Photonics Startup; Coherent Climbs 5%",
+   "medio": "Yahoo Finance",
+   "url": "https://247wallst.com/investing/2026/12/03/lumentum-and-applied-optoelectronics-rise-6-as-stmicroelectronics-buys-a-photonics-startup-coherent-climbs-5/",
+   "fecha": "2026-12-03",
+   "resumen": "A European chipmaker just bought its way into light-based chips, and optical stocks are surging. But one name in the group is still sinking, and a pending $80 billion deal and a looming Fed decision could change the picture fast.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=428207ac1136f18fb35b1c487a11adbe3d8ad4fb632451a26b71f5f4e480f5ab"
+  },
+  {
+   "titular": "Marvell ‘s  22% Month Long Down Turn: This Wall Street Investment Bank Remains Resolute That 125% Gains Will Come Even After Earnings and All-Stock Lumentum Deal",
+   "medio": "Yahoo Finance",
+   "url": "https://247wallst.com/investing/2026/12/03/marvell-s-22-month-long-down-turn-this-wall-street-investment-bank-remains-resolute-that-125-gains-will-come-even-after-earnings-and-all-stock-lumentum-deal/",
+   "fecha": "2026-12-03",
+   "resumen": "Analysts keep slashing Marvell price targets, yet their earnings estimates keep climbing. One bank refuses to blink on its bullish call, and the Lumentum deal might explain why the market and the bulls see two different stocks.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=b46e568c10a1f45a922104a7f45371597770c5b114fae49e22e96034e57d3b92"
+  },
+  {
+   "titular": "Marvell Technology, Inc. (MRVL) Presents at 30th Annual UBS Global Technology and AI Conference Transcript",
+   "url": "https://seekingalpha.com/article/4974195-marvell-technology-inc-mrvl-presents-at-30th-annual-ubs-global-technology-and-ai-conference",
+   "fecha": "2026-12-02",
+   "resumen": "Marvell Technology, Inc. (MRVL) 30th Annual UBS Global Technology and AI Conference December 2, 2026 2:15 PM ESTCompany ParticipantsMatthew Murphy - CEO...",
+   "medio": "Seeking Alpha",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.0,
+    "etiqueta": "Neutral"
+   }
+  },
   {
    "titular": "MRVL Price Target Cut by Piper Sandler to $245",
    "url": "https://www.gurufocus.com/news/9235495/mrvl-price-target-cut-by-piper-sandler-to-245",
@@ -14664,6 +14813,36 @@
    }
   },
   {
+   "titular": "S&P 500 Most Active Stocks on Dec. 2: Ford Falls While PG&E, AT&T, and Norwegian Cruise Line Rise",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/F/Chartmill-59416-SP-500-Most-Active-Stocks-on-Dec-2-Ford-Falls-While-PGE-ATT-and-Norwegian-Cruise-Line-Rise",
+   "fecha": "2026-12-02",
+   "resumen": "S&P 500 most active stocks on Dec. 2: Ford led the heaviest-volume list lower, while PG&E, AT&T, and Norwegian Cruise Line moved higher.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=82cdf7471a3828f9f230e9e504d7bddbe375126fa025717f3fe110344737f8f1"
+  },
+  {
+   "titular": "Jefferies Maintains Buy on Marvell Technology, Lowers Price Target to $250",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/news/26/12/63808199/jefferies-maintains-buy-marvell-technology-lowers-price-target-250",
+   "fecha": "2026-12-02",
+   "resumen": "Jefferies  analyst Blayne Curtis   maintains Marvell Technology (NASDAQ:MRVL) with a Buy and lowers the price target from $450 to $250.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=81202c95ef387e6f01dc616a80d723e1f44544bd4fe98d14686adbc7eaa3f457"
+  },
+  {
+   "titular": "Nvidia Slides 3% on Subpoenas, Health Care Rallies: Stock Market Today",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/63803392/stock-market-today-nvidia-subpoenas-health-care-rally-amgen",
+   "fecha": "2026-12-02",
+   "resumen": "Nvidia falls on DOJ chip-smuggling subpoenas, dragging tech, while Amgen led a health care rally and Marvell, MongoDB earnings drew sellers.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=d6490e5f62619c11c6b221ab1f0f06ff5ed3cd063702b166430eef90931d391c"
+  },
+  {
    "titular": "S&P 500 Premarket Losers on Dec. 2, 2026",
    "medio": "ChartMill",
    "url": "https://www.chartmill.com/news/CIEN/Chartmill-59406-SP-500-Premarket-Losers-on-Dec-2-2026",
@@ -14672,6 +14851,44 @@
    "tipo": "prensa",
    "via": "Finnhub",
    "url_finnhub": "https://finnhub.io/api/news?id=6df4de8983afc2515bc21fd3dbd3903e45795ecf0205f4b774653aecdf983764"
+  },
+  {
+   "titular": "Morgan Stanley Maintains Equal-Weight on Marvell Technology, Raises Price Target to $210",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/news/26/12/63800913/morgan-stanley-maintains-equal-weight-marvell-technology-raises-price-target-210",
+   "fecha": "2026-12-02",
+   "resumen": "Morgan Stanley  analyst Joseph Moore   maintains Marvell Technology (NASDAQ:MRVL) with a Equal-Weight and raises the price target from $196 to $210.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=a713c794c9252a09a6d9ccb0e1cd97fe7b0ad607495013c9ec70e25ebe5f440d"
+  },
+  {
+   "titular": "Marvell’s $11B Lumentum Synergy Target Divides Analysts Despite Stronger Growth Outlook",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63800004/marvells-11b-lumentum-synergy-target-divides-analysts-despite-stronger-growth-outlook",
+   "fecha": "2026-12-02",
+   "resumen": "Marvell shares fell after mixed Q3 results; analysts cut targets, citing Lumentum deal risks, though DC growth supports bullish views.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=06146e201e2c6f07dc985ddbbe84dc84a9c573455da569ec06233e9b4622195b"
+  },
+  {
+   "titular": "SA analyst upgrades/downgrades: AMZN, AMAT, ANF, MRVL",
+   "url": "https://seekingalpha.com/symbol/MRVL/news?source=feed_symbol_MRVL",
+   "fecha": "2026-12-02",
+   "resumen": "",
+   "medio": "Seeking Alpha",
+   "tipo": "prensa",
+   "via": "RSS de Seeking Alpha"
+  },
+  {
+   "titular": "Tech, Media & Telecom Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-9e5f90d3?mod=rss_Technology",
+   "fecha": "2026-12-02",
+   "resumen": "Find insight on Salesforce, OpenAI, Marvell Technology and more in the latest Market Talks covering technology, media and telecom.",
+   "medio": "The Wall Street Journal",
+   "tipo": "prensa",
+   "via": "RSS del medio"
   },
   {
    "titular": "B of A Securities Maintains Neutral on Marvell Technology, Lowers Price Target to $180",
@@ -14704,46 +14921,6 @@
    "url_finnhub": "https://finnhub.io/api/news?id=ceb40db30928993028b20af789eca729bc46325640f60e3d3b746da1d4fca65c"
   },
   {
-   "titular": "Keybanc Maintains Overweight on Marvell Technology, Lowers Price Target to $350",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/12/63785204/keybanc-maintains-overweight-marvell-technology-lowers-price-target-350",
-   "fecha": "2026-12-02",
-   "resumen": "Keybanc  analyst John Vinh   maintains Marvell Technology (NASDAQ:MRVL) with a Overweight and lowers the price target from $400 to $350.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=447206e2860675b9cb663863e7737999331a8a2f284e8a55619ed9036a642c45"
-  },
-  {
-   "titular": "Rosenblatt Maintains Buy on Marvell Technology, Lowers Price Target to $250",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/12/63784959/rosenblatt-maintains-buy-marvell-technology-lowers-price-target-250",
-   "fecha": "2026-12-02",
-   "resumen": "Rosenblatt  analyst Sajal Dogra   maintains Marvell Technology (NASDAQ:MRVL) with a Buy and lowers the price target from $300 to $250.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=1aa320e7d14a907153447be279c020f35c444fa1f0eaac56d1969a3b4429e727"
-  },
-  {
-   "titular": "Marvell Posts Mixed Q3 Results, Joins Credo Technology, MongoDB And Other Big Stocks Moving Lower In Wednesday’s Pre-Market Session",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63784719/marvell-posts-mixed-q3-results-joins-credo-technology-mongodb-and-other-big-stocks-moving-lower-in-wednesdays-pre-market-session",
-   "fecha": "2026-12-02",
-   "resumen": "U.S. futures mixed; Marvell slid 8% after mixed results despite strong guidance. Ardent, Credo, MongoDB, Okta and others also fell premarket.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=7f5c85f601e66fc41867168ac2e05877b09fa3656ab5183446c663a7f062c492"
-  },
-  {
-   "titular": "What's Going On With AMD, Intel, and Broadcom Stocks Wednesday?",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/markets/tech/26/12/63783443/whats-going-on-with-amd-intel-and-broadcom-stocks-wednesday",
-   "fecha": "2026-12-02",
-   "resumen": "AMD, Intel, and Broadcom stocks fell 2%–4% premarket as NVIDIA congressional scrutiny sparked fears of tighter China chip curbs.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=5cf2f9dd0d5c73440546f552346d75b2b65611dbe4695ccc5493ceff2fed65d1"
-  },
-  {
    "titular": "Stock Movers: Marvell Technology, Macy's, ExxonMobil",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVm83TnFyYXVQeFRkTm1sZU9yQWxlM1VtMTNCejhsemwtc1hZcXRndHlMLVB1cXRWc1FpclR2Wm1SSGptVmxUTHV4WmZZZVI1Y3IyQ2tOc0F4REtFYlQ2WmFEdzdEMkNoY2pId2RDU1VqMjV2cF9XMlE4YkJGWTh1X1hxQXBxUjZpOXpLcU1tbWE4LWNDclBSVVF4OTQzODhlOHMwOTkwQWQ?oc=5",
    "fecha": "2026-12-02",
@@ -14762,75 +14939,6 @@
    "via": "Google News"
   },
   {
-   "titular": "SA analyst upgrades/downgrades: AMZN, AMAT, ANF, MRVL",
-   "url": "https://seekingalpha.com/symbol/MRVL/news?source=feed_symbol_MRVL",
-   "fecha": "2026-12-02",
-   "resumen": "",
-   "medio": "Seeking Alpha",
-   "tipo": "prensa",
-   "via": "RSS de Seeking Alpha"
-  },
-  {
-   "titular": "Marvell Technology Faces Dilution Risk From Lumentum Deal, BofA Says",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/articles/marvell-technology-faces-dilution-risk-175819038.html",
-   "fecha": "2026-12-02",
-   "resumen": "Marvell Technology (MRVL) faces dilution and integration risks from its proposed acquisition of Lume",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=b0120cf0a16f25c13c4e5fb2c57d111c1b8623d6f92f28a04d044ce167096902"
-  },
-  {
-   "titular": "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/m/c7f11444-dd8a-3953-90b5-4c69dd0eea2d/nvidia%2C-marvell%2C-astera-labs%2C.html",
-   "fecha": "2026-12-02",
-   "resumen": "Nvidia falls as lawmakers criticize CEO Jensen Huang, with concerns about the chip maker having a knock-on effect on the AI trade.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=bceb8b7d20db296fbf5ec18e564ae0e5fbe90ad22c5fa1e21fb7e72b3d4195b6"
-  },
-  {
-   "titular": "Marvell (MRVL) Q3 2027 Earnings Call Transcript",
-   "medio": "Yahoo Finance",
-   "url": "https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/",
-   "fecha": "2026-12-02",
-   "resumen": "Data center demand drove a 52% revenue jump and a higher fiscal 2028 outlook.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=cf7b28c22d0e53b6af27663b2ff0b3c6816f4dcc2234a2effeb5addd31a0b10f"
-  },
-  {
-   "titular": "Why Is NRG Energy Stock Going Up?",
-   "medio": "Yahoo Finance",
-   "url": "https://www.trefis.com/stock/nrg/articles/630680/why-is-nrg-energy-stock-going-up/2026-12-02",
-   "fecha": "2026-12-02",
-   "resumen": "NRG Energy stock rose 5.7% on Tuesday, December 1, 2026. The S&P 500 gained 0.8% the same day. There was no earnings report or SEC filing from the company. Instead, all four other independent power producers worth $2 billion or more rose too, and NRG climbed further than most of ",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=64871a27f71c46db9909dbcf33a50e011eb20715361ff2d3e6c46c8f5f2d6508"
-  },
-  {
-   "titular": "Astera Labs Slides as Marvell Says UALink Switches Are Over",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/ai/articles/astera-labs-slides-marvell-says-170326595.html",
-   "fecha": "2026-12-02",
-   "resumen": "Murphy said leading customers have shifted to Ethernet for scale-up networking",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=702f30df1bebd871dbf93730ca8d69e51a460d67eac3943a0a23e0a19558f8db"
-  },
-  {
-   "titular": "Gitlab Rises on Earnings; Okta Falls on Outlook | Stock Movers",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/video/gitlab-rises-earnings-okta-falls-164939291.html",
-   "fecha": "2026-12-02",
-   "resumen": "On this episode of Stock Movers: - Marvell Technology (MRVL) shares are reacting after the company gave a forecast for sales in the current quarter that fell short of the highest analysts' estimates, signaling demand for AI chips may not be as strong as investors hoped. - Gitlab ",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=909582997772043b6d552ba1f9605548ca5476482a03cf8075f9ab283b2e68a3"
-  },
-  {
    "titular": "8-K a la SEC: Resultados",
    "medio": "SEC · 8-K (oficial)",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
@@ -14838,6 +14946,15 @@
    "resumen": "Comunicación oficial de la compañía. Items: 2.02.",
    "oficial": true,
    "tipo": "prensa"
+  },
+  {
+   "titular": "Marvell Technology, Inc. (MRVL) Q3 2027 Earnings Call Transcript",
+   "url": "https://seekingalpha.com/article/4973749-marvell-technology-inc-mrvl-q3-2027-earnings-call-transcript?source=feed_symbol_MRVL",
+   "fecha": "2026-12-01",
+   "resumen": "",
+   "medio": "Seeking Alpha",
+   "tipo": "prensa",
+   "via": "RSS de Seeking Alpha"
   },
   {
    "titular": "Marvell Technology (NASDAQ:MRVL) Falls After Q3 Revenue Miss Despite Strong Q4 Guidance",
@@ -14850,16 +14967,6 @@
    "url_finnhub": "https://finnhub.io/api/news?id=12d467e809b77024b15e18d49effb380c36bfe101e9a578a3e6a11a1bbbd7c85"
   },
   {
-   "titular": "Marvell Technology, Inc. (MRVL) Q3 2027 Earnings Call Transcript",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4973749-marvell-technology-inc-mrvl-q3-2027-earnings-call-transcript",
-   "fecha": "2026-12-01",
-   "resumen": "Marvell Technology, Inc. (MRVL) Q3 2027 Earnings Call December 1, 2026 4:30 PM ESTCompany ParticipantsRoss Seymore - Senior Vice President of Investor...",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=b6dc1f64cae128fb63854fd9c78cd599525d8f67949dfcffae69169a9c3c5fc1"
-  },
-  {
    "titular": "Stock Movers: Coinbase, Ford and Marvell Technology",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPczQ1VkhCX25uX2FwS1JTRkFCczdaOXRwSXJidnR6UmlFa2JnSnR3eEtVWHlVTWw3aXd1SElaTncwUFlucWhtTlM1Z1ZHZE5kUFBoaDRfcmJaQjc1Uk1LdDJ6WklZTTRLb1Y4RHZGSVM2cGprblN0VG5vVS0tRVVxWlprNl9sMjdYeTdjMzVaV2FkMnFadDk0MEU3UXg2N042WThrQ0hwZXM?oc=5",
    "fecha": "2026-12-01",
@@ -14869,44 +14976,6 @@
    "via": "Google News"
   },
   {
-   "titular": "Marvell Technology, Inc. 2027 Q3 - Results - Earnings Call Presentation",
-   "url": "https://seekingalpha.com/article/4973782-marvell-technology-inc-2027-q3-results-earnings-call-presentation?source=feed_symbol_MRVL",
-   "fecha": "2026-12-01",
-   "resumen": "",
-   "medio": "Seeking Alpha",
-   "tipo": "prensa",
-   "via": "RSS de Seeking Alpha"
-  },
-  {
-   "titular": "Marvell Technology: The Deal With Lumentum Is Game-Changing; Earnings Preview (Rating Upgrade)",
-   "url": "https://seekingalpha.com/article/4973367-marvell-technology-the-deal-with-lumentum-is-game-changing-earnings-preview?source=feed_symbol_MRVL",
-   "fecha": "2026-12-01",
-   "resumen": "",
-   "medio": "Seeking Alpha",
-   "tipo": "prensa",
-   "via": "RSS de Seeking Alpha"
-  },
-  {
-   "titular": "Marvell: Why The AI Industry Needs It More Than Ever (Rating Upgrade)",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4973768-marvell-why-the-ai-industry-needs-it-more-than-ever-rating-upgrade",
-   "fecha": "2026-12-01",
-   "resumen": "Marvell expects Q4 Data Center revenue to more than double and FY'28 revenue to exceed $20 billion, supported by ASICs and branded interconnects.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=efd962d57779422153dee6936029a31c6a25af39f2fb8b4346307b9a84a9a5d6"
-  },
-  {
-   "titular": "Most Active S&P 500 Stocks in Today's US Session",
-   "medio": "ChartMill",
-   "url": "https://www.chartmill.com/news/F/Chartmill-59361-Most-Active-SP-500-Stocks-in-Todays-US-Session",
-   "fecha": "2026-12-01",
-   "resumen": "Ford led volume among most-active S&P 500 stocks, while Bloom Energy rose 19.24% and Marvell, Super Micro, Robinhood, Norwegian Cruise and Palantir gained.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=db716d055dcd64066457e845640b778c364345eb7b0e0f003ca09df4f43291f9"
-  },
-  {
    "titular": "8-K a la SEC: Cambios en directivos o consejeros",
    "medio": "SEC · 8-K (oficial)",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000026/mrvl-20261111.htm",
@@ -14914,39 +14983,26 @@
    "resumen": "Comunicación oficial de la compañía. Items: 5.02.",
    "oficial": true,
    "tipo": "prensa"
-  },
-  {
-   "titular": "8-K a la SEC: Acuerdo relevante",
-   "medio": "SEC · 8-K (oficial)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474d8k.htm",
-   "fecha": "2026-11-02",
-   "resumen": "Comunicación oficial de la compañía. Items: 1.01.",
-   "oficial": true,
-   "tipo": "prensa"
-  },
-  {
-   "titular": "8-K a la SEC: Resultados; comunicación al mercado (Reg FD)",
-   "medio": "SEC · 8-K (oficial)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187d8k.htm",
-   "fecha": "2026-11-02",
-   "resumen": "Comunicación oficial de la compañía. Items: 2.02, 7.01.",
-   "oficial": true,
-   "tipo": "prensa"
   }
  ],
- "noticias_sentimiento": null,
+ "noticias_sentimiento": {
+  "puntuacion": 0.113,
+  "etiqueta": "Neutral",
+  "noticias": 5,
+  "fuente": "Alpha Vantage / Marketaux (puntuación media de las noticias del último mes)"
+ },
  "redes": {
   "stocktwits": {
    "fuente": "StockTwits (API pública)",
    "url": "https://stocktwits.com/symbol/MRVL",
    "mensajes": 30,
-   "alcistas": 10,
+   "alcistas": 9,
    "bajistas": 1,
-   "pct_alcista": 91,
-   "seguidores": 56610,
-   "desde": "2026-12-02",
-   "hasta": "2026-12-02",
-   "fecha": "2026-12-02"
+   "pct_alcista": 90,
+   "seguidores": 56682,
+   "desde": "2026-12-03",
+   "hasta": "2026-12-03",
+   "fecha": "2026-12-03"
   }
  },
  "noticias_fuentes": {
@@ -14964,23 +15020,28 @@
    },
    "Google News": {
     "ok": true,
-    "titulares": 20
+    "titulares": 12
    },
    "Seeking Alpha": {
     "ok": true,
-    "titulares": 6
+    "titulares": 7
    },
    "Yahoo Finance": {
     "ok": true,
-    "titulares": 6
+    "titulares": 3
    },
    "Marketaux": {
     "ok": true,
-    "titulares": 2
+    "titulares": 3
    },
    "RSS de medios": {
     "ok": true,
-    "titulares": 0
+    "titulares": 1
+   },
+   "Sala de prensa": {
+    "ok": false,
+    "titulares": 0,
+    "error": "https://news.google.com/rss/search?q=site%3Amarvell.com%2Fcompany%2Fnewsroom+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen: feed vacío"
    },
    "StockTwits": {
     "ok": true,
@@ -14990,10 +15051,6 @@
  },
  "historico_precio": {
   "serie": [
-   [
-    "2021-08-31",
-    61.19
-   ],
    [
     "2021-09-01",
     60.72
@@ -20268,19 +20325,23 @@
    ],
    [
     "2026-12-02",
-    153.73
+    153.92
+   ],
+   [
+    "2026-12-03",
+    161.45
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "ajuste": "splits"
  },
- "generado": "2026-12-02T18:19:46+00:00",
+ "generado": "2026-12-03T22:12:49+00:00",
  "peers": {
   "fuente_lista": "Finnhub (misma industria)",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "propia": {
    "ingresos": 10531000000,
    "crecimiento": 35.13,
@@ -20298,13 +20359,13 @@
    "informe": "10-Q",
    "informe_fecha": "2026-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/0001835632-26-000034-index.htm",
-   "precio": 153.82,
-   "capitalizacion": 135084724000.0,
-   "ev": 136127424000.0,
-   "per": 94.35,
-   "precio_ventas": 12.83,
+   "precio": 161.45,
+   "capitalizacion": 141785390000.0,
+   "ev": 142828090000.0,
+   "per": 99.03,
+   "precio_ventas": 13.46,
    "ev_ebitda": null,
-   "rentabilidad_fcf": 1.34,
+   "rentabilidad_fcf": 1.28,
    "deuda_neta_ebitda": null,
    "ticker": "MRVL",
    "nombre": "Marvell Technology",
@@ -20338,13 +20399,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-23",
     "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/0000097476-26-000169-index.htm",
-    "precio": 287.72,
-    "capitalizacion": 262909995319.52002,
-    "ev": 268322995319.52002,
-    "per": 36.96,
-    "precio_ventas": 12.66,
-    "ev_ebitda": 25.21,
-    "rentabilidad_fcf": 2.78,
+    "precio": 294.63,
+    "capitalizacion": 269224148203.08,
+    "ev": 274637148203.07996,
+    "per": 37.85,
+    "precio_ventas": 12.96,
+    "ev_ebitda": 25.8,
+    "rentabilidad_fcf": 2.72,
     "deuda_neta_ebitda": 0.51
    },
    {
@@ -20374,13 +20435,13 @@
     "informe": "10-K",
     "informe_fecha": "2026-11-04",
     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/0000804328-26-000128-index.htm",
-    "precio": 167.87,
-    "capitalizacion": 179620900000.0,
-    "ev": 186552900000.0,
-    "per": 13.18,
-    "precio_ventas": 4.17,
-    "ev_ebitda": 18.13,
-    "rentabilidad_fcf": 4.82,
+    "precio": 169.03,
+    "capitalizacion": 180862100000.0,
+    "ev": 187794100000.0,
+    "per": 13.27,
+    "precio_ventas": 4.19,
+    "ev_ebitda": 18.25,
+    "rentabilidad_fcf": 4.78,
     "deuda_neta_ebitda": 0.67
    },
    {
@@ -20410,13 +20471,13 @@
     "informe": "10-K",
     "informe_fecha": "2026-11-24",
     "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm",
-    "precio": 360.33,
-    "capitalizacion": 173922791896.28998,
-    "ev": 181492127896.28998,
-    "per": 34.8,
-    "precio_ventas": 11.46,
-    "ev_ebitda": 23.11,
-    "rentabilidad_fcf": 3.14,
+    "precio": 365.89,
+    "capitalizacion": 176606472752.57,
+    "ev": 184175808752.57,
+    "per": 35.34,
+    "precio_ventas": 11.63,
+    "ev_ebitda": 23.45,
+    "rentabilidad_fcf": 3.09,
     "deuda_neta_ebitda": 0.96
    },
    {
@@ -20446,13 +20507,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-03",
     "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026069440/0001628280-26-069440-index.htm",
-    "precio": 1390.83,
-    "capitalizacion": 67827997440.0,
-    "ev": 66736763440.0,
-    "per": 75.93,
-    "precio_ventas": 18.14,
-    "ev_ebitda": 57.14,
-    "rentabilidad_fcf": 0.9,
+    "precio": 1458.09,
+    "capitalizacion": 71108133120.0,
+    "ev": 70016899120.0,
+    "per": 79.61,
+    "precio_ventas": 19.02,
+    "ev_ebitda": 59.95,
+    "rentabilidad_fcf": 0.86,
     "deuda_neta_ebitda": -0.93
    },
    {
@@ -20482,13 +20543,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-04",
     "url": "https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/0001736297-26-000045-index.htm",
-    "precio": 204.9,
-    "capitalizacion": 35812847167.5,
-    "ev": 34434604167.5,
-    "per": 77.63,
-    "precio_ventas": 23.01,
-    "ev_ebitda": 83.45,
-    "rentabilidad_fcf": 0.96,
+    "precio": 217.5,
+    "capitalizacion": 38015101312.5,
+    "ev": 36636858312.5,
+    "per": 82.4,
+    "precio_ventas": 24.43,
+    "ev_ebitda": 88.79,
+    "rentabilidad_fcf": 0.91,
     "deuda_neta_ebitda": -3.34
    },
    {
@@ -20518,13 +20579,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-05",
     "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000062/0000827054-26-000062-index.htm",
-    "precio": 62.55,
-    "capitalizacion": 34041187868.85,
-    "ev": 39101387868.85,
-    "per": 40.62,
-    "precio_ventas": 6.08,
-    "ev_ebitda": 21.39,
-    "rentabilidad_fcf": 4.28,
+    "precio": 66.835,
+    "capitalizacion": 36373186110.545,
+    "ev": 41433386110.545,
+    "per": 43.4,
+    "precio_ventas": 6.49,
+    "ev_ebitda": 22.66,
+    "rentabilidad_fcf": 4.0,
     "deuda_neta_ebitda": 2.77
    }
   ]

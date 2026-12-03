@@ -7,10 +7,10 @@
  "monograma": "AR",
  "logo": "logos/AGX.png",
  "periodo": "3T27",
- "periodo_fin": "2026-10-30",
+ "periodo_fin": "2026-10-31",
  "fecha_resultados": "2026-12-03",
- "estado": "provisional",
- "fuente_cifras": "Nota de resultados (8-K, Exhibit 99.1), provisional hasta el 10-Q",
+ "estado": "definitivo",
+ "fuente_cifras": "SEC EDGAR · 10-Q (XBRL)",
  "informe": {
   "accn_8k": "0001104659-26-134320",
   "url_8k": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/0001104659-26-134320-index.htm",
@@ -22,7 +22,12 @@
     "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm"
    }
   ],
-  "periodico": null
+  "periodico": {
+   "formulario": "10-Q",
+   "fecha_presentacion": "2026-12-03",
+   "url_indice": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/0001104659-26-134334-index.htm",
+   "url_documento": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/agx-20261031x10q.htm"
+  }
  },
  "tabla": [
   {
@@ -30,13 +35,15 @@
    "nombre": "Ingresos",
    "tipo": "total",
    "reportado": {
-    "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+    "valor": 412880000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/0001104659-26-134334-index.htm",
     "fecha_presentacion": "2026-12-03",
+    "etiqueta": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
     "periodo": "3T27",
-    "provisional": true,
-    "valor": 412880000.0,
-    "etiqueta": "Nota de resultados: fila «REVENUES»"
+    "periodo_inicio": "2026-08-01",
+    "periodo_fin": "2026-10-31",
+    "formulario": "10-Q"
    },
    "estimado": {
     "valor": 366192841,
@@ -49,17 +56,38 @@
    "interanual_pct": 64.39
   },
   {
+   "concepto": "segmento",
+   "nombre": "Industrial Construction Services",
+   "tipo": "segmento",
+   "reportado": {
+    "valor": 85490000.0,
+    "fuente": "SEC EDGAR · 10-Q (XBRL, segmentos)",
+    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/0001104659-26-134334-index.htm",
+    "fecha_presentacion": "2026-12-03",
+    "periodo": "3T27",
+    "etiqueta": "agx:IndustrialConstructionServicesMember"
+   },
+   "estimado": null,
+   "dif_pct": null,
+   "resultado": null,
+   "anio_anterior": 49361000.0,
+   "interanual_pct": 73.19,
+   "pendiente": null
+  },
+  {
    "concepto": "beneficio_operativo",
    "nombre": "Beneficio operativo (EBIT)",
    "tipo": "total",
    "reportado": {
-    "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+    "valor": 64509000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/0001104659-26-134334-index.htm",
     "fecha_presentacion": "2026-12-03",
+    "etiqueta": "us-gaap:OperatingIncomeLoss",
     "periodo": "3T27",
-    "provisional": true,
-    "valor": 64509000.0,
-    "etiqueta": "Nota de resultados: fila «INCOME FROM OPERATIONS»"
+    "periodo_inicio": "2026-08-01",
+    "periodo_fin": "2026-10-31",
+    "formulario": "10-Q"
    },
    "estimado": null,
    "dif_pct": null,
@@ -72,13 +100,15 @@
    "nombre": "Beneficio neto",
    "tipo": "total",
    "reportado": {
-    "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+    "valor": 61421000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/0001104659-26-134334-index.htm",
     "fecha_presentacion": "2026-12-03",
+    "etiqueta": "us-gaap:NetIncomeLoss",
     "periodo": "3T27",
-    "provisional": true,
-    "valor": 61421000.0,
-    "etiqueta": "Nota de resultados: fila «NET INCOME»"
+    "periodo_inicio": "2026-08-01",
+    "periodo_fin": "2026-10-31",
+    "formulario": "10-Q"
    },
    "estimado": null,
    "dif_pct": null,
@@ -91,13 +121,15 @@
    "nombre": "BPA diluido",
    "tipo": "total",
    "reportado": {
-    "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
-    "fecha_presentacion": "2026-12-03",
-    "periodo": "3T27",
-    "provisional": true,
     "valor": 4.35,
-    "etiqueta": "Nota de resultados: fila «Diluted»"
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/0001104659-26-134334-index.htm",
+    "fecha_presentacion": "2026-12-03",
+    "etiqueta": "us-gaap:EarningsPerShareDiluted",
+    "periodo": "3T27",
+    "periodo_inicio": "2026-08-01",
+    "periodo_fin": "2026-10-31",
+    "formulario": "10-Q"
    },
    "estimado": {
     "valor": 3.1899,
@@ -115,9 +147,34 @@
   "hora": "tras el cierre",
   "hora_supuesta": false,
   "fecha_antes": "2026-12-03",
-  "cierre_antes": 315.905,
+  "cierre_antes": 316.16,
   "fuente": "Twelve Data (API oficial, plan gratuito)",
-  "provisional": true
+  "provisional": true,
+  "fuera_de_hora": {
+   "fuente": "Alpaca Markets (API oficial, plan gratuito) · SIP con 15 min de retraso",
+   "url": "https://docs.alpaca.markets/docs/historical-stock-data-1",
+   "volumen": 85833,
+   "after_hours": {
+    "precio": 331.0,
+    "hora_utc": "2026-12-03T21:55:00Z",
+    "hora_ny": "2026-12-03 16:55",
+    "sesion": "after-hours",
+    "variacion_pct": 4.69
+   },
+   "ultimo": {
+    "precio": 331.0,
+    "hora_utc": "2026-12-03T21:55:00Z",
+    "hora_ny": "2026-12-03 16:55",
+    "sesion": "after-hours",
+    "variacion_pct": 4.69
+   }
+  },
+  "variacion_pct": 4.69,
+  "cierre_despues": 331.0,
+  "fecha_despues": "2026-12-03",
+  "fuente_despues": "Alpaca Markets (API oficial, plan gratuito) · SIP con 15 min de retraso",
+  "sesion_despues": "after-hours",
+  "hora_despues_ny": "2026-12-03 16:55"
  },
  "cotizacion": {
   "serie": [
@@ -1127,22 +1184,179 @@
    ],
    [
     "2026-12-03",
-    315.9
+    316.16
    ]
   ],
   "precio": 316.16,
   "fecha_precio": "2026-12-03",
-  "capitalizacion": 4435674846.72,
+  "capitalizacion": 4372721067.52,
   "minimo_12m": 261.21,
   "maximo_12m": 798.55,
-  "variacion_12m_pct": -10.02,
+  "variacion_12m_pct": -9.95,
   "fuente": "Twelve Data (API oficial, plan gratuito)"
  },
  "desglose": {
   "producto": [],
-  "segmento": []
+  "segmento": [
+   {
+    "nombre": "Power Industry Services",
+    "miembro": "agx:PowerIndustryServicesMember",
+    "valor": 319943000.0,
+    "anio_anterior": 195507000.0,
+    "interanual_pct": 63.65,
+    "peso_pct": 77.5,
+    "margen_operativo_pct": 19.5,
+    "margen_operativo_ya_pct": 15.7
+   },
+   {
+    "nombre": "Industrial Construction Services",
+    "miembro": "agx:IndustrialConstructionServicesMember",
+    "valor": 85490000.0,
+    "anio_anterior": 49361000.0,
+    "interanual_pct": 73.19,
+    "peso_pct": 20.7,
+    "margen_operativo_pct": 6.8,
+    "margen_operativo_ya_pct": 10.2
+   },
+   {
+    "nombre": "Telecommunications Infrastructure Services.",
+    "miembro": "agx:TelecommunicationsInfrastructureServicesMember",
+    "valor": 7447000.0,
+    "anio_anterior": 6285000.0,
+    "interanual_pct": 18.49,
+    "peso_pct": 1.8,
+    "margen_operativo_pct": -6.5,
+    "margen_operativo_ya_pct": 6.5
+   }
+  ]
  },
- "estrella": null,
+ "estrella": {
+  "nombre": "Industrial Construction Services",
+  "miembro": "agx:IndustrialConstructionServicesMember",
+  "elegido": "automático",
+  "serie": [
+   {
+    "periodo": "1T24",
+    "periodo_fin": "2023-04-30",
+    "valor": 30307000.0,
+    "run_rate": 121228000.0,
+    "interanual_pct": null,
+    "margen_operativo_pct": 7.5
+   },
+   {
+    "periodo": "2T24",
+    "periodo_fin": "2023-07-31",
+    "valor": 32756000.0,
+    "run_rate": 131024000.0,
+    "interanual_pct": 42.28,
+    "margen_operativo_pct": 9.9
+   },
+   {
+    "periodo": "3T24",
+    "periodo_fin": "2023-10-31",
+    "valor": 38434000.0,
+    "run_rate": 153736000.0,
+    "interanual_pct": 73.62,
+    "margen_operativo_pct": 7.6
+   },
+   {
+    "periodo": "4T24",
+    "periodo_fin": "2024-01-31",
+    "valor": 41304000.0,
+    "run_rate": 165216000.0,
+    "interanual_pct": null,
+    "margen_operativo_pct": 8.7
+   },
+   {
+    "periodo": "1T25",
+    "periodo_fin": "2024-04-30",
+    "valor": 43699000.0,
+    "run_rate": 174796000.0,
+    "interanual_pct": 44.19,
+    "margen_operativo_pct": 9.0
+   },
+   {
+    "periodo": "2T25",
+    "periodo_fin": "2024-07-31",
+    "valor": 49642000.0,
+    "run_rate": 198568000.0,
+    "interanual_pct": 51.55,
+    "margen_operativo_pct": 9.0
+   },
+   {
+    "periodo": "3T25",
+    "periodo_fin": "2024-10-31",
+    "valor": 41337000.0,
+    "run_rate": 165348000.0,
+    "interanual_pct": 7.55,
+    "margen_operativo_pct": 6.6
+   },
+   {
+    "periodo": "4T25",
+    "periodo_fin": "2025-01-31",
+    "valor": 32946000.0,
+    "run_rate": 131784000.0,
+    "interanual_pct": -20.24,
+    "margen_operativo_pct": 11.3
+   },
+   {
+    "periodo": "1T26",
+    "periodo_fin": "2025-04-30",
+    "valor": 29184000.0,
+    "run_rate": 116736000.0,
+    "interanual_pct": -33.22,
+    "margen_operativo_pct": 5.3
+   },
+   {
+    "periodo": "2T26",
+    "periodo_fin": "2025-07-31",
+    "valor": 36065000.0,
+    "run_rate": 144260000.0,
+    "interanual_pct": -27.35,
+    "margen_operativo_pct": 7.4
+   },
+   {
+    "periodo": "3T26",
+    "periodo_fin": "2025-10-31",
+    "valor": 49361000.0,
+    "run_rate": 197444000.0,
+    "interanual_pct": 19.41,
+    "margen_operativo_pct": 10.2
+   },
+   {
+    "periodo": "4T26",
+    "periodo_fin": "2026-01-31",
+    "valor": 52943000.0,
+    "run_rate": 211772000.0,
+    "interanual_pct": 60.7,
+    "margen_operativo_pct": 7.3
+   },
+   {
+    "periodo": "1T27",
+    "periodo_fin": "2026-04-30",
+    "valor": 58304000.0,
+    "run_rate": 233216000.0,
+    "interanual_pct": 99.78,
+    "margen_operativo_pct": 8.4
+   },
+   {
+    "periodo": "2T27",
+    "periodo_fin": "2026-07-31",
+    "valor": 76172000.0,
+    "run_rate": 304688000.0,
+    "interanual_pct": 111.21,
+    "margen_operativo_pct": 5.1
+   },
+   {
+    "periodo": "3T27",
+    "periodo_fin": "2026-10-31",
+    "valor": 85490000.0,
+    "run_rate": 341960000.0,
+    "interanual_pct": 73.19,
+    "margen_operativo_pct": 6.8
+   }
+  ]
+ },
  "margenes": {
   "trimestral": [
    {
@@ -1191,19 +1405,13 @@
    },
    {
     "periodo": "3T27",
-    "margen_pct": 15.62,
-    "provisional": true
+    "margen_pct": 15.62
    }
   ]
  },
  "dentro": {
-  "periodo": "2T27",
+  "periodo": "3T27",
   "ingresos": [
-   {
-    "periodo": "2T25",
-    "valor": 227015000,
-    "interanual_pct": 60.61
-   },
    {
     "periodo": "3T25",
     "valor": 257008000,
@@ -1243,17 +1451,14 @@
     "periodo": "2T27",
     "valor": 383976000,
     "interanual_pct": 61.51
+   },
+   {
+    "periodo": "3T27",
+    "valor": 412880000,
+    "interanual_pct": 64.39
    }
   ],
   "caja": [
-   {
-    "periodo": "2T26",
-    "beneficio_neto": 35275000,
-    "caja_operativa": 34602000,
-    "capex": 1694000,
-    "fcf": 32908000,
-    "conversion_pct": 98.0
-   },
    {
     "periodo": "3T26",
     "beneficio_neto": 30737000,
@@ -1285,6 +1490,14 @@
     "capex": 5255000,
     "fcf": 91715000,
     "conversion_pct": 182.0
+   },
+   {
+    "periodo": "3T27",
+    "beneficio_neto": 61421000,
+    "caja_operativa": 204864000,
+    "capex": 3187000,
+    "fcf": 201677000,
+    "conversion_pct": 334.0
    }
   ],
   "capex_solo_anual": false,
@@ -1292,42 +1505,42 @@
    {
     "clave": "coste_ventas",
     "nombre": "Coste de ventas",
-    "valor": 309758000,
-    "pct": 80.7,
-    "pct_ya": 81.4
+    "valor": 332537000,
+    "pct": 80.5,
+    "pct_ya": 81.3
    },
    {
     "clave": "gastos_generales",
     "nombre": "Comerciales, generales y admin.",
-    "valor": 17413000,
-    "pct": 4.5,
-    "pct_ya": 6.0
+    "valor": 15834000,
+    "pct": 3.8,
+    "pct_ya": 5.7
    },
    {
     "clave": "remuneracion_acciones",
     "nombre": "Remuneración en acciones (incluida arriba)",
     "valor": 2400000,
     "pct": 0.6,
-    "pct_ya": 1.0
+    "pct_ya": 0.8
    }
   ],
   "accionista": {
-   "recompras": 6694000,
-   "recompras_ya": 199000,
-   "recompras_12m": 12478000,
-   "dividendos": 7018000,
-   "dividendos_12m": 28051000,
-   "acciones_diluidas": 14164000,
-   "acciones_diluidas_ya": 14131000,
-   "acciones_var_pct": 0.23,
+   "recompras": 30597000,
+   "recompras_ya": 0,
+   "recompras_12m": 43075000,
+   "dividendos": 9786000,
+   "dividendos_12m": 30784000,
+   "acciones_diluidas": 14134000,
+   "acciones_diluidas_ya": 14157000,
+   "acciones_var_pct": -0.16,
    "remuneracion_acciones": 2400000,
    "remuneracion_pct_ingresos": 0.6,
-   "retorno_sobre_caja_pct": 7.0,
+   "retorno_sobre_caja_pct": 13.0,
    "retorno_base": "flujo de caja libre"
   },
   "fuente": "SEC EDGAR · XBRL (10-Q/10-K)",
-  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926104745/0001104659-26-104745-index.htm",
-  "fecha_presentacion": "2026-09-02"
+  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/0001104659-26-134334-index.htm",
+  "fecha_presentacion": "2026-12-03"
  },
  "cita": null,
  "destacados": {
@@ -1365,44 +1578,7 @@
   "bpa_real": null,
   "ingresos_reales": null
  },
- "_cifras_nota": {
-  "ingresos": {
-   "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-   "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
-   "fecha_presentacion": "2026-12-03",
-   "periodo": "3T27",
-   "provisional": true,
-   "valor": 412880000.0,
-   "etiqueta": "Nota de resultados: fila «REVENUES»"
-  },
-  "beneficio_operativo": {
-   "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-   "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
-   "fecha_presentacion": "2026-12-03",
-   "periodo": "3T27",
-   "provisional": true,
-   "valor": 64509000.0,
-   "etiqueta": "Nota de resultados: fila «INCOME FROM OPERATIONS»"
-  },
-  "beneficio_neto": {
-   "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-   "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
-   "fecha_presentacion": "2026-12-03",
-   "periodo": "3T27",
-   "provisional": true,
-   "valor": 61421000.0,
-   "etiqueta": "Nota de resultados: fila «NET INCOME»"
-  },
-  "bpa_diluido": {
-   "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-   "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
-   "fecha_presentacion": "2026-12-03",
-   "periodo": "3T27",
-   "provisional": true,
-   "valor": 4.35,
-   "etiqueta": "Nota de resultados: fila «Diluted»"
-  }
- },
+ "_cifras_nota": null,
  "traduccion": {
   "pendientes": 0,
   "completa": true,

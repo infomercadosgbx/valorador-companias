@@ -12448,14 +12448,30 @@
   "fuente": "SEC EDGAR · formularios 4",
   "resumen": {
    "compras_mercado": 0,
-   "ventas_mercado": 383563605.5,
+   "ventas_mercado": 383818125.5,
    "n_compras": 0,
-   "n_ventas": 82,
-   "ventas_con_plan": 383563605.5,
+   "n_ventas": 83,
+   "ventas_con_plan": 383818125.5,
    "compradores": [],
-   "desde": "2026-06-02"
+   "desde": "2026-06-03"
   },
   "operaciones": [
+   {
+    "fecha": "2026-12-01",
+    "codigo": "S",
+    "tipo": "Venta en mercado",
+    "acciones": 1000.0,
+    "precio": 254.52,
+    "importe": 254520.0,
+    "sentido": "venta",
+    "tras_operacion": 487835.0,
+    "clase": "Common Stock, par value $.01  per share",
+    "persona": "Herrington Douglas J",
+    "cargo": "CEO Worldwide Amazon Stores",
+    "plan_10b5_1": true,
+    "fecha_presentacion": "2026-12-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000060/0001018724-26-000060-index.htm"
+   },
    {
     "fecha": "2026-11-24",
     "codigo": "S",
@@ -14411,6 +14427,31 @@
   ],
   "operaciones_por_filing": [
    {
+    "accn": "0001018724-26-000060",
+    "fecha_presentacion": "2026-12-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000060/0001018724-26-000060-index.htm",
+    "personas": [
+     {
+      "nombre": "Herrington Douglas J",
+      "cargo": "CEO Worldwide Amazon Stores"
+     }
+    ],
+    "plan_10b5_1": true,
+    "operaciones": [
+     {
+      "fecha": "2026-12-01",
+      "codigo": "S",
+      "tipo": "Venta en mercado",
+      "acciones": 1000.0,
+      "precio": 254.52,
+      "importe": 254520.0,
+      "sentido": "venta",
+      "tras_operacion": 487835.0,
+      "clase": "Common Stock, par value $.01  per share"
+     }
+    ]
+   },
+   {
     "accn": "0002024813-26-000012",
     "fecha_presentacion": "2026-11-24",
     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000202481326000012/0002024813-26-000012-index.htm",
@@ -16212,7 +16253,7 @@
     ]
    }
   ],
-  "n_formularios": 33
+  "n_formularios": 34
  },
  "riesgos_10k": {
   "version": 4,
@@ -16352,11 +16393,11 @@
  "precio": {
   "minimo_52s": 196,
   "maximo_52s": 287.2,
-  "beta": 1.4941229,
-  "valor": 261.91,
-  "cierre_anterior": 262.48,
+  "beta": 1.4941146,
+  "valor": 258.78,
+  "cierre_anterior": 262.47,
   "moneda": "USD",
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
@@ -16454,301 +16495,317 @@
  "presentaciones_sec": [],
  "noticias": [
   {
-   "titular": "Amazon's water conservation and replenishment efforts around the world",
-   "url": "https://www.aboutamazon.com/news/sustainability/amazon-water-conservation-replenishment-sustainability?utm_source=rss",
-   "fecha": "2026-12-02",
-   "resumen": "Get the latest updates on how we’re reducing our water footprint and investing in innovations to address water scarcity.",
-   "medio": "Amazon (sala de prensa)",
-   "tipo": "nota_prensa",
-   "via": "Sala de prensa de la compañía"
-  },
-  {
-   "titular": "New Kindle Scribe update adds easier navigation, voice search, and annotation upgrades",
-   "url": "https://www.aboutamazon.com/news/devices/kindle-scribe-update-new-features?utm_source=rss",
-   "fecha": "2026-12-02",
-   "resumen": "Kindle Scribe just got even better, with all-new features including a redesigned navigation sidebar, voice transcription, and upgrades to note taking and PDF annotations.",
-   "medio": "Amazon (sala de prensa)",
-   "tipo": "nota_prensa",
-   "via": "Sala de prensa de la compañía"
-  },
-  {
-   "titular": "Meet the small business sellers behind some of this season’s most unique stocking stuffers",
-   "url": "https://www.aboutamazon.com/news/retail/small-business-stocking-stuffers-amazon?utm_source=rss",
-   "fecha": "2026-12-02",
-   "resumen": "From hand-blended Ethiopian spices to bilingual baby books, these founders turned personal passions into thriving businesses.",
-   "medio": "Amazon (sala de prensa)",
-   "tipo": "nota_prensa",
-   "via": "Sala de prensa de la compañía"
-  },
-  {
-   "titular": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI",
-   "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents?utm_source=rss",
-   "fecha": "2026-12-02",
-   "resumen": "Customers can now run Claude models inside their own data centers via AWS AI Factories and build agents with Claude Managed Agents for Amazon Bedrock, keeping sensitive AI workloads under their control.",
-   "medio": "Amazon (sala de prensa)",
-   "tipo": "nota_prensa",
-   "via": "Sala de prensa de la compañía"
-  },
-  {
-   "titular": "AWS Forges Its Own SRAM-Heavy AI Compute Engine For Decode",
-   "url": "https://www.nextplatform.com/compute/2026/12/02/aws-forges-its-own-sram-heavy-ai-compute-engine-for-decode/5313987",
-   "fecha": "2026-12-02",
-   "resumen": "",
-   "medio": "The Next Platform",
-   "tipo": "sectorial",
-   "via": "RSS del medio"
-  },
-  {
-   "titular": "RBC Capital Reiterates Outperform on Amazon.com, Maintains $330 Price Target",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/12/63786534/rbc-capital-reiterates-outperform-amazon-com-maintains-330-price-target",
-   "fecha": "2026-12-02",
-   "resumen": "RBC Capital  analyst Brad Erickson   reiterates Amazon.com (NASDAQ:AMZN) with a Outperform and maintains $330 price target.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=cb28f21c438b5e03a396d9c88b787f9ea0ff041b395e397561bacffc64435d7e"
-  },
-  {
-   "titular": "EXCLUSIVE: 'Sex, Spies and a CEO Yo-Yo' — Why One Adviser Still Calls Nvidia a Buy",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/markets/tech/26/12/63786162/exclusive-sex-spies-and-a-ceo-yo-yo-why-one-adviser-still-calls-nvidia-a-buy",
-   "fecha": "2026-12-02",
-   "resumen": "Nvidia&#39;s valuation reset may offer a buying opportunity, while hyperscaler spending and margins above 70% remain key.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=2752fe68c97d00f812458308e603bcb6d582722bf6407bde1d44ec4060b0bc1d"
-  },
-  {
-   "titular": "Stock Market Today: Chips Rally on Jensen Huang's Defense, but Lawmakers Call It \"Willful Blindness\"",
-   "medio": "ChartMill",
-   "url": "https://www.chartmill.com/news/AMZN/Chartmill-59377-stock-market-today-chip-rally-nvidia-huang-hearing-willful-blindness-marvell-yields-2026-12-01",
-   "fecha": "2026-12-02",
-   "resumen": "Chip stocks led the Nasdaq higher as Nvidia's CEO denied sharing sensitive information in a congressional hearing. Marvell guided above expectations, job openings hit their highest level since May 2024, the 10-year yield climbed above 5% and oil jumped almost 5% after new attacks",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=ceb40db30928993028b20af789eca729bc46325640f60e3d3b746da1d4fca65c"
-  },
-  {
-   "titular": "Gene Munster Says Open AI Models Could Favor Nvidia Over Custom Chips as Agents Drive Vera Rubin Demand",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/markets/equities/26/12/63783600/gene-munster-says-open-ai-models-could-favor-nvidia-over-custom-chips-as-agents-drive-vera-rubin-demand",
-   "fecha": "2026-12-02",
-   "resumen": "Gene Munster says open AI models could favor Nvidia over custom chips, while growing AI agent adoption drives Vera Rubin demand.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=3c904ea1dff624cd64a7cb66b0bc30b2bf2b0777168f27c413dac62b43e88a7e"
-  },
-  {
-   "titular": "OpenAI, Amazon Expand AI Partnership With Cyber Models and $25 Million in AWS Credits: Greg Brockman Hails Faster Growth on Bedrock Than Any Other Provider",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/markets/tech/26/12/63780400/openai-aws-expand-partnership-cyber-models-bedrock-joint-engineers",
-   "fecha": "2026-12-02",
-   "resumen": "OpenAI and AWS expanded their partnership Tuesday to add cyber models on Bedrock and joint engineers for enterprise customers.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=63eb391ea440e016db90ffc4f1e43376763197f90dd7225ae90c4347503d5c09"
-  },
-  {
-   "titular": "Reported Earlier, Amazon Commits Up To $100M To Discovery Labs For Data Center Cooling, Lower-Carbon Fuels, Packaging Coatings And Quantum Computing Materials",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/12/63779290/reported-earlier-amazon-commits-100m-discovery-labs-data-center-cooling-lower-carbon-fuels-packaging",
-   "fecha": "2026-12-02",
-   "resumen": "Amazon Discovery Labs commits up to $100 million to speed up research across the company.Amazon and Lila Sciences’ artificial intelligence (AI) and robotic labs will jointly test new materials and molecules.Lila is",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=fbe18c19f232fc11e43cdeca65db8590ebc812cf9c2f4a8b161bf306bf934661"
-  },
-  {
-   "titular": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43YWFoT1ZiUzJfX19oOFlDTWpPdE1MWU11WHQ3REJBclk1UU9kal9sNGYyWXl2b3ZzQzBSUnNDLVJtUHhFV3dvM1FGNllDdFNmLUY3UE1nMEVQaVhnX01McFd4T0ktSmlfQjNKSkRHelpfM2120gF6QVVfeXFMTVR5ZU9WUEZweWdSVlBtX0F3ekM3SGtaa0p3WWQxQU5RT0NUWENZS05YVW1jV29GQk52SnkyYVpXcVpnejVUYlZJUWtGWjlLWlFtLTRXMDdwTFlJeFdPRkdnalBYekJiLUUxei1pbm1fRUdHbVNpVlhDcGc?oc=5",
-   "fecha": "2026-12-02",
-   "resumen": "",
-   "medio": "CNBC",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Amazon Embraces Open Model Boom",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54NWVfOTFNaWtZRlViMW9NemRYZUpCMUVQTEVTV2JqMHhmcW51MTNDSzd4RFBMd29GYUNSNkhCRDhuVkFUSDZmNzdyWnViOGotRmlLbk5ETWtBSFRCZzZmMGFET0Jzb1VDUVB4b1F0WC1rNkN4LVF5dlAzc3Q?oc=5",
-   "fecha": "2026-12-02",
-   "resumen": "",
-   "medio": "WSJ",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "El Niño fuels Amazon wildfires as offenders replace chain saws with flames, officials say",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZE9NMWEydl93clY1ZGVLSUt4OHlaWGJwZWoyZnNtbUdvX2VndlAtaTI2WmNLaF9uTHRMNWd4aXlyRk5rVzI3MU5KWUY5bDVFWkRObTBRNjZrcmY2Z2ZBVGxwWmVxbDM3UzdZbU1xQXYweXJRb1hfcjNhZllBUFlPcG01dkNsdUZLbTZNbTlpUTV1aGpoMnNaazRkS2MwelpVdGZZeWdIWktCNkFpZmlN?oc=5",
-   "fecha": "2026-12-02",
-   "resumen": "",
-   "medio": "AP",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Ergo, la respuesta estadounidense de Amazon a los modelos abiertos chinos",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWmdtZ0d5TjBkWFFSdk5IZXAyOG9VQXVSZG1RY0JmeF91MjNKLW13b3dzcUw0UXFNOFgxbURhWUM2SWJ6a09GbXFLY3pMUUl0QUZCMlE5SWJ3V2I0SVJVbEVPUHNSamk0d3N0Rm5wc2syaml5Qmo0TnFOSzRMS0xxMm1qM2Yyb3J1SDhaYUJR0gGOAUFVX3lxTFB4UkhnYXFwOTdhUkhMWmpoRFdDa2RuWGZSMlF5Uk50bEtLRDhyaVhMZlZxYjA4ZEhGa1hFOFlRQlREbFIyQWtoQ3BiTXE2OVdESU9MNzN3QzlnYm5VOTZoelVtaHpsdzVlWkEtTHZ6U3MweFZPS0VFNEpMYng5emlrVzFrSEZjNmtmUDE0b1E?oc=5",
-   "fecha": "2026-12-02",
-   "resumen": "",
-   "medio": "El Mundo",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Amazon presenta Ergo, una IA de pesos abiertos para plantar cara a los modelos más potentes de China",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSEUzU2pld01FOGNVVWtBZmdfdGI0dEhzM1lmdHhBWkl5dXBidHdZZEdodXV0NG1QZUduNzhzSHBPdkkyU29RYUxCNnlnbHowWjgzNk9KOFBCcV8tcEhxZFNuZ3hHRVZvd0liMUd0dFNtRkJUVTJrZlZEWlZpNU5FU1ZuQzNTbVFfV0FWZ1hQS3NrMTJTQTVPVlUxZ0E4bDEtQW9LeVpZLVdmQ3JScmVaekR0UHF2QdIBtgFBVV95cUxQSEUzU2pld01FOGNVVWtBZmdfdGI0dEhzM1lmdHhBWkl5dXBidHdZZEdodXV0NG1QZUduNzhzSHBPdkkyU29RYUxCNnlnbHowWjgzNk9KOFBCcV8tcEhxZFNuZ3hHRVZvd0liMUd0dFNtRkJUVTJrZlZEWlZpNU5FU1ZuQzNTbVFfV0FWZ1hQS3NrMTJTQTVPVlUxZ0E4bDEtQW9LeVpZLVdmQ3JScmVaekR0UHF2QQ?oc=5",
-   "fecha": "2026-12-02",
-   "resumen": "",
-   "medio": "La Vanguardia",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "PaddleSUP Mission Amazon",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUVUZC1iYVBDUmh4aWhwTm80LVpYalZfNW9Nd0dvdG1LMDJ1d3R6ZlI2VGtFaWp0NWxKWG9LMU9vc3VtV1dLaFEydmkxTFpSOUpGdjVCXzJRVXlYYndzc1o5dEN6NGhtaHE1bjVCWHFldFJQNHN4RjJoWjFkUHlGTXUycmFMdHc?oc=5",
-   "fecha": "2026-12-02",
-   "resumen": "",
-   "medio": "SincroGuia TV",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Amazon's new custom silicon and AI model strengthen its position: analysts",
-   "url": "https://seekingalpha.com/symbol/AMZN/news?source=feed_symbol_AMZN",
-   "fecha": "2026-12-02",
-   "resumen": "",
-   "medio": "Seeking Alpha",
-   "tipo": "prensa",
-   "via": "RSS de Seeking Alpha"
-  },
-  {
-   "titular": "AWS And HP Bring Quick To New PCs",
-   "url": "https://seekingalpha.com/article/4973888-aws-hp-bring-quick-to-new-pcs?source=feed_symbol_AMZN",
-   "fecha": "2026-12-02",
-   "resumen": "",
-   "medio": "Seeking Alpha",
-   "tipo": "prensa",
-   "via": "RSS de Seeking Alpha"
-  },
-  {
-   "titular": "Amazon's AI Spending May Slow, Then Grow Strongly Again (Rating Upgrade)",
-   "url": "https://seekingalpha.com/article/4973814-amazons-stock-ai-spending-may-slow-then-grow-strongly-again?source=feed_symbol_AMZN",
-   "fecha": "2026-12-02",
-   "resumen": "",
-   "medio": "Seeking Alpha",
-   "tipo": "prensa",
-   "via": "RSS de Seeking Alpha"
-  },
-  {
-   "titular": "Amazon reta a Nvidia con un nuevo chip mientras dispara a 200.000 millones su captación de fondos en 2026",
-   "url": "https://elpais.com/economia/2026-12-02/amazon-reta-a-nvidia-con-un-nuevo-chip-mientras-dispara-a-200000-millones-su-captacion-de-fondos-en-2026.html",
-   "fecha": "2026-12-02",
-   "resumen": "La compañía lanza un modelo de IA bautizado como Ergo destinado a tareas empresariales. Vuelve al mercado de deuda con una emisión de convertibles de 13.000 millones",
-   "medio": "Cinco Días",
-   "tipo": "prensa",
-   "via": "RSS del medio"
-  },
-  {
-   "titular": "Blackstone Trust Plans $720M CMBS for Amazon Data Centers",
-   "medio": "Yahoo Finance",
-   "url": "https://www.credaily.com/briefs/blackstone-trust-plans-720m-cmbs-for-amazon-data-centers/",
-   "fecha": "2026-12-02",
-   "resumen": "Blackstone's data center REIT is planning a $720M CMBS to help fund its majority stake in Amazon-leased data centers, Bloomberg reports.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=1252c67a8b2640c74f18704df9d7de199c818fb9718f8ae627f814b232773f2d"
-  },
-  {
-   "titular": "Should You Think About UPS Stock Differently Now?",
-   "medio": "Yahoo Finance",
-   "url": "https://www.trefis.com/stock/ups/articles/630576/should-you-think-about-ups-stock-differently-now/2026-12-02",
-   "fecha": "2026-12-02",
-   "resumen": "At Tuesday's close of $115.30, United Parcel Service (UPS) stock had returned about 28% with dividends over the past year. That leaves it at about 22 times its earnings over the past year, roughly the multiple of the S&P 500 as a whole. So you're now paying a market-level price f",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=1e56a919243f5462cd6c11b96bda78ded04acf155253b1a6f266698724e63bd5"
-  },
-  {
-   "titular": "Amazon Revives Bold Financing Strategy Not Used Since 2000",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-revives-bold-financing-strategy-165534809.html",
-   "fecha": "2026-12-02",
-   "resumen": "A familiar Wall Street strategy is making a comeback.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=37e9579ba69897372847d06f5148c4d70a6967a6980f9a899b6e23a8547c7b02"
-  },
-  {
-   "titular": "Amazon AWS CEO Matt Garman says the AI crunch is getting worse: 'Far more demand' than supply",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-matt-garman-says-the-ai-crunch-is-getting-worse-far-more-demand-than-supply-165215380.html",
-   "fecha": "2026-12-02",
-   "resumen": "Amazon isn't seeing any signs that we're nearing peak AI demand.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=0f6c36e2fa3778865111f8a9443cabaaa0e78ee06fcd563df42c6420f5d7565c"
-  },
-  {
-   "titular": "Amazon releases free AI model aimed at Anthropic",
-   "medio": "Yahoo Finance",
-   "url": "http://videos.coindesk.com/previews/S8gzawGF",
-   "fecha": "2026-12-02",
-   "resumen": "Amazon released Ergo, a free, open-weight AI model built for coding and AI agents — the same ground Anthropic has staked out with Claude. The awkward part: Amazon is one of Anthropic's biggest backers, and Anthropic went public less than two weeks ago. CoinDesk's Uyen Truong host",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=af0a9ae7fa93ed6234dfad60cfee0fc81afcf32ef9cceaab36731edc63bb0386"
-  },
-  {
-   "titular": "Can Prediction Markets Become Interactive Brokers' Next Growth Engine?",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/options/articles/prediction-markets-become-interactive-brokers-164000063.html",
-   "fecha": "2026-12-02",
-   "resumen": "IBKR's push into corporate performance-linked prediction markets could boost trading volumes. Can this move unlock a new avenue for revenue growth?",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=bf3ccb84cbc15b2ecfa46d9e132d6060c4c16422483a476548a3d2bc41d9b21e"
-  },
-  {
-   "titular": "Amazon launches Discovery Labs to find new materials faster",
-   "url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research?utm_source=rss",
-   "fecha": "2026-12-01",
-   "resumen": "The new scientific initiative will help Amazon find better coolants, lower-emission fuels, and recyclable packaging, and give other companies a way to speed up their own research.",
-   "medio": "Amazon (sala de prensa)",
-   "tipo": "nota_prensa",
-   "via": "Sala de prensa de la compañía"
-  },
-  {
    "titular": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026",
    "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?utm_source=rss",
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-03",
    "resumen": "Get the latest updates on how Amazon supports small businesses, creates jobs, sets up sustainability initiatives, and develops educational programs near AWS data centers.",
    "medio": "Amazon (sala de prensa)",
    "tipo": "nota_prensa",
    "via": "Sala de prensa de la compañía"
   },
   {
-   "titular": "Amazon turns to a dot-com-era financing move to fund its AI push",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNei1KWFl1MXBMSjAyWUVvX2oxbDlTa2ZhMlNsa1hocUN5Vk9nOS1IVERZNDNHMDItN1FFVG5iY2ZQTExmYXZ0ZFJTcjExMFBQcXlKQzdmaVlJQTJvV2dRanhPdUdQdXNLeDc3aFZLNmVFM2xHcHNjVEZMNTJtdmNWb3Nqd2hDNVo0eXJQN2RUN0JQUVBobTREb1BBS18yMVRsTUZrUlJMZ0dKQ28?oc=5",
-   "fecha": "2026-12-01",
+   "titular": "New AWS research shows that AI systems are the fastest-growing target for threat actors",
+   "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence?utm_source=rss",
+   "fecha": "2026-12-03",
+   "resumen": "Findings from MadPot, AWS’s global honeypot network, show AI agents being used to automate operations and move at machine speed.",
+   "medio": "Amazon (sala de prensa)",
+   "tipo": "nota_prensa",
+   "via": "Sala de prensa de la compañía"
+  },
+  {
+   "titular": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo satellites",
+   "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal?utm_source=rss",
+   "fecha": "2026-12-03",
+   "resumen": "The deal more than doubles Amazon's launch capacity, with dedicated infrastructure to help Amazon Leo deploy satellites faster.",
+   "medio": "Amazon (sala de prensa)",
+   "tipo": "nota_prensa",
+   "via": "Sala de prensa de la compañía"
+  },
+  {
+   "titular": "Google Cloud cleared for NATO restricted workloads",
+   "url": "https://www.datacenterdynamics.com/en/news/google-cloud-cleared-for-nato-restricted-workloads/",
+   "fecha": "2026-12-03",
+   "resumen": "Joins Microsoft and AWS",
+   "medio": "Data Center Dynamics",
+   "tipo": "sectorial",
+   "via": "RSS del medio"
+  },
+  {
+   "titular": "Amazon (AMZN) Expands AI Strategy as Cloud Rivalry Intensifies",
+   "url": "https://www.gurufocus.com/news/9237875/amazon-amzn-expands-ai-strategy-as-cloud-rivalry-intensifies",
+   "fecha": "2026-12-03",
+   "resumen": "Amazon Web Services (AWS) outlined a broad artificial intelligence push at its annual Las Vegas conference, and the move has put the paren",
+   "medio": "gurufocus.com",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.572,
+    "etiqueta": "Alcista"
+   }
+  },
+  {
+   "titular": "Amazon Orders 120 Blue Origin Launches to Chase Starlink",
+   "url": "https://www.gurufocus.com/news/9237425/amazon-orders-120-blue-origin-launches-to-chase-starlink",
+   "fecha": "2026-12-03",
+   "resumen": "Amazon.com Inc. (AMZN) signed a deal with Jeff Bezos' Blue Origin to buy 120 New Glenn rocket launches to put more than 5,000 of its broadband satellites…",
+   "medio": "gurufocus.com",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.44,
+    "etiqueta": "Alcista"
+   }
+  },
+  {
+   "titular": "Amazon Adds 120 New Glenn Launches for Leo Satellite Network | AMZN",
+   "url": "https://www.gurufocus.com/news/9237282/amazon-adds-120-new-glenn-launches-for-leo-satellite-network-amzn",
+   "fecha": "2026-12-03",
+   "resumen": "Amazon.com Inc (AMZN) expanded its launch agreement with Blue Origin, booking 120 additional flights on the New Glenn rocket to deploy its",
+   "medio": "gurufocus.com",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.599,
+    "etiqueta": "Alcista"
+   }
+  },
+  {
+   "titular": "How Amazon.com Stacks Up Against MercadoLibre And eBay, And The Rest Of The Broadline Retail Sector.",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/news/26/12/63828116/how-amazoncom-stacks-up-against-mercadolibre-and-ebay-and-the-rest-of-the-broadline-retail-sector",
+   "fecha": "2026-12-03",
+   "resumen": "Amazon.com Inc (NASDAQ:AMZN) operates in Broadline Retail alongside online marketplaces, e-commerce platforms, department stores and specialty retailers. Amazon.com carries a P/B of 4.6, below the 5.2 industry median",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=6fb1d26f92dd03b5688130c6ceda5ce948b2e7d9315b5afc017475eb69073f5c"
+  },
+  {
+   "titular": "Bitcoin Crashes 15% as Bernstein Warns ‘Doing Nothing Is Not a Choice Anymore’",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/63827953/bitcoin-crashes-15-as-bernstein-warns-doing-nothing-is-not-a-choice-anymore",
+   "fecha": "2026-12-03",
+   "resumen": "Bitcoin plunges 15% as AI-driven cryptography fears trigger $2 billion in liquidations and Bernstein demands quantum upgrades",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=1794fc12d018142a00d12ed6980bf95480f20929f4ead1f4dc88fd8787a8b909"
+  },
+  {
+   "titular": "Bitcoin Crashes 12% on AI Encryption Scare: Cloudflare, Palo Alto and Quantinuum Cash In",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/63827526/bitcoin-crash-crypto-stocks-cybersecurity-quantum-rally-encryption",
+   "fecha": "2026-12-03",
+   "resumen": "Bitcoin crash: an NSA push for post-quantum encryption sinks Strategy, Coinbase and Circle, while Cloudflare, Palo Alto and Quantinuum rally.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=fa012df42e71768bb8f03417ec2ca80b397aa410d157b596a05414e134e40d11"
+  },
+  {
+   "titular": "Are Bitcoin, Ethereum, XRP, Solana at Risk After the NSA’s AI Warning?",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/63826485/are-bitcoin-ethereum-xrp-solana-at-risk-after-the-nsas-ai-warning",
+   "fecha": "2026-12-03",
+   "resumen": "Bitcoin crashes 10% after an NSA warning about AI-discovered security flaws sparks fears over crypto wallet protection",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=3f66357642ac30758cbdbad998eaccb735c5c2b7fc1591554a29adbec0b69386"
+  },
+  {
+   "titular": "‘This Is No Longer a Drill’: Cloudflare CEO Rings the Alarm Bells Over Potential AI Threat to Encryption, Calls for Shift to ‘Post-AI’ Standards",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/63820918/this-is-no-longer-a-drill-cloudflare-ceo-rings-the-alarm-bells-over-potential-ai-threat-to-encryption-calls-for-shift-to-post-ai-standards",
+   "fecha": "2026-12-03",
+   "resumen": "Cloudflare CEO Matthew Prince urges urgent post-quantum, or “post-AI,” encryption upgrades after undisclosed AI advances raise concerns.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=594d84c0b743ba4d2d312747cd7c75787b12735b56f4b5eb2d35576f1674b50a"
+  },
+  {
+   "titular": "Amazon Buys 120 More Rocket Launches From Bezos’ Blue Origin",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRTAtcWw3anlxVk5qdlAycFBZVENiQkZqcHNmOFhyWGlKZk1PRWJsdnFua1hJalpmZnFlckdhamdWRTRhclRma0VSTFJFbUVtRmF6cFNjZnRBNmtEbHlaUmVyaXpmU1JQdnFiRTNwVHliM19pbTZ3T3dIQUFRT2NCYVZTeENHbWJTUmRLTm5WeUZzaU1qdFBjTzAtaGIxM0JxeEMyaWhlSnFPV0xfNkgw?oc=5",
+   "fecha": "2026-12-03",
    "resumen": "",
-   "medio": "MarketWatch",
+   "medio": "Bloomberg",
    "tipo": "prensa",
    "via": "Google News"
+  },
+  {
+   "titular": "Amazon's UK boss John Boumphrey to step down in January",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSVRYNkwxTkNmaEtiQjdHdjFieHYzdElTNUlBZS05NzAyaU4yZEN3cll5MjlvMTUzM3g1dWdjSmh1N05KVk5wT3dUenFfazFOYWJKMHJOMEt2LThoT0d1Z21QdU4yd1kxQ0dxODd6UVE3UmVIWkFMUDEzMVdPajU1Ym1EbUFSclZVNWktWEVBTXlKT1lXOTRiU0xXMkJxaVRKaGlEaGJ3aW02UVZLN2c?oc=5",
+   "fecha": "2026-12-03",
+   "resumen": "",
+   "medio": "Reuters",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Amazon Deal Adds to Big Tech’s $486 Billion Equity Raising Spree",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWNkZ0JobWZ2cE1uejVUMmx4MU5RSm1CeWpOLVJQdldzYU5HNHBMc2kweHM4OHpxN0ZkLTRVem1Zc0tvcEd3eFpGbkZFZFlMNTdvTXd4M0Vqb0FMbmpONjhCY1lVbndDSTZwcnpTdGwySTgtRHJFMXo1QlMweVRQaTRmeGNDSTl2UTlHX2VMdmRKRzA1NnZZNXludWNSQVkxZm9Wb2V5RkhVQm52X180NzBCUW8?oc=5",
+   "fecha": "2026-12-03",
+   "resumen": "",
+   "medio": "Bloomberg",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Criminal groups tighten grip across the Brazilian Amazon, now in over half its cities",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVXU0SlVhM1NyV3FlUEVyRmYtSllydzIxSDhwR3NJb045YmhSWW16RFRjZV9wSmFqLXJUZEYxcjVWOGFscFlxN2dPcElCdERYZzVzOGstV0VxS3dmR0lNOG44Y0JLaVB3akFLVW53NGxCUnZqNVZGOWF3b2xrRGFtRk1zcC1JbnIzcUFpRkE2UWJ6M1FfU2IzZmhoSmx5eTJrN3BUYw?oc=5",
+   "fecha": "2026-12-03",
+   "resumen": "",
+   "medio": "AP",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Amazon y Altius distribuyen más de 1,3 millones de productos a personas vulnerables a través de su red de almacenes solidarios",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSWpoNzItLVFEbmxfdWZEQjJ6VDB5SmxVOFdoTk5vVFBhWU5MYmJtT1hkYllnT1NTWVBnQUFEb0lDdHU1TURZNWJMdW5VaEhEOG85NF9TMmdYOE5sS1c3QzA3b0NkTzFKSHFUSG9hYmJSVFVQcWVGd3ZCYTIxT3BXNUVOU1ZvQzJ40gGIAUFVX3lxTE5CR0F0MndHa19FUXhNTWpFeGRMNlF3Zy0zY1ViYzJPaGRiRjNuOW1WU1Rza20wQTg4U1Vqd0p0anBIYlhXd0liVjdMakVUM3VLWmdXZ1ZtTy1uMDlZc19LWlM5TFJmakdub1ZxT1E5NE5pX1RtQXVWSUZib2tQSHhCd19KLUFiZTg?oc=5",
+   "fecha": "2026-12-03",
+   "resumen": "",
+   "medio": "El Mundo",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "M&G apuesta por la deuda de Microsoft, Meta, Alphabet y Amazon",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTkF5azljb0JFdXQxenlrQW1pcjdKVWd3ck1zX2l4Mjc4S0h5YWhrUkxaUG1TT0tMbWR6OGJaWm52TmZUbmlON3N3Vl94eTdNLUl5OHI1UWx4eFo2d1F4c0ZCTHV2ZjkzaUR5T2t3Y3FhbHhoNjB5cWYtQThtNGRRZUlEbnA5aEhIY25fTGl2cU84bGJxQUlzeklVS1Z3eXNaNmfSAaIBQVVfeXFMTlZDY2ZBVlNFWTFnMF9zS2p3RkF6eXhBcDdtNk1uTmVLUl9wZkd3RTdodHQ2N29TNV9lVVBGV0oyTTF6SC1KU0luZHhCWXRxSjBua1ZJQnFodVJ6ZWpTeFpXV0pqWTZBd2R0QnNKYmlHV01leWVZZWZBc05BdGhEeTJZOEd4Q2QxUmVUMy1IS3JyMkg3WGVZdXp1QnZOZmh5RUVB?oc=5",
+   "fecha": "2026-12-03",
+   "resumen": "",
+   "medio": "Expansión",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle coinciden: hay que acelerar el salto a la criptografía postcuántica",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORV9qLUFNbWdrMzRiRk5TNzgyWHJlYW5qX3hvRHBEZ2lsdlBINEUwelFITmthN1gxUmZHclpwYjlPNEtKc1ZOeW9PczFuQndyY2pfSUxzcXdDc0lwNG1xaHphSmxjQlYxWjAzZEx0QjZvU1FqdzVMeVVjT2hSQ2VyRnJGX0pjeFUyanVENmVqR3NOb3lGaUpNTndjOW10NlM3WnlERzJucTZiQXBMb3hTd3JxeHc?oc=5",
+   "fecha": "2026-12-03",
+   "resumen": "",
+   "medio": "El Confidencial",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Amazon Web Services ya tiene vía libre para ampliar sus centros de datos en Aragón con más de 6.800 millones de inversión",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPS3R1NlpCY18tV0UtVUdUTzRvWXUwUWtENlVkWUR6UEZ5SW91Z3R0VnpRNkZwZkcwVzlLMkJ0ZF9ST3ZCa2ljaEdvMUFwNDJSSE9uLTU2ZmhkVkoxM3ctUjE3MHhyTzhPSHFmQnNwR0kwWE9FRXJXVnVIZzFFeVl1T2U3WGFEbUhNUFRmVDJHRmlIZGdzdDY0Q1piemxybkdhVDdXclN3eWZhbHBrOTFaSHphM2VIVUdIdzVXQWlsZ2dTQVBIRDhWcUlwaDFWenlBZDBjME4tU25kNkZfZjNrQ3RmV3ZIaW1CSFNGWkJmVDFvS2dONzJRVzRJREdDOHIxdFlYWGtmanpNbTJSVjBTWi1hc0FQZw?oc=5",
+   "fecha": "2026-12-03",
+   "resumen": "",
+   "medio": "El Economista",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Indra se apoya en la nube de Amazon para comercializar sus soluciones a escala global",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd1ozVjRUQzdUNVVtRjg3cGlXMzhONzNfS1lsaVRaWV83RVRQbGpLOUdiMGVkdEhZUkU3d2ZFb0NIMEQ3S081Z0xPNkdqNjIyWGNxOHpTcUtoM3lVZVdiT05JaFNJY0ljZWtPLVd4djQyRXZhYXM0Wm5ZTzlfV05hNW5KQlJSZXlITWRzcnA4bXdHdU1mOUxNUGlBbmZmUkJDcWUxRmxFSUpPTEhUSnhlWHl0cHlwYnY2cjZQd2JHMjllR1VjT0pJWFJaQnFUVDRuUTU5Ym5IUkFtX1gwS0pGTFV0MXhLRHfSAdIBQVVfeXFMUDNoejVnTXhPQjhVRzlKd3VrZVRGYWpZb1d0U0cxQjFSMHNDYVZHZDY0dFFBRUp5R0xDRDFDWWxsdXlpVG5XVWx0TS01eFB4ZUN0VWkxMTNTOGQ1Q3p4MW9rb2RIdnRLdXJSVTJEcWg2cU5maENSTnVRaDRILUVhZ1dUdnNRbDVPSHRzQUhKS2F1LXJWQmljZ24tVFAwZHhPVkhEM2wxc2h0S1FtR1NJRFlDbVhXUVBJX3UtakxfTnZ3LXZkbFl3am1odVBKZTdKdmt3?oc=5",
+   "fecha": "2026-12-03",
+   "resumen": "",
+   "medio": "El Economista",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Indra firma un plan de negocio con AWS para internacionalizar su tecnología y perfilarse para grandes programas",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX19UcDJ4S05iLVBXd3NmVF9Xd1pta184M1FMeU9VU1pqMFN4ZmlfOE9hQkJ4emZ5em5RaWpXRWliLTZyb1hvb2g2dUZMeWhqOER0Z2dYdUM2bTFEd2RDNHI0dFJKM1VOSWQyOVdFdDFFbGdPeE5aODd0SHExYlZVOUd2eWpMLTZOZXQxcFRJN1k3VGVFV2xCdTNvQkszc1dWSHU2c3dtVWg5MVk2NURSMExFemRUZzctN2Zva1hPYVRuUkJyNDZMTEJKRll3ZVp3dS1j0gHTAUFVX3lxTE1fX1RwMnhLTmItUFd3c2ZUX1d3Wm1rXzgzUUx5T1VTWmowU3hmaV84T2FCQnh6Znl6blFpaldFaWItNnJvWG9vaDZ1Rkx5aGo4RHRnZ1h1QzZtMUR3ZEM0cjR0UkozVU5JZDI5V0V0MUVsZ094Tlo4N3RIcTFiVlU5R3Z5akwtNk5ldDFwVEk3WTdUZUVXbEJ1M29CSzNzV1ZIdTZzd21VaDkxWTY1RFIwTEV6ZFRnNy03Zm9rWE9hVG5SQnI0NkxMQkpGWXdlWnd1LWM?oc=5",
+   "fecha": "2026-12-03",
+   "resumen": "",
+   "medio": "Expansión",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Amazon banning AI toys that discuss dangerous and inappropriate topics with children",
+   "url": "https://seekingalpha.com/symbol/AMZN/news?source=feed_symbol_AMZN",
+   "fecha": "2026-12-03",
+   "resumen": "",
+   "medio": "Seeking Alpha",
+   "tipo": "prensa",
+   "via": "RSS de Seeking Alpha"
+  },
+  {
+   "titular": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+   "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+   "fecha": "2026-12-03",
+   "resumen": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
+   "medio": "CNBC",
+   "tipo": "prensa",
+   "via": "RSS del medio"
+  },
+  {
+   "titular": "Amazon orders 120 more Blue Origin launches for satellite network",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/articles/amazon-orders-120-more-blue-193929625.html",
+   "fecha": "2026-12-03",
+   "resumen": "Investing.com -- Amazon has placed an order for 120 additional launches with Blue Origin's New Glenn rocket to expand its Project Kuiper satellite internet constellation. The flights are scheduled to begin in 2029 and will deliver at least 5,000 next-generation satellites into lo",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=8ae37eb8f5ca7fb0dd720a4f3eb7e73731362a1deac44b528b58dec8fd902068"
+  },
+  {
+   "titular": "Got $4,200? This Dividend Stock Could Pay for Your Amazon Prime Membership Each Year.",
+   "medio": "Yahoo Finance",
+   "url": "https://www.fool.com/investing/2026/12/03/got-usd4-200-this-dividend-stock-could-pay-for-your-amazon-prime-membership-each-year/",
+   "fecha": "2026-12-03",
+   "resumen": "Prologis counts Amazon as its largest tenant and pays a quarterly dividend.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=23eba10f3683522ee5784bd96f6168eccfd19d65412875861894096d7ed1d0ee"
+  },
+  {
+   "titular": "What Could Go Wrong At Home Depot From Here?",
+   "medio": "Yahoo Finance",
+   "url": "https://www.trefis.com/stock/hd/articles/630921/what-could-go-wrong-at-home-depot-from-here/2026-12-03",
+   "fecha": "2026-12-03",
+   "resumen": "Home Depot stock has had a good six months, returning about 15% with dividends while the S&P 500 lost about 2%. For that run to hold up, Home Depot has to keep selling more in a housing market where, management says, turnover hasn't moved in four years. It also has to keep enough",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=189ac371a27cfd0f56a15706dd13c415638d0da977b676fcafc56fbb598accab"
+  },
+  {
+   "titular": "Crypto billionaire presses Cloudflare CEO over mysterious government briefing",
+   "medio": "Yahoo Finance",
+   "url": "https://www.thestreet.com/crypto/markets/crypto-billionaire-presses-cloudflare-ceo-over-mysterious-government-briefing",
+   "fecha": "2026-12-03",
+   "resumen": "Cloudflare’s CEO says he was briefed on something big, but won’t say what.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=1f490b8c3a0bc2223c2799c327f3b6df7be30600dbab8292852d0b771e29c982"
+  },
+  {
+   "titular": "Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin",
+   "medio": "Yahoo Finance",
+   "url": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "fecha": "2026-12-03",
+   "resumen": "Bitcoin fell almost $10,000 last night after the NSA to Elon Musk fudded Bitcoin",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=d256e3e373496b608ef098751e64913e43aa1a91a9df7455d4a7a876e8ed3a3b"
+  },
+  {
+   "titular": "Quantum warning sends Bitcoin to $52K",
+   "medio": "Yahoo Finance",
+   "url": "http://videos.coindesk.com/previews/MZP1ak46",
+   "fecha": "2026-12-03",
+   "resumen": "A joint warning from U.S. agencies and major tech companies urging a faster shift to quantum-resistant security sent Bitcoin to an eight-month low, even though the NSA never mentioned crypto. Prominent holders sold and dormant Satoshi-era wallets moved coins, but the quantum risk",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=f2cb7366a4c1dfce3f7efe3364b475a09baf4f1a24f9dd60b8e052a724febd24"
   }
  ],
- "noticias_sentimiento": null,
+ "noticias_sentimiento": {
+  "puntuacion": 0.537,
+  "etiqueta": "Alcista",
+  "noticias": 3,
+  "fuente": "Alpha Vantage / Marketaux (puntuación media de las noticias del último mes)"
+ },
  "redes": {
   "stocktwits": {
    "fuente": "StockTwits (API pública)",
    "url": "https://stocktwits.com/symbol/AMZN",
    "mensajes": 30,
-   "alcistas": 12,
-   "bajistas": 1,
-   "pct_alcista": 92,
-   "seguidores": 715249,
-   "desde": "2026-12-02",
-   "hasta": "2026-12-02",
-   "fecha": "2026-12-02"
+   "alcistas": 7,
+   "bajistas": 6,
+   "pct_alcista": 54,
+   "seguidores": 715417,
+   "desde": "2026-12-03",
+   "hasta": "2026-12-03",
+   "fecha": "2026-12-03"
   }
  },
  "noticias_fuentes": {
@@ -16769,23 +16826,23 @@
    },
    "Google News": {
     "ok": true,
-    "titulares": 63
+    "titulares": 74
    },
    "Seeking Alpha": {
     "ok": true,
-    "titulares": 21
+    "titulares": 22
    },
    "Yahoo Finance": {
     "ok": true,
-    "titulares": 9
+    "titulares": 6
    },
    "Marketaux": {
     "ok": true,
-    "titulares": 0
+    "titulares": 3
    },
    "RSS de medios": {
     "ok": true,
-    "titulares": 10
+    "titulares": 8
    },
    "Sala de prensa": {
     "ok": true,
@@ -16799,10 +16856,6 @@
  },
  "historico_precio": {
   "serie": [
-   [
-    "2021-08-31",
-    173.5395
-   ],
    [
     "2021-09-01",
     173.95
@@ -22077,19 +22130,23 @@
    ],
    [
     "2026-12-02",
-    261.83
+    262.47
+   ],
+   [
+    "2026-12-03",
+    258.78
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "ajuste": "splits"
  },
- "generado": "2026-12-02T18:15:44+00:00",
+ "generado": "2026-12-03T22:08:47+00:00",
  "peers": {
   "fuente_lista": "manual",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "propia": {
    "ingresos": 797455000000,
    "crecimiento": 15.35,
@@ -22107,13 +22164,13 @@
    "informe": "10-Q",
    "informe_fecha": "2026-10-30",
    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
-   "precio": 261.91,
-   "capitalizacion": 2832069053724.4604,
-   "ev": 2898175053724.4604,
-   "per": 21.01,
-   "precio_ventas": 3.55,
-   "ev_ebitda": 15.78,
-   "rentabilidad_fcf": -1.66,
+   "precio": 258.78,
+   "capitalizacion": 2798223930826.6797,
+   "ev": 2864329930826.6797,
+   "per": 20.76,
+   "precio_ventas": 3.51,
+   "ev_ebitda": 15.59,
+   "rentabilidad_fcf": -1.68,
    "deuda_neta_ebitda": 0.36,
    "ticker": "AMZN",
    "nombre": "Amazon",
@@ -22147,13 +22204,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-30",
     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm",
-    "precio": 128.11,
-    "capitalizacion": 1014435178632.7802,
-    "ev": 1058463178632.7802,
-    "per": 48.59,
-    "precio_ventas": 1.38,
-    "ev_ebitda": 21.66,
-    "rentabilidad_fcf": 1.27,
+    "precio": 126.04,
+    "capitalizacion": 998043945943.92,
+    "ev": 1042071945943.92,
+    "per": 47.8,
+    "precio_ventas": 1.35,
+    "ev_ebitda": 21.33,
+    "rentabilidad_fcf": 1.29,
     "deuda_neta_ebitda": 0.9
    },
    {
@@ -22183,13 +22240,13 @@
     "informe": "10-K",
     "informe_fecha": "2026-10-07",
     "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm",
-    "precio": 1091.01,
-    "capitalizacion": 483458551052.49,
-    "ev": 468319551052.49,
-    "per": 52.4,
-    "precio_ventas": 1.59,
-    "ev_ebitda": 32.62,
-    "rentabilidad_fcf": 1.94,
+    "precio": 1095.26,
+    "capitalizacion": 485341850785.74,
+    "ev": 470202850785.74,
+    "per": 52.61,
+    "precio_ventas": 1.6,
+    "ev_ebitda": 32.75,
+    "rentabilidad_fcf": 1.93,
     "deuda_neta_ebitda": -1.05
    },
    {
@@ -22219,13 +22276,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-28",
     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
-    "precio": 474.52,
-    "capitalizacion": 3523877838815.04,
-    "ev": 3494849838815.04,
-    "per": 24.71,
-    "precio_ventas": 10.17,
-    "ev_ebitda": 16.99,
-    "rentabilidad_fcf": 1.7,
+    "precio": 467.11,
+    "capitalizacion": 3468849737184.72,
+    "ev": 3439821737184.72,
+    "per": 24.32,
+    "precio_ventas": 10.01,
+    "ev_ebitda": 16.72,
+    "rentabilidad_fcf": 1.73,
     "deuda_neta_ebitda": -0.14
    },
    {
@@ -22255,12 +22312,12 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-29",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
-    "precio": 293.36,
-    "capitalizacion": 3606567840000.0,
-    "ev": 3467587840000.0,
-    "per": 15.3,
-    "precio_ventas": 7.66,
-    "ev_ebitda": 18.75,
+    "precio": 291.71,
+    "capitalizacion": 3586282739999.9995,
+    "ev": 3447302739999.9995,
+    "per": 15.22,
+    "precio_ventas": 7.61,
+    "ev_ebitda": 18.64,
     "rentabilidad_fcf": 0.55,
     "deuda_neta_ebitda": -0.75
    },
@@ -22291,13 +22348,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-29",
     "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000212/0001065088-26-000212-index.htm",
-    "precio": 109.94,
-    "capitalizacion": 48263660000.0,
-    "ev": 53830660000.0,
-    "per": 22.99,
-    "precio_ventas": 3.89,
-    "ev_ebitda": 17.78,
-    "rentabilidad_fcf": 5.0,
+    "precio": 107.39,
+    "capitalizacion": 47144210000.0,
+    "ev": 52711210000.0,
+    "per": 22.46,
+    "precio_ventas": 3.8,
+    "ev_ebitda": 17.41,
+    "rentabilidad_fcf": 5.12,
     "deuda_neta_ebitda": 1.84
    },
    {
@@ -22327,13 +22384,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-09-11",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm",
-    "precio": 106.92,
-    "capitalizacion": 323297853120.0,
-    "ev": 411557853120.0,
-    "per": 17.09,
-    "precio_ventas": 4.5,
-    "ev_ebitda": 12.13,
-    "rentabilidad_fcf": -8.88,
+    "precio": 107.69,
+    "capitalizacion": 325626129840.0,
+    "ev": 413886129840.0,
+    "per": 17.21,
+    "precio_ventas": 4.54,
+    "ev_ebitda": 12.2,
+    "rentabilidad_fcf": -8.82,
     "deuda_neta_ebitda": 2.6
    }
   ]
