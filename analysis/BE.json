@@ -1664,13 +1664,38 @@
    "id": "salto_raro.Ingresos #T#: +#% frente a #T# Revisa el informe.",
    "fecha": "2026-12-03",
    "nivel": "info",
-   "mensaje": "Ingresos 4T21: +71% frente a 3T21. Revisa el informe."
+   "mensaje": "Ingresos 4T21: +71% frente a 3T21. Revisa el informe.",
+   "comprobacion": "Estacionalidad, no error del dato. En 2024 y 2025 el 4T fue el trimestre más alto de Bloom y el 1T siguiente bajó; el 10-Q 3T26 liga su actividad a «milestone billings and customer acceptance cycles» (hitos de facturación y aceptación de las instalaciones por el cliente). Ingresos por contratos con clientes (SEC): 3T24 321,8 M$, 4T24 567,0 M$ (año 2024 de 1.441,4 M$ menos los tres trimestres; cuadra con el total), 1T25 319,3 M$ (−44% con estas cifras). También cayó del 4T23 al 1T24 (341,3 → 226,1 M$, −34%). En 2026 casi no se nota (4T25 772,8 → 1T26 746,4 M$) porque el crecimiento de los centros de datos lo tapa.",
+   "fuente": {
+    "t": "10-Q 3T26 de Bloom Energy (liquidez) y cifras XBRL de la SEC (10-K 2025 y 10-Q 1T25)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+    "d": "22-oct-2026"
+   }
   },
   {
    "id": "salto_raro.Ingresos #T#: -#% frente a #T# Revisa el informe.",
    "fecha": "2026-12-03",
    "nivel": "info",
-   "mensaje": "Ingresos 1T22: -42% frente a 4T21. Revisa el informe."
+   "mensaje": "Ingresos 1T22: -42% frente a 4T21. Revisa el informe.",
+   "comprobacion": "Estacionalidad, no error del dato. En 2024 y 2025 el 4T fue el trimestre más alto de Bloom y el 1T siguiente bajó; el 10-Q 3T26 liga su actividad a «milestone billings and customer acceptance cycles» (hitos de facturación y aceptación de las instalaciones por el cliente). Ingresos por contratos con clientes (SEC): 3T24 321,8 M$, 4T24 567,0 M$ (año 2024 de 1.441,4 M$ menos los tres trimestres; cuadra con el total), 1T25 319,3 M$ (−44% con estas cifras). También cayó del 4T23 al 1T24 (341,3 → 226,1 M$, −34%). En 2026 casi no se nota (4T25 772,8 → 1T26 746,4 M$) porque el crecimiento de los centros de datos lo tapa.",
+   "fuente": {
+    "t": "10-Q 3T26 de Bloom Energy (liquidez) y cifras XBRL de la SEC (10-K 2025 y 10-Q 1T25)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+    "d": "22-oct-2026"
+   }
+  },
+  {
+   "id": "salto_raro.Ingresos #T#: +#% frente a #T# (mismo trimestre del año anterior; compañía estac",
+   "fecha": "2026-12-03",
+   "nivel": "aviso",
+   "mensaje": "Ingresos 2T26: +168% frente a 2T25 (mismo trimestre del año anterior; compañía estacional). Revisa el informe.",
+   "por": "robot",
+   "comprobacion": "Crecimiento real, no error de etiqueta. Ingresos por contratos con clientes: 1.060,7 M$ en 2T26 frente a 396,3 M$ en 2T25 (+167,7%; total con arrendamientos 1.065,4 M$ según la nota del 3T26). Lo explica el producto: 935,4 M$ frente a 296,6 M$ (×3,2). El 10-Q del 3T26 atribuye la subida del producto (+198,2% en 9M26, 2.662,4 M$) a nuevas aceptaciones y entregas de contratos por la demanda de «tiempo hasta la electricidad» de grandes centros de datos; la tendencia sigue en el 3T26 (+138,1%), así que no es un pico aislado.",
+   "fuente": {
+    "t": "10-Q 3T26 (MD&A: Revenue) y nota de resultados 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+    "d": "22-oct-2026"
+   }
   }
  ]
 }
