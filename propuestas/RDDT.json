@@ -1,0 +1,93 @@
+{
+ "ticker": "RDDT",
+ "creada": "2026-12-03",
+ "motivo": "Repaso semanal a fondo (consumo, salud y pilas de combustible)",
+ "informe_accn": "0001713445-26-000114",
+ "resumen": "Repaso semanal a fondo de Reddit (ventana 26-nov a 3-dic). Sin novedad material: ni 8-K ni presentaciones a la SEC nuevas; la cotización subió de forma gradual (de 85,33 $ el 20-nov a 97,39 $ el 2-dic) sin ningún día de ±5 %. Novedades: Reddit anuncia que su consejero delegado hablará en la Wells Fargo TMT Summit el 7-dic, y dos bancos recortan su precio objetivo (Needham 150→110 $, Piper Sandler 145→135 $); el consenso de TipRanks baja a 151,80 $ (23 analistas). Se corrige la próxima fecha de resultados (seguía en el 29-oct) y se añade el catalizador. La prensa (Bloomberg, Cinco Días) habla del mercado de relojes de lujo en Reddit: tono, sin cifras propias. Webs oficiales leídas sin cambios útiles.",
+ "fuentes": [
+  {
+   "t": "Nota de prensa de Reddit (Business Wire), 1-dic-2026: Reddit to Present at the Wells Fargo 10th Annual TMT Summit",
+   "u": "https://finance.yahoo.com/media-advertising/articles/reddit-present-wells-fargo-10th-140000524.html"
+  },
+  {
+   "t": "10-Q (2026-10-30)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm"
+  }
+ ],
+ "cambios": [
+  {
+   "campo": "meta.nextEarnings",
+   "valor": "3-feb-2027 (4T26, estimada)",
+   "tipo": "hecho",
+   "porque": "La fecha guardada (29-oct-2026) ya pasó; el calendario da el 3-feb-2027 tras el cierre, coherente con el catalizador ya existente.",
+   "fuente": {
+    "t": "Calendario de resultados (data/RDDT.json → resultados_previstos, Finnhub)",
+    "u": "https://finnhub.io/docs/api/earnings-calendar",
+    "d": "3-dic-2026"
+   }
+  },
+  {
+   "campo": "overview.catalysts",
+   "valor": [
+    {
+     "d": "7-dic-26",
+     "t": "Charla del consejero delegado, Steve Huffman, en la Wells Fargo 10th Annual TMT Summit (5:15 p.m. hora de Nueva York)."
+    },
+    {
+     "d": "4T26",
+     "t": "Prueba de acceso solo con sesión iniciada en algunos países fuera de EE. UU.: menos alcance a cambio de más usuarios que monetizan."
+    },
+    {
+     "d": "4T26",
+     "t": "Prueba de anuncios en el buscador interno de Reddit (desde el 3-nov, con un grupo reducido de anunciantes): primer inventario publicitario nuevo tras la caída del tráfico de Google."
+    },
+    {
+     "d": "Nov-26 a 2027",
+     "t": "Reddit Reviews: reseñas de ~10.000 productos resumidas con IA a partir de las conversaciones, en EE. UU. en las próximas semanas y fuera de EE. UU. a lo largo de 2027. Por ahora sin anuncios ni comisión."
+    },
+    {
+     "d": "3-feb-27",
+     "t": "Resultados del 4T26: ¿cuánto caen los usuarios diarios? La previsión de la dirección es una caída de dos dígitos si sigue la tendencia."
+    },
+    {
+     "d": "Mar-27",
+     "t": "Cierre del acceso público a su API de datos: más poder para negociar licencias."
+    },
+    {
+     "d": "En curso",
+     "t": "Renovación de las licencias de datos con Google (~60 M$ al año) y OpenAI; sin acuerdo garantizado."
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Reddit anunció el 1-dic que Steve Huffman dará una charla en la Wells Fargo TMT Summit el 7-dic-2026; se conserva el resto.",
+   "fuente": {
+    "t": "Nota de prensa de Reddit (Business Wire), 1-dic-2026: Reddit to Present at the Wells Fargo 10th Annual TMT Summit",
+    "u": "https://finance.yahoo.com/media-advertising/articles/reddit-present-wells-fargo-10th-140000524.html",
+    "d": "1-dic-2026"
+   }
+  },
+  {
+   "campo": "meta.asOf",
+   "valor": "3-dic-2026",
+   "tipo": "hecho",
+   "porque": "Repaso semanal a fondo con la lista de comprobación completa.",
+   "fuente": {
+    "t": "10-Q (2026-10-30)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+    "d": "2026-10-30"
+   }
+  },
+  {
+   "campo": "meta.repasoFondo",
+   "valor": "3-dic-2026",
+   "tipo": "hecho",
+   "porque": "Repaso semanal a fondo de hoy.",
+   "fuente": {
+    "t": "10-Q (2026-10-30)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+    "d": "2026-10-30"
+   }
+  }
+ ],
+ "avisos_resueltos": []
+}
