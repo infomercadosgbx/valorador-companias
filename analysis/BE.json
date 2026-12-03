@@ -2,7 +2,7 @@
  "_nota": "Supuestos y textos propios. Creado automáticamente en el alta: el punto de partida del DCF sale de las cifras reales de la SEC; revísalo y completa tesis, negocio, MOAT, directiva y riesgos.",
  "esquema": 1,
  "meta": {
-  "sector": "Equipos eléctricos",
+  "sector": "Equipos eléctricos · generación eléctrica en el sitio (pilas de combustible)",
   "hq": "San José, California",
   "founded": "2001",
   "employees": "2.214 (dic-25)",
@@ -55,15 +55,31 @@
   ],
   "catalysts": [
    {
-    "d": "",
-    "t": ""
+    "d": "31-dic-2026",
+    "t": "Inicio de obras previsto en la solicitud de permiso de SpaceX para un centro de IA en Starbase (Texas) con 4,3 GW de pilas de Bloom. Sin pedido confirmado por Bloom ni por SpaceX."
+   },
+   {
+    "d": "3-feb-2027 (estimada)",
+    "t": "Resultados del 4T26: la guía anual implica 1.348–1.548 M$ en el trimestre. Primera guía para 2027."
+   },
+   {
+    "d": "2027",
+    "t": "Sigue la entrega de los 1,2 GW contratados por Oracle dentro del acuerdo de hasta 2,8 GW."
+   },
+   {
+    "d": "2027",
+    "t": "Posible liberación de la provisión sobre los activos fiscales diferidos de EE. UU. (beneficio contable de una vez), según el 10-Q."
+   },
+   {
+    "d": "7-jun-2027",
+    "t": "Desde esta fecha puede amortizar los bonos verdes convertibles al 3,0% de 2029 (22,8 M$ pendientes)."
    }
   ]
  },
  "business": {
   "model": "Vende el Bloom Energy Server: módulos de pilas de combustible de óxido sólido que se instalan junto al cliente y producen electricidad continua a partir de gas natural, biogás o hidrógeno, sin combustión. Bloom fabrica, entrega y pone en marcha; la instalación la hacen cada vez más contratistas certificados (modelo «solo consultoría» en grandes emplazamientos). Cobra por el equipo cuando el cliente lo acepta (87% de los ingresos del 3T26), por la instalación (7%), por contratos de mantenimiento de largo plazo (5%) y por venta de electricidad (1%). El 99% de los ingresos del 3T26 fue compra directa (incluye PPA de terceros y canales internacionales). Ofrece salida en corriente continua para centros de datos de 800 V y se puede reubicar.",
   "customers": "Centros de datos de IA (hiperescala, neoclouds y colocation), industria y comercio, y eléctricas. Muy concentrado: en el 3T26 dos clientes suman el 43% y el 26% de los ingresos (el segundo es parte vinculada); en 9M26, el 43% y el 23%. «Cliente» puede ser un vehículo de financiación del proyecto (marco con Brookfield) y no el usuario final. EE. UU. supone el 97% de los ingresos del 3T26.",
-  "segNote": "",
+  "segNote": "Ingresos del 3T26 por tipo, en M$ (total 1.235,8 M$). La compañía tiene un solo segmento. Margen bruto: producto 38%, instalación −5%, servicio 18% y electricidad 26%. En 9M26 el producto crece un 198,2% (2.662,4 M$) y la electricidad cae un 40,8% por el cierre y la repotenciación de emplazamientos de servicios gestionados.",
   "segments": [
    {
     "n": "Producto",
@@ -84,44 +100,137 @@
   ],
   "customerTypes": [
    {
-    "n": "Cliente tipo",
-    "d": ""
+    "n": "Centros de datos de IA",
+    "d": "Hiperescala, neoclouds y colocation que necesitan electricidad antes de que llegue la red: Oracle (hasta 2,8 GW), CoreWeave, Equinix, CoreSite y NTT DATA (900 MW).",
+    "u": "https://www.bloomenergy.com/industries/data-center-power/",
+    "f": "dic-2026",
+    "fu": "bloomenergy.com · Data Center Power"
+   },
+   {
+    "n": "Vehículos de financiación de proyectos",
+    "d": "Sociedades conjuntas con Brookfield (fondo de infraestructura de IA) que compran los equipos para el usuario final; Brookfield prevé hasta 5.000 M$ en cinco años.",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+    "f": "oct-2026",
+    "fu": "10-Q 3T26 · Notas 1 y 7"
+   },
+   {
+    "n": "Eléctricas",
+    "d": "Instalaciones delante del contador: AEP prevé comprar hasta 1 GW, con un primer pedido de 100 MW.",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
+    "f": "feb-2026",
+    "fu": "10-K 2025 · Item 1"
+   },
+   {
+    "n": "Industria y comercio",
+    "d": "Fábricas de semiconductores, hospitales, campus y comercio que buscan electricidad fiable en el sitio (unas 1.100 instalaciones en 9 países a cierre de 2025).",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
+    "f": "feb-2026",
+    "fu": "10-K 2025 · Item 1"
+   },
+   {
+    "n": "Internacional vía socios",
+    "d": "Corea del Sur con SK ecoplant (socio de distribución y de la sociedad conjunta coreana), Japón, India, Taiwán y Europa: solo el 3% de los ingresos del 3T26.",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+    "f": "oct-2026",
+    "fu": "10-Q 3T26 · Nota 1"
    }
   ],
   "quality": [
    {
     "n": "Márgenes",
     "s": 3,
-    "note": ""
+    "note": "Bruto 33,8% y operativo 18,2% en el 3T26 (12 meses: 32,5% y 14,9%); la instalación pierde dinero (−5%)."
    },
    {
     "n": "Retorno sobre capital",
     "s": 3,
-    "note": ""
+    "note": "Beneficio neto de 521,5 M$ en 9M26 sobre 1.932,9 M$ de patrimonio, pero arrastra 3.470,7 M$ de pérdidas acumuladas; apenas paga impuestos por las pérdidas pasadas."
    },
    {
     "n": "Conversión en caja",
-    "s": 3,
-    "note": ""
+    "s": 2,
+    "note": "Caja operativa de 272,9 M$ en 9M26 frente a 521,5 M$ de beneficio; en el 3T26 fue −27,1 M$ por 430,3 M$ más de activos contractuales. FCF de 9M26 de ~42 M$."
    },
    {
     "n": "Recurrencia de ingresos",
-    "s": 3,
-    "note": ""
+    "s": 2,
+    "note": "El 87% es venta de equipos, que depende de aceptaciones de proyectos; servicio (5,5%) y electricidad son recurrentes."
    },
    {
     "n": "Diversificación",
-    "s": 3,
-    "note": ""
+    "s": 1,
+    "note": "Dos clientes suman el 69% de los ingresos del 3T26; EE. UU. es el 97%."
    },
    {
     "n": "Balance",
-    "s": 3,
-    "note": ""
+    "s": 4,
+    "note": "Caja de 2.486,7 M$ frente a 2.479,4 M$ de deuda, casi toda en convertibles al 0% hasta nov-2030; línea de crédito de 510 M$ sin usar."
    }
   ],
   "phase": 1,
-  "phaseNote": "En hipercrecimiento por la demanda de electricidad de los centros de datos de IA: ingresos +138,1% en el 3T26 y guía 2026 de +122%, tras pasar a beneficio operativo en 2024. Invierte en capacidad (capex de 231 M$ en 9M26, unas cuatro veces el de 2025) y el capital circulante absorbe buena parte del beneficio."
+  "phaseNote": "En hipercrecimiento por la demanda de electricidad de los centros de datos de IA: ingresos +138,1% en el 3T26 y guía 2026 de +122%, tras pasar a beneficio operativo en 2024. Invierte en capacidad (capex de 231 M$ en 9M26, unas cuatro veces el de 2025) y el capital circulante absorbe buena parte del beneficio.",
+  "clients": {
+   "nota": "Pocos clientes muy grandes: en el 3T26 dos suman el 69% de los ingresos y tres concentran el 70% de las cuentas por cobrar (31%, 24% y 15%). Cartera pendiente de reconocer: 661,2 M$ en equipos e instalación (1–2 años) y 56,2 M$ en servicio; la compañía no publica una cifra total de pedidos.",
+   "kpis": [
+    {
+     "k": "Cliente 1",
+     "v": "43% de los ingresos 3T26",
+     "d": "10-Q, Nota 1"
+    },
+    {
+     "k": "Cliente 2 (parte vinculada)",
+     "v": "26% de los ingresos 3T26",
+     "d": "10-Q, Nota 1"
+    },
+    {
+     "k": "Obligaciones pendientes",
+     "v": "661,2 M$ + 56,2 M$",
+     "d": "equipos e instalación / servicio (10-Q, Nota 3)"
+    },
+    {
+     "k": "Depósitos de clientes",
+     "v": "661,4 M$",
+     "d": "sep-26, frente a 78,2 M$ en dic-25"
+    }
+   ],
+   "conocidos": [
+    {
+     "n": "Oracle",
+     "t": "ORCL",
+     "sector": "Nube e IA",
+     "cifra": "hasta 2,8 GW (1,2 GW contratados)",
+     "d": "Acuerdo marco de abr-26; recibió un warrant que ejerció el 1-may-26 (2,15 M de acciones)."
+    },
+    {
+     "n": "Brookfield",
+     "t": "BN",
+     "sector": "Infraestructura",
+     "cifra": "hasta 5.000 M$",
+     "d": "Financia y compra equipos para sus centros de IA; Bloom es su proveedor preferente de energía en el sitio (oct-25)."
+    },
+    {
+     "n": "AEP",
+     "t": "AEP",
+     "sector": "Eléctrica",
+     "cifra": "hasta 1 GW",
+     "d": "Primer pedido de 100 MW (10-K 2025)."
+    },
+    {
+     "n": "SK ecoplant",
+     "t": "",
+     "sector": "Distribución en Corea",
+     "cifra": "~2,5% del capital",
+     "d": "Socio de distribución y de la sociedad conjunta coreana (10-K 2025)."
+    },
+    {
+     "n": "Nebius",
+     "t": "NBIS",
+     "sector": "Neocloud",
+     "cifra": "300 MW",
+     "d": "Emplazamiento en Nueva Jersey; el primer bloque estaba casi listo en oct-26 (llamada)."
+    }
+   ]
+  }
  },
  "moat": {
   "width": "Estrecho",
@@ -200,31 +309,106 @@
   ]
  },
  "growth": {
-  "score": 3,
+  "score": 4.5,
   "scoreNote": "Crece a más del doble: +138,1% en el 3T26 y guía 2026 de 4.400–4.600 M$ (+122% en el punto medio), elevada por tercera vez en el año. Lo empujan los centros de datos de IA (Oracle, Brookfield, AEP, neoclouds). Frenos: dos clientes suman el 69% de los ingresos, permisos y financiación de los proyectos, y aún no hay guía para 2027.",
-  "tam": "",
-  "guidance": "",
+  "tam": "Electricidad en el sitio para centros de datos y empresas. Bloom cita (Deloitte) que la demanda de electricidad de los centros de datos de IA de EE. UU. superará los 100 GW en 2035; en la llamada del 3T26, que el 25% de las instalaciones industriales y comerciales encuestadas en EE. UU. espera abastecerse por completo en el sitio en 2030 y el 35% en 2035. Su flota es de unos 1,5 GW en más de 1.200 instalaciones (oct-25).",
+  "guidance": "2026 (elevada el 22-oct-2026 por tercera vez): ingresos de 4.400–4.600 M$ (+122% en el punto medio), margen bruto no GAAP ~34% (32% en la guía inicial), beneficio operativo no GAAP de 960–1.030 M$ y BPA no GAAP de 3,10–3,40 $. Implica 1.348–1.548 M$ en el 4T26; según el director financiero, el punto del rango depende de unas pocas entregas cerca de fin de año. Sin guía para 2027.",
   "drivers": [
    {
-    "n": "Motor de crecimiento",
+    "n": "Centros de datos de IA (Oracle)",
+    "impact": 5,
+    "h": "2026–2028",
+    "st": "en marcha",
+    "k": "Producto +179,4% en 3T26 (1.073,6 M$)",
+    "peso": "~87% de los ingresos es producto",
+    "d": "Oracle prevé comprar hasta 2,8 GW, con 1,2 GW ya contratados y en despliegue hasta 2027. La demanda de «tiempo hasta la electricidad» explica casi todo el crecimiento.",
+    "ev": "Ingresos de producto y nuevos acuerdos de GW.",
+    "r": "Concentración: dos clientes suman el 69% de los ingresos.",
+    "u": "https://www.bloomenergy.com/news/bloom-energy-and-oracle-expand-strategic-partnership-to-deploy-up-to-2-8-gw-to-accelerate-ai-infrastructure-build-out/"
+   },
+   {
+    "n": "Financiación con Brookfield",
+    "impact": 4,
+    "h": "2025–2030",
+    "st": "en marcha",
+    "k": "Hasta 5.000 M$ en cinco años",
+    "d": "Brookfield financia y compra equipos para sus centros de IA mediante sociedades conjuntas; Bloom es su proveedor preferente de energía en el sitio.",
+    "ev": "Ventas a las sociedades conjuntas (parte vinculada: 26% de los ingresos del 3T26).",
+    "r": "Depende del apetito de Brookfield y del crédito de los usuarios finales.",
+    "u": "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership/"
+   },
+   {
+    "n": "Eléctricas (AEP)",
+    "impact": 4,
+    "h": "2026–2028",
+    "st": "en marcha",
+    "k": "Hasta 1 GW; primer pedido de 100 MW",
+    "d": "AEP instala pilas de Bloom delante del contador; en la llamada se citó un proyecto de 700 MW con captura de carbono para Google.",
+    "ev": "Pedidos adicionales de AEP y de otras eléctricas.",
+    "r": "Permisos de emisiones y regulación de las eléctricas.",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm"
+   },
+   {
+    "n": "Neoclouds y colocation",
     "impact": 3,
-    "h": "",
-    "d": ""
+    "h": "2026–2027",
+    "st": "en marcha",
+    "k": "Nebius 300 MW; CoreWeave, Equinix, NTT DATA 900 MW",
+    "d": "Proveedores de nube de IA y centros de colocation contratan electricidad en el sitio para no esperar a la red.",
+    "ev": "Nuevos clientes con nombre y diversificación de ingresos.",
+    "r": "Crédito de los neoclouds y financiación de sus centros (10-Q).",
+    "u": "https://www.bloomenergy.com/industries/data-center-power/"
+   },
+   {
+    "n": "Mantenimiento de la flota",
+    "impact": 2,
+    "h": "continuo",
+    "st": "en marcha",
+    "k": "Servicio +15,3% en 3T26 (67,6 M$); margen 18%",
+    "d": "Cada equipo vendido suma un contrato de mantenimiento de largo plazo.",
+    "ev": "Margen de servicio y pagos por garantías de rendimiento.",
+    "r": "Degradación de la flota: pagos por garantías de 21,3 M$ en 9M26.",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
+   },
+   {
+    "n": "Internacional",
+    "impact": 2,
+    "h": "2027+",
+    "st": "por empezar",
+    "k": "3% de los ingresos del 3T26",
+    "d": "Corea con SK ecoplant, Japón, India, Taiwán y Europa; la dirección espera anunciar socios locales en varios mercados.",
+    "ev": "Peso de fuera de EE. UU. en los ingresos.",
+    "r": "Hoy el crecimiento es casi todo de EE. UU.",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
    }
   ]
  },
  "mgmt": {
   "call": {
-   "q": "",
-   "date": "",
-   "periodEnd": "",
-   "doc": "",
-   "url": "",
-   "nota": "",
-   "dir": [],
-   "ret": [],
-   "guia": [],
-   "cap": []
+   "q": "3T 2026",
+   "date": "22-oct-2026",
+   "periodEnd": "2026-09-30",
+   "doc": "Nota de resultados (8-K, Exhibit 99.1) y llamada con analistas",
+   "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm",
+   "nota": "Resumen de la nota de resultados del 22-oct-2026 y de la transcripción de la llamada (The Motley Fool).",
+   "dir": [
+    "Ingresos récord de 1.235,8 M$ (+138,1%) y beneficio operativo de 225,4 M$ (18,2%); no GAAP 285,7 M$ (23,1%).",
+    "Sridhar: lo que empezó con los hiperescala se extiende a todos los segmentos; prepara capacidad más allá del hito de 5 GW, siempre por tramos.",
+    "Hoja de ruta: captura de carbono, corriente continua a 800 V y cogeneración; espera noticias internacionales con socios locales."
+   ],
+   "ret": [
+    "Caja operativa de −27 M$ en el trimestre por el capital circulante: el cobro va por detrás del reconocimiento de ingresos.",
+    "Costes de arranque de nuevas líneas y entregas urgentes presionan el margen a corto plazo; la instalación pierde dinero.",
+    "No da cifra de cartera de pedidos; solo dice que crece más rápido que los ingresos."
+   ],
+   "guia": [
+    "2026: ingresos de 4.400–4.600 M$ (+122% en el punto medio), margen bruto no GAAP ~34%, beneficio operativo no GAAP de 960–1.030 M$ y BPA no GAAP de 3,10–3,40 $.",
+    "El punto del rango depende de unas pocas entregas cerca de fin de año. Sin guía para 2027."
+   ],
+   "cap": [
+    "Capex de 153 M$ en el 3T26 y 231 M$ en 9M26 (unas cuatro veces el de 2025) para Fremont y Delaware.",
+    "Caja de 2.486,7 M$; el director financiero considera el negocio autofinanciado. Sin recompras ni dividendos."
+   ]
   },
   "note": "Fundador al frente desde 2001 y presidente a la vez. Desde el 2-jun-2026 los directivos han hecho 22 ventas en mercado por 48,2 M$ (44,5 M$ con plan 10b5-1) y ninguna compra; la mayor, del consejero John Chambers (55.000 acciones a 297,69 $, operación del 28-may presentada el 3-jun). Sridhar donó 300.000 acciones el 31-ago y conserva unos 2,28 M. La remuneración en acciones sube con fuerza (173,5 M$ en 9M26, +72,6%). Desde mayo de 2026 hay una sola clase de acciones.",
   "people": [
@@ -481,8 +665,93 @@
  "sources": {
   "web": "https://www.bloomenergy.com/",
   "ir": "https://investor.bloomenergy.com",
-  "docs": [],
-  "news": []
+  "docs": [
+   {
+    "cat": "Resultados trimestrales",
+    "t": "Nota de prensa de resultados 3T26 (8-K, Exhibit 99.1)",
+    "d": "22-oct-2026",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm"
+   },
+   {
+    "cat": "Resultados trimestrales",
+    "t": "Información complementaria 3T26 (8-K, Exhibit 99.2)",
+    "d": "22-oct-2026",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex992_q32026supplemental.htm"
+   },
+   {
+    "cat": "Informes periódicos",
+    "t": "10-Q del 3T26",
+    "d": "22-oct-2026",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm"
+   },
+   {
+    "cat": "Informes periódicos",
+    "t": "10-Q/A del 2T26",
+    "d": "29-jul-2026",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026050325/0001628280-26-050325-index.htm"
+   },
+   {
+    "cat": "Informes periódicos",
+    "t": "10-K 2025",
+    "d": "9-feb-2026",
+    "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm"
+   },
+   {
+    "cat": "Llamadas",
+    "t": "Transcripción de la llamada del 3T26 (The Motley Fool)",
+    "d": "22-oct-2026",
+    "u": "https://www.fool.com/earnings/call-transcripts/2026/10/22/bloom-energy-be-q3-2026-earnings-call-transcript/"
+   },
+   {
+    "cat": "Notas de prensa",
+    "t": "Bloom y Oracle amplían su alianza a hasta 2,8 GW",
+    "d": "13-abr-2026",
+    "u": "https://www.bloomenergy.com/news/bloom-energy-and-oracle-expand-strategic-partnership-to-deploy-up-to-2-8-gw-to-accelerate-ai-infrastructure-build-out/"
+   },
+   {
+    "cat": "Notas de prensa",
+    "t": "Brookfield y Bloom anuncian una alianza de 5.000 M$ en infraestructura de IA",
+    "d": "13-oct-2025",
+    "u": "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-announce-5-billion-strategic-ai-infrastructure-partnership/"
+   }
+  ],
+  "news": [
+   {
+    "t": "La acción sube por la información de que SpaceX planea pilas de Bloom para un centro de IA en Texas",
+    "src": "Yahoo Finance",
+    "u": "https://finance.yahoo.com/markets/stocks/article/bloom-energy-stock-jumps-on-report-that-spacex-plans-fuel-cells-for-texas-ai-data-center-154726987.html"
+   },
+   {
+    "t": "SpaceX pide a Texas 4,3 GW de pilas de Bloom, más que los 2,45 GW de Oracle",
+    "src": "The Inference",
+    "u": "https://theinference.org/article/spacex-asks-texas-for-4-3-gigawatts-of-bloom-energy-fuel-cells-more-than-oracle-s-2-45"
+   },
+   {
+    "t": "Jefferies mantiene «mantener» y baja el precio objetivo a 227 $",
+    "src": "Benzinga",
+    "u": "https://www.benzinga.com/news/26/12/63765298/jefferies-maintains-hold-bloom-energy-lowers-price-target-227"
+   },
+   {
+    "t": "Por qué sube Bloom Energy hoy (23-nov: rebote de la IA tras la vuelta de Jensen Huang a Nvidia)",
+    "src": "The Motley Fool",
+    "u": "https://fool.com/investing/2026/11/23/why-bloom-energy-is-up-today"
+   },
+   {
+    "t": "Qué movió a Bloom Energy (caída del 20-nov sin noticia propia y rebote del 23-nov)",
+    "src": "Trefis",
+    "u": "https://www.trefis.com/stock/be/articles/627709/what-moved-bloom-energy-stock/2026-11-23"
+   },
+   {
+    "t": "Bloom Energy cae un 27% en un mes: qué hace falta para volver a 250 $",
+    "src": "24/7 Wall St.",
+    "u": "https://247wallst.com/investing/2026/11/13/bloom-energy-is-down-27-in-a-month-what-will-it-take-to-get-be-stock-back-to-250/"
+   },
+   {
+    "t": "La nueva guía implica hasta 1.550 M$ de ingresos en el 4T",
+    "src": "The Motley Fool",
+    "u": "https://www.fool.com/investing/2026/11/04/bloom-energy-guidance-155-billion-q4-revenue/"
+   }
+  ]
  },
  "social": {
   "pulse": [
