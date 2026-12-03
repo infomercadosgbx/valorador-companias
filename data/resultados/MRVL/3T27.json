@@ -173,8 +173,8 @@
   "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (texto original)",
   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
   "texto_es": [
-   null,
-   null
+   "Se prevén unos ingresos netos de 3.900 M$ ±5%.",
+   "Se prevé un margen bruto GAAP del 55,3% al 56,3%."
   ]
  },
  "reaccion": {
@@ -1533,10 +1533,40 @@
  "cita": {
   "cita": "Marvell delivered record third-quarter fiscal 2027 revenue of $3.155 billion, up 52% year over year, driven by continued strong demand across our Data Center portfolio, where revenue growth accelerated to 75% year over year",
   "quien": "Matt Murphy, Marvell’s Chairman and CEO",
-  "cita_es": null
+  "cita_es": "Marvell logró unos ingresos récord en el tercer trimestre del año fiscal 2027 de 3.155 M$, un 52% más que un año antes, gracias a la fuerte demanda en toda su cartera de centros de datos, cuyos ingresos aceleraron su crecimiento al 75% interanual"
  },
  "destacados": null,
- "lectura": null,
+ "lectura": {
+  "estado": "revisada",
+  "fuente": "Tu resumen de la presentación (Directiva)",
+  "q": "3T FY2027 (cierre 31-oct-2026)",
+  "date": "1-dic-2026",
+  "doc": "Nota de resultados (8-K, Ex. 99.1) y transcripción oficial de la llamada (425)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+  "nota": "Resumen de la nota de resultados y de la transcripción que Marvell presentó a la SEC como comunicación 425. Hablaron Matt Murphy (presidente y CEO) y Dan Durn (director financiero).",
+  "dir": [
+   "Ingresos récord de 3.155 M$ (+52%), 5,2 M$ por encima del punto medio de su guía; centros de datos 2.650 M$ (+75%).",
+   "Pedidos ligados a la IA «excepcionalmente fuertes»: el crecimiento se acelera en el 4T27, con centros de datos más que duplicándose.",
+   "Vuelve a subir el FY28 a más de 22.000 M$ (+80%) y prevé un BPA ajustado cerca de 9 $.",
+   "Abandona los switches UALink: los clientes se pasan a Ethernet para conectar aceleradores y Marvell redirige ese equipo."
+  ],
+  "ret": [
+   "Capacidad de suministro muy ajustada, sin alivio a la vista; pagos anticipados de ~1.000 M$ a proveedores en el FY27.",
+   "Comunicaciones y otros cae un 9% por debilidad temporal y cambios de producto.",
+   "Margen bruto ajustado de 58,4%, por debajo del 59,7% del 3T26; el GAAP (52,8%) incluye un cargo de 30,6 M$ por una reclamación de producto.",
+   "Analistas preguntan por la duración del gasto en IA en 2028, la integración de Lumentum y la exposición a China."
+  ],
+  "guia": [
+   "4T27: 3.900 M$ ±5% (+76%); margen bruto GAAP 55,3–56,3% (ajustado 59–60%).",
+   "BPA 4T27: GAAP 0,89 ± 0,09 $; ajustado 1,47 ± 0,09 $; 922 M de acciones diluidas.",
+   "FY28: más de 22.000 M$; margen bruto ajustado 59–60% y gastos creciendo a la mitad que los ingresos."
+  ],
+  "cap": [
+   "Recompras de 200 M$ y dividendos de 54 M$ en el trimestre; quedan 4.900 M$ del programa de recompra.",
+   "Deuda de 4.965 M$; deuda bruta/EBITDA 1,17 veces y neta 0,25 veces.",
+   "Compra de Lumentum solo en acciones: cierre previsto a finales de 2027 (antes, 1S 2028)."
+  ]
+ },
  "estimaciones": {
   "foto": {
    "fecha_resultados": "2026-12-01",
@@ -1563,8 +1593,8 @@
  },
  "_cifras_nota": null,
  "traduccion": {
-  "pendientes": 3,
-  "completa": false,
+  "pendientes": 0,
+  "completa": true,
   "fuente": "Glosario automático y i18n/notas_es.json (revisión tras resultados)"
  }
 }
