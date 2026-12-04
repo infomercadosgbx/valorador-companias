@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-04
+
+_Aportaron la SEC (nota y 10-Q del 3T27 de Argan, nota del 3T FY27 de UiPath, 425 de Marvell, formulario 3 de PepsiCo) y las salas de prensa oficiales: la nota de Vistra del 2-dic (Bryant Ranch con Diamondback y Helix) y la de Amazon del 3-dic (120 lanzamientos con Blue Origin), además de un caso de cliente de la web comercial de Vistra. Gmail solo trajo ruido (myFT y el resumen semanal de Investing, sin noticias de las compañías); Benzinga siguió sin abrir (BE), y se leyó en su lugar POWER Magazine; GuruFocus sí abrió (GOOGL). No están aún las transcripciones de las llamadas de UiPath y Argan del 3-dic._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 0, MarketWatch 0, Morningstar 0, CNBC 0, Reuters 0, FT 1, Investing 1, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 95, Google News 21, Seeking Alpha 12, Yahoo Finance 4, Marketaux 11, Medios (prensa, sector y agencias) 10.
+- **Fuentes con fallo** (nº de compañías): Sala de prensa 3.
+- **Compañías con señal para la revisión de internet:** APP (1 publicación(es) en la sala de prensa de la compañía); GOOGL (4 nota(s) de prensa o noticia(s) sectorial(es)); AMZN (2 titular(es) con sentimiento muy marcado, 1 nota(s) de prensa o noticia(s) sectorial(es), 1 publicación(es) en la sala de prensa de la compañía); AVGO (resultados el 2026-12-09); PATH (2 publicación(es) en la sala de prensa de la compañía, resultados presentados el 2026-12-03); MRVL (resultados presentados el 2026-12-01); AGX (resultados presentados el 2026-12-03).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 8 | 7 | 1 | 0 | 0 | 0 | 0 | 89 % alc. | — | 0 |
+| GOOGL | 29 | 11 | 3 | 2 | 0 | 1 | 6 | 100 % alc. | — | 0 |
+| RDDT | 5 | 3 | 0 | 0 | 1 | 0 | 1 | 77 % alc. | — | 0 |
+| AMZN | 30 | 11 | 10 | 1 | 0 | 3 | 2 | 54 % alc. | — | 0 |
+| VST | 7 | 5 | 1 | 0 | 0 | 1 | 0 | 80 % alc. | — | 1 |
+| AVGO | 7 | 6 | 0 | 1 | 0 | 0 | 0 | 75 % alc. | — | 0 |
+| PEP | 7 | 6 | 0 | 0 | 0 | 0 | 1 | 60 % alc. | — | 0 |
+| PATH | 5 | 0 | 1 | 1 | 1 | 0 | 0 | 62 % alc. | — | 1 |
+| ORCL | 13 | 11 | 1 | 0 | 0 | 1 | 0 | 91 % alc. | — | 0 |
+| MRNA | 15 | 6 | 0 | 2 | 0 | 3 | 0 | 61 % alc. | — | 0 |
+| MRVL | 9 | 6 | 0 | 1 | 0 | 2 | 0 | 90 % alc. | — | 0 |
+| AGX | 5 | 1 | 0 | 1 | 2 | 0 | 0 | 92 % alc. | — | 0 |
+| MLM | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 80 % alc. | — | 0 |
+| AMD | 9 | 7 | 0 | 1 | 0 | 0 | 0 | 95 % alc. | — | 0 |
+| BE | 9 | 7 | 0 | 2 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| META | 14 | 8 | 4 | 0 | 0 | 0 | 0 | 40 % alc. | — | 0 |
+
 ## 2026-12-03
 
 _Lo útil hoy: la SEC (lecturas/ con 10-Q, notas de resultados, S-4 y 425 de MRVL, S-3ASR de AMD), las webs oficiales de las compañías nuevas y TipRanks para el consenso. Ruido: titulares de Yahoo/Finnhub y la sala de prensa de Moderna (PDF sin título). Fallaron gurufocus (pendiente GOOGL), Benzinga/financefeeds (causa de la subida de BE), arganinc.com/news y la transcripción de Motley Fool de MRVL._
