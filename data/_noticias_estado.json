@@ -38,7 +38,7 @@
    "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFtRWQ==",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 27,
+   "titulares": 16,
    "error": null
   },
   "prnewswire": {
@@ -309,9 +309,9 @@
    "medio": "MarketWatch",
    "url": "https://feeds.marketwatch.com/marketwatch/bulletins",
    "tipo": "prensa",
-   "ok": false,
-   "titulares": 0,
-   "error": "HTTPError: HTTP Error 400: Bad Request"
+   "ok": true,
+   "titulares": 10,
+   "error": null
   },
   "expansion_mercados": {
    "medio": "Expansión",
@@ -334,7 +334,7 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada",
    "tipo": "prensa",
    "ok": true,
-   "titulares": 89,
+   "titulares": 87,
    "error": null
   },
   "constructiondive": {
@@ -371,11 +371,11 @@
   },
   "sala:AGX": {
    "medio": "Sala de prensa de Argan",
-   "url": "https://news.google.com/rss/search?q=site%3Aarganinc.com%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+   "url": "gnews:site:arganinc.com/news",
    "tipo": "nota_prensa",
-   "ok": true,
-   "titulares": 1,
-   "error": null
+   "ok": false,
+   "titulares": 0,
+   "error": "https://news.google.com/rss/search?q=site%3Aarganinc.com%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen: feed vacío"
   },
   "sala:MRVL": {
    "medio": "Sala de prensa de Marvell Technology",
@@ -425,5 +425,5 @@
   "Marketaux"
  ],
  "puente_google": null,
- "generado": "2026-12-04T11:40:03+00:00"
+ "generado": "2026-12-04T21:11:33+00:00"
 }

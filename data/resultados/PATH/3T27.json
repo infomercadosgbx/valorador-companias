@@ -154,39 +154,13 @@
   "fecha_antes": "2026-12-03",
   "cierre_antes": 11.41,
   "fuente": "Twelve Data (API oficial, plan gratuito)",
-  "provisional": true,
-  "fuera_de_hora": {
-   "fuente": "Alpaca Markets (API oficial, plan gratuito) · SIP con 15 min de retraso",
-   "url": "https://docs.alpaca.markets/docs/historical-stock-data-1",
-   "volumen": 16362759,
-   "after_hours": {
-    "precio": 9.98,
-    "hora_utc": "2026-12-04T00:55:00Z",
-    "hora_ny": "2026-12-03 19:55",
-    "sesion": "after-hours",
-    "variacion_pct": -12.53
-   },
-   "ultimo": {
-    "precio": 10.105,
-    "hora_utc": "2026-12-04T11:20:00Z",
-    "hora_ny": "2026-12-04 06:20",
-    "sesion": "premercado",
-    "variacion_pct": -11.44
-   }
-  },
-  "variacion_pct": -11.44,
-  "cierre_despues": 10.105,
   "fecha_despues": "2026-12-04",
-  "fuente_despues": "Alpaca Markets (API oficial, plan gratuito) · SIP con 15 min de retraso",
-  "sesion_despues": "premercado",
-  "hora_despues_ny": "2026-12-04 06:20"
+  "cierre_despues": 10.435,
+  "variacion_pct": -8.55,
+  "provisional": false
  },
  "cotizacion": {
   "serie": [
-   [
-    "2025-12-03",
-    14.86
-   ],
    [
     "2025-12-04",
     18.48
@@ -1190,14 +1164,18 @@
    [
     "2026-12-03",
     11.41
+   ],
+   [
+    "2026-12-04",
+    10.44
    ]
   ],
-  "precio": 11.41,
-  "fecha_precio": "2026-12-03",
-  "capitalizacion": 5967578330.0,
+  "precio": 10.435,
+  "fecha_precio": "2026-12-04",
+  "capitalizacion": 5457640655.0,
   "minimo_12m": 9.38,
   "maximo_12m": 19.29,
-  "variacion_12m_pct": -23.22,
+  "variacion_12m_pct": -43.51,
   "fuente": "Twelve Data (API oficial, plan gratuito)"
  },
  "desglose": {
