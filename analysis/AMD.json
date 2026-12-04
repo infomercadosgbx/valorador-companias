@@ -3,28 +3,54 @@
  "esquema": 1,
  "meta": {
   "sector": "Semiconductores",
-  "hq": "Santa Clara, CA",
-  "founded": "",
-  "employees": "",
-  "asOf": "",
+  "hq": "Santa Clara, California",
+  "founded": "1969",
+  "employees": "31.000 (27-dic-2025)",
+  "asOf": "3-dic-2026",
   "fav": false,
-  "autogenerado": "2026-12-01"
+  "autogenerado": "2026-12-01",
+  "nextEarnings": "1-feb-2027 (estimada)",
+  "repasoFondo": "3-dic-2026"
  },
  "overview": {
-  "thesis": "",
+  "thesis": "AMD es la principal alternativa a Nvidia en GPU para IA y sigue ganando terreno en CPU de servidor: con los racks Helios (MI450) y los acuerdos de varios gigavatios con OpenAI, Meta y Anthropic, el centro de datos pasará de ~64% a más del 80% de las ventas en 2027. Lo que puede salir mal: ejecutar ese salto con memoria y obleas escasas, los compromisos y garantías fuera de balance con los que financia a sus socios, la dilución de los warrants de clientes y las restricciones de exportación a China.",
   "summary": "",
   "keyFacts": [
    {
-    "k": "Ingresos último año",
-    "v": ""
+    "k": "Ingresos 3T26",
+    "v": "13.377 M$ (+45%); centro de datos 8.546 M$ (+97%), 64% del total"
    },
    {
-    "k": "Margen",
-    "v": ""
+    "k": "Ingresos últimos 12 meses",
+    "v": "45.436 M$ (2025: 34.639 M$, +34,3%)"
    },
    {
-    "k": "Caja / deuda",
-    "v": ""
+    "k": "Margen bruto 3T26",
+    "v": "53,9% GAAP (56% ajustado)"
+   },
+   {
+    "k": "Margen operativo 3T26",
+    "v": "21,2% GAAP (29% ajustado)"
+   },
+   {
+    "k": "Beneficio neto 3T26",
+    "v": "2.428 M$ (+95%), tras un cargo de 1.097 M$ por los warrants de clientes"
+   },
+   {
+    "k": "Caja operativa / FCF 12 meses",
+    "v": "9.123 M$ / 7.056 M$ (capex 2.067 M$)"
+   },
+   {
+    "k": "Caja / deuda (26-sep-2026)",
+    "v": "15.776 M$ / 7.079 M$ (caja neta 8.697 M$)"
+   },
+   {
+    "k": "Guía 4T26",
+    "v": "~17.000 M$ ±3% (+66%), margen bruto ajustado ~55%"
+   },
+   {
+    "k": "Acciones en circulación",
+    "v": "1.656 M (18-nov-2026), +16,2 M desde el 10-Q por World Labs y Taalas"
    }
   ],
   "catalysts": [
@@ -36,63 +62,203 @@
  },
  "business": {
   "model": "",
-  "customers": "",
-  "segNote": "",
+  "customers": "Grandes nubes y laboratorios de IA (OpenAI, Meta, Microsoft, Oracle, Anthropic), fabricantes de servidores y PC (HPE, HP, Lenovo…), consolas (chips a medida) y empresas industriales y de automoción. Ningún cliente superó el 10% de las ventas en 2025 ni en 2024 (en 2023 uno de Cliente y Juegos fue el 18%), pero el 10-Q avisa de que unos pocos clientes concentran una parte sustancial del negocio, y los acuerdos de varios gigavatios con OpenAI y Meta van a aumentar esa concentración. Las ventas internacionales fueron el 57% en el 3T26.",
+  "segNote": "3T26 (M$). Centro de datos 8.546 (+97%; beneficio operativo 2.882, margen 34%). Cliente 2.949 (+7%, más unidades de Ryzen para portátiles). Juegos 773 (−40%, menos chips de consola y tarjetas gráficas). Embebidos 1.109 (+29%). «Todo lo demás» resta 1.076 M$ (remuneración en acciones y amortización de intangibles de compras). Guía del 4T26: centro de datos ~+50% trimestral, Cliente y Juegos −20% o más, Embebidos +10% o más; en 2027 el centro de datos superará el 80% de las ventas.",
   "segments": [
    {
-    "n": "Segmento 1",
-    "v": 60
+    "n": "Centro de datos",
+    "v": 8546
    },
    {
-    "n": "Segmento 2",
-    "v": 40
+    "n": "Cliente (PC)",
+    "v": 2949
+   },
+   {
+    "n": "Juegos",
+    "v": 773
+   },
+   {
+    "n": "Embebidos",
+    "v": 1109
    }
   ],
   "customerTypes": [
    {
-    "n": "Cliente tipo",
-    "d": ""
+    "n": "Laboratorios de IA: OpenAI y Meta",
+    "d": "Compras de hasta 6 GW de GPU Instinct cada uno; a cambio, warrants por hasta 160 M de acciones cada uno a 0,01 $ que se consolidan por gigavatio comprado.",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+    "f": "nov-2026",
+    "fu": "S-3ASR · Accionistas vendedores"
+   },
+   {
+    "n": "Laboratorios de IA: Anthropic",
+    "d": "Hasta 2 GW de MI450 en racks Helios desde el 1S-27; AMD invertirá hasta 5.000 M$ en Anthropic.",
+    "u": "https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus",
+    "f": "jul-2026",
+    "fu": "ir.amd.com · Acuerdo con Anthropic"
+   },
+   {
+    "n": "Nubes (hiperescaladores)",
+    "d": "Microsoft, Oracle (OCI) y Google Cloud: instancias con EPYC y primeros racks Helios con MI450.",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+    "f": "nov-2026",
+    "fu": "Nota 3T26 · Destacados"
+   },
+   {
+    "n": "Fabricantes de servidores y PC",
+    "d": "HPE (Helios by HPE, primer cliente Vultr); HP, Lenovo, Framework y GMKtec con Ryzen AI Max PRO 400.",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+    "f": "nov-2026",
+    "fu": "Nota 3T26 · Destacados"
+   },
+   {
+    "n": "Consolas (chips a medida)",
+    "d": "SoC semi-custom y servicios de desarrollo; Juegos cae a 773 M$ en el 3T26 (−40%) por menos ventas semi-custom.",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "f": "nov-2026",
+    "fu": "10-Q 3T26 · MD&A"
+   },
+   {
+    "n": "Industria, automoción, defensa y supercomputación",
+    "d": "Embebidos crece un 29% (aeroespacial y defensa, automoción, comunicaciones e industria); Kodiak AI (camión autónomo) y EuroHPC (LUMI-AI con MI430X).",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+    "f": "nov-2026",
+    "fu": "Nota 3T26 · Segmentos y destacados"
    }
   ],
   "quality": [
    {
     "n": "Márgenes",
-    "s": 3,
-    "note": ""
+    "s": 4,
+    "note": "Bruto 53,7% y operativo 17,7% GAAP en 12 meses; ajustado 56% y 29% en el 3T26. La amortización de intangibles (2.232 M$ en 12 meses) y la remuneración en acciones (1.999 M$) separan ambas cifras"
    },
    {
     "n": "Retorno sobre capital",
-    "s": 3,
-    "note": ""
+    "s": 2,
+    "note": "Beneficio neto de 12 meses de 7.619 M$ sobre un patrimonio de 68.389 M$ (~11%): el balance arrastra 25.470 M$ de fondo de comercio y 15.101 M$ de intangibles, sobre todo de Xilinx"
    },
    {
     "n": "Conversión en caja",
     "s": 3,
-    "note": ""
+    "note": "FCF de 12 meses de 7.056 M$ (93% del beneficio), pero en el 3T26 solo 554 M$: existencias +2.995 M$ (a 11.463 M$) y cuentas a cobrar +1.928 M$ para el arranque de MI450 y Helios"
    },
    {
     "n": "Recurrencia de ingresos",
-    "s": 3,
-    "note": ""
+    "s": 2,
+    "note": "Venta de chips por pedido (obligaciones pendientes de solo 246 M$); los acuerdos plurianuales por gigavatios dan visibilidad pero no son ingresos contratados en firme"
    },
    {
     "n": "Diversificación",
     "s": 3,
-    "note": ""
+    "note": "Tres segmentos y ningún cliente ≥10% en 2025, pero el centro de datos pasa del 64% a más del 80% de las ventas en 2027 y depende de pocos laboratorios"
    },
    {
     "n": "Balance",
-    "s": 3,
-    "note": ""
+    "s": 4,
+    "note": "Caja neta de 8.697 M$ y sin vencimientos de deuda hasta 2028; en contra, compromisos fuera de balance: 48.761 M$ de compras, 13.300 M$ de arrendamientos aún no iniciados, 8.500 M$ de garantías y 6.175 M$ de capacidad de nube"
    }
   ],
-  "phase": 2,
-  "phaseNote": ""
+  "phase": 1,
+  "phaseNote": "",
+  "clients": {
+   "nota": "Diversificada por ahora (ningún cliente ≥10% en 2025), pero el crecimiento de la IA depende de unos pocos laboratorios y nubes. AMD les ofrece incentivos poco habituales: warrants por hasta 320 M de acciones (OpenAI y Meta), inversión de hasta 5.000 M$ en Anthropic, garantías de deuda y arrendamientos de socios (8.500 M$) y compra de capacidad de nube que no se coloque (6.175 M$).",
+   "kpis": [
+    {
+     "k": "Clientes ≥10% de las ventas",
+     "v": "Ninguno",
+     "d": "2025 y 2024 (10-K, Nota 4)"
+    },
+    {
+     "k": "Warrants de clientes",
+     "v": "320 M de acciones",
+     "d": "OpenAI 160 M + Meta 160 M a 0,01 $; ~19% de las acciones actuales"
+    },
+    {
+     "k": "Ventas internacionales",
+     "v": "57%",
+     "d": "3T26 (64% un año antes)"
+    },
+    {
+     "k": "Garantías a socios",
+     "v": "8.500 M$",
+     "d": "pago máximo potencial, plazos de hasta 15 años (10-Q, Nota 11)"
+    }
+   ],
+   "conocidos": [
+    {
+     "n": "OpenAI",
+     "sector": "IA",
+     "cifra": "6 GW · warrant de 160 M de acciones",
+     "d": "Acuerdo del 5-oct-2025: el primer tramo se consolida al entregar 1 GW de MI450; el total exige comprar 6 GW y que la acción llegue a 600 $ en el último tramo.",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+     "f": "nov-2026",
+     "fu": "S-3ASR"
+    },
+    {
+     "n": "Meta",
+     "t": "META",
+     "sector": "Redes sociales",
+     "cifra": "6 GW equivalentes · warrant de 160 M de acciones",
+     "d": "Acuerdo del 23-feb-2026, mismas condiciones de tramos por gigavatio y precio de la acción.",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+     "f": "nov-2026",
+     "fu": "S-3ASR"
+    },
+    {
+     "n": "Anthropic",
+     "sector": "IA",
+     "cifra": "Hasta 2 GW de MI450",
+     "d": "Primer gigavatio en el 1S-27; AMD invertirá hasta 5.000 M$ y usará Claude en ingeniería.",
+     "u": "https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus",
+     "f": "jul-2026",
+     "fu": "ir.amd.com"
+    },
+    {
+     "n": "Microsoft",
+     "t": "MSFT",
+     "sector": "Nube",
+     "cifra": "Helios en validación",
+     "d": "Valida sus cargas de trabajo en los racks Helios (sala de prensa, 23-nov-2026).",
+     "u": "https://newsroom.amd.com/all-news/",
+     "f": "nov-2026",
+     "fu": "Sala de prensa de AMD"
+    },
+    {
+     "n": "Oracle",
+     "t": "ORCL",
+     "sector": "Nube",
+     "cifra": "Instancias OCI E7",
+     "d": "Sus instancias OCI Compute E7 usarán EPYC de 6ª generación; también ejecuta cargas en Helios.",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+     "f": "nov-2026",
+     "fu": "Nota 3T26"
+    },
+    {
+     "n": "HPE",
+     "t": "HPE",
+     "sector": "Servidores",
+     "cifra": "Helios by HPE",
+     "d": "El 2-dic AMD y HPE anunciaron que aceleran juntos el despliegue de IA y la modernización de los centros de datos de empresa.",
+     "u": "https://newsroom.amd.com/all-news/",
+     "f": "dic-2026",
+     "fu": "Sala de prensa de AMD"
+    },
+    {
+     "n": "Waymo",
+     "sector": "Conducción autónoma",
+     "cifra": "Cómputo del coche autónomo",
+     "d": "El 1-dic Waymo eligió a AMD para ayudar a dar potencia de cálculo a su conducción autónoma a escala.",
+     "u": "https://newsroom.amd.com/all-news/",
+     "f": "dic-2026",
+     "fu": "Sala de prensa de AMD"
+    }
+   ]
+  }
  },
  "moat": {
   "width": "Estrecho",
-  "trend": "Estable",
-  "note": "",
+  "trend": "Ampliándose",
+  "note": "La ventaja de AMD es técnica: diseño de CPU y GPU con chiplets, la cartera de FPGA de Xilinx y ahora una plataforma de rack completa (Helios) con estándares abiertos. Frente a Nvidia compite en coste total y en apertura (ROCm, UALink, Ultra Ethernet), no en ecosistema. Los grandes contratos de IA han necesitado incentivos (warrants, inversión en el cliente, garantías), lo que indica que el poder de negociación lo tienen los compradores. En CPU de servidor la escala y la hoja de ruta (Venice a 2 nm) le dan ventaja frente a Intel, y el día del inversor fijó como objetivo más del 50% de cuota.",
   "sources": [
    {
     "n": "Efecto red",
@@ -130,9 +296,9 @@
  },
  "growth": {
   "score": 3,
-  "scoreNote": "",
-  "tam": "",
-  "guidance": "",
+  "scoreNote": "Crecimiento excepcional y acelerando: ~+51% en 2026 si se cumple la guía del 4T (35.166 M$ en 9 meses + ~17.000 M$) y más de +80% previsto en 2027, el doble de su modelo a largo plazo (>35% anual). Depende de que Helios y MI450 se entreguen a tiempo con memoria y obleas suficientes.",
+  "tam": "AMD habla de un mercado de cómputo de 1 billón de dólares (día del inversor, nov-2025) y estima que el mercado de CPU de servidor llegará a ~220.000 M$ en 2030 (llamada del 3T26). Cada uno de sus grandes acuerdos de IA es de varios gigavatios: 6 GW con OpenAI, 6 GW con Meta y hasta 2 GW con Anthropic.",
+  "guidance": "4T26: ingresos de ~17.000 M$ ±3% (+66% anual, +27% trimestral) y margen bruto ajustado ~55%; centro de datos ~+50% trimestral, Cliente y Juegos −20% o más, Embebidos +10% o más; gastos operativos ajustados ~3.750 M$, tipo fiscal ajustado del 13% y ~1.670 M de acciones diluidas (incluye World Labs y Taalas). 2027: ingresos más de +80%, centro de datos más del 80% de las ventas, servidores ~×2 e IA más que el doble; gastos creciendo a menos de la mitad que los ingresos. A 3-5 años (día del inversor, nov-2025): ingresos >35% anual, centro de datos >60%, IA de centro de datos >80%, margen operativo ajustado >35% y BPA ajustado de más de 20 $.",
   "drivers": [
    {
     "n": "Motor de crecimiento",
@@ -144,16 +310,35 @@
  },
  "mgmt": {
   "call": {
-   "q": "",
-   "date": "",
-   "periodEnd": "",
-   "doc": "",
-   "url": "",
-   "nota": "",
-   "dir": [],
-   "ret": [],
-   "guia": [],
-   "cap": []
+   "periodEnd": "2026-09-26",
+   "q": "3T26 (cierre 26-sep-2026)",
+   "date": "3-nov-2026",
+   "doc": "Nota de resultados (8-K, Exhibit 99.1) y llamada con analistas",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+   "nota": "Resumen de la nota de resultados y de la transcripción de la llamada (The Motley Fool, 4-nov-2026). La dirección no da la cifra de ingresos de GPU.",
+   "dir": [
+    "Lisa Su: trimestre récord, por encima del máximo de la guía, con el centro de datos casi duplicándose (+97%); la demanda de Instinct y EPYC se refuerza y espera que el crecimiento se acelere en el 4T con Helios y Venice.",
+    "MI455X se envía en volumen y el 3T26 fue el primer trimestre con racks Helios facturados; Venice empezó a facturarse y las nubes lanzarán instancias a principios de 2027.",
+    "Jean Hu: ingresos +45% y BPA ajustado +74% (2,09 $), apalancamiento operativo por el peso del centro de datos.",
+    "Compras de World Labs (modelos) y Taalas (silicio de inferencia) para cubrir toda la pila de IA."
+   ],
+   "ret": [
+    "La demanda supera a la oferta: está asegurando obleas, sustratos, encapsulado y memoria; la memoria HBM y otros componentes se encarecen (parte se comparte con los clientes).",
+    "Juegos cae un 40% (consolas y gráficas) y la dirección prevé que el mercado de PC caiga más de un 10% en 2027.",
+    "Cargo de 1.097 M$ por la revalorización de los warrants de clientes; la dirección espera que estos cargos aumenten y varíen con la cotización.",
+    "FCF de solo 554 M$ por el aumento de existencias (11.463 M$) y de cuentas a cobrar."
+   ],
+   "guia": [
+    "4T26: ingresos de ~17.000 M$ ±3% (+66%) y margen bruto ajustado ~55%.",
+    "Centro de datos ~+50% trimestral; Cliente y Juegos −20% o más; Embebidos +10% o más.",
+    "Gastos operativos ajustados ~3.750 M$, tipo fiscal ajustado del 13% y ~1.670 M de acciones diluidas.",
+    "2027: ingresos más de +80%, centro de datos más del 80% de las ventas."
+   ],
+   "cap": [
+    "Caja e inversiones a corto de 15.776 M$ y deuda de 7.079 M$ tras emitir 4.750 M$ en bonos en agosto y devolver 875 M$.",
+    "Capex de 648 M$ en el trimestre (1.845 M$ en 9 meses); recompras de 221 M$ en 9 meses y 9.200 M$ aún autorizados.",
+    "Compromisos para apoyar a socios: 6.175 M$ de capacidad de nube, 13.300 M$ de arrendamientos aún no iniciados y 8.500 M$ de garantías; inversiones comprometidas de hasta 5.100 M$."
+   ]
   },
   "note": "",
   "people": [
@@ -192,15 +377,27 @@
    }
   ],
   "alloc": {
-   "label": "Uso de la caja (M)",
+   "label": "Uso de la caja, 9 meses 2026 (M$)",
    "items": [
     {
      "n": "Capex",
-     "v": 0
+     "v": 1845
+    },
+    {
+     "n": "Retenciones fiscales de acciones a empleados",
+     "v": 1836
+    },
+    {
+     "n": "Inversiones a largo plazo",
+     "v": 1082
+    },
+    {
+     "n": "Amortización de deuda",
+     "v": 875
     },
     {
      "n": "Recompras",
-     "v": 0
+     "v": 221
     },
     {
      "n": "Dividendos",
@@ -212,12 +409,8 @@
    "label": "Poder de voto (%)",
    "items": [
     {
-     "n": "Fundadores y directivos",
-     "v": null
-    },
-    {
-     "n": "Resto de accionistas",
-     "v": null
+     "n": "Accionistas (una acción, un voto)",
+     "v": 100
     }
    ]
   }
@@ -283,17 +476,147 @@
   "conviction": null,
   "buyBelow": null,
   "horizon": "",
-  "summary": "",
-  "bull": [],
-  "bear": [],
-  "watch": []
+  "summary": "AMD vive el mejor momento de su historia: récord de ingresos, centro de datos casi duplicándose y una guía de más del 80% de crecimiento en 2027 apoyada en Helios y en contratos de varios gigavatios con OpenAI, Meta y Anthropic. El precio de ese crecimiento es alto y poco visible en la cuenta de resultados: warrants por hasta 320 M de acciones, garantías y compromisos fuera de balance por decenas de miles de millones y más dependencia de unos pocos laboratorios. La acción es muy volátil (−15% el 5-nov, −13,2% el 20-nov por un informe bajista sobre China). La clave de los próximos trimestres es entregar Helios a tiempo y con margen, y que los laboratorios sigan financiando sus despliegues.",
+  "bull": [
+   "Guía de más de +80% en 2027, el doble de su modelo a largo plazo",
+   "Centro de datos +97% con margen operativo del 34%: apalancamiento operativo",
+   "Acuerdos de 6 GW con OpenAI y Meta y hasta 2 GW con Anthropic",
+   "Helios y Venice (2 nm) en producción: plataforma completa frente a Nvidia",
+   "Caja neta de 8.697 M$ y sin vencimientos de deuda hasta 2028"
+  ],
+  "bear": [
+   "Nvidia y los chips propios de los clientes limitan cuota y márgenes",
+   "Garantías y compromisos fuera de balance (8.500 M$ de garantías, 13.300 M$ de arrendamientos, 6.175 M$ de nube)",
+   "Dilución potencial de hasta ~19% por los warrants de OpenAI y Meta",
+   "Concentración creciente en laboratorios de IA que dependen de financiación externa",
+   "Exposición a China (22,4% de las ventas de 2025) y al control de exportaciones; informe bajista de Hunterbrook del 19-nov",
+   "Un freno del gasto en IA pesaría mucho con el centro de datos camino del 80% de las ventas"
+  ],
+  "watch": [
+   "Resultados del 4T26 (~1-feb-2027): cumplimiento de los ~17.000 M$ y guía del 1T27",
+   "Entregas de Helios y del primer gigavatio de OpenAI, Meta y Anthropic (consolidación de warrants)",
+   "Suministro de memoria HBM y obleas de TSMC; margen bruto frente al ~55% guiado",
+   "Respuesta de AMD o de las autoridades al informe de Hunterbrook sobre IEIT y nuevas restricciones a China",
+   "Evolución de las garantías y de los arrendamientos para socios (Nota 11 del próximo 10-K)",
+   "FCF y existencias: si el capital circulante sigue absorbiendo la caja"
+  ]
  },
  "notes": "",
  "sources": {
   "web": "https://www.amd.com/",
-  "ir": "",
-  "docs": [],
-  "news": []
+  "ir": "https://ir.amd.com/",
+  "docs": [
+   {
+    "cat": "Resultados trimestrales",
+    "t": "Nota de resultados del 3T26 (8-K, Ex. 99.1)",
+    "d": "3-nov-2026",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm"
+   },
+   {
+    "cat": "Resultados trimestrales",
+    "t": "Presentación de resultados del 3T26 (8-K, Ex. 99.2)",
+    "d": "3-nov-2026",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm"
+   },
+   {
+    "cat": "Formularios SEC",
+    "t": "10-Q del 3T26",
+    "d": "4-nov-2026",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+   },
+   {
+    "cat": "Formularios SEC",
+    "t": "10-K del ejercicio 2025",
+    "d": "4-feb-2026",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+   },
+   {
+    "cat": "Formularios SEC",
+    "t": "S-3ASR: reventa de acciones de World Labs, Taalas y warrants de OpenAI y Meta",
+    "d": "23-nov-2026",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm"
+   },
+   {
+    "cat": "Formularios SEC",
+    "t": "8-K: modificación de los estatutos",
+    "d": "20-nov-2026",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm"
+   },
+   {
+    "cat": "Formularios SEC",
+    "t": "8-K/A: venta de acciones no registrada",
+    "d": "16-nov-2026",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm"
+   },
+   {
+    "cat": "Llamadas",
+    "t": "Transcripción de la llamada del 3T26 (The Motley Fool)",
+    "d": "4-nov-2026",
+    "u": "https://www.fool.com/earnings/call-transcripts/2026/11/04/amd-amd-q3-2026-earnings-call-transcript/"
+   },
+   {
+    "cat": "Presentaciones",
+    "t": "Día del inversor 2025: objetivos a 3-5 años",
+    "d": "11-nov-2025",
+    "u": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth"
+   },
+   {
+    "cat": "Notas de prensa",
+    "t": "Acuerdo con Anthropic (hasta 2 GW de MI450)",
+    "d": "22-jul-2026",
+    "u": "https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus"
+   },
+   {
+    "cat": "Notas de prensa",
+    "t": "AMD completa la compra de World Labs",
+    "d": "16-nov-2026",
+    "u": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+   },
+   {
+    "cat": "Notas de prensa",
+    "t": "AMD completa la compra de Taalas",
+    "d": "17-nov-2026",
+    "u": "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/"
+   },
+   {
+    "cat": "Notas de prensa",
+    "t": "Jeff Wittich dirigirá el negocio de GPU de centro de datos",
+    "d": "2-dic-2026",
+    "u": "https://newsroom.amd.com/news/amd-appoints-jeff-wittich-lead-data-center-gpu-business/"
+   }
+  ],
+  "news": [
+   {
+    "t": "AMD cae tras el informe bajista de Hunterbrook que vincula su firmware al fabricante chino IEIT, en la lista negra de EE. UU.",
+    "src": "The Motley Fool · 19-nov-2026",
+    "u": "https://fool.com/investing/2026/11/19/why-amd-stock-was-plunging-on-thursday"
+   },
+   {
+    "t": "AMD se hunde un 13,2% el 20-nov: el informe sobre China se extiende a todo el sector (Nvidia −14%)",
+    "src": "Trefis · 23-nov-2026",
+    "u": "https://www.trefis.com/stock/amd/articles/627783/why-did-amd-stock-move/2026-11-23"
+   },
+   {
+    "t": "AMD cae un 8,9% el 24-nov con casi todo el sector tras nuevas entradas en la lista negra comercial",
+    "src": "Trefis · 25-nov-2026",
+    "u": "https://www.trefis.com/articles/628978/is-amd-stock-falling-on-its-own/2026-11-25"
+   },
+   {
+    "t": "AMD cae un 15% el 5-nov pese a sus resultados récord, por miedo a un Congreso demócrata más duro con la IA",
+    "src": "The Motley Fool · 5-nov-2026",
+    "u": "https://www.fool.com/investing/2026/11/05/why-amd-stock-is-down-today/"
+   },
+   {
+    "t": "Waymo recurre a AMD para la potencia de cálculo de su flota de robotaxis",
+    "src": "Benzinga · 1-dic-2026",
+    "u": "https://www.benzinga.com/markets/private-markets/26/12/63772565/waymo-turns-to-amd-computing-power-as-robotaxi-fleet-grows"
+   },
+   {
+    "t": "AMD amplía su apuesta por la IA con el rack Helios y nuevos servidores EPYC con HPE",
+    "src": "Yahoo Finance · 2-dic-2026",
+    "u": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-expands-171339512.html"
+   }
+  ]
  },
  "social": {
   "pulse": [
@@ -329,5 +652,993 @@
   "nota_antigua": ""
  },
  "peers": [],
- "veredictos": []
+ "veredictos": [],
+ "cambios_auto": [
+  {
+   "fecha": "2026-12-04",
+   "campo": "meta.hq",
+   "antes": "Santa Clara, CA",
+   "despues": "Santa Clara, California",
+   "porque": "Sede que figura en el S-3ASR (2485 Augustine Drive).",
+   "fuente": {
+    "t": "S-3ASR (registro para reventa de acciones)",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+    "d": "23-nov-2026"
+   },
+   "verificacion": "S-3ASR (lecturas/AMD): oficinas en 2485 Augustine Drive, Santa Clara, California.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "meta.founded",
+   "antes": "",
+   "despues": "1969",
+   "porque": "Constituida en Delaware el 1-may-1969 (10-K 2025).",
+   "fuente": {
+    "t": "10-K 2025",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "d": "4-feb-2026"
+   },
+   "verificacion": "Constitución en Delaware el 1-may-1969: S-3ASR (lecturas/AMD) y 10-K 2025 (Item 1, ir.amd.com).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "meta.employees",
+   "antes": "",
+   "despues": "31.000 (27-dic-2025)",
+   "porque": "«Approximately 31,000 employees» al cierre de 2025 (10-K, Human Capital).",
+   "fuente": {
+    "t": "10-K 2025",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+    "d": "4-feb-2026"
+   },
+   "verificacion": "10-K 2025, Human Capital: «approximately 31,000 employees» a 27-dic-2025 (copia en ir.amd.com).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "meta.nextEarnings",
+   "despues": "1-feb-2027 (estimada)",
+   "porque": "Fecha estimada del calendario de Finnhub (data/AMD.json → resultados_previstos); AMD aún no la ha anunciado.",
+   "fuente": {
+    "t": "data/AMD.json · resultados previstos (Finnhub)",
+    "u": "https://finnhub.io/docs/api/earnings-calendar",
+    "d": "3-dic-2026"
+   },
+   "verificacion": "data/AMD.json → resultados_previstos.proximos: 2027-02-01 tras el cierre (Finnhub, estimada).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "overview.thesis",
+   "antes": "",
+   "despues": "AMD es la principal alternativa a Nvidia en GPU para IA y sigue ganando terreno en CPU de servidor: con los racks Helios (MI450) y los acuerdos de varios gigavatios con OpenAI, Meta y Anthropic, el centro de datos pasará de ~64% a más del 80% de las ventas en 2027. Lo que puede salir mal: ejecutar ese salto con memoria y obleas escasas, los compromisos y garantías fuera de balance con los que financia a sus socios, la dilución de los warrants de clientes y las restricciones de exportación a China.",
+   "porque": "Alta: tesis a partir de la nota, el 10-Q, la llamada del 3T26 y el S-3ASR (sin precio de la acción).",
+   "fuente": {
+    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+    "d": "3-nov-2026"
+   },
+   "verificacion": "Nota 3T26 y 10-Q: DC 8.546/13.377 = 64%; llamada: DC >80% en 2027; acuerdos OpenAI/Meta (S-3ASR) y Anthropic (ir.amd.com); riesgos del 10-Q. Sin precio de la acción.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "overview.keyFacts",
+   "antes": [
+    {
+     "k": "Ingresos último año",
+     "v": ""
+    },
+    {
+     "k": "Margen",
+     "v": ""
+    },
+    {
+     "k": "Caja / deuda",
+     "v": ""
+    }
+   ],
+   "despues": [
+    {
+     "k": "Ingresos 3T26",
+     "v": "13.377 M$ (+45%); centro de datos 8.546 M$ (+97%), 64% del total"
+    },
+    {
+     "k": "Ingresos últimos 12 meses",
+     "v": "45.436 M$ (2025: 34.639 M$, +34,3%)"
+    },
+    {
+     "k": "Margen bruto 3T26",
+     "v": "53,9% GAAP (56% ajustado)"
+    },
+    {
+     "k": "Margen operativo 3T26",
+     "v": "21,2% GAAP (29% ajustado)"
+    },
+    {
+     "k": "Beneficio neto 3T26",
+     "v": "2.428 M$ (+95%), tras un cargo de 1.097 M$ por los warrants de clientes"
+    },
+    {
+     "k": "Caja operativa / FCF 12 meses",
+     "v": "9.123 M$ / 7.056 M$ (capex 2.067 M$)"
+    },
+    {
+     "k": "Caja / deuda (26-sep-2026)",
+     "v": "15.776 M$ / 7.079 M$ (caja neta 8.697 M$)"
+    },
+    {
+     "k": "Guía 4T26",
+     "v": "~17.000 M$ ±3% (+66%), margen bruto ajustado ~55%"
+    },
+    {
+     "k": "Acciones en circulación",
+     "v": "1.656 M (18-nov-2026), +16,2 M desde el 10-Q por World Labs y Taalas"
+    }
+   ],
+   "porque": "Alta: cifras de data/AMD.json (SEC), la nota de resultados y el S-3ASR (acciones a 18-nov).",
+   "fuente": {
+    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+    "d": "3-nov-2026"
+   },
+   "verificacion": "Nota 3T26 y data/AMD.json: 13.377/8.546 (64%), UDM 45.436, 2025 34.639 (+34,3% s/ 25.785), MB 53,9%/56%, MO 21,2%/29%, BN 2.428 (+95%) y warrants 1.097, CFO/FCF 9.123/7.056, caja 15.776/deuda 7.079, guía 17.000; acciones 1.656.317.509 a 18-nov (S-3ASR).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "business.customers",
+   "antes": "",
+   "despues": "Grandes nubes y laboratorios de IA (OpenAI, Meta, Microsoft, Oracle, Anthropic), fabricantes de servidores y PC (HPE, HP, Lenovo…), consolas (chips a medida) y empresas industriales y de automoción. Ningún cliente superó el 10% de las ventas en 2025 ni en 2024 (en 2023 uno de Cliente y Juegos fue el 18%), pero el 10-Q avisa de que unos pocos clientes concentran una parte sustancial del negocio, y los acuerdos de varios gigavatios con OpenAI y Meta van a aumentar esa concentración. Las ventas internacionales fueron el 57% en el 3T26.",
+   "porque": "Alta: concentración del 10-K 2025 (Nota 4), riesgos y ventas internacionales del 10-Q.",
+   "fuente": {
+    "t": "10-Q 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "10-K 2025: ningún cliente ≥10% en 2025/2024 y uno de Cliente y Juegos 18% en 2023; 10-Q: «small number of customers… substantial portion» y ventas internacionales 57%; clientes nombrados en la nota 3T26.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "business.customerTypes",
+   "antes": [
+    {
+     "n": "Cliente tipo",
+     "d": ""
+    }
+   ],
+   "despues": [
+    {
+     "n": "Laboratorios de IA: OpenAI y Meta",
+     "d": "Compras de hasta 6 GW de GPU Instinct cada uno; a cambio, warrants por hasta 160 M de acciones cada uno a 0,01 $ que se consolidan por gigavatio comprado.",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+     "f": "nov-2026",
+     "fu": "S-3ASR · Accionistas vendedores"
+    },
+    {
+     "n": "Laboratorios de IA: Anthropic",
+     "d": "Hasta 2 GW de MI450 en racks Helios desde el 1S-27; AMD invertirá hasta 5.000 M$ en Anthropic.",
+     "u": "https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus",
+     "f": "jul-2026",
+     "fu": "ir.amd.com · Acuerdo con Anthropic"
+    },
+    {
+     "n": "Nubes (hiperescaladores)",
+     "d": "Microsoft, Oracle (OCI) y Google Cloud: instancias con EPYC y primeros racks Helios con MI450.",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+     "f": "nov-2026",
+     "fu": "Nota 3T26 · Destacados"
+    },
+    {
+     "n": "Fabricantes de servidores y PC",
+     "d": "HPE (Helios by HPE, primer cliente Vultr); HP, Lenovo, Framework y GMKtec con Ryzen AI Max PRO 400.",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+     "f": "nov-2026",
+     "fu": "Nota 3T26 · Destacados"
+    },
+    {
+     "n": "Consolas (chips a medida)",
+     "d": "SoC semi-custom y servicios de desarrollo; Juegos cae a 773 M$ en el 3T26 (−40%) por menos ventas semi-custom.",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+     "f": "nov-2026",
+     "fu": "10-Q 3T26 · MD&A"
+    },
+    {
+     "n": "Industria, automoción, defensa y supercomputación",
+     "d": "Embebidos crece un 29% (aeroespacial y defensa, automoción, comunicaciones e industria); Kodiak AI (camión autónomo) y EuroHPC (LUMI-AI con MI430X).",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+     "f": "nov-2026",
+     "fu": "Nota 3T26 · Segmentos y destacados"
+    }
+   ],
+   "porque": "Alta: tipos de cliente con su fuente oficial por elemento.",
+   "fuente": {
+    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+    "d": "3-nov-2026"
+   },
+   "verificacion": "Cada elemento cuadra con su u: S-3ASR (160 M + 160 M a 0,01 $, 6 GW), ir.amd.com Anthropic (2 GW MI450 en Helios, 1S-27, hasta 5.000 M$), nota 3T26 (Microsoft/OCI/Google Cloud, HPE-Vultr, HP/Lenovo/Framework/GMKtec, Kodiak, LUMI-AI MI430X, Embebidos +29%), 10-Q (Juegos 773, −40%, semi-custom).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "business.clients",
+   "despues": {
+    "nota": "Diversificada por ahora (ningún cliente ≥10% en 2025), pero el crecimiento de la IA depende de unos pocos laboratorios y nubes. AMD les ofrece incentivos poco habituales: warrants por hasta 320 M de acciones (OpenAI y Meta), inversión de hasta 5.000 M$ en Anthropic, garantías de deuda y arrendamientos de socios (8.500 M$) y compra de capacidad de nube que no se coloque (6.175 M$).",
+    "kpis": [
+     {
+      "k": "Clientes ≥10% de las ventas",
+      "v": "Ninguno",
+      "d": "2025 y 2024 (10-K, Nota 4)"
+     },
+     {
+      "k": "Warrants de clientes",
+      "v": "320 M de acciones",
+      "d": "OpenAI 160 M + Meta 160 M a 0,01 $; ~19% de las acciones actuales"
+     },
+     {
+      "k": "Ventas internacionales",
+      "v": "57%",
+      "d": "3T26 (64% un año antes)"
+     },
+     {
+      "k": "Garantías a socios",
+      "v": "8.500 M$",
+      "d": "pago máximo potencial, plazos de hasta 15 años (10-Q, Nota 11)"
+     }
+    ],
+    "conocidos": [
+     {
+      "n": "OpenAI",
+      "sector": "IA",
+      "cifra": "6 GW · warrant de 160 M de acciones",
+      "d": "Acuerdo del 5-oct-2025: el primer tramo se consolida al entregar 1 GW de MI450; el total exige comprar 6 GW y que la acción llegue a 600 $ en el último tramo.",
+      "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+      "f": "nov-2026",
+      "fu": "S-3ASR"
+     },
+     {
+      "n": "Meta",
+      "t": "META",
+      "sector": "Redes sociales",
+      "cifra": "6 GW equivalentes · warrant de 160 M de acciones",
+      "d": "Acuerdo del 23-feb-2026, mismas condiciones de tramos por gigavatio y precio de la acción.",
+      "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+      "f": "nov-2026",
+      "fu": "S-3ASR"
+     },
+     {
+      "n": "Anthropic",
+      "sector": "IA",
+      "cifra": "Hasta 2 GW de MI450",
+      "d": "Primer gigavatio en el 1S-27; AMD invertirá hasta 5.000 M$ y usará Claude en ingeniería.",
+      "u": "https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus",
+      "f": "jul-2026",
+      "fu": "ir.amd.com"
+     },
+     {
+      "n": "Microsoft",
+      "t": "MSFT",
+      "sector": "Nube",
+      "cifra": "Helios en validación",
+      "d": "Valida sus cargas de trabajo en los racks Helios (sala de prensa, 23-nov-2026).",
+      "u": "https://newsroom.amd.com/all-news/",
+      "f": "nov-2026",
+      "fu": "Sala de prensa de AMD"
+     },
+     {
+      "n": "Oracle",
+      "t": "ORCL",
+      "sector": "Nube",
+      "cifra": "Instancias OCI E7",
+      "d": "Sus instancias OCI Compute E7 usarán EPYC de 6ª generación; también ejecuta cargas en Helios.",
+      "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+      "f": "nov-2026",
+      "fu": "Nota 3T26"
+     },
+     {
+      "n": "HPE",
+      "t": "HPE",
+      "sector": "Servidores",
+      "cifra": "Helios by HPE",
+      "d": "El 2-dic AMD y HPE anunciaron que aceleran juntos el despliegue de IA y la modernización de los centros de datos de empresa.",
+      "u": "https://newsroom.amd.com/all-news/",
+      "f": "dic-2026",
+      "fu": "Sala de prensa de AMD"
+     },
+     {
+      "n": "Waymo",
+      "sector": "Conducción autónoma",
+      "cifra": "Cómputo del coche autónomo",
+      "d": "El 1-dic Waymo eligió a AMD para ayudar a dar potencia de cálculo a su conducción autónoma a escala.",
+      "u": "https://newsroom.amd.com/all-news/",
+      "f": "dic-2026",
+      "fu": "Sala de prensa de AMD"
+     }
+    ]
+   },
+   "porque": "Alta: clientes con nombre y cifras del S-3ASR, la nota de resultados, el acuerdo con Anthropic y la sala de prensa.",
+   "fuente": {
+    "t": "S-3ASR (registro para reventa de acciones)",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+    "d": "23-nov-2026"
+   },
+   "verificacion": "10-K/10-Q (ninguno ≥10%, 57% vs 64%, garantías 8.500 hasta 15 años, nube 6.175), S-3ASR (5-oct-2025, 23-feb-2026, 1 GW/6 GW, 600 $; 320/1.656 = 19%), ir.amd.com Anthropic, sala de prensa (Microsoft 23-nov, HPE 2-dic con «Helios AI Rack by HPE», Waymo 1-dic), nota (OCI E7).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "business.segments",
+   "antes": [
+    {
+     "n": "Segmento 1",
+     "v": 60
+    },
+    {
+     "n": "Segmento 2",
+     "v": 40
+    }
+   ],
+   "despues": [
+    {
+     "n": "Centro de datos",
+     "v": 8546
+    },
+    {
+     "n": "Cliente (PC)",
+     "v": 2949
+    },
+    {
+     "n": "Juegos",
+     "v": 773
+    },
+    {
+     "n": "Embebidos",
+     "v": 1109
+    }
+   ],
+   "porque": "Ingresos del 3T26 por segmento (M$), data/AMD.json → segmentos y nota de resultados.",
+   "fuente": {
+    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+    "d": "3-nov-2026"
+   },
+   "verificacion": "Nota 3T26: DC 8.546, Client 2.949, Gaming 773, Embedded 1.109 (suman 13.377).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "business.segNote",
+   "antes": "",
+   "despues": "3T26 (M$). Centro de datos 8.546 (+97%; beneficio operativo 2.882, margen 34%). Cliente 2.949 (+7%, más unidades de Ryzen para portátiles). Juegos 773 (−40%, menos chips de consola y tarjetas gráficas). Embebidos 1.109 (+29%). «Todo lo demás» resta 1.076 M$ (remuneración en acciones y amortización de intangibles de compras). Guía del 4T26: centro de datos ~+50% trimestral, Cliente y Juegos −20% o más, Embebidos +10% o más; en 2027 el centro de datos superará el 80% de las ventas.",
+   "porque": "Alta: segmentos de la nota y del 10-Q; guía por segmento de la llamada.",
+   "fuente": {
+    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+    "d": "3-nov-2026"
+   },
+   "verificacion": "Nota y 10-Q: segmentos y variaciones, BO DC 2.882 (33,7%), All other −1.076; llamada: DC ~+50% trimestral, C&G caída >20%, Embebidos double-digit, DC >80% en 2027.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "business.quality",
+   "antes": [
+    {
+     "n": "Márgenes",
+     "s": 3,
+     "note": ""
+    },
+    {
+     "n": "Retorno sobre capital",
+     "s": 3,
+     "note": ""
+    },
+    {
+     "n": "Conversión en caja",
+     "s": 3,
+     "note": ""
+    },
+    {
+     "n": "Recurrencia de ingresos",
+     "s": 3,
+     "note": ""
+    },
+    {
+     "n": "Diversificación",
+     "s": 3,
+     "note": ""
+    },
+    {
+     "n": "Balance",
+     "s": 3,
+     "note": ""
+    }
+   ],
+   "despues": [
+    {
+     "n": "Márgenes",
+     "s": 4,
+     "note": "Bruto 53,7% y operativo 17,7% GAAP en 12 meses; ajustado 56% y 29% en el 3T26. La amortización de intangibles (2.232 M$ en 12 meses) y la remuneración en acciones (1.999 M$) separan ambas cifras"
+    },
+    {
+     "n": "Retorno sobre capital",
+     "s": 2,
+     "note": "Beneficio neto de 12 meses de 7.619 M$ sobre un patrimonio de 68.389 M$ (~11%): el balance arrastra 25.470 M$ de fondo de comercio y 15.101 M$ de intangibles, sobre todo de Xilinx"
+    },
+    {
+     "n": "Conversión en caja",
+     "s": 3,
+     "note": "FCF de 12 meses de 7.056 M$ (93% del beneficio), pero en el 3T26 solo 554 M$: existencias +2.995 M$ (a 11.463 M$) y cuentas a cobrar +1.928 M$ para el arranque de MI450 y Helios"
+    },
+    {
+     "n": "Recurrencia de ingresos",
+     "s": 2,
+     "note": "Venta de chips por pedido (obligaciones pendientes de solo 246 M$); los acuerdos plurianuales por gigavatios dan visibilidad pero no son ingresos contratados en firme"
+    },
+    {
+     "n": "Diversificación",
+     "s": 3,
+     "note": "Tres segmentos y ningún cliente ≥10% en 2025, pero el centro de datos pasa del 64% a más del 80% de las ventas en 2027 y depende de pocos laboratorios"
+    },
+    {
+     "n": "Balance",
+     "s": 4,
+     "note": "Caja neta de 8.697 M$ y sin vencimientos de deuda hasta 2028; en contra, compromisos fuera de balance: 48.761 M$ de compras, 13.300 M$ de arrendamientos aún no iniciados, 8.500 M$ de garantías y 6.175 M$ de capacidad de nube"
+    }
+   ],
+   "porque": "Alta: puntuaciones a partir de data/AMD.json y las notas 3, 6, 9 y 11 del 10-Q.",
+   "fuente": {
+    "t": "10-Q 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "data/AMD.json UDM: MB 53,7%, MO 17,7%, amortización 2.232, SBC 1.999, BN 7.619/patrimonio 68.389 (11%), FCF 7.056 (93%); nota: FCF 3T 554, existencias +2.995 a 11.463, cobros +1.928, fondo de comercio 25.470, intangibles 15.101; 10-Q: RPO 246, compromisos 48.761/13.300/8.500/6.175, primer bono 2028.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "business.phase",
+   "antes": 2,
+   "despues": 1,
+   "porque": "Hipercrecimiento: +45% en el 3T26, guía de +66% en el 4T26 y >80% en 2027.",
+   "fuente": {
+    "t": "Transcripción de la llamada 3T26 (The Motley Fool)",
+    "u": "https://www.fool.com/earnings/call-transcripts/2026/11/04/amd-amd-q3-2026-earnings-call-transcript/",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "Nota y llamada: +45% 3T26, +66% guía 4T26, >80% 2027.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "moat.trend",
+   "antes": "Estable",
+   "despues": "Ampliándose",
+   "porque": "Los acuerdos de varios gigavatios (OpenAI, Meta, Anthropic) y Helios en producción la refuerzan frente a 2025.",
+   "fuente": {
+    "t": "S-3ASR (registro para reventa de acciones)",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+    "d": "23-nov-2026"
+   },
+   "verificacion": "Acuerdos de 6 GW (S-3ASR), Anthropic 2 GW y Helios facturado en el 3T26 (llamada); valoración cualitativa.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "moat.note",
+   "antes": "",
+   "despues": "La ventaja de AMD es técnica: diseño de CPU y GPU con chiplets, la cartera de FPGA de Xilinx y ahora una plataforma de rack completa (Helios) con estándares abiertos. Frente a Nvidia compite en coste total y en apertura (ROCm, UALink, Ultra Ethernet), no en ecosistema. Los grandes contratos de IA han necesitado incentivos (warrants, inversión en el cliente, garantías), lo que indica que el poder de negociación lo tienen los compradores. En CPU de servidor la escala y la hoja de ruta (Venice a 2 nm) le dan ventaja frente a Intel, y el día del inversor fijó como objetivo más del 50% de cuota.",
+   "porque": "Alta: lectura a partir del 10-Q (competencia), el S-3ASR, la página de Helios y el día del inversor.",
+   "fuente": {
+    "t": "10-Q 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "Helios con estándares abiertos (amd.com), ROCm/UALink/UEC, warrants y garantías (10-Q, S-3ASR), Venice 2 nm (ir.amd.com) y objetivo >50% de cuota en servidor (día del inversor).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "growth.scoreNote",
+   "antes": "",
+   "despues": "Crecimiento excepcional y acelerando: ~+51% en 2026 si se cumple la guía del 4T (35.166 M$ en 9 meses + ~17.000 M$) y más de +80% previsto en 2027, el doble de su modelo a largo plazo (>35% anual). Depende de que Helios y MI450 se entreguen a tiempo con memoria y obleas suficientes.",
+   "porque": "Alta: lectura de la guía (nota y llamada) y del día del inversor.",
+   "fuente": {
+    "t": "Transcripción de la llamada 3T26 (The Motley Fool)",
+    "u": "https://www.fool.com/earnings/call-transcripts/2026/11/04/amd-amd-q3-2026-earnings-call-transcript/",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "35.166 (9 meses, nota) + 17.000 = 52.166 / 34.639 = +50,6% ≈ +51%; >80% 2027 (llamada); >35% CAGR (día del inversor).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "growth.tam",
+   "antes": "",
+   "despues": "AMD habla de un mercado de cómputo de 1 billón de dólares (día del inversor, nov-2025) y estima que el mercado de CPU de servidor llegará a ~220.000 M$ en 2030 (llamada del 3T26). Cada uno de sus grandes acuerdos de IA es de varios gigavatios: 6 GW con OpenAI, 6 GW con Meta y hasta 2 GW con Anthropic.",
+   "porque": "Alta: cifras de mercado del día del inversor y de la llamada; gigavatios del S-3ASR y del acuerdo con Anthropic.",
+   "fuente": {
+    "t": "Transcripción de la llamada 3T26 (The Motley Fool)",
+    "u": "https://www.fool.com/earnings/call-transcripts/2026/11/04/amd-amd-q3-2026-earnings-call-transcript/",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "Día del inversor (titular: mercado de cómputo de 1 billón $, 11-nov-2025); llamada: TAM de CPU de servidor ~220.000 M$ en 2030; 6 GW OpenAI y Meta (S-3ASR), 2 GW Anthropic.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "growth.guidance",
+   "antes": "",
+   "despues": "4T26: ingresos de ~17.000 M$ ±3% (+66% anual, +27% trimestral) y margen bruto ajustado ~55%; centro de datos ~+50% trimestral, Cliente y Juegos −20% o más, Embebidos +10% o más; gastos operativos ajustados ~3.750 M$, tipo fiscal ajustado del 13% y ~1.670 M de acciones diluidas (incluye World Labs y Taalas). 2027: ingresos más de +80%, centro de datos más del 80% de las ventas, servidores ~×2 e IA más que el doble; gastos creciendo a menos de la mitad que los ingresos. A 3-5 años (día del inversor, nov-2025): ingresos >35% anual, centro de datos >60%, IA de centro de datos >80%, margen operativo ajustado >35% y BPA ajustado de más de 20 $.",
+   "porque": "Alta: guía de la nota de resultados, la llamada del 3T26 y el día del inversor.",
+   "fuente": {
+    "t": "Transcripción de la llamada 3T26 (The Motley Fool)",
+    "u": "https://www.fool.com/earnings/call-transcripts/2026/11/04/amd-amd-q3-2026-earnings-call-transcript/",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "Nota (17.000 ±3%, +66%, +27%, ~55%) y llamada (DC ~+50%, C&G >20% de caída, Embebidos double-digit, opex 3.750, fiscal 13%, 1.670 M de acciones con World Labs y Taalas, 2027 >80%, DC >80%, servidor ×2, IA >×2, opex < mitad); día del inversor (>35%, >60%, >80%, >35%, >20 $).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "mgmt.call",
+   "antes": {
+    "q": "",
+    "date": "",
+    "periodEnd": "",
+    "doc": "",
+    "url": "",
+    "nota": "",
+    "dir": [],
+    "ret": [],
+    "guia": [],
+    "cap": []
+   },
+   "despues": {
+    "periodEnd": "2026-09-26",
+    "q": "3T26 (cierre 26-sep-2026)",
+    "date": "3-nov-2026",
+    "doc": "Nota de resultados (8-K, Exhibit 99.1) y llamada con analistas",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+    "nota": "Resumen de la nota de resultados y de la transcripción de la llamada (The Motley Fool, 4-nov-2026). La dirección no da la cifra de ingresos de GPU.",
+    "dir": [
+     "Lisa Su: trimestre récord, por encima del máximo de la guía, con el centro de datos casi duplicándose (+97%); la demanda de Instinct y EPYC se refuerza y espera que el crecimiento se acelere en el 4T con Helios y Venice.",
+     "MI455X se envía en volumen y el 3T26 fue el primer trimestre con racks Helios facturados; Venice empezó a facturarse y las nubes lanzarán instancias a principios de 2027.",
+     "Jean Hu: ingresos +45% y BPA ajustado +74% (2,09 $), apalancamiento operativo por el peso del centro de datos.",
+     "Compras de World Labs (modelos) y Taalas (silicio de inferencia) para cubrir toda la pila de IA."
+    ],
+    "ret": [
+     "La demanda supera a la oferta: está asegurando obleas, sustratos, encapsulado y memoria; la memoria HBM y otros componentes se encarecen (parte se comparte con los clientes).",
+     "Juegos cae un 40% (consolas y gráficas) y la dirección prevé que el mercado de PC caiga más de un 10% en 2027.",
+     "Cargo de 1.097 M$ por la revalorización de los warrants de clientes; la dirección espera que estos cargos aumenten y varíen con la cotización.",
+     "FCF de solo 554 M$ por el aumento de existencias (11.463 M$) y de cuentas a cobrar."
+    ],
+    "guia": [
+     "4T26: ingresos de ~17.000 M$ ±3% (+66%) y margen bruto ajustado ~55%.",
+     "Centro de datos ~+50% trimestral; Cliente y Juegos −20% o más; Embebidos +10% o más.",
+     "Gastos operativos ajustados ~3.750 M$, tipo fiscal ajustado del 13% y ~1.670 M de acciones diluidas.",
+     "2027: ingresos más de +80%, centro de datos más del 80% de las ventas."
+    ],
+    "cap": [
+     "Caja e inversiones a corto de 15.776 M$ y deuda de 7.079 M$ tras emitir 4.750 M$ en bonos en agosto y devolver 875 M$.",
+     "Capex de 648 M$ en el trimestre (1.845 M$ en 9 meses); recompras de 221 M$ en 9 meses y 9.200 M$ aún autorizados.",
+     "Compromisos para apoyar a socios: 6.175 M$ de capacidad de nube, 13.300 M$ de arrendamientos aún no iniciados y 8.500 M$ de garantías; inversiones comprometidas de hasta 5.100 M$."
+    ]
+   },
+   "porque": "Alta: resumen de la última presentación de resultados.",
+   "fuente": {
+    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+    "d": "3-nov-2026"
+   },
+   "verificacion": "Nota 3T26 y transcripción (Fool): cita de Lisa Su, MI455X en volumen y primer trimestre con racks Helios facturados, Jean Hu +45%/+74%/2,09 $, demanda > oferta, costes de memoria compartidos, cargo de 1.097, FCF 554; guía; caja 15.776, deuda 7.079, bonos de 4.750 y devolución de 875, capex 648/1.845, recompras 221, 9.200 autorizados, compromisos 6.175/13.300/8.500/5.100.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "mgmt.alloc",
+   "antes": {
+    "label": "Uso de la caja (M)",
+    "items": [
+     {
+      "n": "Capex",
+      "v": 0
+     },
+     {
+      "n": "Recompras",
+      "v": 0
+     },
+     {
+      "n": "Dividendos",
+      "v": 0
+     }
+    ]
+   },
+   "despues": {
+    "label": "Uso de la caja, 9 meses 2026 (M$)",
+    "items": [
+     {
+      "n": "Capex",
+      "v": 1845
+     },
+     {
+      "n": "Retenciones fiscales de acciones a empleados",
+      "v": 1836
+     },
+     {
+      "n": "Inversiones a largo plazo",
+      "v": 1082
+     },
+     {
+      "n": "Amortización de deuda",
+      "v": 875
+     },
+     {
+      "n": "Recompras",
+      "v": 221
+     },
+     {
+      "n": "Dividendos",
+      "v": 0
+     }
+    ]
+   },
+   "porque": "Estado de flujos de caja de 9 meses (nota de resultados y 10-Q).",
+   "fuente": {
+    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+    "d": "3-nov-2026"
+   },
+   "verificacion": "Flujos de caja de 9 meses (nota): capex 1.845, retenciones 1.836, inversiones a largo 1.082, amortización de deuda 875, recompras 221, sin dividendos.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "mgmt.vote",
+   "antes": {
+    "label": "Poder de voto (%)",
+    "items": [
+     {
+      "n": "Fundadores y directivos",
+      "v": null
+     },
+     {
+      "n": "Resto de accionistas",
+      "v": null
+     }
+    ]
+   },
+   "despues": {
+    "label": "Poder de voto (%)",
+    "items": [
+     {
+      "n": "Accionistas (una acción, un voto)",
+      "v": 100
+     }
+    ]
+   },
+   "porque": "Una sola clase de acciones con un voto por acción (S-3ASR, descripción del capital).",
+   "fuente": {
+    "t": "S-3ASR (registro para reventa de acciones)",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+    "d": "23-nov-2026"
+   },
+   "verificacion": "S-3ASR: «one vote for each share»; una sola clase de acciones.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "verdict.summary",
+   "antes": "",
+   "despues": "AMD vive el mejor momento de su historia: récord de ingresos, centro de datos casi duplicándose y una guía de más del 80% de crecimiento en 2027 apoyada en Helios y en contratos de varios gigavatios con OpenAI, Meta y Anthropic. El precio de ese crecimiento es alto y poco visible en la cuenta de resultados: warrants por hasta 320 M de acciones, garantías y compromisos fuera de balance por decenas de miles de millones y más dependencia de unos pocos laboratorios. La acción es muy volátil (−15% el 5-nov, −13,2% el 20-nov por un informe bajista sobre China). La clave de los próximos trimestres es entregar Helios a tiempo y con margen, y que los laboratorios sigan financiando sus despliegues.",
+   "porque": "Alta: conclusión a partir de todas las pestañas.",
+   "fuente": {
+    "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+    "d": "3-nov-2026"
+   },
+   "verificacion": "Nota, llamada, S-3ASR y 10-Q; −15% el 5-nov (Fool) y −13,2% el 20-nov (Trefis). No cita el precio de la acción.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "verdict.bull",
+   "antes": [],
+   "despues": [
+    "Guía de más de +80% en 2027, el doble de su modelo a largo plazo",
+    "Centro de datos +97% con margen operativo del 34%: apalancamiento operativo",
+    "Acuerdos de 6 GW con OpenAI y Meta y hasta 2 GW con Anthropic",
+    "Helios y Venice (2 nm) en producción: plataforma completa frente a Nvidia",
+    "Caja neta de 8.697 M$ y sin vencimientos de deuda hasta 2028"
+   ],
+   "porque": "Alta: motores de la pestaña Crecimiento.",
+   "fuente": {
+    "t": "Transcripción de la llamada 3T26 (The Motley Fool)",
+    "u": "https://www.fool.com/earnings/call-transcripts/2026/11/04/amd-amd-q3-2026-earnings-call-transcript/",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "Llamada (>80% 2027, >35% largo plazo), nota (DC +97%, BO 2.882/8.546 = 34%), S-3ASR/Anthropic (6+6+2 GW), caja neta 8.697 y primer vencimiento 2028 (10-Q).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "verdict.bear",
+   "antes": [],
+   "despues": [
+    "Nvidia y los chips propios de los clientes limitan cuota y márgenes",
+    "Garantías y compromisos fuera de balance (8.500 M$ de garantías, 13.300 M$ de arrendamientos, 6.175 M$ de nube)",
+    "Dilución potencial de hasta ~19% por los warrants de OpenAI y Meta",
+    "Concentración creciente en laboratorios de IA que dependen de financiación externa",
+    "Exposición a China (22,4% de las ventas de 2025) y al control de exportaciones; informe bajista de Hunterbrook del 19-nov",
+    "Un freno del gasto en IA pesaría mucho con el centro de datos camino del 80% de las ventas"
+   ],
+   "porque": "Alta: riesgos con P×I ≥ 12 de la pestaña Riesgos.",
+   "fuente": {
+    "t": "10-Q 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "10-Q (Nvidia y chips propios, 8.500/13.300/6.175), S-3ASR (320 M ≈ 19%), 10-K (China 7.751/34.639 = 22,4%), Fool 19-nov (Hunterbrook).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "verdict.watch",
+   "antes": [],
+   "despues": [
+    "Resultados del 4T26 (~1-feb-2027): cumplimiento de los ~17.000 M$ y guía del 1T27",
+    "Entregas de Helios y del primer gigavatio de OpenAI, Meta y Anthropic (consolidación de warrants)",
+    "Suministro de memoria HBM y obleas de TSMC; margen bruto frente al ~55% guiado",
+    "Respuesta de AMD o de las autoridades al informe de Hunterbrook sobre IEIT y nuevas restricciones a China",
+    "Evolución de las garantías y de los arrendamientos para socios (Nota 11 del próximo 10-K)",
+    "FCF y existencias: si el capital circulante sigue absorbiendo la caja"
+   ],
+   "porque": "Alta: puntos de seguimiento de los riesgos y motores.",
+   "fuente": {
+    "t": "Transcripción de la llamada 3T26 (The Motley Fool)",
+    "u": "https://www.fool.com/earnings/call-transcripts/2026/11/04/amd-amd-q3-2026-earnings-call-transcript/",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "Puntos de seguimiento coherentes con data/AMD.json (1-feb-2027), nota (17.000, ~55%), S-3ASR (primer GW) y 10-Q (Nota 11, existencias).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "sources.ir",
+   "antes": "",
+   "despues": "https://ir.amd.com/",
+   "porque": "Web de relación con inversores.",
+   "fuente": {
+    "t": "Relación con inversores de AMD",
+    "u": "https://ir.amd.com/news-events",
+    "d": "3-dic-2026"
+   },
+   "verificacion": "Portal de relación con inversores ir.amd.com (lecturas/AMD/web_ir-amd-com-news-events.txt).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "sources.docs",
+   "antes": [],
+   "despues": [
+    {
+     "cat": "Resultados trimestrales",
+     "t": "Nota de resultados del 3T26 (8-K, Ex. 99.1)",
+     "d": "3-nov-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm"
+    },
+    {
+     "cat": "Resultados trimestrales",
+     "t": "Presentación de resultados del 3T26 (8-K, Ex. 99.2)",
+     "d": "3-nov-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm"
+    },
+    {
+     "cat": "Formularios SEC",
+     "t": "10-Q del 3T26",
+     "d": "4-nov-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+    },
+    {
+     "cat": "Formularios SEC",
+     "t": "10-K del ejercicio 2025",
+     "d": "4-feb-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm"
+    },
+    {
+     "cat": "Formularios SEC",
+     "t": "S-3ASR: reventa de acciones de World Labs, Taalas y warrants de OpenAI y Meta",
+     "d": "23-nov-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm"
+    },
+    {
+     "cat": "Formularios SEC",
+     "t": "8-K: modificación de los estatutos",
+     "d": "20-nov-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm"
+    },
+    {
+     "cat": "Formularios SEC",
+     "t": "8-K/A: venta de acciones no registrada",
+     "d": "16-nov-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm"
+    },
+    {
+     "cat": "Llamadas",
+     "t": "Transcripción de la llamada del 3T26 (The Motley Fool)",
+     "d": "4-nov-2026",
+     "u": "https://www.fool.com/earnings/call-transcripts/2026/11/04/amd-amd-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "cat": "Presentaciones",
+     "t": "Día del inversor 2025: objetivos a 3-5 años",
+     "d": "11-nov-2025",
+     "u": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth"
+    },
+    {
+     "cat": "Notas de prensa",
+     "t": "Acuerdo con Anthropic (hasta 2 GW de MI450)",
+     "d": "22-jul-2026",
+     "u": "https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus"
+    },
+    {
+     "cat": "Notas de prensa",
+     "t": "AMD completa la compra de World Labs",
+     "d": "16-nov-2026",
+     "u": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+    },
+    {
+     "cat": "Notas de prensa",
+     "t": "AMD completa la compra de Taalas",
+     "d": "17-nov-2026",
+     "u": "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/"
+    },
+    {
+     "cat": "Notas de prensa",
+     "t": "Jeff Wittich dirigirá el negocio de GPU de centro de datos",
+     "d": "2-dic-2026",
+     "u": "https://newsroom.amd.com/news/amd-appoints-jeff-wittich-lead-data-center-gpu-business/"
+    }
+   ],
+   "porque": "Alta: documentos oficiales usados en el repaso.",
+   "fuente": {
+    "t": "10-Q 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "Enlaces y fechas cuadran: 8-K resultados y Ex. 99.2 (data → ultimo_8k_resultados), 10-Q 4-nov, 10-K 4-feb-2026 (riesgos_10k), S-3ASR 23-nov, 8-K 20-nov y 8-K/A 16-nov (data → noticias), día del inversor 11-nov-2025, Anthropic 22-jul, World Labs 16-nov, Taalas 17-nov y Wittich 2-dic (sala de prensa).",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "sources.news",
+   "antes": [],
+   "despues": [
+    {
+     "t": "AMD cae tras el informe bajista de Hunterbrook que vincula su firmware al fabricante chino IEIT, en la lista negra de EE. UU.",
+     "src": "The Motley Fool · 19-nov-2026",
+     "u": "https://fool.com/investing/2026/11/19/why-amd-stock-was-plunging-on-thursday"
+    },
+    {
+     "t": "AMD se hunde un 13,2% el 20-nov: el informe sobre China se extiende a todo el sector (Nvidia −14%)",
+     "src": "Trefis · 23-nov-2026",
+     "u": "https://www.trefis.com/stock/amd/articles/627783/why-did-amd-stock-move/2026-11-23"
+    },
+    {
+     "t": "AMD cae un 8,9% el 24-nov con casi todo el sector tras nuevas entradas en la lista negra comercial",
+     "src": "Trefis · 25-nov-2026",
+     "u": "https://www.trefis.com/articles/628978/is-amd-stock-falling-on-its-own/2026-11-25"
+    },
+    {
+     "t": "AMD cae un 15% el 5-nov pese a sus resultados récord, por miedo a un Congreso demócrata más duro con la IA",
+     "src": "The Motley Fool · 5-nov-2026",
+     "u": "https://www.fool.com/investing/2026/11/05/why-amd-stock-is-down-today/"
+    },
+    {
+     "t": "Waymo recurre a AMD para la potencia de cálculo de su flota de robotaxis",
+     "src": "Benzinga · 1-dic-2026",
+     "u": "https://www.benzinga.com/markets/private-markets/26/12/63772565/waymo-turns-to-amd-computing-power-as-robotaxi-fleet-grows"
+    },
+    {
+     "t": "AMD amplía su apuesta por la IA con el rack Helios y nuevos servidores EPYC con HPE",
+     "src": "Yahoo Finance · 2-dic-2026",
+     "u": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-expands-171339512.html"
+    }
+   ],
+   "porque": "Alta: noticias de calidad de la ventana con su enlace real.",
+   "fuente": {
+    "t": "The Motley Fool",
+    "u": "https://fool.com/investing/2026/11/19/why-amd-stock-was-plunging-on-thursday",
+    "d": "19-nov-2026"
+   },
+   "verificacion": "Fool 19-nov (Hunterbrook, IEIT), Trefis 23-nov (−13,2%, Nvidia −14%) y 25-nov (−8,9%, lista negra comercial), Fool 5-nov (−15,1%, Congreso demócrata), Yahoo 2-dic (Helios y EPYC con HPE) abiertos; Benzinga (Waymo) confirmado por búsqueda (título y URL de dic-2026), no se pudo abrir.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "ajustes_posteriores",
+   "despues": [
+    {
+     "k": "shares",
+     "delta": 16.2,
+     "base_accn": "0000002488-26-000191",
+     "porque": "1.656.317.509 acciones a 18-nov-2026 (S-3ASR) frente a 1.640.087.251 de la portada del 10-Q (28-oct): +16,2 M, sobre todo los 14.978.322 títulos emitidos por World Labs (13-nov) y 16.627 por Taalas (17-nov). No incluye las acciones canjeables y contingentes de Taalas (hasta ~1,9 M) ni los warrants de OpenAI y Meta (sin consolidar). Caduca con el 10-K.",
+     "fuente": {
+      "t": "S-3ASR (registro para reventa de acciones)",
+      "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+      "d": "23-nov-2026"
+     },
+     "fecha": "2026-12-03"
+    }
+   ],
+   "porque": "Hecho posterior al 10-Q que cambia el número de acciones.",
+   "fuente": {
+    "t": "S-3ASR (registro para reventa de acciones)",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+    "d": "23-nov-2026"
+   },
+   "verificacion": "S-3ASR: 1.656.317.509 acciones a 18-nov; 10-Q: 1.640.087.251 a 28-oct; diferencia 16,23 M; World Labs 14.978.322 (13-nov), Taalas 16.627 (17-nov); contingentes/canjeables 466.267+568.128+904.980 ≈ 1,9 M.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "meta.asOf",
+   "antes": "",
+   "despues": "3-dic-2026",
+   "porque": "Repaso completo de alta.",
+   "fuente": {
+    "t": "10-Q 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "Fecha de revisión; último 10-Q (4-nov-2026) en data/AMD.json → ultimo_informe.",
+   "motivo": "Alta de Advanced Micro Devices"
+  },
+  {
+   "fecha": "2026-12-04",
+   "campo": "meta.repasoFondo",
+   "despues": "3-dic-2026",
+   "porque": "Repaso a fondo de alta.",
+   "fuente": {
+    "t": "10-Q 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "Fecha de repaso a fondo; último 10-Q (4-nov-2026) en data/AMD.json → ultimo_informe.",
+   "motivo": "Alta de Advanced Micro Devices"
+  }
+ ],
+ "avisos_aprobados": [
+  {
+   "id": "amortizacion_incompleta.Amortizaciones (D&A) # # # # #: la amortización de intangibles de esos años no e",
+   "fecha": "2026-12-04",
+   "nivel": "aviso",
+   "mensaje": "Amortizaciones (D&A) 2018, 2019, 2020, 2021, 2022: la amortización de intangibles de esos años no está en una etiqueta estándar de la SEC; se dejan vacíos (y el EBITDA de esos años) en lugar de mostrar solo la depreciación.",
+   "por": "robot",
+   "comprobacion": "En 2018–2022 AMD no etiquetó us-gaap:AmortizationOfIntangibleAssets: su partida de flujos de caja «Depreciation and amortization» va con us-gaap:OtherDepreciationAndAmortization (170, 222, 312 y 407 M$ en 2018–2021; 4.174 M$ en 2022, que el 10-K 2024 desglosa en 626 M$ + 3.548 M$ de amortización de intangibles de compras con us-gaap:AdjustmentForAmortization, tras la compra de Xilinx). El robot solo encuentra us-gaap:Depreciation (94, 142, 217, 296 y 439 M$) y hace bien en dejar el año vacío. AMD sigue presentando las dos partidas por separado: en el 3T26, «Depreciation and amortization» 239 M$ y «Amortization of acquisition-related intangibles» 534 M$ (10-Q y nota de resultados). Las D&A reales de esos años son 170, 222, 312, 407 y 4.174 M$.",
+   "fuente": {
+    "t": "SEC XBRL companyfacts de AMD (10-K 2020–2024) y flujos de caja del 10-Q 3T26",
+    "u": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
+    "d": "3-dic-2026"
+   }
+  }
+ ],
+ "ajustes_posteriores": [
+  {
+   "k": "shares",
+   "delta": 16.2,
+   "base_accn": "0000002488-26-000191",
+   "porque": "1.656.317.509 acciones a 18-nov-2026 (S-3ASR) frente a 1.640.087.251 de la portada del 10-Q (28-oct): +16,2 M, sobre todo los 14.978.322 títulos emitidos por World Labs (13-nov) y 16.627 por Taalas (17-nov). No incluye las acciones canjeables y contingentes de Taalas (hasta ~1,9 M) ni los warrants de OpenAI y Meta (sin consolidar). Caduca con el 10-K.",
+   "fuente": {
+    "t": "S-3ASR (registro para reventa de acciones)",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+    "d": "23-nov-2026"
+   },
+   "fecha": "2026-12-03"
+  }
+ ]
 }
