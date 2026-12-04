@@ -143,9 +143,9 @@
   "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (texto original)",
   "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261031xex991.htm",
   "texto_es": [
-   null,
-   null,
-   null
+   "Para el cuarto trimestre del ejercicio 2027, UiPath espera:",
+   "Ingresos de entre 502 y 507 M$",
+   "ARR de entre 2.045 y 2.050 M$ a 31 de enero de 2027"
   ]
  },
  "reaccion": {
@@ -158,28 +158,28 @@
   "fuera_de_hora": {
    "fuente": "Alpaca Markets (API oficial, plan gratuito) · SIP con 15 min de retraso",
    "url": "https://docs.alpaca.markets/docs/historical-stock-data-1",
-   "volumen": 12975714,
+   "volumen": 16362759,
    "after_hours": {
-    "precio": 10.44,
-    "hora_utc": "2026-12-03T21:55:00Z",
-    "hora_ny": "2026-12-03 16:55",
+    "precio": 9.98,
+    "hora_utc": "2026-12-04T00:55:00Z",
+    "hora_ny": "2026-12-03 19:55",
     "sesion": "after-hours",
-    "variacion_pct": -8.5
+    "variacion_pct": -12.53
    },
    "ultimo": {
-    "precio": 10.44,
-    "hora_utc": "2026-12-03T21:55:00Z",
-    "hora_ny": "2026-12-03 16:55",
-    "sesion": "after-hours",
-    "variacion_pct": -8.5
+    "precio": 10.105,
+    "hora_utc": "2026-12-04T11:20:00Z",
+    "hora_ny": "2026-12-04 06:20",
+    "sesion": "premercado",
+    "variacion_pct": -11.44
    }
   },
-  "variacion_pct": -8.5,
-  "cierre_despues": 10.44,
-  "fecha_despues": "2026-12-03",
+  "variacion_pct": -11.44,
+  "cierre_despues": 10.105,
+  "fecha_despues": "2026-12-04",
   "fuente_despues": "Alpaca Markets (API oficial, plan gratuito) · SIP con 15 min de retraso",
-  "sesion_despues": "after-hours",
-  "hora_despues_ny": "2026-12-03 16:55"
+  "sesion_despues": "premercado",
+  "hora_despues_ny": "2026-12-04 06:20"
  },
  "cotizacion": {
   "serie": [
@@ -1408,7 +1408,7 @@
  "cita": {
   "cita": "We continued to advance our platform strategy in the third quarter, executing against our key growth pillars: business orchestration and automation technology, industry solutions, and application testing",
   "quien": "Daniel Dines, UiPath Founder and Chief Executive Officer",
-  "cita_es": null
+  "cita_es": "Seguimos avanzando en nuestra estrategia de plataforma en el tercer trimestre, ejecutando sobre nuestros pilares clave de crecimiento: tecnología de orquestación y automatización de negocio, soluciones por sector y pruebas de aplicaciones"
  },
  "destacados": {
   "titulo": "Third Quarter Fiscal 2027 Financial Highlights",
@@ -1419,14 +1419,39 @@
    "GAAP gross margin was 83 percent."
   ],
   "texto_es": [
-   null,
-   null,
-   null,
-   null
+   "Ingresos de 461 M$, un 12% más que hace un año.",
+   "ARR de 1.998 M$ a 31 de octubre de 2026, un 12% más que hace un año.",
+   "Tasa de retención neta en dólares del 108%.",
+   "El margen bruto GAAP fue del 83%."
   ],
   "cabecera_es": null
  },
- "lectura": null,
+ "lectura": {
+  "estado": "revisada",
+  "fuente": "Tu resumen de la presentación (Directiva)",
+  "q": "3T FY2027",
+  "date": "3-dic-2026",
+  "doc": "Nota de resultados (8-K, Exhibit 99.1)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261031xex991.htm",
+  "nota": "Resumen de la nota de resultados del 3-dic-2026. La transcripción de la llamada de ese día aún no estaba publicada: se completará cuando salga.",
+  "dir": [
+   "Daniel Dines (CEO): la plataforma de hoy, con orquestación de procesos, soluciones por sector, Cartographer y pruebas con agentes, es «la más completa de nuestra historia».",
+   "Hitesh Ramani (CFO): superó la guía en todas las métricas, con ingresos de 461 M$ (+12%) y ARR de 1.998 M$ (+12%).",
+   "El CFO destaca que el margen operativo ajustado sube más de 700 puntos básicos en un año (133 M$ de beneficio operativo ajustado)."
+  ],
+  "ret": [
+   "Hitesh Ramani (CFO): la guía del 4T recoge un impacto adicional «significativo» de la divisa desde la llamada anterior y un entorno macro «cada vez más dinámico».",
+   "Retención neta del 108% (109% en el 2T FY27)."
+  ],
+  "guia": [
+   "4T FY27: ingresos de 502–507 M$, ARR de 2.045–2.050 M$ a 31-ene-2027 y beneficio operativo ajustado de ~155 M$."
+  ],
+  "cap": [
+   "1.406 M$ de caja e inversiones a 31-oct-2026 y sin deuda.",
+   "Recompras de 268,5 M$ en los nueve primeros meses del ejercicio.",
+   "Caja operativa de 46 M$ y caja libre ajustada de 47 M$ en el trimestre."
+  ]
+ },
  "estimaciones": {
   "foto": {
    "fecha_resultados": "2026-12-03",
@@ -1490,8 +1515,8 @@
   }
  },
  "traduccion": {
-  "pendientes": 8,
-  "completa": false,
+  "pendientes": 0,
+  "completa": true,
   "fuente": "Glosario automático y i18n/notas_es.json (revisión tras resultados)"
  }
 }

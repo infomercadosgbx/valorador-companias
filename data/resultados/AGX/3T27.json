@@ -153,28 +153,28 @@
   "fuera_de_hora": {
    "fuente": "Alpaca Markets (API oficial, plan gratuito) · SIP con 15 min de retraso",
    "url": "https://docs.alpaca.markets/docs/historical-stock-data-1",
-   "volumen": 85833,
+   "volumen": 87721,
    "after_hours": {
-    "precio": 331.0,
-    "hora_utc": "2026-12-03T21:55:00Z",
-    "hora_ny": "2026-12-03 16:55",
+    "precio": 336.71,
+    "hora_utc": "2026-12-04T00:55:00Z",
+    "hora_ny": "2026-12-03 19:55",
     "sesion": "after-hours",
-    "variacion_pct": 4.69
+    "variacion_pct": 6.5
    },
    "ultimo": {
-    "precio": 331.0,
-    "hora_utc": "2026-12-03T21:55:00Z",
-    "hora_ny": "2026-12-03 16:55",
-    "sesion": "after-hours",
-    "variacion_pct": 4.69
+    "precio": 329.16,
+    "hora_utc": "2026-12-04T09:10:00Z",
+    "hora_ny": "2026-12-04 04:10",
+    "sesion": "premercado",
+    "variacion_pct": 4.11
    }
   },
-  "variacion_pct": 4.69,
-  "cierre_despues": 331.0,
-  "fecha_despues": "2026-12-03",
+  "variacion_pct": 4.11,
+  "cierre_despues": 329.16,
+  "fecha_despues": "2026-12-04",
   "fuente_despues": "Alpaca Markets (API oficial, plan gratuito) · SIP con 15 min de retraso",
-  "sesion_despues": "after-hours",
-  "hora_despues_ny": "2026-12-03 16:55"
+  "sesion_despues": "premercado",
+  "hora_despues_ny": "2026-12-04 04:10"
  },
  "cotizacion": {
   "serie": [
@@ -1553,7 +1553,32 @@
   ],
   "cabecera_es": null
  },
- "lectura": null,
+ "lectura": {
+  "estado": "revisada",
+  "fuente": "Tu resumen de la presentación (Directiva)",
+  "q": "3T27 (trimestre a 31-oct-2026)",
+  "date": "3-dic-2026",
+  "doc": "Nota de resultados (8-K, Ex. 99.1)",
+  "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+  "nota": "Resumen de la nota de resultados del 3-dic-2026. La transcripción de la llamada de ese día aún no estaba publicada: se completará cuando salga.",
+  "dir": [
+   "David Watson (CEO): trimestre récord en ingresos (412,9 M$), beneficio neto (61,4 M$) y EBITDA ajustado (78,1 M$), con margen bruto del 19,5% y gastos generales en el 3,8% de las ventas.",
+   "La fábrica de Farmville se terminó en octubre y ya produce depósitos para el contrato de 125 M$ con un centro de datos.",
+   "Fuerte demanda de nueva generación despachable por la carga récord de la red."
+  ],
+  "ret": [
+   "Cartera de 2.225 M$ con solo 118 M$ de altas en el trimestre (2.929 M$ en enero).",
+   "El margen bruto sube por la mezcla y la ejecución en Power, pero Industrial y Teledata empeoran en algunos proyectos (márgenes del 8,7% y 13,3%)."
+  ],
+  "guia": [
+   "Sin guía numérica: espera añadir varios proyectos nuevos en los próximos 4 a 12 meses."
+  ],
+  "cap": [
+   "Sin deuda; caja e inversiones de 1.183 M$ y liquidez neta de 460 M$.",
+   "Dividendo subido un 40% en septiembre, a 0,70 $ por trimestre.",
+   "Más de 70 M$ en recompras desde el final del 2T27; 47,4 M$ pendientes de la autorización a 31-oct-2026."
+  ]
+ },
  "estimaciones": {
   "foto": {
    "fecha_resultados": "2026-12-03",
