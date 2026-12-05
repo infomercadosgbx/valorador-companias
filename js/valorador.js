@@ -25,6 +25,20 @@ async function getJSON(u){const r=await fetch(u,{cache:"no-cache"}); if(!r.ok) t
 const MESES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
 function fecha(iso){const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(iso||""); return m?`${+m[3]}-${MESES[+m[2]-1]}-${m[1].slice(2)}`:(iso||"");}
 function mesCorto(iso){const m=/^(\d{4})-(\d{2})/.exec(iso||""); return m?`${MESES[+m[2]-1]}-${m[1].slice(2)}`:"";}
+/* trimestres con año fiscal distinto del natural (Marvell: FY27 = feb-26 a ene-27). Se detecta comparando la etiqueta
+   del último trimestre con el trimestre natural en que cae su punto medio (Broadcom: 1T26 = nov–ene, también fiscal). */
+function fyDesfase(d){ d=d||(cur&&cur._data); if(!d) return false; if("_fy" in d) return d._fy;
+  const Q=d.resultados&&d.resultados.ingresos&&d.resultados.ingresos.trimestral, p=Q&&Q.at(-1), m=p&&/^(\d)T(\d{2})$/.exec(p.periodo||"");
+  if(!m||!p.periodo_fin) return (d._fy=false);
+  const f=Date.parse(p.periodo_fin+"T00:00:00Z"), i=p.periodo_inicio?Date.parse(p.periodo_inicio+"T00:00:00Z"):f-90*864e5, e=new Date((f+i)/2);
+  return (d._fy=!(Math.floor(e.getUTCMonth()/3)+1===+m[1]&&e.getUTCFullYear()%100===+m[2])); }
+/* «3T27» → «3T FY27» si el año fiscal está desplazado; si no, igual */
+function qtxt(lab,d){ const m=/^(\d)T(\d{2})$/.exec(lab||""); return m&&fyDesfase(d)?`${m[1]}T FY${m[2]}`:(lab||""); }
+/* meses naturales que cubre un trimestre: «ago–oct 2026» o «nov 2025–ene 2026» */
+function qmeses(p){ if(!p||!p.periodo_fin) return ""; const D=s=>new Date(Date.parse(s+"T00:00:00Z"));
+  const e=new Date(D(p.periodo_fin)-7*864e5), s=p.periodo_inicio?new Date(+D(p.periodo_inicio)+15*864e5):new Date(Date.UTC(e.getUTCFullYear(),e.getUTCMonth()-2,1));
+  const ms=MESES[s.getUTCMonth()], me=MESES[e.getUTCMonth()], ys=s.getUTCFullYear(), ye=e.getUTCFullYear();
+  return ys===ye?`${ms}–${me} ${ye}`:`${ms} ${ys}–${me} ${ye}`; }
 function srcTag(p,o={}){
   if(!p) return `<span class="src off">sin dato oficial</span>`;
   if(p.asumido) return `<span class="src warn" title="La SEC no tiene ninguna etiqueta de deuda vigente para esta compañía">asumido 0 · sin deuda etiquetada</span>`;
@@ -100,8 +114,8 @@ function buildFin(c){
     bsPts:{debt:bsPts("deuda"),cash:bsPts("caja"),eq:bsPts("patrimonio_neto"),assets:bsPts("activo_total"),ca:bsPts("activo_corriente"),cl:bsPts("pasivo_corriente")},
     maturities:(d.vencimientos_deuda)||null,debtAssumed:!!(B.deuda&&B.deuda.asumido),addTTM,splits,capexAssumed,
     profitLabel:"Beneficio operativo",pts,
-    bal,qrev:{labels:qL.map(p=>p.periodo),values:qL.map(p=>p.valor/M6),pts:qL},
-    q:{labels:qL.map(p=>p.periodo),series:[{n:"Ingresos totales",values:yoy},...manualSeries]},
+    bal,qrev:{labels:qL.map(p=>qtxt(p.periodo,d)),values:qL.map(p=>p.valor/M6),pts:qL},
+    q:{labels:qL.map(p=>qtxt(p.periodo,d)),series:[{n:"Ingresos totales",values:yoy},...manualSeries]},
     shares:{labels:years.slice(-6),values:dilA.slice(0,years.length).slice(-6)},
     note:"Cifras de SEC EDGAR (XBRL), en millones. FCF = caja operativa − capex. UDM = últimos doce meses (suma de 4 trimestres). Se muestra el beneficio operativo porque la SEC no publica EBITDA."};
 }
@@ -2731,7 +2745,7 @@ const MET={
  dilucion:{n:"Variación de acciones",g:"Retribución al accionista",q:"Cambio en un año del número de acciones diluidas: negativo = recompras netas; positivo = dilución.",f:"Acciones diluidas último trimestre / mismo trimestre del año anterior − 1",
    calc:m=>{const Q=(m.R.acciones_diluidas_media&&m.R.acciones_diluidas_media.trimestral)||[], a=Q.at(-1), pl=a&&/^(\d)T(\d{2})$/.exec(a.periodo), b=pl&&Q.find(x=>x.periodo===`${pl[1]}T${String(+pl[2]-1).padStart(2,"0")}`);
      const r=a&&b?a.valor/b.valor:NaN, sp=r>1.8;
-     return {terms:a&&b?[m.I(`Acciones diluidas ${a.periodo}`,a.valor/M6,a,"","acc"),{...m.I(`Acciones diluidas ${b.periodo}`,b.valor/M6,b,sp?"hubo un split en el último año: no comparable":"","acc"),op:"÷"}]:[],res:a&&b&&!sp?(r-1)*100:NaN,unit:"%"};},
+     return {terms:a&&b?[m.I(`Acciones diluidas ${qtxt(a.periodo)}`,a.valor/M6,a,"","acc"),{...m.I(`Acciones diluidas ${qtxt(b.periodo)}`,b.valor/M6,b,sp?"hubo un split en el último año: no comparable":"","acc"),op:"÷"}]:[],res:a&&b&&!sp?(r-1)*100:NaN,unit:"%"};},
    leer:"Una reducción constante multiplica el BPA aunque el beneficio no crezca.",dif:"Usa acciones diluidas medias del trimestre."}
 };
 /* ---------- calidad contable: Piotroski F, Altman Z y Beneish M (cifras anuales de la SEC) ---------- */
@@ -2832,7 +2846,8 @@ function qtrData(){
   const fcf=l=>{ const o=v("caja_operativa",l), c=v("capex",l); return fin(o)?o-(fin(c)?c:0):NaN; };
   const at=l=>({rev:v("ingresos",l),op:v("beneficio_operativo",l),ni:v("beneficio_neto",l),eps:v("bpa_diluido",l),gp:gp(l),fcf:fcf(l),sh:v("acciones_diluidas_media",l),rd:v("investigacion_desarrollo",l),sbc:v("remuneracion_acciones",l)});
   const sp=((d.resultados_previstos||{}).sorpresas||[]).find(x=>x.periodo&&Math.abs(new Date(x.periodo)-new Date(last.periodo_fin))<20*864e5)||null;
-  return {lab,ya,pq,pqya,T:at(lab),Y:at(ya),P:at(pq),PY:at(pqya),src:last,k8:d.ultimo_8k_resultados,ui:d.ultimo_informe,sp,next:(d.resultados_previstos||{}).proximos,
+  const pq0=rev.at(-2), ya0=rev.find(x=>x.periodo===ya)||null;
+  return {lab,ya,pq,pqya,qd:qtxt(lab),yad:qtxt(ya),pqd:qtxt(pq),mes:qmeses(last),yames:qmeses(ya0),pqmes:qmeses(pq0),fy:fyDesfase(d),T:at(lab),Y:at(ya),P:at(pq),PY:at(pqya),src:last,k8:d.ultimo_8k_resultados,ui:d.ultimo_informe,sp,next:(d.resultados_previstos||{}).proximos,
     pt:{rev:pt("ingresos",lab),op:pt("beneficio_operativo",lab),ni:pt("beneficio_neto",lab),fcf:pt("caja_operativa",lab)}};
 }
 /* ---------- próximos resultados: fecha, consenso, guía y historial de sorpresas ---------- */
@@ -2861,11 +2876,11 @@ function nextHtml(){
   const S=(RP.sorpresas||[]).filter(x=>fin(x.bpa_real)&&fin(x.bpa_estimado)).slice(-4);
   const beats=S.filter(x=>x.bpa_real>=x.bpa_estimado).length;
   const watch=((cur.verdict&&cur.verdict.watch)||[]).slice(0,4);
-  return `<section class="card" style="--tc:var(--c4)"><div class="invhead"><h2>Próximos resultados${lab?` · ${esc(lab)}`:""}</h2><span class="soon${days<=7?" hot":""}" style="font-size:13px">${days===0?"hoy":days===1?"mañana":`en ${days} días`}</span></div>
+  return `<section class="card" style="--tc:var(--c4)"><div class="invhead"><h2>Próximos resultados${lab?` · ${esc(qtxt(lab))}`:""}</h2><span class="soon${days<=7?" hot":""}" style="font-size:13px">${days===0?"hoy":days===1?"mañana":`en ${days} días`}</span></div>
    <p class="sub" style="margin-bottom:2px"><b style="color:var(--ink)">${dow} ${esc(fecha(E.fecha))}</b>${E.hora?` · ${esc(E.hora)}`:""}. Consenso de analistas (Finnhub).</p>
    <div class="official" style="grid-template-columns:repeat(${S.length?3:2},minmax(0,1fr))">
-    ${it("Ingresos esperados",fin(E.ingresos_estimados)?big(E.ingresos_estimados/M6):"–",[chg(gR,`vs ${ya}`),chg(gQ,`vs ${last?last.periodo:"trim. anterior"}`)].filter(Boolean).join(" · "))}
-    ${it("BPA esperado",fin(E.bpa_estimado)?`${nf(E.bpa_estimado,2)} $`:"–",chg(gE,`vs ${ya}${fin(epsYA)?` (${nf(epsYA,2)} $)`:""}`))}
+    ${it("Ingresos esperados",fin(E.ingresos_estimados)?big(E.ingresos_estimados/M6):"–",[chg(gR,`vs ${qtxt(ya)}`),chg(gQ,`vs ${last?qtxt(last.periodo):"trim. anterior"}`)].filter(Boolean).join(" · "))}
+    ${it("BPA esperado",fin(E.bpa_estimado)?`${nf(E.bpa_estimado,2)} $`:"–",chg(gE,`vs ${qtxt(ya)}${fin(epsYA)?` (${nf(epsYA,2)} $)`:""}`))}
     ${S.length?it("Historial de sorpresas",`${beats} de ${S.length}`,`<span class="note">trimestres en que superó el BPA esperado</span><span class="surp">${S.map(x=>{const v=(x.bpa_real/x.bpa_estimado-1)*100; return `<i class="${v>=0?"up":"dn"}" title="${esc(fecha(x.periodo))}: real ${nf(x.bpa_real,2)} $ / esperado ${nf(x.bpa_estimado,2)} $">${v>=0?"+":"−"}${nf(Math.abs(v),0)}%</i>`;}).join("")}</span>`):""}
    </div>
    <details class="box"><summary><span>Guía de la compañía y qué vigilar</span></summary><div class="g2" style="gap:12px;padding:0 14px 12px">
@@ -2895,10 +2910,10 @@ function qtrHtml(){
   const pp=(a,b)=>fin(a)&&fin(b)?`${a-b>=0?"+":"−"}${nf(Math.abs(a-b),1)} pp`:"";
   const tone=(x,good)=>fin(x)?`<span class="${(x>=0)===good?"up":"dn"}">${x>=0?"+":"−"}${nf(Math.abs(x),1)}${typeof good==="boolean"?"%":""}</span>`:"";
   const good=[], watch=[];
-  if(fin(gr)){ if(fin(grP)&&gr-grP>=2) good.push(`El crecimiento de los ingresos se acelera: ${pct(gr,0)} frente al ${pct(grP,0)} del ${q.pq}.`);
-    else if(fin(grP)&&grP-gr>=3) watch.push(`El crecimiento de los ingresos se frena: ${pct(gr,0)} frente al ${pct(grP,0)} del ${q.pq}.`);
+  if(fin(gr)){ if(fin(grP)&&gr-grP>=2) good.push(`El crecimiento de los ingresos se acelera: ${gr>=0?"+":""}${pct(gr,0)} interanual frente al ${grP>=0?"+":""}${pct(grP,0)} del trimestre anterior (${q.pqd}, ${q.pqmes}).`);
+    else if(fin(grP)&&grP-gr>=3) watch.push(`El crecimiento de los ingresos se frena: ${gr>=0?"+":""}${pct(gr,0)} interanual frente al ${grP>=0?"+":""}${pct(grP,0)} del trimestre anterior (${q.pqd}, ${q.pqmes}).`);
     else if(gr>=15) good.push(`Los ingresos crecen un ${pct(gr,0)} interanual.`); else if(gr<0) watch.push(`Los ingresos caen un ${pct(Math.abs(gr),0)} interanual.`); }
-  if(fin(om)&&fin(omY)){ if(om-omY>=2) good.push(`Mejora el margen operativo: ${pct(om,1)} (${pp(om,omY)} frente al ${q.ya}).`); else if(omY-om>=2) watch.push(`Baja el margen operativo: ${pct(om,1)} (${pp(om,omY)} frente al ${q.ya}).`); }
+  if(fin(om)&&fin(omY)){ if(om-omY>=2) good.push(`Mejora el margen operativo: ${pct(om,1)} (${pp(om,omY)} frente al ${q.yad}).`); else if(omY-om>=2) watch.push(`Baja el margen operativo: ${pct(om,1)} (${pp(om,omY)} frente al ${q.yad}).`); }
   if(fin(gm)&&fin(gmY)&&Math.abs(gm-gmY)>=1.5) (gm>gmY?good:watch).push(`Margen bruto ${pct(gm,1)} (${pp(gm,gmY)} interanual).`);
   if(q.sp&&fin(q.sp.sorpresa_pct)){ const s=q.sp.sorpresa_pct; if(s>=3) good.push(`BPA de ${nf(q.sp.bpa_real,2)} $, un ${pct(s,0)} por encima de lo que esperaban los analistas (${nf(q.sp.bpa_estimado,2)} $).`);
     else if(s<=-3) watch.push(`BPA de ${nf(q.sp.bpa_real,2)} $, un ${pct(Math.abs(s),0)} por debajo de lo esperado (${nf(q.sp.bpa_estimado,2)} $).`);
@@ -2908,19 +2923,19 @@ function qtrHtml(){
   if(fin(dil)){ if(dil>=2) watch.push(`Las acciones diluidas suben un ${pct(dil,1)} en un año: dilución.`); else if(dil<=-1) good.push(`Las acciones diluidas bajan un ${pct(Math.abs(dil),1)} en un año: recompras netas.`); }
   if(fin(T.ni)&&fin(T.op)&&T.op>0&&T.ni>T.op*1.15) watch.push(`El beneficio neto supera al operativo: hay ingresos no recurrentes o fiscales, mira el beneficio operativo.`);
   const it=(lab,val,ch,src)=>`<div class="kpi"><span class="eyebrow">${lab}</span><b>${val}</b>${ch?`<span class="chg">${ch}</span>`:""}${src?srcTag(src):""}</div>`;
-  const yoy=x=>fin(x)?`${tone(x,true)} <span class="note">vs ${esc(q.ya)}</span>`:"";
+  const yoy=x=>fin(x)?`${tone(x,true)} <span class="note">vs ${esc(q.yad)}</span>`:"";
   const link=(u,t)=>u?`<a class="ext" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`:"";
   const k8=q.k8&&q.k8.fecha_presentacion&&Math.abs(new Date(q.k8.fecha_presentacion)-new Date(q.src.periodo_fin))<75*864e5?q.k8:null;
   const nx=q.next&&q.next.fecha?`Próximos resultados: <b>${esc(fecha(q.next.fecha))}</b>${q.next.hora?" ("+esc(q.next.hora)+")":""}${fin(q.next.bpa_estimado)?` · BPA esperado ${nf(q.next.bpa_estimado,2)} $`:""}${fin(q.next.ingresos_estimados)?` · ingresos esperados ${big(q.next.ingresos_estimados/M6)}`:""}`:"";
-  return `<section class="card" style="--tc:var(--c1)"><div class="invhead"><h2>Resultados del ${esc(q.lab)} en un vistazo</h2><a class="note" href="resultados.html?t=${encodeURIComponent(cur._t)}" title="Informe de 2 páginas: reportado frente a estimaciones, guía, reacción en bolsa, segmentos y lectura del trimestre">Informe de resultados (PDF) →</a></div>
-   <p class="sub">Frente al mismo trimestre del año anterior. SEC${q.sp?" y Finnhub":""}${k8?` · presentados el ${esc(fecha(k8.fecha_presentacion))}`:""}.</p>
+  return `<section class="card" style="--tc:var(--c1)"><div class="invhead"><h2>Resultados del ${esc(q.qd)} en un vistazo</h2><a class="note" href="resultados.html?t=${encodeURIComponent(cur._t)}" title="Informe de 2 páginas: reportado frente a estimaciones, guía, reacción en bolsa, segmentos y lectura del trimestre">Informe de resultados (PDF) →</a></div>
+   <p class="sub"><b style="color:var(--ink)">${esc(q.qd)} = ${esc(q.mes)}</b>${q.fy?` (trimestre del año fiscal ${esc(q.qd.slice(-4))} de la compañía, que no coincide con el año natural)`:""}. Frente al mismo trimestre del año anterior (${esc(q.yad)}, ${esc(q.yames)}). SEC${q.sp?" y Finnhub":""}${k8?` · presentados el ${esc(fecha(k8.fecha_presentacion))}`:""}.</p>
    <div class="official" style="grid-template-columns:repeat(${4+!!q.sp+fin(rdm)===5?5:4+!!q.sp+fin(rdm)===6?3:4},minmax(0,1fr))">
-    ${it("Ingresos",big(T.rev/M6),[yoy(gr),fin(grP)?`<span class="note">${q.pq}: ${pct(grP,0)}</span>`:""].filter(Boolean).join(" · "),q.pt.rev)}
-    ${it("Margen operativo",pct(om,1),fin(omY)?`<span class="${om>=omY?"up":"dn"}">${pp(om,omY)}</span> <span class="note">vs ${esc(q.ya)}</span>`:"",q.pt.op)}
+    ${it("Ingresos",big(T.rev/M6),[yoy(gr),fin(grP)?`<span class="note" title="Crecimiento interanual del trimestre anterior (${esc(q.pqmes)})">${esc(q.pqd)}: ${pct(grP,0)}</span>`:""].filter(Boolean).join(" · "),q.pt.rev)}
+    ${it("Margen operativo",pct(om,1),fin(omY)?`<span class="${om>=omY?"up":"dn"}">${pp(om,omY)}</span> <span class="note">vs ${esc(q.yad)}</span>`:"",q.pt.op)}
     ${it("Beneficio neto",big(T.ni/M6),[fin(nm)?`margen ${pct(nm,1)}`:"",fin(T.eps)?`BPA ${nf(T.eps,2)} $`:"",fin(epsG)?tone(epsG,true):""].filter(Boolean).join(" · "),q.pt.ni)}
     ${it("Flujo de caja libre",big(T.fcf/M6),fin(fm)?`margen ${pct(fm,1)}${fin(fmY)?` <span class="${fm>=fmY?"up":"dn"}">${pp(fm,fmY)}</span>`:""}`:"",q.pt.fcf)}
     ${q.sp?it("BPA frente a lo esperado",`${nf(q.sp.bpa_real,2)} $`,`<span class="${q.sp.sorpresa_pct>=0?"up":"dn"}">${q.sp.sorpresa_pct>=0?"+":"−"}${nf(Math.abs(q.sp.sorpresa_pct),1)}%</span> <span class="note">esperado ${nf(q.sp.bpa_estimado,2)} $ · Finnhub</span>`,null):""}
-    ${fin(rdm)?it("I+D / ingresos",pct(rdm,1),fin(rdmY)?`<span class="note">${pp(rdm,rdmY)} vs ${esc(q.ya)}</span>`:"",null):""}
+    ${fin(rdm)?it("I+D / ingresos",pct(rdm,1),fin(rdmY)?`<span class="note">${pp(rdm,rdmY)} vs ${esc(q.yad)}</span>`:"",null):""}
    </div>
    <div class="g2" style="gap:12px;margin-top:4px">
     <div><div class="eyebrow" style="color:var(--goodText)">Lo positivo</div>${good.length?`<ul class="thl up">${good.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:`<p class="note">Nada destacable.</p>`}</div>
@@ -4454,7 +4469,7 @@ function officialCard(){
   const fcf=fin(s.ocfTTM.m)&&fin(s.capexTTM.m)?s.ocfTTM.m-s.capexTTM.m:NaN;
   return `<section class="card"><h2>Cifras oficiales</h2><p class="sub">Del último informe en la SEC y de Finnhub. Pasa el ratón por la fuente para ver la etiqueta XBRL y el periodo; haz clic para abrir el documento. UDM = últimos doce meses.</p>
    <div class="official">
-    ${t("Ingresos "+esc(rq?rq.periodo:""),s.revQ.m,rq,"",chgLine([X.revQ&&chg(X.revQ.yoy,"vs "+(X.revQ.ya||"hace un año")),X.revQ&&chg(X.revQ.qoq,"vs "+(X.revQ.pq||"trim. anterior"))]))}
+    ${t("Ingresos "+esc(rq?qtxt(rq.periodo):""),s.revQ.m,rq,"",chgLine([X.revQ&&chg(X.revQ.yoy,"vs "+(X.revQ.ya?qtxt(X.revQ.ya):"hace un año")),X.revQ&&chg(X.revQ.qoq,"vs "+(X.revQ.pq?qtxt(X.revQ.pq):"trim. anterior"))]))}
     ${t("Ingresos UDM",s.revTTM.m,s.revTTM.p,"",chgLine([X.revT&&chgAbs(X.revT.now,X.revT.ya,"interanual")]))}
     ${t("Beneficio neto UDM",s.niTTM.m,s.niTTM.p,"",chgLine([X.niT&&chgAbs(X.niT.now,X.niT.ya,"interanual"),X.niT&&fin(X.niT.marg)?`margen ${pct(X.niT.marg*100,1)}${fin(X.niT.margYA)?` (antes ${pct(X.niT.margYA*100,1)})`:""}`:""]))}
     ${t("FCF UDM",fcf,s.ocfTTM.p,fin(fcf)?`<span class="note">caja operativa ${big(s.ocfTTM.m)} − capex ${big(s.capexTTM.m)}</span>`:"",chgLine([X.fcf&&fin(X.fcf.ya)?(X.fcf.ya>0&&X.fcf.now>0?chg(X.fcf.now/X.fcf.ya-1,"interanual"):`<span class="${X.fcf.now>=X.fcf.ya?"up":"dn"}">hace un año ${big(X.fcf.ya/M6)}</span>`):""]))}
