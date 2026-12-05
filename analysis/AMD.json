@@ -6,7 +6,7 @@
   "hq": "Santa Clara, California",
   "founded": "1969",
   "employees": "31.000 (27-dic-2025)",
-  "asOf": "3-dic-2026",
+  "asOf": "5-dic-2026",
   "fav": false,
   "autogenerado": "2026-12-01",
   "nextEarnings": "1-feb-2027 (estimada)",
@@ -14,7 +14,7 @@
  },
  "overview": {
   "thesis": "AMD es la principal alternativa a Nvidia en GPU para IA y sigue ganando terreno en CPU de servidor: con los racks Helios (MI450) y los acuerdos de varios gigavatios con OpenAI, Meta y Anthropic, el centro de datos pasará de ~64% a más del 80% de las ventas en 2027. Lo que puede salir mal: ejecutar ese salto con memoria y obleas escasas, los compromisos y garantías fuera de balance con los que financia a sus socios, la dilución de los warrants de clientes y las restricciones de exportación a China.",
-  "summary": "",
+  "summary": "AMD diseña (sin fábricas propias) procesadores EPYC y Ryzen, GPU Instinct y Radeon, FPGA y SoC adaptativos (Xilinx) y redes Pensando, y ahora vende racks completos de IA (Helios). En el 3T26 facturó un récord de 13.377 M$ (+45%), con el centro de datos casi duplicándose (8.546 M$, +97%). Guía para el 4T26 ~17.000 M$ (+66%) y la dirección espera crecer más de un 80% en 2027. Para conseguir esa demanda ha dado warrants por hasta 320 M de acciones a OpenAI y Meta y ha asumido compromisos fuera de balance (arrendamientos de centros de datos, capacidad de nube y garantías) por decenas de miles de millones.",
   "keyFacts": [
    {
     "k": "Ingresos 3T26",
@@ -55,13 +55,33 @@
   ],
   "catalysts": [
    {
-    "d": "",
-    "t": ""
+    "d": "1-feb-27",
+    "t": "Resultados del 4T26 (fecha estimada): guía de ~17.000 M$ y primera guía del 2027, con el impacto de los warrants en el número de acciones."
+   },
+   {
+    "d": "1S-27",
+    "t": "Primer gigavatio de Anthropic en racks Helios con MI450 (acuerdo de hasta 2 GW)."
+   },
+   {
+    "d": "1T-27",
+    "t": "Lanzamiento de instancias en la nube con EPYC «Venice» (6ª generación, 2 nm); Helios en volumen con HPE, Dell, Lenovo y Supermicro."
+   },
+   {
+    "d": "2T-27",
+    "t": "Empiezan los arrendamientos de centros de datos para socios (13.300 M$ de pagos futuros) que AMD espera ceder o subarrendar."
+   },
+   {
+    "d": "2S-27",
+    "t": "Entra en servicio el superordenador LUMI-AI (EuroHPC) con MI430X."
+   },
+   {
+    "d": "Sin fecha",
+    "t": "Primer tramo de los warrants de OpenAI y Meta: se consolida al entregar el primer gigavatio de GPU Instinct (y con precios de la acción crecientes, hasta 600 $ en el último tramo)."
    }
   ]
  },
  "business": {
-  "model": "",
+  "model": "Diseña chips y los fabrica a través de terceros (TSMC hace todas las obleas de 7 nm o menos; el ensamblaje y la prueba se hacen en China, Malasia y Taiwán). Tres segmentos: Centro de datos (GPU Instinct para IA, CPU EPYC para servidores, redes Pensando, FPGA y, desde 2026, racks completos Helios), Cliente y Juegos (procesadores Ryzen para PC, tarjetas Radeon y chips a medida para consolas) y Embebidos (CPU, FPGA y SoC adaptativos Versal para industria, automoción, comunicaciones, aeroespacial y defensa). Vende directamente a grandes nubes y fabricantes y a través de distribuidores. El software abierto ROCm es la pieza que compite con CUDA de Nvidia.",
   "customers": "Grandes nubes y laboratorios de IA (OpenAI, Meta, Microsoft, Oracle, Anthropic), fabricantes de servidores y PC (HPE, HP, Lenovo…), consolas (chips a medida) y empresas industriales y de automoción. Ningún cliente superó el 10% de las ventas en 2025 ni en 2024 (en 2023 uno de Cliente y Juegos fue el 18%), pero el 10-Q avisa de que unos pocos clientes concentran una parte sustancial del negocio, y los acuerdos de varios gigavatios con OpenAI y Meta van a aumentar esa concentración. Las ventas internacionales fueron el 57% en el 3T26.",
   "segNote": "3T26 (M$). Centro de datos 8.546 (+97%; beneficio operativo 2.882, margen 34%). Cliente 2.949 (+7%, más unidades de Ryzen para portátiles). Juegos 773 (−40%, menos chips de consola y tarjetas gráficas). Embebidos 1.109 (+29%). «Todo lo demás» resta 1.076 M$ (remuneración en acciones y amortización de intangibles de compras). Guía del 4T26: centro de datos ~+50% trimestral, Cliente y Juegos −20% o más, Embebidos +10% o más; en 2027 el centro de datos superará el 80% de las ventas.",
   "segments": [
@@ -159,7 +179,7 @@
    }
   ],
   "phase": 1,
-  "phaseNote": "",
+  "phaseNote": "Una compañía grande que ha entrado en hipercrecimiento por la IA: +45% en el 3T26, ~+66% previsto en el 4T26 y más de +80% en 2027 según la dirección. El crecimiento depende casi por completo del centro de datos (GPU Instinct y CPU EPYC), mientras PC y consolas se frenan por la memoria cara.",
   "clients": {
    "nota": "Diversificada por ahora (ningún cliente ≥10% en 2025), pero el crecimiento de la IA depende de unos pocos laboratorios y nubes. AMD les ofrece incentivos poco habituales: warrants por hasta 320 M de acciones (OpenAI y Meta), inversión de hasta 5.000 M$ en Anthropic, garantías de deuda y arrendamientos de socios (8.500 M$) y compra de capacidad de nube que no se coloque (6.175 M$).",
    "kpis": [
@@ -263,48 +283,144 @@
    {
     "n": "Efecto red",
     "s": 2,
-    "note": ""
+    "note": "ROCm abierto (versión 10 en el 3T26) atrae desarrolladores, pero el ecosistema CUDA de Nvidia sigue siendo el estándar",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+    "f": "nov-2026",
+    "fu": "Nota 3T26 · ROCm 10"
    },
    {
     "n": "Costes de cambio",
-    "s": 2,
-    "note": ""
+    "s": 3,
+    "note": "Helios integra 72 GPU MI455X, CPU Venice, redes Pensando y ROCm en un rack de estándares abiertos (OCP, UALink, Ultra Ethernet): un cliente que despliega gigavatios se ata a la plataforma",
+    "u": "https://www.amd.com/en/products/rackscale-solutions/helios.html",
+    "f": "dic-2026",
+    "fu": "amd.com · Helios"
    },
    {
     "n": "Activos intangibles",
-    "s": 2,
-    "note": ""
+    "s": 4,
+    "note": "Propiedad intelectual de diseño de CPU, GPU, FPGA y redes; I+D de 2.803 M$ en el 3T26 (+31%) para ampliar silicio, sistemas y software",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "f": "nov-2026",
+    "fu": "10-Q 3T26 · MD&A (I+D)"
    },
    {
     "n": "Ventaja de costes",
     "s": 2,
-    "note": ""
+    "note": "Sin fábricas propias: depende de TSMC para todas las obleas de 7 nm o menos y compite por la misma capacidad que Nvidia",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "f": "nov-2026",
+    "fu": "10-Q 3T26 · Riesgos de fabricación"
    },
    {
     "n": "Escala eficiente",
-    "s": 2,
-    "note": ""
+    "s": 3,
+    "note": "Uno de los dos grandes de x86 y segundo en GPU de IA; objetivos a 3-5 años de más del 50% de cuota en CPU de servidor y más del 70% en computación adaptativa",
+    "u": "https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth",
+    "f": "nov-2025",
+    "fu": "ir.amd.com · Día del inversor 2025"
    }
   ],
   "comps": [
    {
-    "n": "Competidor",
+    "n": "Nvidia",
+    "threat": 5,
+    "note": "Líder en GPU de centro de datos; el 10-Q dice que usa su posición, sus recursos y su software propio para influir en los clientes"
+   },
+   {
+    "n": "Chips propios de los clientes (TPU, Trainium, MTIA)",
+    "threat": 4,
+    "note": "El 10-Q avisa de que clientes que desarrollan aceleradores de IA a medida pueden reducir su dependencia de AMD"
+   },
+   {
+    "n": "Intel",
     "threat": 3,
-    "note": ""
+    "note": "Rival en CPU x86 de PC y servidor; según el 10-Q usa precios agresivos e incentivos con clientes y canal"
+   },
+   {
+    "n": "CPU Arm",
+    "threat": 3,
+    "note": "Arquitecturas alternativas (Arm) ganan peso en PC, empresas y centros de datos, según el 10-Q"
    }
   ]
  },
  "growth": {
-  "score": 3,
+  "score": 5,
   "scoreNote": "Crecimiento excepcional y acelerando: ~+51% en 2026 si se cumple la guía del 4T (35.166 M$ en 9 meses + ~17.000 M$) y más de +80% previsto en 2027, el doble de su modelo a largo plazo (>35% anual). Depende de que Helios y MI450 se entreguen a tiempo con memoria y obleas suficientes.",
   "tam": "AMD habla de un mercado de cómputo de 1 billón de dólares (día del inversor, nov-2025) y estima que el mercado de CPU de servidor llegará a ~220.000 M$ en 2030 (llamada del 3T26). Cada uno de sus grandes acuerdos de IA es de varios gigavatios: 6 GW con OpenAI, 6 GW con Meta y hasta 2 GW con Anthropic.",
   "guidance": "4T26: ingresos de ~17.000 M$ ±3% (+66% anual, +27% trimestral) y margen bruto ajustado ~55%; centro de datos ~+50% trimestral, Cliente y Juegos −20% o más, Embebidos +10% o más; gastos operativos ajustados ~3.750 M$, tipo fiscal ajustado del 13% y ~1.670 M de acciones diluidas (incluye World Labs y Taalas). 2027: ingresos más de +80%, centro de datos más del 80% de las ventas, servidores ~×2 e IA más que el doble; gastos creciendo a menos de la mitad que los ingresos. A 3-5 años (día del inversor, nov-2025): ingresos >35% anual, centro de datos >60%, IA de centro de datos >80%, margen operativo ajustado >35% y BPA ajustado de más de 20 $.",
   "drivers": [
    {
-    "n": "Motor de crecimiento",
-    "impact": 3,
-    "h": "",
-    "d": ""
+    "n": "GPU Instinct y racks Helios",
+    "impact": 5,
+    "h": "2026–2028",
+    "st": "en marcha",
+    "k": "Centro de datos 8.546 M$ (+97%) · IA superará a servidores en el 4T26",
+    "peso": "centro de datos: 64% de las ventas",
+    "d": "MI455X se envía en volumen desde el 3T26 y fue el primer trimestre con racks Helios facturados. Anthropic, Meta, Microsoft, OpenAI y Oracle ya ejecutan cargas en Helios. La dirección espera que la IA de centro de datos más que se duplique en 2027.",
+    "ev": "Ingresos de centro de datos y comentarios sobre la mezcla IA/servidor.",
+    "r": "Suministro de HBM, obleas y encapsulado; la demanda supera a la oferta según la dirección.",
+    "u": "https://www.fool.com/earnings/call-transcripts/2026/11/04/amd-amd-q3-2026-earnings-call-transcript/"
+   },
+   {
+    "n": "Acuerdos de gigavatios con laboratorios de IA",
+    "impact": 5,
+    "h": "2027–2030",
+    "st": "temprano",
+    "k": "OpenAI 6 GW + Meta 6 GW + Anthropic hasta 2 GW",
+    "peso": "warrants por 320 M de acciones",
+    "d": "OpenAI y Meta compran hasta 6 GW de GPU Instinct cada uno y reciben acciones a 0,01 $ por cada tramo de gigavatios; Anthropic despliega hasta 2 GW desde el 1S-27. Ningún warrant se había consolidado a 26-sep-2026.",
+    "ev": "Consolidación del primer tramo (1 GW entregado) y nuevos clientes de varios gigavatios.",
+    "r": "Dilución de hasta ~19% y dependencia de la financiación de los laboratorios.",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm"
+   },
+   {
+    "n": "CPU EPYC de servidor (Venice, 2 nm)",
+    "impact": 4,
+    "h": "2026–2028",
+    "st": "en marcha",
+    "k": "Servidores ~×2 en 2027 (guía) · >240 plataformas Venice",
+    "peso": "objetivo: >50% de cuota en servidor",
+    "d": "Las nubes y las empresas más que duplicaron sus compras de EPYC en el 3T26; Venice empezó a facturarse en el 3T26 y las nubes lanzan instancias a principios de 2027.",
+    "ev": "Ingresos de servidor y cuota frente a Intel.",
+    "r": "Intel y las CPU Arm propias de las nubes.",
+    "u": "https://www.fool.com/earnings/call-transcripts/2026/11/04/amd-amd-q3-2026-earnings-call-transcript/"
+   },
+   {
+    "n": "Embebidos e IA física",
+    "impact": 2,
+    "h": "2026–2028",
+    "st": "en marcha",
+    "k": "Embebidos 1.109 M$ (+29%)",
+    "peso": "8% de las ventas",
+    "d": "Recuperación en aeroespacial y defensa, automoción, comunicaciones e industria; Versal para el espacio, Kodiak AI y Waymo usan chips de AMD.",
+    "ev": "Crecimiento de Embebidos (la dirección lo ve acelerar en 2027).",
+    "r": "Ciclo industrial y de inventarios de los clientes.",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm"
+   },
+   {
+    "n": "PC con Ryzen AI",
+    "impact": 2,
+    "h": "2026–2027",
+    "st": "maduro",
+    "k": "Cliente 2.949 M$ (+7%)",
+    "peso": "22% de las ventas",
+    "d": "Gana cuota con portátiles Ryzen y plataformas Ryzen AI Max PRO para ejecutar modelos en local, centrándose en empresa, gama alta y sobremesa.",
+    "ev": "Ingresos de Cliente frente a un mercado de PC que la dirección ve caer más de un 10% en 2027.",
+    "r": "Memoria cara que encarece los PC.",
+    "u": "https://www.fool.com/earnings/call-transcripts/2026/11/04/amd-amd-q3-2026-earnings-call-transcript/"
+   },
+   {
+    "n": "Adquisiciones de IA (World Labs y Taalas)",
+    "impact": 2,
+    "h": "2027–2029",
+    "st": "temprano",
+    "k": "World Labs ~8.200 M$ en acciones · Taalas ~2.900 M$",
+    "peso": "cerradas el 13 y el 17-nov-2026",
+    "d": "World Labs aporta investigación de modelos (inteligencia espacial; Fei-Fei Li entra como científica jefe) y Taalas, silicio especializado de inferencia que se integrará en la hoja de ruta de Instinct.",
+    "ev": "Productos que salgan de estas compras.",
+    "r": "Integración y retención del talento.",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
    }
   ]
  },
@@ -340,40 +456,70 @@
     "Compromisos para apoyar a socios: 6.175 M$ de capacidad de nube, 13.300 M$ de arrendamientos aún no iniciados y 8.500 M$ de garantías; inversiones comprometidas de hasta 5.100 M$."
    ]
   },
-  "note": "",
+  "note": "Equipo con un historial de ejecución muy sólido bajo Lisa Su (de casi la quiebra a líder en CPU de servidor y segundo en GPU de IA). Los directivos solo venden: 230 M$ en ventas en mercado desde el 2-jun-2026 (148 operaciones, 212 M$ con planes 10b5-1) y ninguna compra; fuera de plan, Paul Grasby (7,7 M$, 17-ago) y la consejera Nora Denzel (5,1 M$, 11-nov). La asignación de capital se ha vuelto más agresiva: compras pagadas en acciones (World Labs ~8.200 M$), warrants a clientes por hasta 320 M de acciones y garantías y compromisos a socios fuera de balance.",
   "people": [
    {
-    "n": "CEO",
-    "role": "Consejero delegado",
+    "n": "Lisa Su",
+    "role": "Presidenta del consejo y consejera delegada",
+    "since": "2014",
+    "note": "CEO desde oct-2014 y presidenta desde feb-2022. Vende con plan 10b5-1 (16-nov: 70.000 acciones por 35,5 M$); conserva ~2,95 M de acciones."
+   },
+   {
+    "n": "Jean Hu",
+    "role": "Directora financiera y tesorera (EVP)",
     "since": "",
-    "note": ""
+    "note": "Firma la guía y las cifras de la nota de resultados."
+   },
+   {
+    "n": "Mark Papermaster",
+    "role": "Director de tecnología (EVP)",
+    "since": "",
+    "note": "Responsable de la hoja de ruta técnica."
+   },
+   {
+    "n": "Forrest Norrod",
+    "role": "EVP y director general (centro de datos y embebidos)",
+    "since": "",
+    "note": "Vendió 10.000 acciones el 16-nov con plan 10b5-1."
+   },
+   {
+    "n": "Fei-Fei Li",
+    "role": "EVP y científica jefe",
+    "since": "nov-2026",
+    "note": "Llega con la compra de World Labs; depende directamente de Lisa Su."
+   },
+   {
+    "n": "Jeff Wittich",
+    "role": "SVP y director general del negocio de GPU de centro de datos",
+    "since": "dic-2026",
+    "note": "Antes co-CEO de Ampere Computing y 15 años en Intel; depende de Vamsi Boppana (grupo de IA)."
    }
   ],
   "scores": [
    {
     "n": "Alineación con el accionista",
     "s": 3,
-    "note": ""
+    "note": "Retribución en acciones (1.999 M$ en 12 meses, 4,4% de las ventas) y ventas constantes de directivos, casi todas con plan 10b5-1"
    },
    {
     "n": "Asignación de capital",
     "s": 3,
-    "note": ""
+    "note": "Pocas recompras (221 M$ en 2026); compras pagadas en acciones y warrants a clientes que diluyen; Xilinx dejó 15.101 M$ de intangibles por amortizar"
    },
    {
     "n": "Credibilidad y ejecución",
-    "s": 3,
-    "note": ""
+    "s": 5,
+    "note": "3T26 por encima del máximo de la guía y cuatro trimestres seguidos batiendo el BPA esperado"
    },
    {
     "n": "Gobierno corporativo",
     "s": 3,
-    "note": ""
+    "note": "Una acción, un voto; Lisa Su es a la vez presidenta y consejera delegada"
    },
    {
     "n": "Transparencia",
-    "s": 3,
-    "note": ""
+    "s": 4,
+    "note": "Detalla los compromisos fuera de balance y los warrants en el 10-Q, pero no publica la cifra de ingresos de GPU"
    }
   ],
   "alloc": {
@@ -417,11 +563,67 @@
  },
  "risks": [
   {
-   "n": "Riesgo principal",
+   "n": "Competencia de Nvidia y de los chips propios de los clientes",
+   "cat": "Competencia",
+   "p": 4,
+   "i": 4,
+   "note": "Nvidia domina GPU y software; Google, Amazon y Meta desarrollan aceleradores propios. El 10-Q avisa de que los clientes pueden reducir su dependencia de AMD"
+  },
+  {
+   "n": "Freno del gasto en IA",
+   "cat": "Mercado",
+   "p": 3,
+   "i": 5,
+   "note": "Con el centro de datos camino del 80% de las ventas, un recorte de inversión de nubes y laboratorios golpearía de lleno. El 5-nov la acción cayó un 15% tras la victoria demócrata en las legislativas por miedo a límites a los centros de datos"
+  },
+  {
+   "n": "Concentración en pocos laboratorios de IA",
+   "cat": "Comercial",
+   "p": 3,
+   "i": 5,
+   "note": "OpenAI, Meta y Anthropic concentran el crecimiento; si no consiguen financiación o retrasan despliegues, caen ventas y AMD puede tener que responder por garantías"
+  },
+  {
+   "n": "Compromisos y garantías fuera de balance",
+   "cat": "Financiero",
+   "p": 3,
+   "i": 4,
+   "note": "A 26-sep-2026: 8.500 M$ de garantías de deuda y arrendamientos de socios, 13.300 M$ de arrendamientos de centros de datos por ceder, 6.175 M$ de capacidad de nube y hasta 5.100 M$ de inversiones comprometidas (riesgo nuevo en el 10-K 2025)"
+  },
+  {
+   "n": "Exportaciones a China y control regulatorio",
+   "cat": "Regulatorio",
+   "p": 3,
+   "i": 4,
+   "note": "China fue el 22,4% de las ventas de 2025. El 19-nov Hunterbrook (bajista) publicó que el fabricante chino IEIT, en la lista negra de EE. UU., recibía firmware de AMD (la acción cayó un 7,7% y un 13,2% el 20-nov); MI308 y MI325 dependen de licencias"
+  },
+  {
+   "n": "Suministro: TSMC, memoria y encapsulado",
    "cat": "Operativo",
    "p": 3,
+   "i": 4,
+   "note": "TSMC fabrica todas sus obleas de 7 nm o menos; el 10-Q habla de escasez de memoria en todo el sector y la dirección dice que la demanda supera a la oferta"
+  },
+  {
+   "n": "Dilución y volatilidad contable de los warrants",
+   "cat": "Financiero",
+   "p": 4,
+   "i": 2,
+   "note": "Hasta 320 M de acciones (~19%) para OpenAI y Meta; cargo de 1.097 M$ en el 3T26 y 4.500 M$ de valor aún por restar de los ingresos a medida que compren"
+  },
+  {
+   "n": "Caída de consolas y PC",
+   "cat": "Comercial",
+   "p": 4,
+   "i": 2,
+   "note": "Juegos −40% en el 3T26; la memoria cara frena los PC y la dirección prevé un mercado de PC −10% o más en 2027"
+  },
+  {
+   "n": "Integración de compras y deterioros",
+   "cat": "Operativo",
+   "p": 2,
    "i": 3,
-   "note": ""
+   "note": "World Labs (~8.200 M$ en acciones) y Taalas (~2.900 M$) se suman a 25.470 M$ de fondo de comercio y 15.101 M$ de intangibles"
   }
  ],
  "v": {
@@ -442,7 +644,7 @@
   "capex": 4.5,
   "capex5": 2.6,
   "nwc": 5,
-  "tax": 15.0,
+  "tax": 15,
   "wacc": 9,
   "tg": 3,
   "exit": 12,
@@ -621,22 +823,13 @@
  "social": {
   "pulse": [
    {
-    "p": "Reddit",
-    "s": null,
-    "note": ""
-   },
-   {
-    "p": "X",
-    "s": null,
-    "note": ""
-   },
-   {
-    "p": "YouTube",
-    "s": null,
-    "note": ""
+    "p": "StockTwits",
+    "s": 1,
+    "note": "93% de mensajes alcistas (14 de 15 con opinión) el 2-dic, tras el rebote del sector; 570.000 seguidores."
    }
   ],
-  "videos": []
+  "videos": [],
+  "pulseFuente": "StockTwits, 2-dic-2026 (30 mensajes). No se midió Reddit, X ni YouTube."
  },
  "fin_manual": {
   "nota": "Series que la SEC no publica (por segmento). Las etiquetas de trimestre deben coincidir con las de la SEC (p. ej. 3T26).",
