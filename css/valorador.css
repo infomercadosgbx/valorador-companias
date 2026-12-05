@@ -54,6 +54,9 @@ button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .copill.new{border-style:dashed;color:var(--ink2)}
 .cohead{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:flex-end;justify-content:space-between;padding-block:18px 14px}
 .pricebox{display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right}
+/* el bloque del nombre se encoge y parte su texto (sedes o sectores largos) en vez de empujar el precio a otra línea */
+.cohead .idwrap{flex:1 1 0;min-width:0} .cohead .pricebox{flex:0 0 auto}
+@media (max-width:640px){.cohead .idwrap{flex-basis:100%}}
 .pricebox .px{font-family:var(--f-num);font-size:26px;font-weight:600;line-height:1}
 @media (max-width:640px){.pricebox{align-items:flex-start;text-align:left}}
 /* fuentes */
