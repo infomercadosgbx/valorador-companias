@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "generado": "2026-12-04T23:11:01+00:00",
+ "generado": "2026-12-05T04:46:44+00:00",
  "grupos": {
   "bolsa": "Bolsa",
   "volatilidad": "Volatilidad y divisas",
@@ -330,17 +330,13 @@
    "unidad": "pts",
    "fuente": "Cboe",
    "corto": "Cboe · S&P 500 a 30 días",
-   "valor": 18.46,
-   "anterior": 18.38,
-   "fecha": "2026-12-03",
+   "valor": 21.67,
+   "anterior": 18.46,
+   "fecha": "2026-12-04",
    "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-   "var": 0.08,
-   "var_pct": 0.44,
+   "var": 3.21,
+   "var_pct": 17.39,
    "serie": [
-    [
-     "2026-09-04",
-     14.53
-    ],
     [
      "2026-09-07",
      15.3
@@ -596,6 +592,10 @@
     [
      "2026-12-03",
      18.46
+    ],
+    [
+     "2026-12-04",
+     21.67
     ]
    ]
   },
@@ -2003,12 +2003,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1.0832,
+   "valor": 1.0827,
    "anterior": 1.0831,
    "fecha": "2026-12-05",
    "url": "https://twelvedata.com/",
-   "var": 0.0002,
-   "var_pct": 0.01
+   "var": -0.0004,
+   "var_pct": -0.03
   },
   {
    "id": "usdjpy",
@@ -2019,11 +2019,11 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 160.6872,
+   "valor": 160.6974,
    "anterior": 160.677,
    "fecha": "2026-12-05",
    "url": "https://twelvedata.com/",
-   "var": 0.0103,
+   "var": 0.0204,
    "var_pct": 0.01
   },
   {
@@ -2051,12 +2051,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 6.6638,
+   "valor": 6.6648,
    "anterior": 6.6673,
    "fecha": "2026-12-05",
    "url": "https://twelvedata.com/",
-   "var": -0.0035,
-   "var_pct": -0.05
+   "var": -0.0025,
+   "var_pct": -0.04
   },
   {
    "id": "us3m",
@@ -4621,12 +4621,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 3790.5252,
+   "valor": 3790.4204,
    "anterior": 3784.2383,
    "fecha": "2026-12-05",
    "url": "https://twelvedata.com/",
-   "var": 6.2869,
-   "var_pct": 0.17
+   "var": 6.1821,
+   "var_pct": 0.16
   },
   {
    "id": "plata",
@@ -5544,12 +5544,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 43061.58,
-   "anterior": 52853.16,
-   "fecha": "2026-12-04",
+   "valor": 44644.38,
+   "anterior": 45500.0,
+   "fecha": "2026-12-05",
    "url": "https://twelvedata.com/",
-   "var": -9791.58,
-   "var_pct": -18.53
+   "var": -855.62,
+   "var_pct": -1.88
   },
   {
    "id": "ethereum",
@@ -5560,12 +5560,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1360.76,
-   "anterior": 1614.46,
-   "fecha": "2026-12-04",
+   "valor": 1408.23,
+   "anterior": 1414.43,
+   "fecha": "2026-12-05",
    "url": "https://twelvedata.com/",
-   "var": -253.7,
-   "var_pct": -15.71
+   "var": -6.2,
+   "var_pct": -0.44
   }
  ],
  "sentimiento": {
@@ -5579,7 +5579,7 @@
    "url": "https://www.financialresearch.gov/financial-stress-index/"
   },
   "miedo_codicia": {
-   "valor": 41.0,
+   "valor": 33.8,
    "etiqueta": "Miedo",
    "fecha": "2026-12-04",
    "n_componentes": 5,
@@ -5610,9 +5610,9 @@
      "id": "volatilidad",
      "nombre": "Volatilidad",
      "descripcion": "VIX frente a su media de 50 sesiones. Si sube por encima, miedo.",
-     "puntuacion": 59.5,
-     "etiqueta": "Codicia",
-     "bruto": -0.0672,
+     "puntuacion": 27.4,
+     "etiqueta": "Miedo",
+     "bruto": 0.0875,
      "fuente": "VIX · Cboe",
      "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
     },
@@ -5640,9 +5640,9 @@
      "id": "put_call",
      "nombre": "Ratio put/call",
      "descripcion": "Media de 5 sesiones del ratio put/call total del Cboe. Muchas puts, miedo.",
-     "puntuacion": 77.0,
-     "etiqueta": "Codicia extrema",
-     "bruto": 0.842,
+     "puntuacion": 73.0,
+     "etiqueta": "Codicia",
+     "bruto": 0.858,
      "fuente": "Cboe · estadísticas diarias",
      "url": "https://www.cboe.com/us/options/market_statistics/daily/"
     }
@@ -5886,7 +5886,7 @@
     ],
     [
      "2026-12-04",
-     41.0
+     33.8
     ]
    ],
    "metodo": "Media de los componentes disponibles, cada uno puntuado de 0 a 100 según su percentil frente a los dos últimos años de sesiones (el put/call, por tramos fijos). Misma receta que el índice de CNN, sin los dos componentes de amplitud de la NYSE, que no tienen fuente gratuita."
@@ -5901,7 +5901,7 @@
      "fin": "2026-12-09",
      "proyecciones": true,
      "hora_madrid": "20:00",
-     "dias": 5,
+     "dias": 4,
      "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
      "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm",
      "actas_fecha": "2026-12-30",
@@ -5912,7 +5912,7 @@
      "fin": "2027-01-27",
      "proyecciones": false,
      "hora_madrid": "20:00",
-     "dias": 54,
+     "dias": 53,
      "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20270127a.htm",
      "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20270127.htm",
      "actas_fecha": "2027-02-17"
@@ -5922,7 +5922,7 @@
      "fin": "2027-03-17",
      "proyecciones": true,
      "hora_madrid": "19:00",
-     "dias": 103,
+     "dias": 102,
      "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20270317a.htm",
      "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20270317.htm",
      "actas_fecha": "2027-04-07",
@@ -5933,7 +5933,7 @@
      "fin": "2027-04-28",
      "proyecciones": false,
      "hora_madrid": "20:00",
-     "dias": 145,
+     "dias": 144,
      "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20270428a.htm",
      "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20270428.htm",
      "actas_fecha": "2027-05-19"
@@ -5944,7 +5944,7 @@
     "fin": "2026-10-28",
     "proyecciones": false,
     "hora_madrid": "19:00",
-    "dias": -37,
+    "dias": -38,
     "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
     "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261028.htm",
     "actas_fecha": "2026-11-18",
@@ -6111,227 +6111,6 @@
   },
   "agenda": {
    "items": [
-    {
-     "id": "empleo",
-     "nombre": "Informe de empleo",
-     "fuente": "BLS",
-     "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-     "ultimo": "−6 mil empleos · paro 4,0% (nov-26)",
-     "graficos": [
-      {
-       "id": "PAYEMS",
-       "nombre": "Empleos creados (miles)",
-       "modo": "dif",
-       "puntos": [
-        [
-         "2024-12",
-         237
-        ],
-        [
-         "2025-01",
-         -48
-        ],
-        [
-         "2025-02",
-         42
-        ],
-        [
-         "2025-03",
-         67
-        ],
-        [
-         "2025-04",
-         108
-        ],
-        [
-         "2025-05",
-         13
-        ],
-        [
-         "2025-06",
-         -20
-        ],
-        [
-         "2025-07",
-         64
-        ],
-        [
-         "2025-08",
-         -70
-        ],
-        [
-         "2025-09",
-         76
-        ],
-        [
-         "2025-10",
-         -140
-        ],
-        [
-         "2025-11",
-         41
-        ],
-        [
-         "2025-12",
-         -17
-        ],
-        [
-         "2026-01",
-         160
-        ],
-        [
-         "2026-02",
-         -156
-        ],
-        [
-         "2026-03",
-         214
-        ],
-        [
-         "2026-04",
-         148
-        ],
-        [
-         "2026-05",
-         63
-        ],
-        [
-         "2026-06",
-         31
-        ],
-        [
-         "2026-07",
-         -10
-        ],
-        [
-         "2026-08",
-         186
-        ],
-        [
-         "2026-09",
-         3
-        ],
-        [
-         "2026-10",
-         144
-        ],
-        [
-         "2026-11",
-         -6
-        ]
-       ],
-       "url": "https://fred.stlouisfed.org/series/PAYEMS"
-      },
-      {
-       "id": "UNRATE",
-       "nombre": "Tasa de paro",
-       "modo": "nivel",
-       "puntos": [
-        [
-         "2024-11",
-         4.2
-        ],
-        [
-         "2024-12",
-         4.1
-        ],
-        [
-         "2025-01",
-         4.0
-        ],
-        [
-         "2025-02",
-         4.2
-        ],
-        [
-         "2025-03",
-         4.2
-        ],
-        [
-         "2025-04",
-         4.2
-        ],
-        [
-         "2025-05",
-         4.3
-        ],
-        [
-         "2025-06",
-         4.1
-        ],
-        [
-         "2025-07",
-         4.3
-        ],
-        [
-         "2025-08",
-         4.3
-        ],
-        [
-         "2025-09",
-         4.4
-        ],
-        [
-         "2025-11",
-         4.5
-        ],
-        [
-         "2025-12",
-         4.4
-        ],
-        [
-         "2026-01",
-         4.3
-        ],
-        [
-         "2026-02",
-         4.4
-        ],
-        [
-         "2026-03",
-         4.3
-        ],
-        [
-         "2026-04",
-         4.3
-        ],
-        [
-         "2026-05",
-         4.3
-        ],
-        [
-         "2026-06",
-         4.2
-        ],
-        [
-         "2026-07",
-         4.1
-        ],
-        [
-         "2026-08",
-         4.1
-        ],
-        [
-         "2026-09",
-         4.2
-        ],
-        [
-         "2026-10",
-         4.1
-        ],
-        [
-         "2026-11",
-         4.0
-        ]
-       ],
-       "url": "https://fred.stlouisfed.org/series/UNRATE"
-      }
-     ],
-     "principal": true,
-     "fecha": "2026-12-04",
-     "hora_madrid": "14:30",
-     "anterior": "2026-11-06"
-    },
     {
      "id": "ipc",
      "nombre": "IPC (inflación)",
@@ -7441,6 +7220,225 @@
      "anterior": "2026-11-25"
     },
     {
+     "id": "empleo",
+     "nombre": "Informe de empleo",
+     "fuente": "BLS",
+     "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+     "ultimo": "−6 mil empleos · paro 4,0% (nov-26)",
+     "graficos": [
+      {
+       "id": "PAYEMS",
+       "nombre": "Empleos creados (miles)",
+       "modo": "dif",
+       "puntos": [
+        [
+         "2024-12",
+         237
+        ],
+        [
+         "2025-01",
+         -48
+        ],
+        [
+         "2025-02",
+         42
+        ],
+        [
+         "2025-03",
+         67
+        ],
+        [
+         "2025-04",
+         108
+        ],
+        [
+         "2025-05",
+         13
+        ],
+        [
+         "2025-06",
+         -20
+        ],
+        [
+         "2025-07",
+         64
+        ],
+        [
+         "2025-08",
+         -70
+        ],
+        [
+         "2025-09",
+         76
+        ],
+        [
+         "2025-10",
+         -140
+        ],
+        [
+         "2025-11",
+         41
+        ],
+        [
+         "2025-12",
+         -17
+        ],
+        [
+         "2026-01",
+         160
+        ],
+        [
+         "2026-02",
+         -156
+        ],
+        [
+         "2026-03",
+         214
+        ],
+        [
+         "2026-04",
+         148
+        ],
+        [
+         "2026-05",
+         63
+        ],
+        [
+         "2026-06",
+         31
+        ],
+        [
+         "2026-07",
+         -10
+        ],
+        [
+         "2026-08",
+         186
+        ],
+        [
+         "2026-09",
+         3
+        ],
+        [
+         "2026-10",
+         144
+        ],
+        [
+         "2026-11",
+         -6
+        ]
+       ],
+       "url": "https://fred.stlouisfed.org/series/PAYEMS"
+      },
+      {
+       "id": "UNRATE",
+       "nombre": "Tasa de paro",
+       "modo": "nivel",
+       "puntos": [
+        [
+         "2024-11",
+         4.2
+        ],
+        [
+         "2024-12",
+         4.1
+        ],
+        [
+         "2025-01",
+         4.0
+        ],
+        [
+         "2025-02",
+         4.2
+        ],
+        [
+         "2025-03",
+         4.2
+        ],
+        [
+         "2025-04",
+         4.2
+        ],
+        [
+         "2025-05",
+         4.3
+        ],
+        [
+         "2025-06",
+         4.1
+        ],
+        [
+         "2025-07",
+         4.3
+        ],
+        [
+         "2025-08",
+         4.3
+        ],
+        [
+         "2025-09",
+         4.4
+        ],
+        [
+         "2025-11",
+         4.5
+        ],
+        [
+         "2025-12",
+         4.4
+        ],
+        [
+         "2026-01",
+         4.3
+        ],
+        [
+         "2026-02",
+         4.4
+        ],
+        [
+         "2026-03",
+         4.3
+        ],
+        [
+         "2026-04",
+         4.3
+        ],
+        [
+         "2026-05",
+         4.3
+        ],
+        [
+         "2026-06",
+         4.2
+        ],
+        [
+         "2026-07",
+         4.1
+        ],
+        [
+         "2026-08",
+         4.1
+        ],
+        [
+         "2026-09",
+         4.2
+        ],
+        [
+         "2026-10",
+         4.1
+        ],
+        [
+         "2026-11",
+         4.0
+        ]
+       ],
+       "url": "https://fred.stlouisfed.org/series/UNRATE"
+      }
+     ],
+     "principal": true,
+     "anterior": "2026-12-04"
+    },
+    {
      "id": "jolts",
      "nombre": "Ofertas de empleo (JOLTS)",
      "fuente": "BLS",
@@ -7672,6 +7670,10 @@
    [
     "2026-12-03",
     0.8
+   ],
+   [
+    "2026-12-04",
+    0.91
    ]
   ]
  }
