@@ -2,11 +2,11 @@
  "_nota": "Supuestos y textos propios. Creado automáticamente en el alta: el punto de partida del DCF sale de las cifras reales de la SEC; revísalo y completa tesis, negocio, MOAT, directiva y riesgos.",
  "esquema": 1,
  "meta": {
-  "sector": "Semiconductores",
+  "sector": "Semiconductores: conectividad y chips a medida para centros de datos",
   "hq": "Wilmington, Delaware (sede social); dirección operativa en Santa Clara, California",
   "founded": "1995 (Sehat Sutardja, Weili Dai y Pantas Sutardja)",
   "employees": "7.480 (31-ene-2026)",
-  "asOf": "3-dic-2026",
+  "asOf": "5-dic-2026",
   "fav": false,
   "autogenerado": "2026-12-01",
   "nextEarnings": "4-mar-2027 (estimada, tras el cierre)",
@@ -14,7 +14,7 @@
  },
  "overview": {
   "thesis": "Marvell diseña los chips que conectan los centros de datos de IA (DSP ópticos, switches Ethernet) y aceleradores a medida para los grandes de la nube, y prevé crecer más de un 80% en FY28. La compra en acciones de Lumentum (láseres y óptica) puede convertirla en el proveedor más completo de conexiones ópticas para IA, a cambio de diluir un tercio al accionista, integrar fábricas propias y superar la aprobación de los reguladores; el riesgo de fondo es la concentración en cuatro hiperescaladores y en su gasto en IA.",
-  "summary": "",
+  "summary": "Marvell vende semiconductores para mover, guardar y procesar datos. El 84% de sus ventas (3T27) va a centros de datos: DSP ópticos PAM4 y coherentes que van dentro de los transceptores de 800G y 1,6T (negocio heredado de Inphi), switches Ethernet Teralynx, chips de almacenamiento y aceleradores de IA diseñados a medida para hiperescaladores (XPU y chips auxiliares «XPU-attach»). El 16% restante es «Comunicaciones y otros»: redes de empresa, operadores, consumo e industria; vendió su negocio de Ethernet para automoción el 14-ago-2025.\nEn el 3T27 (cierre 31-oct-2026) ingresó 3.155 M$ (+52%), con centros de datos +75%. Guía del 4T27: 3.900 M$ ±5% (+76%) y, para el FY28, más de 22.000 M$ (+80%), por encima de los 20.000 M$ que dio en su día del inversor del 6-oct.\nEn 2026 compró Celestial AI (óptica para conectar chips dentro del rack, 3.500 M$) y XConn (switches PCIe/CXL), NVIDIA invirtió 2.000 M$ en preferentes convertibles y Google recibió un warrant de hasta 59 M de acciones ligado a un acuerdo de chips a medida. El 2-nov-2026 acordó comprar Lumentum en acciones (4,5 acciones de Marvell por cada una de Lumentum; sus accionistas tendrían ~33% del grupo) y quiere cerrarla a finales de 2027.",
   "keyFacts": [
    {
     "k": "Ingresos 3T27",
@@ -100,40 +100,64 @@
   ],
   "customerTypes": [
    {
-    "n": "Cliente tipo",
-    "d": ""
+    "n": "Hiperescaladores de EE. UU.",
+    "d": "Compran aceleradores a medida (XPU) y chips auxiliares en programas plurianuales con los cuatro grandes; además, el 85–90% de los transceptores con DSP de Marvell acaba en sus centros de datos.",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001835632/000110465926133817/tm2630233d7_425.htm",
+    "f": "dic-2026",
+    "fu": "Llamada 3T27 · 425 en la SEC"
+   },
+   {
+    "n": "Distribuidores y fabricantes de módulos ópticos",
+    "d": "Compran DSP, drivers y TIA para montar transceptores de 800G y 1,6T; su mayor distribuidor pesó el 46% de los ingresos en el 3T27 (38% un año antes).",
+    "u": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+    "f": "dic-2026",
+    "fu": "10-Q 3T27 · Clientes"
+   },
+   {
+    "n": "Equipos de red de empresa y operadores",
+    "d": "Routers, switches y puntos de acceso de campus, firewalls, banda ancha, transporte óptico y radio (RAN): son «Comunicaciones y otros», 505 M$ en el 3T27 (−9%).",
+    "u": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+    "f": "dic-2026",
+    "fu": "Nota 3T27 · Mercados finales"
+   },
+   {
+    "n": "Consumo, industria y defensa",
+    "d": "Pasarelas de banda ancha, consolas, almacenamiento doméstico, impresoras, Ethernet industrial, videovigilancia y soluciones para el Gobierno y el ejército de EE. UU.",
+    "u": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+    "f": "dic-2026",
+    "fu": "Nota 3T27 · Mercados finales"
    }
   ],
   "quality": [
    {
     "n": "Márgenes",
     "s": 3,
-    "note": ""
+    "note": "Bruto 52,8% y operativo 20,4% GAAP en el 3T27 (ajustado 58,4% y 37,5%); los aceleradores a medida tienen menos margen que los DSP"
    },
    {
     "n": "Retorno sobre capital",
-    "s": 3,
-    "note": ""
+    "s": 2,
+    "note": "Beneficio de 12 meses de 1.432 M$ sobre 19.065 M$ de patrimonio (~7,5%); el fondo de comercio (13.979 M$) es casi la mitad del activo"
    },
    {
     "n": "Conversión en caja",
     "s": 3,
-    "note": ""
+    "note": "FCF de 1.815 M$ en 12 meses (17,2% de las ventas), por encima del beneficio, pero con remuneración en acciones del 9,3% de las ventas y ~1.000 M$ de pagos anticipados a proveedores en el FY27"
    },
    {
     "n": "Recurrencia de ingresos",
     "s": 3,
-    "note": ""
+    "note": "Diseños plurianuales con hiperescaladores, pero se cobra por pedido y los programas a medida pueden cambiar de una generación a otra"
    },
    {
     "n": "Diversificación",
-    "s": 3,
-    "note": ""
+    "s": 2,
+    "note": "84% en centros de datos; un distribuidor pesa el 46% y un cliente directo el 22%"
    },
    {
     "n": "Balance",
-    "s": 3,
-    "note": ""
+    "s": 4,
+    "note": "Caja de 3.922 M$ y deuda de 4.965 M$ sin vencimientos hasta el FY29; deuda neta/EBITDA de 0,25 veces según la compañía"
    }
   ],
   "phase": 1,
@@ -194,27 +218,42 @@
    {
     "n": "Efecto red",
     "s": 2,
-    "note": ""
+    "note": "Apuesta por estándares abiertos (Ethernet, SAI/SONiC) en vez de un ecosistema propio; ha cerrado su línea de switches UALink para centrarse en Ethernet",
+    "u": "https://www.marvell.com/company/newsroom/marvell-announces-102-4-tbps-ai-cloud-data-center-switch.html",
+    "f": "jun-2026",
+    "fu": "marvell.com · Teralynx T100 (SAI/SONiC)"
    },
    {
     "n": "Costes de cambio",
-    "s": 2,
-    "note": ""
+    "s": 4,
+    "note": "Los aceleradores a medida se co-diseñan con cada hiperescalador durante años, con su propiedad intelectual de conexión, memoria y empaquetado",
+    "u": "https://www.marvell.com/products/custom-ai-accelerators.html",
+    "f": "dic-2026",
+    "fu": "marvell.com · Aceleradores de IA a medida"
    },
    {
     "n": "Activos intangibles",
-    "s": 2,
-    "note": ""
+    "s": 4,
+    "note": "Más de 10.000 patentes concedidas o solicitadas; DSP en 3 nm (Ara 1,6T), SerDes de 224G y conexión entre chiplets en 2 nm",
+    "u": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+    "f": "mar-2026",
+    "fu": "10-K FY2026 · Item 1"
    },
    {
     "n": "Ventaja de costes",
     "s": 2,
-    "note": ""
+    "note": "No fabrica: depende de fundiciones y socios en Asia con capacidad muy ajustada. Con Lumentum espera más de 1.000 M$ de ahorros anuales al integrar componentes ópticos",
+    "u": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133394/tm2630233d5_425.htm",
+    "f": "dic-2026",
+    "fu": "425 · Presentación Marvell–Lumentum"
    },
    {
     "n": "Escala eficiente",
-    "s": 2,
-    "note": ""
+    "s": 3,
+    "note": "Familia completa de DSP ópticos de 50G a 1,6T y coherentes de 400G a 800G; pocos rivales pueden cubrir todas las velocidades y distancias",
+    "u": "https://www.marvell.com/solutions/data-center/optical-dsp.html",
+    "f": "dic-2026",
+    "fu": "marvell.com · DSP ópticos"
    }
   ],
   "comps": [
@@ -251,16 +290,82 @@
   ]
  },
  "growth": {
-  "score": 3,
+  "score": 5,
   "scoreNote": "Crecimiento excepcional y en aceleración: +52% en el 3T27, ~+49% en el FY27 (8.312 M$ en nueve meses más 3.900 M$ guiados) y más de 22.000 M$ en el FY28, cifra que ha subido dos veces en tres meses (18.000 → 20.000 → más de 22.000 M$). Todo depende del gasto en IA de cuatro hiperescaladores y de que haya capacidad de fabricación: la dirección dice que la oferta sigue muy ajustada.",
   "tam": "La compañía cifra en ~550.000 M$ el mercado conjunto con Lumentum, con ~60.000 M$ adicionales hacia 2030. Por sí sola se marca ~80.000 M$ de ingresos en el FY31 (30.000 M$ a medida, ~37.000 M$ de interconexión y 10.000 M$ de switches y almacenamiento), frente a 10.531 M$ en los últimos 12 meses.",
   "guidance": "4T27 (hasta 30-ene-2027): ingresos de 3.900 M$ ±5% (+76%), centros de datos casi +30% trimestral y más del doble anual, comunicaciones plano; margen bruto GAAP 55,3–56,3% (ajustado 59–60%); BPA GAAP 0,89 ± 0,09 $ y ajustado 1,47 ± 0,09 $. FY28: más de 22.000 M$ (+80%), frente a 20.000 M$ en el día del inversor (6-oct) y 18.000 M$ en la llamada anterior; BPA ajustado cerca de 9 $ y margen operativo ajustado hacia el 44–46% a final de año. Objetivos a largo plazo: ~80.000 M$ y BPA ajustado de más de 30 $ en el FY31 por sí sola; más de 35 $ con Lumentum.",
   "drivers": [
    {
-    "n": "Motor de crecimiento",
+    "n": "Interconexión óptica «scale-out» (DSP PAM4)",
+    "impact": 5,
+    "h": "FY27–FY28",
+    "st": "en marcha",
+    "k": "Se duplica en FY27 y otra vez en FY28",
+    "peso": "su mayor negocio",
+    "d": "DSP, drivers y TIA para transceptores de 800G y 1,6T que conectan servidores de IA; el 1,6T entra en producción de alto volumen.",
+    "ev": "Crecimiento de centros de datos y mezcla 1,6T.",
+    "r": "Capacidad de fabricación muy ajustada y óptica lineal sin DSP (LPO) en algunos enlaces.",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001835632/000110465926133817/tm2630233d7_425.htm"
+   },
+   {
+    "n": "Silicio a medida (XPU y XPU-attach)",
+    "impact": 5,
+    "h": "FY28–FY29",
+    "st": "en marcha",
+    "k": "+20% FY27; más del doble FY28; >12.000 M$ FY29",
+    "peso": "objetivo 30.000 M$ en FY31",
+    "d": "Aceleradores y chips auxiliares co-diseñados con los cuatro hiperescaladores de EE. UU.; un nuevo programa de XPU con un cliente de primer nivel empieza a crecer en el 2S FY28. Google tiene un warrant ligado a un acuerdo de chips a medida.",
+    "ev": "Rampa del nuevo XPU y anuncios de diseños.",
+    "r": "Los clientes pueden internalizar o repartir el diseño; el warrant de Google resta ingresos.",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001835632/000110465926133817/tm2630233d7_425.htm"
+   },
+   {
+    "n": "Óptica «scale-up» (Celestial AI, NPO/CPO)",
+    "impact": 4,
+    "h": "FY28–FY29",
+    "st": "por empezar",
+    "k": "~0 hoy → >1.000 M$ anualizados a final de FY28",
+    "peso": "«varios miles de M$» en FY29",
+    "d": "Photonic Fabric de Celestial AI (comprada en feb-2026 por 3.500 M$) y óptica integrada junto al chip para unir aceleradores dentro del rack. Va por delante del plan inicial (500 M$ anualizados en el 4T FY28).",
+    "ev": "Primeros ingresos en el 2S FY28.",
+    "r": "Tecnología nueva; el pago contingente de Celestial depende de hitos de ingresos hasta el FY29.",
+    "u": "https://www.marvell.com/company/newsroom/marvell-completes-acquisition-of-celestial-ai.html"
+   },
+   {
+    "n": "Switches Ethernet (Teralynx)",
     "impact": 3,
-    "h": "",
-    "d": ""
+    "h": "FY28",
+    "st": "en marcha",
+    "k": "51,2T se duplica en FY27 y FY28; >1.000 M$ en FY28",
+    "peso": "",
+    "d": "Teralynx 51,2T en rampa y T100 de 102,4 Tb/s (3 nm, muestras desde jun-2026) con rampa importante en el FY28. Abandona los switches UALink y redirige el equipo a Ethernet «scale-up», con ingresos posibles desde 2027.",
+    "ev": "Rampa del T100.",
+    "r": "Broadcom compite con más escala en switches Ethernet.",
+    "u": "https://www.marvell.com/company/newsroom/marvell-announces-102-4-tbps-ai-cloud-data-center-switch.html"
+   },
+   {
+    "n": "Óptica coherente «scale-across» (ZR/ZR+)",
+    "impact": 3,
+    "h": "FY27–FY28",
+    "st": "en marcha",
+    "k": "Cerca de 1.000 M$ anualizados",
+    "peso": "",
+    "d": "Módulos coherentes de 1,6T para unir centros de datos entre sí; va por delante del calendario previsto para el FY28.",
+    "ev": "Ventas de módulos COLORZ y DSP coherentes.",
+    "r": "Competencia en óptica coherente y precios de módulos.",
+    "u": "https://www.sec.gov/Archives/edgar/data/0001835632/000110465926133817/tm2630233d7_425.htm"
+   },
+   {
+    "n": "Compra de Lumentum",
+    "impact": 4,
+    "h": "FY29–FY31",
+    "st": "pendiente",
+    "k": "~11.000 M$ de sinergias de ingresos en FY31",
+    "peso": "ingresos conjuntos ~115.000 M$ en FY31 (objetivo)",
+    "d": "Láseres, transceptores, switches ópticos (OCS) y fabricación de semiconductores compuestos. Prevé más de 1.000 M$ de ahorros de costes al año desde un año tras el cierre y aumentar el BPA ajustado desde el primer año.",
+    "ev": "Aprobaciones regulatorias y cierre (objetivo: fin de 2027).",
+    "r": "Dilución de ~33%, integración de fábricas y riesgo regulatorio (tasa de ruptura de 3.200 M$).",
+    "u": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133394/tm2630233d5_425.htm"
    }
   ]
  },
@@ -298,37 +403,61 @@
   "note": "El 12-nov-2026 el consejo pasó de siete a diez miembros con tres independientes: Douglas Bettinger (CFO de Lam Research, comité de auditoría), Donna Morris (directora de personas de Walmart) y Sasan Goodarzi (CEO de Intuit). Al cerrar la compra entrarán tres consejeros de Lumentum, entre ellos su CEO, Michael Hurlston. Desde jun-2026 los directivos han hecho 16 ventas por 25,5 M$ (24,6 M$ con planes 10b5-1) y ninguna compra; en el 3T27 nadie adoptó ni canceló planes 10b5-1. La remuneración en acciones sube con fuerza: 976 M$ en 12 meses (9,3% de las ventas) frente a 591 M$ en el FY26.",
   "people": [
    {
-    "n": "CEO",
-    "role": "Consejero delegado",
+    "n": "Matt Murphy",
+    "role": "Presidente del consejo y consejero delegado",
+    "since": "2016",
+    "note": "Llegó en julio de 2016 como CEO; presidente del consejo desde junio de 2023. Ha llevado a Marvell a centros de datos con las compras de Cavium, Inphi y ahora Lumentum. Seguirá como presidente y CEO del grupo combinado."
+   },
+   {
+    "n": "Dan Durn",
+    "role": "Director financiero",
+    "since": "jun-2026",
+    "note": "Antes CFO de Adobe (2021–2026), Applied Materials, NXP y GlobalFoundries; era consejero de Marvell. Sustituye a Willem Meintjes, que asesora hasta abril de 2027."
+   },
+   {
+    "n": "Chris Koopmans",
+    "role": "Presidente y director de operaciones (COO)",
     "since": "",
-    "note": ""
+    "note": "Vende acciones cada mes con un plan 10b5-1 (10.000 acciones el 2-nov a 186,97 $)."
+   },
+   {
+    "n": "Sandeep Bharathi",
+    "role": "Presidente del grupo de centros de datos",
+    "since": "",
+    "note": "Responsable del negocio que ya es el 84% de las ventas; ahí se integraron Celestial AI y XConn."
+   },
+   {
+    "n": "Mark Casper",
+    "role": "Director jurídico y secretario",
+    "since": "",
+    "note": "Firmó los 8-K de la operación con Lumentum."
    }
   ],
   "scores": [
    {
     "n": "Alineación con el accionista",
     "s": 3,
-    "note": ""
+    "note": "Dividendo y recompras, pero ventas periódicas de directivos y remuneración en acciones al alza (9,3% de las ventas)"
    },
    {
     "n": "Asignación de capital",
     "s": 3,
-    "note": ""
+    "note": "Inphi y Celestial bien encaminadas; Lumentum en acciones diluye ~33% y la tasa de ruptura regulatoria es de 3.200 M$"
    },
    {
     "n": "Credibilidad y ejecución",
-    "s": 3,
-    "note": ""
+    "s": 4,
+    "note": "Cumple la guía (3T27 5,2 M$ sobre el punto medio) y ha subido el objetivo del FY28 dos veces"
    },
    {
     "n": "Gobierno corporativo",
-    "s": 3,
-    "note": ""
+    "s": 4,
+    "note": "Consejo ampliado con tres independientes de peso; una acción, un voto"
    },
    {
     "n": "Transparencia",
-    "s": 3,
-    "note": ""
+    "s": 4,
+    "note": "Desglose por mercado final y objetivos a largo plazo; no nombra a sus mayores clientes"
    }
   ],
   "alloc": {
@@ -447,7 +576,7 @@
   "year0": 2026,
   "g": [
    11.4,
-   10.0,
+   10,
    8.6,
    7.2,
    5.7
@@ -457,8 +586,8 @@
   "da": 3,
   "da5": 3,
   "sbc": 8.8,
-  "capex": 5.0,
-  "capex5": 5.0,
+  "capex": 5,
+  "capex5": 5,
   "nwc": 5,
   "tax": 25,
   "wacc": 9,
