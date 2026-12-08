@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-08
+
+_Aportaron lo oficial: el 8-K de Amazon (bonos convertibles de 13.000 M$), la página de re:Invent de aboutamazon.com, el 425 de Marvell con la charla de UBS y el 10-Q de Broadcom; The Motley Fool dio las transcripciones de UiPath y Argan, y Unusual Whales y TipRanks la causa de la caída de Broadcom y los precios objetivo. Ruido: los titulares de Google News sin enlace real y los de criptomonedas en precio_objetivo; Gmail solo dio la alerta de Bloomberg sobre OpenAI. Falla la página de notas de prensa financieras de Broadcom (tiempo agotado)._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 1, MarketWatch 0, Morningstar 0, CNBC 0, Reuters 0, FT 0, Investing 0, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 0, Google News 0, Seeking Alpha 0, Yahoo Finance 0, Marketaux 0, Medios (prensa, sector y agencias) 0.
+- **Fuentes con fallo** (nº de compañías): Sala de prensa 2.
+- **Compañías con señal para la revisión de internet:** APP (2 titular(es) con sentimiento muy marcado, 1 publicación(es) en la sala de prensa de la compañía); AVGO (resultados el 2026-12-09); PATH (cotización -8.5 % el 2026-12-04, 2 publicación(es) en la sala de prensa de la compañía); ORCL (cotización -9.4 % el 2026-12-04, 2 publicación(es) en la sala de prensa de la compañía, resultados el 2026-12-14); MRNA (1 publicación(es) en la sala de prensa de la compañía); BE (1 nota(s) de prensa o noticia(s) sectorial(es)); META (2 publicación(es) en la sala de prensa de la compañía).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 80 % alc. | — | 0 |
+| GOOGL | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 38 % alc. | — | 0 |
+| RDDT | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 92 % alc. | — | 0 |
+| AMZN | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 50 % alc. | — | 0 |
+| VST | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 89 % alc. | — | 0 |
+| AVGO | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 36 % alc. | — | 1 |
+| PEP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 67 % alc. | — | 0 |
+| PATH | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 69 % alc. | — | 0 |
+| ORCL | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 25 % alc. | — | 0 |
+| MRNA | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 88 % alc. | — | 0 |
+| MRVL | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 40 % alc. | — | 0 |
+| AGX | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| MLM | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 80 % alc. | — | 0 |
+| AMD | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 78 % alc. | — | 0 |
+| BE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 62 % alc. | — | 0 |
+| META | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 62 % alc. | — | 0 |
+
 ## 2026-12-04
 
 _Aportaron la SEC (nota y 10-Q del 3T27 de Argan, nota del 3T FY27 de UiPath, 425 de Marvell, formulario 3 de PepsiCo) y las salas de prensa oficiales: la nota de Vistra del 2-dic (Bryant Ranch con Diamondback y Helix) y la de Amazon del 3-dic (120 lanzamientos con Blue Origin), además de un caso de cliente de la web comercial de Vistra. Gmail solo trajo ruido (myFT y el resumen semanal de Investing, sin noticias de las compañías); Benzinga siguió sin abrir (BE), y se leyó en su lugar POWER Magazine; GuruFocus sí abrió (GOOGL). No están aún las transcripciones de las llamadas de UiPath y Argan del 3-dic._
