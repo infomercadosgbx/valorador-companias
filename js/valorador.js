@@ -345,6 +345,26 @@ function autoShort(x){ if(x==null||x==="") return "—"; if(typeof x==="number")
   if(Array.isArray(x)) return `${x.length} ${x.length===1?"elemento":"elementos"}`; if(typeof x==="object") return x.k&&x.v?`${x.k}: ${x.v}`:"(varios campos)";
   const t=String(x); return t.length>160?t.slice(0,157)+"…":t; }
 function autoRecent(c,days){ const lim=new Date(Date.now()-days*864e5).toISOString().slice(0,10); return (c.cambios_auto||[]).filter(x=>!x.deshecho&&x.fecha>=lim); }
+/* «Entendido» de los cambios automáticos: se guarda en el propio análisis (campo «visto» de cada cambio) para que valga en
+   todos los dispositivos. Sin conexión a GitHub queda solo en este navegador, como antes. */
+const autoKey=R=>R.length?R.at(-1).fecha+"|"+R.length:"";
+const autoId=x=>x.fecha+"|"+x.campo+"|"+JSON.stringify(x.despues===undefined?null:x.despues);
+function autoSeen(c){ const R=autoRecent(c,7); return !R.length||R.every(x=>x.visto)||lsGet("valorador.autovisto."+c._t)===autoKey(R); }
+async function ghPatchAnalysis(t,fn,msg){
+  const R=ghRepo(); if(!R||!ghToken()) return false; const url=`/repos/${R.o}/${R.r}/contents/analysis/${t}.json`;
+  const g=await gh(url+"?ref=main"); if(!g.ok||!g.j||!g.j.content) return false;
+  const obj=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(g.j.content.replace(/\s/g,"")),ch=>ch.charCodeAt(0))));
+  if(!fn(obj)) return true;
+  const bytes=new TextEncoder().encode(JSON.stringify(obj,null,1)+"\n"); let bin=""; for(let i=0;i<bytes.length;i+=8192) bin+=String.fromCharCode.apply(null,bytes.subarray(i,i+8192));
+  const r=await gh(url,{method:"PUT",body:JSON.stringify({message:msg,content:btoa(bin),branch:"main",sha:g.j.sha})}); return r.ok;
+}
+function markAuto(c,ids,hoy){ [c.cambios_auto,c._base&&c._base.cambios_auto].forEach(L=>(L||[]).forEach(x=>{ if(ids.has(autoId(x))&&!x.visto) x.visto=hoy; })); }
+async function autoMarkSeen(c){
+  const R=autoRecent(c,7).filter(x=>!x.visto); if(!R.length||!ghToken()) return false;
+  const ids=new Set(R.map(autoId)), hoy=new Date().toISOString().slice(0,10);
+  const ok=await ghPatchAnalysis(c._t,o=>{ let n=0; (o.cambios_auto||[]).forEach(x=>{ if(ids.has(autoId(x))&&!x.visto){ x.visto=hoy; n++; } }); return n>0; },`Cambios automáticos de ${c._t} revisados`);
+  if(ok) markAuto(c,ids,hoy); return ok;
+}
 function autoRow(x,i){ const desh=x.deshecho;
   return `<li class="wrow"><span class="lvl ${desh?"info":"ok"}" style="${desh?"":"background:var(--okbg,#e7f6ec);color:var(--ok,#1e7a3c)"}">${desh?"Deshecho":"Aplicado"}</span><div class="wtxt"><span><b>${esc(propLabel(x.campo))}</b> · ${esc(fecha(x.fecha))}${x.motivo?` · ${esc(x.motivo)}`:""}</span>
     <span class="wexp">Antes: ${esc(autoShort(x.antes))} → Ahora: ${esc(autoShort(x.despues))}</span>
@@ -365,8 +385,8 @@ function renderStale(){
   const PR=cur._prop; if(PR&&lsGet("valorador.propvista."+cur._t)!==PR.creada+"|"+(PR.informe_accn||"")+(PR.alcance?"|"+PR.alcance:"")){
     el.innerHTML=`<span>📝 <b>Propuesta de actualización</b> de ${esc(cur.meta.name)}: ${esc(PR.motivo||"")} · ${PR.cambios.length} ${PR.cambios.length===1?"cambio":"cambios"} · preparada el ${esc(fecha(PR.creada))}.</span><span class="note">Revísala: tú eliges qué cambios aplicar. No se toca nada hasta que los guardes.</span><span><button type="button" class="btn-acc" id="btnProp">Revisar la propuesta</button></span>`;
     el.hidden=false; return; }
-  { const R=autoRecent(cur,7), key=R.length?R.at(-1).fecha+"|"+R.length:"";
-    if(R.length&&lsGet("valorador.autovisto."+cur._t)!==key){
+  { const R=autoRecent(cur,7);
+    if(!autoSeen(cur)){
       el.innerHTML=`<span>🤖 <b>${R.length} ${R.length===1?"cambio aplicado":"cambios aplicados"} automáticamente</b> en ${esc(cur.meta.name)} (último el ${esc(fecha(R.at(-1).fecha))}): ${R.slice(-4).map(x=>esc(propLabel(x.campo))).join(", ")}${R.length>4?"…":""}.</span><span class="note">Hechos verificados contra su fuente. Puedes deshacer cualquiera en Fuentes.</span><span><button type="button" class="btn-acc" id="btnAutoVer">Ver el registro</button> <button type="button" id="btnAutoOk">Entendido</button></span>`;
       el.hidden=false; return; } }
   if(cur.meta&&cur.meta.autogenerado&&!cur.meta.asOf){ el.innerHTML=`<span>✨ <b>Compañía recién añadida</b> (${esc(fecha(cur.meta.autogenerado))}). Las cifras, segmentos y previsiones ya son automáticos, y el DCF arranca con los datos reales de los últimos 12 meses.</span><span class="note">Falta tu criterio: pulsa «Editar» para escribir la tesis, el negocio, el MOAT, la directiva, los riesgos y el veredicto, revisa los supuestos y rellena «Análisis a».</span>`; el.hidden=false; return; }
@@ -4464,7 +4484,7 @@ document.addEventListener("click",e=>{
   if(e.target.closest("[data-ajcopy]")){ const c=store.companies[($("ajCo")||{}).value]; if(!c) return; const t=JSON.stringify(exportAnalysis(c),null,1);
     if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(()=>toast("JSON copiado"),()=>toast("No se pudo copiar")); else toast("Este navegador no permite copiar"); return; }
   if(e.target.closest("#btnProp")){ propModal(); return; }
-  if(e.target.closest("#btnAutoOk")||e.target.closest("#btnAutoVer")){ const R=autoRecent(cur,7); if(R.length) lsSet("valorador.autovisto."+cur._t,R.at(-1).fecha+"|"+R.length);
+  if(e.target.closest("#btnAutoOk")||e.target.closest("#btnAutoVer")){ const R=autoRecent(cur,7); if(R.length) lsSet("valorador.autovisto."+cur._t,autoKey(R)); autoMarkSeen(cur).catch(()=>{});
     if(e.target.closest("#btnAutoVer")){ lsSet("valorador.autolist","1"); goTab("sources"); setTimeout(()=>{const a=$("autoCard"); if(a) a.scrollIntoView({behavior:"smooth"});},60); } else renderStale(); return; }
   const au=e.target.closest("[data-autoundo]"); if(au){ autoUndo(+au.dataset.autoundo); return; }
   if(e.target.closest("#btnPropApply")){ propApply(); return; }
@@ -4696,6 +4716,8 @@ async function boot(){
   renderHeader(); renderTabs(); applyHash(); syncUrl(true);
   { const nt=Object.keys(draftNotes); if(nt.length){ const gone=nt.filter(t=>draftNotes[t]!=="partial");
     toast(gone.length?`Borrador${gone.length>1?"es":""} de ${gone.join(", ")} retirado${gone.length>1?"s":""}: ya está publicado lo más reciente.`:`Borrador de ${nt.join(", ")} actualizado con la versión publicada.`); } }
+  if(ghToken()) (async()=>{ for(const [t,c] of Object.entries(store.companies)){ const R=autoRecent(c,7);
+    if(R.length&&R.some(x=>!x.visto)&&lsGet("valorador.autovisto."+t)===autoKey(R)){ try{ await autoMarkSeen(c); }catch(e){} } } })();
   mkLoad().finally(liveStart); calrLoad();
 }
 boot();
