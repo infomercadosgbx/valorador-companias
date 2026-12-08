@@ -7,8 +7,8 @@
   "hq": "Mountain View, California",
   "founded": "1998",
   "employees": "204.757",
-  "asOf": "1-dic-2026",
-  "repasoFondo": "1-dic-2026"
+  "asOf": "8-dic-2026",
+  "repasoFondo": "8-dic-2026"
  },
  "overview": {
   "thesis": "Gran negocio en plena fase de inversión: Cloud se duplica (+103%), pero el capex se come el flujo de caja (51.355 M$ de capex frente a 42.290 M$ de caja operativa en el 3T26) y la Búsqueda crece menos (+12%). La clave es que la IA rentabilice esa inversión sin canibalizar los anuncios.",
@@ -2274,6 +2274,34 @@
    },
    "verificacion": "10-Q 3T26 citado existe (lecturas/GOOGL/sec_10q_0001652044-26-000084.txt); 1-dic-2026 es hoy.",
    "motivo": "Repaso semanal a fondo (nube e IA)"
+  },
+  {
+   "fecha": "2026-12-08",
+   "campo": "meta.asOf",
+   "antes": "1-dic-2026",
+   "despues": "8-dic-2026",
+   "porque": "Repaso semanal a fondo con la lista de comprobación completa.",
+   "fuente": {
+    "t": "10-Q 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+    "d": "29-oct-2026"
+   },
+   "verificacion": "Fecha de revisión; la fuente es el 10-Q 3T26 real (copia en lecturas/GOOGL/sec_10q_0001652044-26-000084.txt).",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
+  },
+  {
+   "fecha": "2026-12-08",
+   "campo": "meta.repasoFondo",
+   "antes": "1-dic-2026",
+   "despues": "8-dic-2026",
+   "porque": "Repaso semanal a fondo de hoy.",
+   "fuente": {
+    "t": "10-Q 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+    "d": "29-oct-2026"
+   },
+   "verificacion": "Fecha del repaso; la fuente es el 10-Q 3T26 real (copia en lecturas/GOOGL).",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
   }
  ]
 }

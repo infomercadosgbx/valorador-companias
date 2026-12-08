@@ -6,10 +6,10 @@
   "hq": "Palo Alto, California",
   "founded": "1961 (como división de HP; Broadcom actual desde 2016)",
   "employees": "33.000",
-  "asOf": "1-dic-2026",
+  "asOf": "8-dic-2026",
   "nextEarnings": "9-dic-2026",
   "fav": false,
-  "repasoFondo": "1-dic-2026"
+  "repasoFondo": "8-dic-2026"
  },
  "overview": {
   "thesis": "Diseña los chips de IA a medida de Google, Anthropic, OpenAI y Meta y las redes que los conectan, y prevé duplicar cada año sus ventas de IA (~115.000 M$ en FY27 y ~230.000 M$ en FY28). El riesgo principal: sus mayores clientes futuros, Anthropic y OpenAI, dependen de seguir financiándose.",
@@ -248,7 +248,10 @@
    {
     "n": "Ventaja de costes",
     "s": 4,
-    "note": "Escala de compra y prioridad en la fabricación de TSMC"
+    "note": "Escala de compra: ~95% de sus obleas las fabrica TSMC y su volumen es una parte relevante de la capacidad de TSMC",
+    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+    "f": "sep-2026",
+    "fu": "10-Q 3T FY26 · Factores de riesgo"
    },
    {
     "n": "Escala eficiente",
@@ -596,7 +599,8 @@
    "Reparto de la TPU 8i de 2027 entre Broadcom y MediaTek (informe de Kuo, sin confirmar)",
    "Anthropic como cotizada: primeros resultados y financiación de sus ~5 GW de 2027",
    "Propuestas del nuevo Congreso sobre centros de datos y energía",
-   "Suministro de láseres, sustratos y HBM"
+   "Suministro de láseres, sustratos y HBM",
+   "Ingresos de OpenAI: según el WSJ (3-dic), ~50.000 M$ anualizados a final de noviembre, planos en dos meses y ~20% por debajo de su objetivo interno (OpenAI no da cifras)"
   ]
  },
  "notes": "Revisión del 6-nov-2026: sin nuevas presentaciones a la SEC desde el 8-K del 27-oct (ya recogido). Escenarios de 25/50/25 a 30/50/20 por el riesgo regulatorio tras las elecciones del 3-nov y las dudas sobre la salida a bolsa de Anthropic; valor ponderado de ~431 $ a ~411 $. Supuestos del DCF (1-nov-2026): crecimiento de ingresos del 58% en FY27, en línea con el objetivo de IA de ~115.000 M$, y del 40% en FY28, por debajo del ~+70% que implicaría el objetivo de ~230.000 M$. Antes: 55% y 25%. Precio de mercado: Finnhub.",
@@ -2966,6 +2970,148 @@
    },
    "verificacion": "10-Q 3T FY26 citado existe (lecturas/AVGO/sec_10q_0001730168-26-000080.txt); 1-dic-2026 es hoy.",
    "motivo": "Repaso semanal a fondo (nube e IA)"
+  },
+  {
+   "fecha": "2026-12-08",
+   "campo": "meta.asOf",
+   "antes": "1-dic-2026",
+   "despues": "8-dic-2026",
+   "porque": "Repaso semanal a fondo con la lista de comprobación completa.",
+   "fuente": {
+    "t": "10-Q 3T FY26",
+    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+    "d": "10-sep-2026"
+   },
+   "verificacion": "Fecha de revisión; 10-Q 3T FY26 real (lecturas/AVGO/sec_10q_0001730168-26-000080.txt).",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
+  },
+  {
+   "fecha": "2026-12-08",
+   "campo": "meta.repasoFondo",
+   "antes": "1-dic-2026",
+   "despues": "8-dic-2026",
+   "porque": "Repaso semanal a fondo de hoy.",
+   "fuente": {
+    "t": "10-Q 3T FY26",
+    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+    "d": "10-sep-2026"
+   },
+   "verificacion": "Fecha del repaso; 10-Q 3T FY26 real.",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
+  },
+  {
+   "fecha": "2026-12-08",
+   "campo": "moat.sources",
+   "antes": [
+    {
+     "n": "Efecto red",
+     "s": 2,
+     "note": "Ethernet abierto: más clientes refuerzan el estándar",
+     "u": "https://www.broadcom.com/company/news/product-releases/optical-scale-up-consortium-established-to-create-an-open-specification-for-ai-infrastructure",
+     "f": "mar-2026",
+     "fu": "broadcom.com · Consorcio óptico abierto"
+    },
+    {
+     "n": "Costes de cambio",
+     "s": 5,
+     "note": "Diseños a medida de varios años; VMware dentro de los centros de datos",
+     "u": "https://www.broadcom.com/company/news/product-releases/64236",
+     "f": "abr-2026",
+     "fu": "broadcom.com · Acuerdo ampliado con Meta (MTIA)"
+    },
+    {
+     "n": "Activos intangibles",
+     "s": 5,
+     "note": "Propiedad intelectual en conexiones de alta velocidad, redes y empaquetado",
+     "u": "https://www.broadcom.com/company/news/articles/optics/scaling-ai-infrastructure-with-integrated-optics",
+     "f": "oct-2026",
+     "fu": "broadcom.com · Óptica integrada (Tomahawk 6)"
+    },
+    {
+     "n": "Ventaja de costes",
+     "s": 4,
+     "note": "Escala de compra y prioridad en la fabricación de TSMC"
+    },
+    {
+     "n": "Escala eficiente",
+     "s": 4,
+     "note": "Pocos rivales pueden diseñar XPUs: Marvell, MediaTek, Alchip"
+    }
+   ],
+   "despues": [
+    {
+     "n": "Efecto red",
+     "s": 2,
+     "note": "Ethernet abierto: más clientes refuerzan el estándar",
+     "u": "https://www.broadcom.com/company/news/product-releases/optical-scale-up-consortium-established-to-create-an-open-specification-for-ai-infrastructure",
+     "f": "mar-2026",
+     "fu": "broadcom.com · Consorcio óptico abierto"
+    },
+    {
+     "n": "Costes de cambio",
+     "s": 5,
+     "note": "Diseños a medida de varios años; VMware dentro de los centros de datos",
+     "u": "https://www.broadcom.com/company/news/product-releases/64236",
+     "f": "abr-2026",
+     "fu": "broadcom.com · Acuerdo ampliado con Meta (MTIA)"
+    },
+    {
+     "n": "Activos intangibles",
+     "s": 5,
+     "note": "Propiedad intelectual en conexiones de alta velocidad, redes y empaquetado",
+     "u": "https://www.broadcom.com/company/news/articles/optics/scaling-ai-infrastructure-with-integrated-optics",
+     "f": "oct-2026",
+     "fu": "broadcom.com · Óptica integrada (Tomahawk 6)"
+    },
+    {
+     "n": "Ventaja de costes",
+     "s": 4,
+     "note": "Escala de compra: ~95% de sus obleas las fabrica TSMC y su volumen es una parte relevante de la capacidad de TSMC",
+     "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+     "f": "sep-2026",
+     "fu": "10-Q 3T FY26 · Factores de riesgo"
+    },
+    {
+     "n": "Escala eficiente",
+     "s": 4,
+     "note": "Pocos rivales pueden diseñar XPUs: Marvell, MediaTek, Alchip"
+    }
+   ],
+   "porque": "La fuente «Ventaja de costes» decía «prioridad en TSMC», que el 10-Q no respalda (avisa de que TSMC podría priorizar a otros); se reescribe con el dato oficial y gana enlace. Puntuación sin cambios.",
+   "fuente": {
+    "t": "10-Q 3T FY26 (factores de riesgo)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+    "d": "10-sep-2026"
+   },
+   "verificacion": "Solo cambia «Ventaja de costes»: el 10-Q (factores de riesgo) dice que ~95% de las obleas de sus fabricantes externos las hizo TSMC y que su demanda es «a meaningful portion of TSMC's total production capacity»; el u respalda el texto; puntuación sin cambios. Matiz: el 10-Q habla de las obleas de sus fabricantes externos, no de todas.",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
+  },
+  {
+   "fecha": "2026-12-08",
+   "campo": "verdict.watch",
+   "antes": [
+    "Resultados del 9-dic: guía del 1T FY27, objetivo de IA en FY27 y cualquier comentario sobre los pedidos de TPU de Google",
+    "Reparto de la TPU 8i de 2027 entre Broadcom y MediaTek (informe de Kuo, sin confirmar)",
+    "Anthropic como cotizada: primeros resultados y financiación de sus ~5 GW de 2027",
+    "Propuestas del nuevo Congreso sobre centros de datos y energía",
+    "Suministro de láseres, sustratos y HBM"
+   ],
+   "despues": [
+    "Resultados del 9-dic: guía del 1T FY27, objetivo de IA en FY27 y cualquier comentario sobre los pedidos de TPU de Google",
+    "Reparto de la TPU 8i de 2027 entre Broadcom y MediaTek (informe de Kuo, sin confirmar)",
+    "Anthropic como cotizada: primeros resultados y financiación de sus ~5 GW de 2027",
+    "Propuestas del nuevo Congreso sobre centros de datos y energía",
+    "Suministro de láseres, sustratos y HBM",
+    "Ingresos de OpenAI: según el WSJ (3-dic), ~50.000 M$ anualizados a final de noviembre, planos en dos meses y ~20% por debajo de su objetivo interno (OpenAI no da cifras)"
+   ],
+   "porque": "Nuevo dato de prensa sobre los ingresos de OpenAI, cliente de chips a medida, que movió la acción un −7,8%.",
+   "fuente": {
+    "t": "Unusual Whales: Broadcom cae por el informe sobre OpenAI",
+    "u": "https://unusualwhales.com/news/broadcom-stock-falls-openai-revenue-report-2026-12-04",
+    "d": "4-dic-2026"
+   },
+   "verificacion": "Unusual Whales (4-dic): informe del WSJ del jueves 3-dic, ~50.000 M$ anualizados a final de noviembre, «roughly flat from two months earlier», «nearly 20% below its internal goal», OpenAI no confirma cifras; no cita el precio de Broadcom.",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
   }
  ]
 }
