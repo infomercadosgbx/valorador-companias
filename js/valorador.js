@@ -471,6 +471,16 @@ function propApply(){
   cur._propApplied=true; lsSet("valorador.propvista."+cur._t,PR.creada+"|"+(PR.informe_accn||"")+(PR.alcance?"|"+PR.alcance:"")); closeModal();
   if(n){ save(); renderHeader(); renderTab(); toast(`${n} ${n===1?"cambio aplicado":"cambios aplicados"} como borrador. Revísalos y pulsa «Guardar en GitHub».`); } else renderDraft();
 }
+/* Una propuesta solo se enseña con los cambios que aún no están en la versión publicada.
+   Si ya está todo publicado (aprobada en otro dispositivo o aplicada por el robot), desaparece en todos los dispositivos
+   y, si la web está conectada a GitHub, se borra el archivo de propuestas/. */
+function propPending(co,an,d,man,prop){
+  if(!prop||!Array.isArray(prop.cambios)||!prop.cambios.length) return null;
+  let pub; try{ pub=buildCompany(co,an,d,man,true); }catch(e){ return prop; }
+  const pend=prop.cambios.filter(c=>!sameV(getPath(pub,c.campo),c.valor));
+  if(!pend.length){ const t=co.ticker.toUpperCase(); if(ghToken()) propDeleteRemote(t).catch(()=>{}); return null; }
+  return pend.length===prop.cambios.length?prop:Object.assign({},prop,{cambios:pend});
+}
 async function propDeleteRemote(t){
   const R=ghRepo(); if(!R||!ghToken()) return false; const url=`/repos/${R.o}/${R.r}/contents/propuestas/${t}.json`;
   const g=await gh(url+"?ref=main"); if(!g.ok) return g.status===404;
@@ -4672,7 +4682,7 @@ async function boot(){
     COS_ALL=cos.companies.slice(); ARCHIVADAS=cos.companies.filter(co=>co.archivada);
     const rows=await Promise.all(cos.companies.filter(co=>!co.archivada).map(async co=>{ const t=co.ticker.toUpperCase();
       const [an,d,man,prop]=await Promise.all([getJSON(`analysis/${t}.json`).catch(()=>null),getJSON(`data/${t}.json`).catch(()=>null),getJSON(`manual/${t}.json`).catch(()=>null),getJSON(`propuestas/${t}.json`).catch(()=>null)]);
-      const c=buildCompany(co,an,d,man); c._prop=prop&&Array.isArray(prop.cambios)&&prop.cambios.length?prop:null; return [t,c]; }));
+      const c=buildCompany(co,an,d,man); c._prop=propPending(co,an,d,man,prop); return [t,c]; }));
     rows.forEach(([t,c])=>{store.companies[t]=c;});
   }catch(e){
     console.error(e);
