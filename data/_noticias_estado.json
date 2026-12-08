@@ -6,7 +6,7 @@
    "url": "https://www.nextplatform.com/feed/",
    "tipo": "sectorial",
    "ok": true,
-   "titulares": 85,
+   "titulares": 84,
    "error": null
   },
   "dcd": {
@@ -38,7 +38,7 @@
    "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFtRWQ==",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 21,
+   "titulares": 55,
    "error": null
   },
   "prnewswire": {
@@ -62,7 +62,7 @@
    "url": "https://www.world-nuclear-news.org/rss",
    "tipo": "sectorial",
    "ok": true,
-   "titulares": 50,
+   "titulares": 51,
    "error": null
   },
   "ciodive": {
@@ -197,16 +197,16 @@
    "medio": "Sala de prensa de Vistra",
    "url": "https://vistracorp.com/feed/",
    "tipo": "nota_prensa",
-   "ok": true,
-   "titulares": 10,
-   "error": null
+   "ok": false,
+   "titulares": 0,
+   "error": "https://vistracorp.com/feed/: URLError: <urlopen error [Errno 111] Connection refused>"
   },
   "sala:AVGO": {
    "medio": "Sala de prensa de Broadcom",
    "url": "https://news.google.com/rss/search?q=site%3Abroadcom.com%2Fcompany%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 6,
+   "titulares": 5,
    "error": null
   },
   "sala:PEP": {
@@ -230,7 +230,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Aoracle.com%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 2,
+   "titulares": 4,
    "error": null
   },
   "sala:MRNA": {
@@ -238,7 +238,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Amodernatx.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 20,
+   "titulares": 14,
    "error": null
   },
   "cnbc_mercados": {
@@ -309,9 +309,9 @@
    "medio": "MarketWatch",
    "url": "https://feeds.marketwatch.com/marketwatch/bulletins",
    "tipo": "prensa",
-   "ok": true,
-   "titulares": 10,
-   "error": null
+   "ok": false,
+   "titulares": 0,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
   },
   "expansion_mercados": {
    "medio": "Expansión",
@@ -334,7 +334,7 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada",
    "tipo": "prensa",
    "ok": true,
-   "titulares": 87,
+   "titulares": 85,
    "error": null
   },
   "constructiondive": {
@@ -398,7 +398,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Anewsroom.amd.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 3,
+   "titulares": 5,
    "error": null
   },
   "sala:BE": {
@@ -425,5 +425,5 @@
   "Marketaux"
  ],
  "puente_google": null,
- "generado": "2026-12-05T04:28:45+00:00"
+ "generado": "2026-12-08T08:21:50+00:00"
 }

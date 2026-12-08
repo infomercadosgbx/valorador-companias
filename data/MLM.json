@@ -11748,7 +11748,7 @@
    "n_ventas": 0,
    "ventas_con_plan": 0,
    "compradores": [],
-   "desde": "2026-06-05"
+   "desde": "2026-06-08"
   },
   "operaciones": [
    {
@@ -12473,11 +12473,11 @@
  "precio": {
   "minimo_52s": 464.92,
   "maximo_52s": 710.97,
-  "beta": 0.97545344,
-  "valor": 555.99,
-  "cierre_anterior": 561.14,
+  "beta": 0.9716492,
+  "valor": 538.68,
+  "cierre_anterior": 555.99,
   "moneda": "USD",
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-07",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
@@ -12574,6 +12574,19 @@
  },
  "presentaciones_sec": [],
  "noticias": [
+  {
+   "titular": "Martin Marietta Materials Inc (MLM) Shares Fall 3.1% -- What GF Score of 89 Tells Investors",
+   "url": "https://www.gurufocus.com/news/9243206/martin-marietta-materials-inc-mlm-shares-fall-31-what-gf-score-of-89-tells-investors",
+   "fecha": "2026-12-07",
+   "resumen": "Martin Marietta Materials Inc (MLM) shares fell 3.1% to $538.68, extending a weak year in which the stock is down 13.0% year to date and 1",
+   "medio": "gurufocus.com",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": -0.402,
+    "etiqueta": "Bajista"
+   }
+  },
   {
    "titular": "Martin Marietta (MLM) Up 6.3% Since Last Earnings Report: Can It Continue?",
    "medio": "Yahoo Finance",
@@ -12776,6 +12789,16 @@
    "url_finnhub": "https://finnhub.io/api/news?id=4251db71d36e6c9e69e7d11540be1c8d51ba36317e98ec2745713611e61db004"
   },
   {
+   "titular": "AECOM Q4 Earnings Ahead: What Should Investors Expect?",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/aecom-q4-earnings-ahead-investors-154800006.html",
+   "fecha": "2026-11-13",
+   "resumen": "ACM heads into Q4 earnings with EPS projected to rise 16.9% despite lower sales, as infrastructure demand, AI investments and a growing backlog shape results.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=fccec08da6070ea85164c89ddfcdbabb32262f98065d8b412cd1f221196b2a64"
+  },
+  {
    "titular": "Martin Marietta Declares Quarterly Cash Dividend",
    "url": "https://www.manilatimes.net/2026/11/13/tmt-newswire/globenewswire/martin-marietta-declares-quarterly-cash-dividend/2469095",
    "fecha": "2026-11-12",
@@ -12854,27 +12877,14 @@
    "medio": "MarketWatch",
    "tipo": "prensa",
    "via": "Google News"
-  },
-  {
-   "titular": "Martin Marietta Materials Inc. stock underperforms Friday when compared to competitors",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ3QxWFdJMTlnbFNtZ3hpQXY3RXRHckJVTWhJT0F4amM5WXFRcmJpX1YzdlEtTXhJSm9mOTY1RzI3cWg4d1VNaHJyaXdzN3JnUDJpUlRKRHJRRFNvcGRxelJFenlvQTVaTVVKNGpkTENFamdDeE91RVY2QVJCZGtleExRbUxhNEhvNllVV2hFaGxsYnQ0MEtFYnVNZm9PZjJrYzJtMVBHMXlQcFVucUpCVy1nV0RyU3ZDNjdtTmJEb255dUlqektLQkhKYlVFQ3p6OXl2Y216NmJCTTl3YXc?oc=5",
-   "fecha": "2026-11-06",
-   "resumen": "",
-   "medio": "MarketWatch",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Martin Marietta Materials Inc. stock underperforms Thursday when compared to competitors",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdzU2eHVaZk16enNsTFhRdkpqc3JuTVJ4a0JGcEtta1FNZmEtcWNmeWY0YTRxRjlSV2dTVVlFOXBwUVFJQ1JWWEtndXhmdVBWOFhxOE9DZ0JNMmNub2dSSmlSTzJrVE1GV3pDOHMzQ0FVaVlYVmNUTlBMMFZaOEltQ3o1eWFadXJfamo3ZmdrUTdHTUFId0lqbE5BVWhvbm9QMG0wMVBaSEhNV3BuN3d5eW9pMjAyY0lValExUHhwbFlYZU5NYU9uZVRXdkttSGdvM1FaSTVxNmFKeFF2RFIxMg?oc=5",
-   "fecha": "2026-11-05",
-   "resumen": "",
-   "medio": "MarketWatch",
-   "tipo": "prensa",
-   "via": "Google News"
   }
  ],
- "noticias_sentimiento": null,
+ "noticias_sentimiento": {
+  "puntuacion": 0.182,
+  "etiqueta": "Algo alcista",
+  "noticias": 3,
+  "fuente": "Alpha Vantage / Marketaux (puntuación media de las noticias del último mes)"
+ },
  "redes": {
   "stocktwits": {
    "fuente": "StockTwits (API pública)",
@@ -12883,10 +12893,10 @@
    "alcistas": 4,
    "bajistas": 1,
    "pct_alcista": 80,
-   "seguidores": 1532,
+   "seguidores": 1533,
    "desde": "2026-10-01",
-   "hasta": "2026-11-30",
-   "fecha": "2026-12-05"
+   "hasta": "2026-12-07",
+   "fecha": "2026-12-08"
   }
  },
  "noticias_fuentes": {
@@ -12902,11 +12912,11 @@
   "proveedores": {
    "Finnhub": {
     "ok": true,
-    "titulares": 33
+    "titulares": 25
    },
    "Google News": {
     "ok": true,
-    "titulares": 41
+    "titulares": 36
    },
    "Seeking Alpha": {
     "ok": true,
@@ -12918,7 +12928,7 @@
    },
    "Marketaux": {
     "ok": true,
-    "titulares": 2
+    "titulares": 3
    },
    "RSS de medios": {
     "ok": true,
@@ -12937,10 +12947,6 @@
  },
  "historico_precio": {
   "serie": [
-   [
-    "2021-09-02",
-    379.43
-   ],
    [
     "2021-09-03",
     374.48
@@ -18216,18 +18222,22 @@
    [
     "2026-12-04",
     555.99
+   ],
+   [
+    "2026-12-07",
+    538.68
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-07",
   "ajuste": "splits"
  },
- "generado": "2026-12-05T04:27:13+00:00",
+ "generado": "2026-12-08T08:19:55+00:00",
  "peers": {
   "fuente_lista": "Finnhub (misma industria)",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-08",
   "propia": {
    "ingresos": 7212000000,
    "crecimiento": 19.62,
@@ -18245,13 +18255,13 @@
    "informe": "10-Q",
    "informe_fecha": "2026-11-04",
    "url": "https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/0001193125-26-447418-index.htm",
-   "precio": 555.99,
-   "capitalizacion": 39541166475.15,
-   "ev": 52224166475.15,
-   "per": 17.2,
-   "precio_ventas": 5.48,
-   "ev_ebitda": 25.04,
-   "rentabilidad_fcf": 2.21,
+   "precio": 538.68,
+   "capitalizacion": 38310105499.799995,
+   "ev": 50993105499.799995,
+   "per": 16.66,
+   "precio_ventas": 5.31,
+   "ev_ebitda": 24.45,
+   "rentabilidad_fcf": 2.28,
    "deuda_neta_ebitda": 6.08,
    "ticker": "MLM",
    "nombre": "Martin Marietta Materials",
@@ -18262,7 +18272,7 @@
     "ticker": "VMC",
     "nombre": "Vulcan Materials CO",
     "cik": "0001396009",
-    "calculado": "2026-12-01",
+    "calculado": "2026-12-08",
     "soportada": true,
     "version": 3,
     "logo": "logos/VMC.png",
@@ -18285,20 +18295,20 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-29",
     "url": "https://www.sec.gov/Archives/edgar/data/1396009/000162828026068102/0001628280-26-068102-index.htm",
-    "precio": 292.15,
-    "capitalizacion": 37495822887.299995,
-    "ev": 42069822887.299995,
-    "per": 33.99,
-    "precio_ventas": 4.68,
-    "ev_ebitda": 17.99,
-    "rentabilidad_fcf": 2.08,
+    "precio": 280.97,
+    "capitalizacion": 36060932249.340004,
+    "ev": 40634932249.340004,
+    "per": 32.69,
+    "precio_ventas": 4.5,
+    "ev_ebitda": 17.38,
+    "rentabilidad_fcf": 2.17,
     "deuda_neta_ebitda": 1.96
    },
    {
     "ticker": "AMRZ",
     "nombre": "Amrize",
     "cik": "0002035989",
-    "calculado": "2026-12-01",
+    "calculado": "2026-12-08",
     "soportada": true,
     "version": 3,
     "logo": "logos/AMRZ.png",
@@ -18321,20 +18331,20 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-29",
     "url": "https://www.sec.gov/Archives/edgar/data/2035989/000203598926000090/0002035989-26-000090-index.htm",
-    "precio": 43.87,
-    "capitalizacion": 23356010542.52,
-    "ev": 28905010542.52,
-    "per": 18.65,
-    "precio_ventas": 1.9,
-    "ev_ebitda": 10.58,
-    "rentabilidad_fcf": 4.61,
+    "precio": 42.91,
+    "capitalizacion": 22844914802.359997,
+    "ev": 28393914802.359997,
+    "per": 18.25,
+    "precio_ventas": 1.86,
+    "ev_ebitda": 10.4,
+    "rentabilidad_fcf": 4.71,
     "deuda_neta_ebitda": 2.03
    },
    {
     "ticker": "EXP",
     "nombre": "Eagle Materials",
     "cik": "0000918646",
-    "calculado": "2026-12-01",
+    "calculado": "2026-12-08",
     "soportada": true,
     "version": 3,
     "logo": "logos/EXP.png",
@@ -18357,20 +18367,20 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-04",
     "url": "https://www.sec.gov/Archives/edgar/data/918646/000119312526447386/0001193125-26-447386-index.htm",
-    "precio": 187.72,
-    "capitalizacion": 5706436079.76,
-    "ev": 7219208079.76,
-    "per": 15.15,
-    "precio_ventas": 2.44,
-    "ev_ebitda": 10.34,
-    "rentabilidad_fcf": 2.72,
+    "precio": 184.18,
+    "capitalizacion": 5598824830.440001,
+    "ev": 7111596830.440001,
+    "per": 14.86,
+    "precio_ventas": 2.39,
+    "ev_ebitda": 10.19,
+    "rentabilidad_fcf": 2.78,
     "deuda_neta_ebitda": 2.17
    },
    {
     "ticker": "USLM",
     "nombre": "United States Lime & Minerals",
     "cik": "0000082020",
-    "calculado": "2026-12-01",
+    "calculado": "2026-12-08",
     "soportada": true,
     "version": 3,
     "logo": "logos/USLM.png",
@@ -18393,20 +18403,20 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-30",
     "url": "https://www.sec.gov/Archives/edgar/data/82020/000110465926120712/0001104659-26-120712-index.htm",
-    "precio": 115.08,
-    "capitalizacion": 3301452671.16,
-    "ev": 2862204671.16,
-    "per": 24.7,
-    "precio_ventas": 8.66,
-    "ev_ebitda": 15.61,
-    "rentabilidad_fcf": 2.99,
+    "precio": 113.23,
+    "capitalizacion": 3248379266.21,
+    "ev": 2809131266.21,
+    "per": 24.3,
+    "precio_ventas": 8.52,
+    "ev_ebitda": 15.32,
+    "rentabilidad_fcf": 3.04,
     "deuda_neta_ebitda": -2.4
    },
    {
     "ticker": "KNF",
     "nombre": "Knife River",
     "cik": "0001955520",
-    "calculado": "2026-12-01",
+    "calculado": "2026-12-08",
     "soportada": true,
     "version": 3,
     "logo": "logos/KNF.png",
@@ -18429,20 +18439,20 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-03",
     "url": "https://www.sec.gov/Archives/edgar/data/1955520/000162828026069576/0001628280-26-069576-index.htm",
-    "precio": 53.5,
-    "capitalizacion": 3036842970.0,
-    "ev": 4472065970.0,
-    "per": 22.56,
-    "precio_ventas": 0.9,
-    "ev_ebitda": 9.13,
-    "rentabilidad_fcf": -0.31,
+    "precio": 51.98,
+    "capitalizacion": 2950562571.6,
+    "ev": 4385785571.6,
+    "per": 21.92,
+    "precio_ventas": 0.87,
+    "ev_ebitda": 8.96,
+    "rentabilidad_fcf": -0.32,
     "deuda_neta_ebitda": 2.93
    },
    {
     "ticker": "RMIX",
     "nombre": "Suncrete",
     "cik": "0002094433",
-    "calculado": "2026-12-01",
+    "calculado": "2026-12-08",
     "soportada": true,
     "version": 3,
     "logo": "logos/RMIX.png",
@@ -18465,9 +18475,9 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-16",
     "url": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526462161/0001193125-26-462161-index.htm",
-    "precio": 6.94,
-    "capitalizacion": 504512058.28000003,
-    "ev": 714622058.28,
+    "precio": 6.89,
+    "capitalizacion": 500877245.17999995,
+    "ev": 710987245.18,
     "per": null,
     "precio_ventas": null,
     "ev_ebitda": null,
