@@ -166,22 +166,53 @@ function exportAnalysis(c){
   return o;
 }
 function favSet(){try{return JSON.parse(lsGet("valorador.favs")||"null");}catch(e){return null;}}
-function buildCompany(co,an,d,man,noDraft){
+function buildCompany0(co,an,d,man){
   const t=co.ticker.toUpperCase();
   const c=clone(an||TEMPLATE); fillMissing(c,clone(TEMPLATE));
   /* acciones, caja y deuda que el análisis no fija siguen al dato de la SEC (no a la plantilla) */
   MODEL_SEC.forEach(([k])=>{ if(!(an&&an.v&&fin(an.v[k]))) delete c.v[k]; });
   c._base=an?clone(an):null; c._draft=false;
-  const dr=noDraft?null:lsGet(DRAFT(t)); if(dr){try{const dj=JSON.parse(dr); ANALYSIS_KEYS.forEach(k=>{ if(dj[k]!==undefined) c[k]=dj[k]; }); c._draft=true;}catch(e){}}
   c.meta=Object.assign({},c.meta,{name:co.nombre,ticker:co.ticker,ccy:"USD",brand:{color:co.color,mono:co.monograma}});
   const fs=favSet(); if(fs) c.meta.fav=fs.includes(t);
   c._co=co; c._data=d; c._manual=man; c._t=t;
   applyData(c);
   return c;
 }
+/* Borradores: se guardan como {v2, base, an}: «base» es la versión publicada sobre la que se empezó a editar.
+   Al abrir la web solo se reaplican los campos que TÚ cambiaste respecto a esa base, encima de la versión publicada de hoy:
+   - si lo publicado ya tiene ese valor (aprobado en otro dispositivo o por el robot), el cambio se da por publicado;
+   - si lo publicado cambió ese campo después, manda lo publicado (es más reciente);
+   - si no queda nada pendiente, el borrador se borra solo.
+   Los borradores antiguos (copia completa sin base) no se pueden distinguir de lo ya publicado: se retiran y se guarda una copia de seguridad. */
+const pGet=(o,p)=>{ for(const k of p.split(".")){ if(o==null) return undefined; o=o[k]; } return o; };
+function pSet(o,p,v){ const ks=p.split("."); for(let i=0;i<ks.length-1;i++){ if(o[ks[i]]==null||typeof o[ks[i]]!=="object") o[ks[i]]={}; o=o[ks[i]]; } if(v===undefined) delete o[ks.at(-1)]; else o[ks.at(-1)]=clone(v); }
+const blankV=x=>x==null||x===""||(Array.isArray(x)&&!x.length);
+const sameV=(a,b)=>(blankV(a)&&blankV(b))||(typeof a==="number"&&typeof b==="number"&&Math.abs(a-b)<1e-9)||JSON.stringify(a)===JSON.stringify(b);
+function diffObj(a,b,cap=1e9){ const out=[];
+  const walk=(a,b,p)=>{ if(out.length>cap) return;
+    if(Array.isArray(a)||Array.isArray(b)){ if(!sameV(a||[],b||[])) out.push({p,a,b}); return; }
+    if(a&&typeof a==="object"&&b&&typeof b==="object"){ new Set([...Object.keys(a),...Object.keys(b)]).forEach(k=>walk(a[k],b[k],p?p+"."+k:k)); return; }
+    if(sameV(a,b)) return; out.push({p,a,b}); };
+  walk(a,b,""); return out.filter(d=>!/^(_nota|esquema)$/.test(d.p)); }
+const draftNotes={};
+function buildCompany(co,an,d,man,noDraft){
+  const c=buildCompany0(co,an,d,man); if(noDraft) return c;
+  const t=c._t, dr=lsGet(DRAFT(t)); if(!dr) return c;
+  let dj; try{ dj=JSON.parse(dr); }catch(e){ lsSet(DRAFT(t),null); return c; }
+  if(!dj||!dj.v2||!dj.base||!dj.an){ lsSet(DRAFT(t)+".antiguo",dr); lsSet(DRAFT(t),null); draftNotes[t]="legacy"; return c; }
+  const pub=exportAnalysis(c), merged=clone(pub); let kept=0, done=0, older=0;
+  diffObj(dj.base,dj.an).forEach(x=>{ const pv=pGet(pub,x.p);
+    if(sameV(pv,x.b)) done++; else if(sameV(pv,x.a)){ pSet(merged,x.p,x.b); kept++; } else older++; });
+  if(!kept){ lsSet(DRAFT(t),null); if(done||older) draftNotes[t]="published"; return c; }
+  const c2=buildCompany0(co,merged,d,man); c2._base=an?clone(an):null; c2._draft=true; c2._draftBase=pub;
+  lsSet(DRAFT(t),JSON.stringify({v2:1,ts:Date.now(),base:pub,an:exportAnalysis(c2)}));
+  if(done||older) draftNotes[t]="partial";
+  return c2;
+}
 function saveFavs(){lsSet("valorador.favs",JSON.stringify(Object.entries(store.companies).filter(([k,c])=>c.meta.fav).map(([k])=>k)));}
 let saveT; function save(){ if(!cur) return; cur._draft=true; clearTimeout(saveT); saveT=setTimeout(()=>{
-  const ok=lsSet(DRAFT(cur._t),JSON.stringify(exportAnalysis(cur)));
+  if(!cur._draftBase){ try{ cur._draftBase=exportAnalysis(buildCompany(cur._co,cur._base,cur._data,cur._manual,true)); }catch(e){} }
+  const ok=lsSet(DRAFT(cur._t),JSON.stringify({v2:1,ts:Date.now(),base:cur._draftBase,an:exportAnalysis(cur)}));
   const el=$("savedMsg"); if(el) el.textContent=ok?"Borrador guardado en este navegador":"Este navegador no permite guardar: descarga el JSON para no perder cambios";
   renderDraft();},350);}
 
@@ -274,13 +305,7 @@ function draftLabel(p){ if(DLAB[p]) return DLAB[p]; if(typeof PLAB!=="undefined"
   return p.replace(/\./g," › "); }
 function draftDiff(c,cap=40){
   let base; try{ base=exportAnalysis(buildCompany(c._co,c._base,c._data,c._manual,true)); }catch(e){ return null; }
-  const now=exportAnalysis(c), out=[], empty=x=>x==null||x===""||(Array.isArray(x)&&!x.length);
-  const walk=(a,b,p)=>{ if(out.length>cap) return;
-    if(Array.isArray(a)||Array.isArray(b)){ if(JSON.stringify(a||[])!==JSON.stringify(b||[])&&!(empty(a)&&empty(b))) out.push({p,a,b}); return; }
-    if(a&&typeof a==="object"&&b&&typeof b==="object"&&Array.isArray(a)===Array.isArray(b)){ new Set([...Object.keys(a),...Object.keys(b)]).forEach(k=>walk(a[k],b[k],p?p+"."+k:k)); return; }
-    if(empty(a)&&empty(b)) return; if(typeof a==="number"&&typeof b==="number"&&Math.abs(a-b)<1e-9) return; if(JSON.stringify(a)===JSON.stringify(b)) return;
-    out.push({p,a,b}); };
-  walk(base,now,""); return out.filter(d=>!/^(_nota|esquema)$/.test(d.p));
+  return diffObj(base,exportAnalysis(c),cap);
 }
 function parseEsDate(t){ t=String(t||""); let m=/(\d{4})-(\d{2})-(\d{2})/.exec(t); if(m) return `${m[1]}-${m[2]}-${m[3]}`;
   m=/(\d{1,2})[\s\-\/]+([a-záéíóú]{3,})[a-z]*[\s\-\/]+(\d{2,4})/i.exec(t); if(!m) return null;
@@ -563,7 +588,7 @@ async function ghSave(){
     const msg=`Análisis: ${cur._t} desde la web (${dif.length} ${dif.length===1?"cambio":"cambios"})`;
     const r=await gh(url,{method:"PUT",body:JSON.stringify({message:msg,content:b64,branch:"main",...(g.ok&&g.j&&g.j.sha?{sha:g.j.sha}:{})})});
     if(!r.ok) throw new Error(ghErr(r.status,r.j));
-    lsSet(DRAFT(cur._t),null); cur._base=clone(obj); cur._draft=false;
+    lsSet(DRAFT(cur._t),null); cur._base=clone(obj); cur._draft=false; cur._draftBase=null;
     if(cur._propApplied&&cur._prop){ try{ await propDeleteRemote(cur._t); }catch(e){} cur._prop=null; cur._propApplied=false; }
     renderHeader(); renderDraft();
     toast("Guardado en GitHub. La web publicada se actualiza en 1–2 minutos.");
@@ -4659,6 +4684,8 @@ async function boot(){
   store.current=store.companies[saved]?saved:(keys.find(k=>store.companies[k].meta.fav)||keys[0]);
   cur=store.companies[store.current];
   renderHeader(); renderTabs(); applyHash(); syncUrl(true);
+  { const nt=Object.keys(draftNotes); if(nt.length){ const gone=nt.filter(t=>draftNotes[t]!=="partial");
+    toast(gone.length?`Borrador${gone.length>1?"es":""} de ${gone.join(", ")} retirado${gone.length>1?"s":""}: ya está publicado lo más reciente.`:`Borrador de ${nt.join(", ")} actualizado con la versión publicada.`); } }
   mkLoad().finally(liveStart); calrLoad();
 }
 boot();
