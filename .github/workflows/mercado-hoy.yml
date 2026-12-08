@@ -34,11 +34,19 @@ jobs:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
           TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
         run: python -m fetcher.mercado_hoy
+      - name: Calendario de resultados
+        # Unas 7 consultas de Finnhub (una por semana); si falla, se queda el calendario anterior.
+        continue-on-error: true
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
+        run: python -m fetcher.calendario_resultados
       - name: Commit si algo cambió
         run: |
           git config user.name "valorador-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/_mercado_hoy.json
+          git add data/_calendario_resultados.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
           git commit -m "mercado: $(date -u +%Y-%m-%d)"
           git pull --rebase --quiet

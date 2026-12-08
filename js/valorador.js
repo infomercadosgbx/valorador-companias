@@ -812,7 +812,7 @@ function homeHead(t,p){ return `<div class="tabhead"><div><div class="eyebrow">V
    Contenido de un tercero, solo se muestra: no entra en /data ni se mezcla con las cifras oficiales.
    Plegado por defecto y cargado al abrirlo; la web recuerda si lo dejaste abierto y qué índice. */
 const MAPA_FUENTES=[["SPX500","S&P 500"],["NASDAQ100","Nasdaq 100"],["DJDJI","Dow Jones"],["AllUSA","Todo EE. UU."]];
-const MAPA={abierto:lsGet("valorador.mapa.abierto")==="1",fuente:lsGet("valorador.mapa.fuente")||"SPX500",tema:null};
+const MAPA={abierto:lsGet("valorador.mapa.abierto")==="1",fuente:lsGet("valorador.mapa.fuente")||"SPX500",tema:null,hora:0};
 if(!MAPA_FUENTES.some(f=>f[0]===MAPA.fuente)) MAPA.fuente="SPX500";
 function mapaOscuro(){ const t=document.documentElement.getAttribute("data-theme"); return t?t==="dark":!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches); }
 function mapaHtml(){
@@ -820,7 +820,8 @@ function mapaHtml(){
     <button type="button" class="mkmaph" data-mapa="toggle" aria-expanded="${MAPA.abierto}" aria-controls="mkmapBody"><span class="mkchev" aria-hidden="true">▸</span><span><b>Mapa del mercado</b><span class="note"> Sectores y compañías por capitalización, en color la variación del día</span></span></button>
     <div id="mkmapBody"${MAPA.abierto?"":" hidden"}>
       <div class="mkmapbar"><div class="seg" role="group" aria-label="Índice del mapa">${MAPA_FUENTES.map(([k,l])=>`<button type="button" data-mapafuente="${k}" aria-pressed="${MAPA.fuente===k}">${l}</button>`).join("")}</div>
-        <a class="mkgo" href="https://finviz.com/map?t=sec_all" target="_blank" rel="noopener noreferrer">Ver en Finviz ↗</a></div>
+        <span class="mkmapact"><span class="note" id="mkmapHora" aria-live="polite">${mapaHoraTxt()}</span><button type="button" class="mkref" data-mapa="actualizar" title="Volver a cargar el mapa con los datos de ahora (con el mercado de EE. UU. abierto se recarga solo cada 5 minutos)">↻ Actualizar</button>
+        <a class="mkgo" href="https://finviz.com/map?t=sec_all" target="_blank" rel="noopener noreferrer">Ver en Finviz ↗</a></span></div>
       <div class="mkmapbox" id="mkmapBox"></div>
       <p class="note mkmapsrc">Mapa de <a href="https://www.tradingview.com/" target="_blank" rel="noopener noreferrer">TradingView</a> (widget gratuito, no son datos oficiales; puede ir con unos minutos de retraso). Tamaño: capitalización. Color: variación del día. Pasa el ratón por encima para ver cada compañía y usa la rueda para acercar.</p>
     </div>
@@ -830,7 +831,8 @@ function mapaCargar(forzar){
   const box=$("mkmapBox"); if(!box) return;
   const tema=mapaOscuro()?"dark":"light";
   if(!forzar&&box.dataset.fuente===MAPA.fuente&&box.dataset.tema===tema&&box.firstChild) return;
-  box.dataset.fuente=MAPA.fuente; box.dataset.tema=tema;
+  box.dataset.fuente=MAPA.fuente; box.dataset.tema=tema; MAPA.hora=Date.now();
+  const hh=$("mkmapHora"); if(hh) hh.textContent=mapaHoraTxt();
   box.innerHTML=`<div class="tradingview-widget-container" style="height:100%;width:100%"><div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div></div><p class="note mkmapload">Cargando el mapa…</p>`;
   const sc=document.createElement("script");
   sc.src="https://s3.tradingview.com/external-embedding/embed-widget-stock-heatmap.js"; sc.async=true;
@@ -841,11 +843,75 @@ function mapaCargar(forzar){
   box.querySelector(".tradingview-widget-container").appendChild(sc);
   setTimeout(()=>{ const l=box.querySelector(".mkmapload"); if(l&&box.querySelector("iframe")) l.remove(); },6000);
 }
+function mapaHoraTxt(){ return MAPA.hora?"Cargado a las "+new Date(MAPA.hora).toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"}):""; }
+/* Sesión de EE. UU. (9:30–16:00 de Nueva York, lunes a viernes; los festivos no se distinguen: el mapa no cambia y recargarlo no cuesta nada). */
+function mercadoAbierto(d){ try{ const p=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(d||new Date()).map(x=>[x.type,x.value]));
+  if(p.weekday==="Sat"||p.weekday==="Sun") return false; const m=(+p.hour%24)*60+(+p.minute); return m>=570&&m<965; }catch(e){ return false; } }
+function mapaActualizar(){ const b=document.querySelector("[data-mapa=actualizar]"); if(b){ b.disabled=true; setTimeout(()=>{ b.disabled=false; },3000); } mapaCargar(true); }
+setInterval(()=>{ if(MAPA.abierto&&$("mkmapBox")&&!document.hidden&&mercadoAbierto()&&(!MAPA.hora||Date.now()-MAPA.hora>=5*60*1000)) mapaCargar(true); },60*1000);
 function mapaToggle(){
   MAPA.abierto=!MAPA.abierto; lsSet("valorador.mapa.abierto",MAPA.abierto?"1":"0");
   const b=$("mkmapBody"), h=document.querySelector("[data-mapa=toggle]"); if(!b) return;
   b.hidden=!MAPA.abierto; if(h) h.setAttribute("aria-expanded",MAPA.abierto); if(MAPA.abierto) mapaCargar();
 }
+/* ================= CALENDARIO DE RESULTADOS (encima del mapa) =================
+   data/_calendario_resultados.json lo escribe el Action «Mercado hoy» (Finnhub; respaldo Alpha Vantage).
+   No son datos oficiales: en tus compañías manda la fecha del análisis (anuncio de la propia compañía). */
+const CALR={d:null,err:null,cargado:false,sem:0,filtro:lsGet("valorador.calr.filtro")||"grandes",abiertos:{}};
+const CALR_FILTROS=[["mias","Mis compañías"],["grandes","Grandes"],["todas","Todas"]];
+const CALR_GRANDE=1e9, CALR_MAX=8;
+const CALR_DIAS=["Lunes","Martes","Miércoles","Jueves","Viernes"], CALR_MES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+const isoLocal=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+/* El fin de semana, «esta semana» es la siguiente: es la que interesa. */
+function calrLunes(off){ const d=new Date(); d.setHours(12,0,0,0); const w=d.getDay(); d.setDate(d.getDate()-((w+6)%7)+(w===0||w===6?7:0)+7*(off||0)); return d; }
+async function calrLoad(){
+  try{ CALR.d=await getJSON("data/_calendario_resultados.json"); CALR.err=null; }
+  catch(e){ CALR.err=/HTTP 404/.test(e.message)?"El calendario aún no se ha generado: llegará con la próxima pasada del Action «Mercado hoy».":"No se ha podido leer el calendario."; }
+  CALR.cargado=true; calrPintar(); }
+function calrPintar(){ const w=$("calrWrap"); if(w) w.innerHTML=calrHtml(); }
+function calrUsd(v){ return !fin(v)?"–":v>=1e9?nf(v/1e9,1)+" mil M$":nf(v/1e6,0)+" M$"; }
+function calrChip(e){
+  const c=e.mia&&store.companies[e.t], conf=e.estado==="confirmada", hecho=fin(e.bpa_real)||fin(e.ing_real);
+  const bpa=fin(e.bpa_real)&&fin(e.bpa_est)?(e.bpa_real>=e.bpa_est?"up":"dn"):"";
+  const tip=[c?c.meta.name+" ("+e.t+")":e.t+(e.nombre?" · "+e.nombre:""),
+    e.trimestre&&e.anio?`${e.trimestre}T ${e.anio}`:"",
+    fin(e.ing_est)?"Ingresos estimados: "+calrUsd(e.ing_est):"", fin(e.bpa_est)?"BPA estimado: "+nf(e.bpa_est,2)+" $":"",
+    fin(e.ing_real)?"Ingresos publicados: "+calrUsd(e.ing_real):"", fin(e.bpa_real)?"BPA publicado: "+nf(e.bpa_real,2)+" $":"",
+    conf?"Fecha confirmada por la compañía":e.origen==="análisis"?"Fecha de tu análisis (sin confirmar)":"Fecha estimada por "+((CALR.d&&CALR.d.fuente)||"el proveedor").split(" ·")[0]].filter(Boolean).join("\n");
+  const marca=`${hecho?`<i class="calrok ${bpa}" aria-label="publicado">✓</i>`:""}${conf?`<i class="calrconf" aria-label="confirmada">●</i>`:""}`;
+  if(c) return `<button type="button" class="calrchip mia" data-wopen="${esc(e.t)}" title="${esc(tip)}" style="--cb:${brandOf(c).color}">${monoHtml(c,"xs")}<b>${esc(e.t)}</b>${marca}</button>`;
+  return `<span class="calrchip${e.mia?" mia":""}" title="${esc(tip)}"><b>${esc(e.t)}</b>${marca}</span>`; }
+function calrGrupo(lbl,ico,ev,dia){
+  if(!ev.length) return "";
+  const todo=CALR.abiertos[dia], ver=todo?ev:ev.slice(0,CALR_MAX), mas=ev.length-ver.length;
+  return `<div class="calrg"><div class="calrgh"><span aria-hidden="true">${ico}</span> ${lbl}</div><div class="calrchips">${ver.map(calrChip).join("")}${mas>0?`<button type="button" class="calrmas" data-calr="dia:${dia}">+${mas} más</button>`:todo&&ev.length>CALR_MAX?`<button type="button" class="calrmas" data-calr="dia:${dia}">Ver menos</button>`:""}</div></div>`; }
+function calrHtml(){
+  const head=(extra)=>`<div class="calrh"><div><b>Resultados de la semana</b><span class="note"> Quién presenta cada día · en color, tus compañías</span></div>${extra||""}</div>`;
+  if(!CALR.cargado) return `<section class="card calr">${head()}<p class="note">Cargando el calendario…</p></section>`;
+  if(!CALR.d) return `<section class="card calr">${head()}<p class="note">${esc(CALR.err||"Sin datos.")}</p></section>`;
+  const D=CALR.d, ini=calrLunes(CALR.sem), fin5=new Date(ini); fin5.setDate(ini.getDate()+4);
+  const minOff=D.desde?Math.round((new Date(D.desde+"T12:00:00")-calrLunes(0))/6048e5):-1, maxOff=D.hasta?Math.round((new Date(D.hasta+"T12:00:00")-calrLunes(0))/6048e5):4;
+  const resp=!!D.respaldo, filtro=resp&&CALR.filtro==="grandes"?"todas":CALR.filtro;
+  const pasa=e=>filtro==="mias"?e.mia:filtro==="grandes"?(e.mia||(e.ing_est||0)>=CALR_GRANDE):true;
+  const hoy=isoLocal(new Date());
+  const rango=`${ini.getDate()}${ini.getMonth()!==fin5.getMonth()?" "+CALR_MES[ini.getMonth()]:""}–${fin5.getDate()} ${CALR_MES[fin5.getMonth()]} ${fin5.getFullYear()}`;
+  let total=0;
+  const cols=CALR_DIAS.map((nom,i)=>{ const d=new Date(ini); d.setDate(ini.getDate()+i); const iso=isoLocal(d);
+    const ev=(D.eventos||[]).filter(e=>e.fecha===iso&&pasa(e)); total+=ev.length;
+    const g=h=>ev.filter(e=>h==="otra"?!["bmo","amc"].includes(e.hora):e.hora===h);
+    const body=calrGrupo("Antes de la apertura","☀",g("bmo"),iso)+calrGrupo("Tras el cierre","☾",g("amc"),iso)+calrGrupo("Hora sin confirmar","·",g("otra"),iso);
+    return `<div class="calrd${iso===hoy?" hoy":""}${iso<hoy?" pasado":""}"><div class="calrdh"><b>${nom}</b><span>${d.getDate()} ${CALR_MES[d.getMonth()]}</span>${iso===hoy?`<em>Hoy</em>`:""}</div>${body||`<p class="note calrvacio">—</p>`}</div>`; }).join("");
+  const mias=(D.eventos||[]).filter(e=>e.mia&&e.fecha>=hoy).sort((a,b)=>a.fecha.localeCompare(b.fecha));
+  const prox=mias.length?`<p class="note calrprox">Próxima de tus compañías: <b>${esc(mias[0].t)}</b> el ${esc(fecha(mias[0].fecha))}${mias[0].hora==="bmo"?" antes de la apertura":mias[0].hora==="amc"?" tras el cierre":""}${mias[0].estado==="confirmada"?" (confirmada)":""}.</p>`:"";
+  const nav=`<div class="calrbar"><div class="calrnav"><button type="button" data-calr="prev" aria-label="Semana anterior"${CALR.sem<=minOff?" disabled":""}>‹</button><span class="calrrango">${rango}</span><button type="button" data-calr="next" aria-label="Semana siguiente"${CALR.sem>=maxOff?" disabled":""}>›</button>${CALR.sem!==0?`<button type="button" data-calr="hoy" class="calrhoy">Esta semana</button>`:""}</div>
+    <div class="seg" role="group" aria-label="Qué compañías mostrar">${CALR_FILTROS.filter(([k])=>!(resp&&k==="grandes")).map(([k,l])=>`<button type="button" data-calrf="${k}" aria-pressed="${filtro===k}"${k==="grandes"?` title="Tus compañías y las que esperan al menos 1.000 M$ de ingresos en el trimestre"`:""}>${l}</button>`).join("")}</div></div>`;
+  return `<section class="card calr" id="calr">${head()}${nav}
+    ${total?`<div class="calrgrid">${cols}</div>`:`<div class="calrgrid">${cols}</div><p class="note">Ninguna presentación ${filtro==="mias"?"de tus compañías ":""}esta semana.</p>`}
+    ${prox}
+    <p class="note mkmapsrc">Fechas de <a href="${esc(D.url||"https://finnhub.io/")}" target="_blank" rel="noopener noreferrer">${esc((D.fuente||"Finnhub").split(" ·")[0])}</a> (no son datos oficiales; pueden cambiar). ● confirmada por la compañía · ✓ ya publicados (verde si el BPA bate la previsión). En tus compañías manda la fecha del análisis. Horas de EE. UU.: la apertura son las 15:30 y el cierre las 22:00 en Madrid.${D.generado?` · Actualizado: ${esc(new Date(D.generado).toLocaleString("es-ES",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}))}`:""}</p>
+  </section>`; }
+setInterval(()=>{ if(CALR.cargado&&!document.hidden&&$("calrWrap")) calrLoad(); },30*60*1000);
+
 /* ================= MERCADO HOY (menú principal) =================
    data/_mercado_hoy.json lo escribe cada día el Action «Mercado hoy» (FRED, Tesoro, Finnhub, Twelve Data,
    OFR, AAII, Cboe). Lo que no tiene fuente gratuita (NAAIM, CNN, MOVE) se apunta en manual/_mercado.json.
@@ -1630,6 +1696,7 @@ function inicioHtml(){
     <div id="ihMerc">${ihMercados()}</div>
     <div id="tipWrap">${ihTipos()}</div>
     <div id="agWrap">${ihAgenda()}</div>
+    <div id="calrWrap">${calrHtml()}</div>
     ${mapaHtml()}
     <footer class="ihfoot">Cifras de compañías: SEC EDGAR (XBRL). Mercado: Cboe, Tesoro de EE. UU., BCE, FRED (Reserva Federal de St. Louis), OFR, Finnhub y Twelve Data; AAII, NAAIM, MOVE, CNN y FedWatch se apuntan a mano. Se actualiza cada hora los días laborables${MKH.d.generado?` · última actualización: ${esc(new Date(MKH.d.generado).toLocaleString("es-ES",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}))}`:""}.</footer>
   </div>`; }
@@ -4300,6 +4367,10 @@ document.addEventListener("change",e=>{const t=e.target; const p=t.dataset&&t.da
 document.addEventListener("click",e=>{
   if(e.target.closest&&e.target.closest(".pe-ul")){ e.preventDefault(); return; }
   if(e.target.closest("[data-mapa=toggle]")){ mapaToggle(); return; }
+  if(e.target.closest("[data-mapa=actualizar]")){ mapaActualizar(); return; }
+  const cr=e.target.closest("[data-calr]"); if(cr){ const a=cr.dataset.calr; if(a==="prev") CALR.sem--; else if(a==="next") CALR.sem++; else if(a==="hoy") CALR.sem=0;
+    else if(a.startsWith("dia:")){ const k=a.slice(4); CALR.abiertos[k]=!CALR.abiertos[k]; } calrPintar(); return; }
+  const crf=e.target.closest("[data-calrf]"); if(crf){ CALR.filtro=crf.dataset.calrf; lsSet("valorador.calr.filtro",CALR.filtro); calrPintar(); return; }
   if(e.target.closest("[data-agcal=toggle]")){ agCalToggle(); return; }
   const mf=e.target.closest("[data-mapafuente]"); if(mf){ MAPA.fuente=mf.dataset.mapafuente; lsSet("valorador.mapa.fuente",MAPA.fuente);
     document.querySelectorAll("[data-mapafuente]").forEach(b=>b.setAttribute("aria-pressed",b===mf)); mapaCargar(); return; }
@@ -4588,7 +4659,7 @@ async function boot(){
   store.current=store.companies[saved]?saved:(keys.find(k=>store.companies[k].meta.fav)||keys[0]);
   cur=store.companies[store.current];
   renderHeader(); renderTabs(); applyHash(); syncUrl(true);
-  mkLoad().finally(liveStart);
+  mkLoad().finally(liveStart); calrLoad();
 }
 boot();
 document.addEventListener("toggle",e=>{ if(e.target.matches&&e.target.matches("[data-mkdet]")) MKH.abierto=e.target.open; },true);
