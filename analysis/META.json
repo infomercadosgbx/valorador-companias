@@ -6,11 +6,11 @@
   "hq": "Menlo Park, California",
   "founded": "2004",
   "employees": "66.775 (sep-26)",
-  "asOf": "5-dic-2026",
+  "asOf": "9-dic-2026",
   "fav": false,
   "autogenerado": "2026-12-01",
   "nextEarnings": "26-ene-2027 (estimada)",
-  "repasoFondo": "3-dic-2026"
+  "repasoFondo": "9-dic-2026"
  },
  "overview": {
   "thesis": "La mayor máquina de publicidad del mundo vuelve a acelerar (+26% en el 3T26) porque la IA mejora la segmentación y sube el precio por anuncio. Pero Meta reinvierte casi toda su caja, y ahora también dinero de bonos, preferentes y acciones nuevas, en centros de datos para la superinteligencia y en Muse, su agente personal. La tesis depende de que ese gasto genere ingresos nuevos antes de que pesen la dilución y los litigios por los menores.",
@@ -137,7 +137,7 @@
    },
    {
     "n": "Usuarios de Muse",
-    "d": "Agente personal gratuito con planes de pago para uso intensivo; más de 10 M de personas lo configuraron en EE. UU. y Canadá en unas seis semanas.",
+    "d": "Agente personal gratuito con planes de pago para uso intensivo; más de 10 M de personas lo configuraron en EE. UU. y Canadá en unas seis semanas. Desde el 7-dic-2026 también en la UE, para mayores de 18 años.",
     "u": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf",
     "f": "oct-2026",
     "fu": "Comentarios preparados 3T26 · CEO"
@@ -346,7 +346,7 @@
     "st": "inicio",
     "k": "Más de 10 M de usuarios en EE. UU. y Canadá en ~6 semanas",
     "peso": "Sin ingresos significativos aún",
-    "d": "Agente personal lanzado el 8-sep-2026 que envía correos, reserva viajes y compra por el usuario (pago con Link by Stripe). Ya está en Singapur, Reino Unido y Australia. Funciona con Muse Wonder, el primer modelo frontera de Meta. Gratis, con planes de pago para uso intensivo.",
+    "d": "Agente personal lanzado el 8-sep-2026 que envía correos, reserva viajes y compra por el usuario (pago con Link by Stripe). Ya está en Singapur, Reino Unido, Australia y, desde el 7-dic-2026, en la UE (mayores de 18 años; iOS, Android, muse.ai y WhatsApp; las gafas, en los próximos meses). Funciona con Muse Wonder, el primer modelo frontera de Meta. Gratis, con planes de pago para uso intensivo.",
     "ev": "Usuarios de Muse, suscripciones y comisiones por compras",
     "r": "Competencia de OpenAI y Google; coste de computación por usuario",
     "u": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
@@ -653,7 +653,7 @@
   "bull": [
    "Publicidad +26% con precio por anuncio +14%: la IA mejora la segmentación",
    "3.640 M de usuarios diarios y un ingreso por persona que crece el 23%",
-   "Muse: más de 10 M de usuarios en seis semanas y expansión a cuatro países más",
+   "Muse: más de 10 M de usuarios en seis semanas; ya en Reino Unido, Singapur, Australia y, desde el 7-dic-2026, la UE",
    "WhatsApp y los anuncios con creadores (más de 15.000 M$ de ritmo anual) diversifican",
    "Reality Labs reduce pérdidas a unos 15.000 M$ en 2027"
   ],
@@ -759,14 +759,14 @@
   ],
   "news": [
    {
-    "t": "Meta Q3 revenue tops estimates and Zuckerberg says Muse accounts have topped 10 million",
-    "src": "ClickOnDetroit (AP)",
-    "u": "https://www.clickondetroit.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/"
+    "t": "Meet Muse: Your Personal AI Agent, Now in the EU",
+    "src": "About Meta (sala de prensa)",
+    "u": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
    },
    {
-    "t": "Why Meta Platforms Stock Took a Hit Today",
-    "src": "The Motley Fool",
-    "u": "https://www.fool.com/investing/2026/10/22/why-meta-platforms-stock-took-a-hit-today/"
+    "t": "One-year update on Meta’s compliance with Australia’s social media ban",
+    "src": "About Meta (sala de prensa)",
+    "u": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/"
    },
    {
     "t": "Meta Stock Falls 5.9% as AI Stocks Slide (Nov 20)",
@@ -2267,6 +2267,382 @@
    },
    "verificacion": "Fecha del repaso a fondo del alta (2026-12-03).",
    "motivo": "Alta de Meta Platforms"
+  },
+  {
+   "fecha": "2026-12-09",
+   "campo": "business.customerTypes",
+   "antes": [
+    {
+     "n": "Anunciantes",
+     "d": "Publicidad: 63.061 M$ en el 3T26 (+26%), el 98% de los ingresos. Impresiones +10% y precio medio por anuncio +14%.",
+     "u": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+     "f": "oct-2026",
+     "fu": "Nota de resultados 3T26 · Segmentos"
+    },
+    {
+     "n": "Pymes con herramientas de IA",
+     "d": "Casi 10 M de anunciantes usaron alguna herramienta de creatividades con IA en el 3T26; los que siguen las recomendaciones del asistente de IA para empresas invierten un 9% más.",
+     "u": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf",
+     "f": "oct-2026",
+     "fu": "Comentarios preparados 3T26 · CFO"
+    },
+    {
+     "n": "Empresas en WhatsApp",
+     "d": "Mensajes de pago: más de 2.000 M$ de ritmo anual en el 4T25. Son el principal motor de «otros ingresos» (1.097 M$, +59% en el 3T26).",
+     "u": "https://about.fb.com/news/2026/01/2026-ai-drives-performance/",
+     "f": "ene-2026",
+     "fu": "about.fb.com · 2026: AI Drives Performance"
+    },
+    {
+     "n": "Usuarios",
+     "d": "3.640 M de personas activas al día de media en sep-26 (+3%); ingreso medio por persona de 17,72 $ en el trimestre (+23%).",
+     "u": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+     "f": "oct-2026",
+     "fu": "10-Q 3T26 · Family Metrics"
+    },
+    {
+     "n": "Usuarios de Muse",
+     "d": "Agente personal gratuito con planes de pago para uso intensivo; más de 10 M de personas lo configuraron en EE. UU. y Canadá en unas seis semanas.",
+     "u": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf",
+     "f": "oct-2026",
+     "fu": "Comentarios preparados 3T26 · CEO"
+    },
+    {
+     "n": "Compradores de hardware",
+     "d": "Reality Labs: 443 M$ en el 3T26 (−6%); suben las gafas con IA y bajan los visores Meta Quest.",
+     "u": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+     "f": "oct-2026",
+     "fu": "10-Q 3T26 · MD&A Reality Labs"
+    }
+   ],
+   "despues": [
+    {
+     "n": "Anunciantes",
+     "d": "Publicidad: 63.061 M$ en el 3T26 (+26%), el 98% de los ingresos. Impresiones +10% y precio medio por anuncio +14%.",
+     "u": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+     "f": "oct-2026",
+     "fu": "Nota de resultados 3T26 · Segmentos"
+    },
+    {
+     "n": "Pymes con herramientas de IA",
+     "d": "Casi 10 M de anunciantes usaron alguna herramienta de creatividades con IA en el 3T26; los que siguen las recomendaciones del asistente de IA para empresas invierten un 9% más.",
+     "u": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf",
+     "f": "oct-2026",
+     "fu": "Comentarios preparados 3T26 · CFO"
+    },
+    {
+     "n": "Empresas en WhatsApp",
+     "d": "Mensajes de pago: más de 2.000 M$ de ritmo anual en el 4T25. Son el principal motor de «otros ingresos» (1.097 M$, +59% en el 3T26).",
+     "u": "https://about.fb.com/news/2026/01/2026-ai-drives-performance/",
+     "f": "ene-2026",
+     "fu": "about.fb.com · 2026: AI Drives Performance"
+    },
+    {
+     "n": "Usuarios",
+     "d": "3.640 M de personas activas al día de media en sep-26 (+3%); ingreso medio por persona de 17,72 $ en el trimestre (+23%).",
+     "u": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+     "f": "oct-2026",
+     "fu": "10-Q 3T26 · Family Metrics"
+    },
+    {
+     "n": "Usuarios de Muse",
+     "d": "Agente personal gratuito con planes de pago para uso intensivo; más de 10 M de personas lo configuraron en EE. UU. y Canadá en unas seis semanas. Desde el 7-dic-2026 también en la UE, para mayores de 18 años.",
+     "u": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf",
+     "f": "oct-2026",
+     "fu": "Comentarios preparados 3T26 · CEO"
+    },
+    {
+     "n": "Compradores de hardware",
+     "d": "Reality Labs: 443 M$ en el 3T26 (−6%); suben las gafas con IA y bajan los visores Meta Quest.",
+     "u": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+     "f": "oct-2026",
+     "fu": "10-Q 3T26 · MD&A Reality Labs"
+    }
+   ],
+   "porque": "Muse se lanza en la UE para mayores de 18 años el 7-dic-2026; el resto de elementos sin cambios.",
+   "fuente": {
+    "t": "About Meta: «Meet Muse: Your Personal AI Agent, Now in the EU»",
+    "u": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+    "d": "7-dic-2026"
+   },
+   "verificacion": "About Meta (7-dic-2026): Muse disponible en la UE para mayores de 18 años.",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-09",
+   "campo": "growth.drivers",
+   "antes": [
+    {
+     "n": "IA en la publicidad",
+     "impact": 5,
+     "h": "2026–2027",
+     "st": "en marcha",
+     "k": "Precio por anuncio +14% e impresiones +10% (3T26)",
+     "peso": "Publicidad: 63.061 M$ de 64.601 M$",
+     "d": "Los modelos de recomendación (Generative Recommender, GEM y Andromeda) mejoran la segmentación y suben el precio que pagan los anunciantes. El asistente de IA para empresas logra casi un 5% más de conversiones al mismo coste.",
+     "ev": "Precio por anuncio e impresiones de cada trimestre",
+     "r": "Límites al uso de datos en la UE y en EE. UU.; cambios de Apple y Google",
+     "u": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf"
+    },
+    {
+     "n": "Mensajería de WhatsApp y IA para empresas",
+     "impact": 4,
+     "h": "2026–2028",
+     "st": "en marcha",
+     "k": "Otros ingresos FoA 1.097 M$ (+59%)",
+     "peso": "~2% de los ingresos",
+     "d": "Las empresas pagan por mensajes en WhatsApp y prueban agentes de IA que atienden y venden por chat. Los mensajes de pago superaron 2.000 M$ de ritmo anual en el 4T25 y los anuncios que abren una conversación crecieron más del 50% en EE. UU.",
+     "ev": "Crecimiento de «otros ingresos» de Family of Apps",
+     "r": "Monetización lenta fuera de mercados como India, Brasil o México",
+     "u": "https://about.fb.com/news/2026/01/2026-ai-drives-performance/"
+    },
+    {
+     "n": "Muse y Meta AI",
+     "impact": 4,
+     "h": "2027–2028",
+     "st": "inicio",
+     "k": "Más de 10 M de usuarios en EE. UU. y Canadá en ~6 semanas",
+     "peso": "Sin ingresos significativos aún",
+     "d": "Agente personal lanzado el 8-sep-2026 que envía correos, reserva viajes y compra por el usuario (pago con Link by Stripe). Ya está en Singapur, Reino Unido y Australia. Funciona con Muse Wonder, el primer modelo frontera de Meta. Gratis, con planes de pago para uso intensivo.",
+     "ev": "Usuarios de Muse, suscripciones y comisiones por compras",
+     "r": "Competencia de OpenAI y Google; coste de computación por usuario",
+     "u": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+    },
+    {
+     "n": "Anuncios con creadores y Threads",
+     "impact": 3,
+     "h": "2026–2027",
+     "st": "en marcha",
+     "k": "Partnership Ads > 15.000 M$ de ritmo anual (+97%)",
+     "peso": "Dentro de publicidad",
+     "d": "Las marcas pagan anuncios con creadores y Threads gana uso (tiempo por usuario +20%). Reels crece pero monetiza menos que Feed y Stories.",
+     "ev": "Ritmo de los anuncios con creadores; anuncios en Threads",
+     "r": "Reels y Threads con menor precio por anuncio",
+     "u": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf"
+    },
+    {
+     "n": "Gafas con IA y dispositivos Muse",
+     "impact": 2,
+     "h": "2027–2030",
+     "st": "inicio",
+     "k": "Reality Labs 443 M$ (−6%); pérdidas de 4.129 M$ en el 3T26",
+     "peso": "<1% de los ingresos",
+     "d": "Gafas Ray-Ban Meta (Gen 3), Meta Ray-Ban Display y el Muse Charm, un dispositivo de bolsillo para hablar con Muse. Las pérdidas de Reality Labs bajarán a unos 15.000 M$ en 2027.",
+     "ev": "Ventas de gafas y pérdidas de Reality Labs",
+     "r": "Inventario, privacidad de terceros y regulación de las gafas",
+     "u": "https://about.fb.com/news/2026/09/the-biggest-news-from-connect-2026/"
+    }
+   ],
+   "despues": [
+    {
+     "n": "IA en la publicidad",
+     "impact": 5,
+     "h": "2026–2027",
+     "st": "en marcha",
+     "k": "Precio por anuncio +14% e impresiones +10% (3T26)",
+     "peso": "Publicidad: 63.061 M$ de 64.601 M$",
+     "d": "Los modelos de recomendación (Generative Recommender, GEM y Andromeda) mejoran la segmentación y suben el precio que pagan los anunciantes. El asistente de IA para empresas logra casi un 5% más de conversiones al mismo coste.",
+     "ev": "Precio por anuncio e impresiones de cada trimestre",
+     "r": "Límites al uso de datos en la UE y en EE. UU.; cambios de Apple y Google",
+     "u": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf"
+    },
+    {
+     "n": "Mensajería de WhatsApp y IA para empresas",
+     "impact": 4,
+     "h": "2026–2028",
+     "st": "en marcha",
+     "k": "Otros ingresos FoA 1.097 M$ (+59%)",
+     "peso": "~2% de los ingresos",
+     "d": "Las empresas pagan por mensajes en WhatsApp y prueban agentes de IA que atienden y venden por chat. Los mensajes de pago superaron 2.000 M$ de ritmo anual en el 4T25 y los anuncios que abren una conversación crecieron más del 50% en EE. UU.",
+     "ev": "Crecimiento de «otros ingresos» de Family of Apps",
+     "r": "Monetización lenta fuera de mercados como India, Brasil o México",
+     "u": "https://about.fb.com/news/2026/01/2026-ai-drives-performance/"
+    },
+    {
+     "n": "Muse y Meta AI",
+     "impact": 4,
+     "h": "2027–2028",
+     "st": "inicio",
+     "k": "Más de 10 M de usuarios en EE. UU. y Canadá en ~6 semanas",
+     "peso": "Sin ingresos significativos aún",
+     "d": "Agente personal lanzado el 8-sep-2026 que envía correos, reserva viajes y compra por el usuario (pago con Link by Stripe). Ya está en Singapur, Reino Unido, Australia y, desde el 7-dic-2026, en la UE (mayores de 18 años; iOS, Android, muse.ai y WhatsApp; las gafas, en los próximos meses). Funciona con Muse Wonder, el primer modelo frontera de Meta. Gratis, con planes de pago para uso intensivo.",
+     "ev": "Usuarios de Muse, suscripciones y comisiones por compras",
+     "r": "Competencia de OpenAI y Google; coste de computación por usuario",
+     "u": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+    },
+    {
+     "n": "Anuncios con creadores y Threads",
+     "impact": 3,
+     "h": "2026–2027",
+     "st": "en marcha",
+     "k": "Partnership Ads > 15.000 M$ de ritmo anual (+97%)",
+     "peso": "Dentro de publicidad",
+     "d": "Las marcas pagan anuncios con creadores y Threads gana uso (tiempo por usuario +20%). Reels crece pero monetiza menos que Feed y Stories.",
+     "ev": "Ritmo de los anuncios con creadores; anuncios en Threads",
+     "r": "Reels y Threads con menor precio por anuncio",
+     "u": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf"
+    },
+    {
+     "n": "Gafas con IA y dispositivos Muse",
+     "impact": 2,
+     "h": "2027–2030",
+     "st": "inicio",
+     "k": "Reality Labs 443 M$ (−6%); pérdidas de 4.129 M$ en el 3T26",
+     "peso": "<1% de los ingresos",
+     "d": "Gafas Ray-Ban Meta (Gen 3), Meta Ray-Ban Display y el Muse Charm, un dispositivo de bolsillo para hablar con Muse. Las pérdidas de Reality Labs bajarán a unos 15.000 M$ en 2027.",
+     "ev": "Ventas de gafas y pérdidas de Reality Labs",
+     "r": "Inventario, privacidad de terceros y regulación de las gafas",
+     "u": "https://about.fb.com/news/2026/09/the-biggest-news-from-connect-2026/"
+    }
+   ],
+   "porque": "El motor Muse suma la UE (7-dic-2026); se conservan los demás motores.",
+   "fuente": {
+    "t": "About Meta: «Meet Muse: Your Personal AI Agent, Now in the EU»",
+    "u": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+    "d": "7-dic-2026"
+   },
+   "verificacion": "About Meta (7-dic-2026): UE, mayores de 18, iOS, Android, muse.ai y WhatsApp; gafas «in the months ahead»; Singapur, Reino Unido y Australia ya estaban en el análisis.",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-09",
+   "campo": "verdict.bull",
+   "antes": [
+    "Publicidad +26% con precio por anuncio +14%: la IA mejora la segmentación",
+    "3.640 M de usuarios diarios y un ingreso por persona que crece el 23%",
+    "Muse: más de 10 M de usuarios en seis semanas y expansión a cuatro países más",
+    "WhatsApp y los anuncios con creadores (más de 15.000 M$ de ritmo anual) diversifican",
+    "Reality Labs reduce pérdidas a unos 15.000 M$ en 2027"
+   ],
+   "despues": [
+    "Publicidad +26% con precio por anuncio +14%: la IA mejora la segmentación",
+    "3.640 M de usuarios diarios y un ingreso por persona que crece el 23%",
+    "Muse: más de 10 M de usuarios en seis semanas; ya en Reino Unido, Singapur, Australia y, desde el 7-dic-2026, la UE",
+    "WhatsApp y los anuncios con creadores (más de 15.000 M$ de ritmo anual) diversifican",
+    "Reality Labs reduce pérdidas a unos 15.000 M$ en 2027"
+   ],
+   "porque": "Se actualiza la expansión de Muse con su llegada a la UE; los demás puntos siguen válidos.",
+   "fuente": {
+    "t": "About Meta: «Meet Muse: Your Personal AI Agent, Now in the EU»",
+    "u": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+    "d": "7-dic-2026"
+   },
+   "verificacion": "About Meta (7-dic-2026): llegada a la UE; los demás países ya estaban en el análisis.",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-09",
+   "campo": "sources.news",
+   "antes": [
+    {
+     "t": "Meta Q3 revenue tops estimates and Zuckerberg says Muse accounts have topped 10 million",
+     "src": "ClickOnDetroit (AP)",
+     "u": "https://www.clickondetroit.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/"
+    },
+    {
+     "t": "Why Meta Platforms Stock Took a Hit Today",
+     "src": "The Motley Fool",
+     "u": "https://www.fool.com/investing/2026/10/22/why-meta-platforms-stock-took-a-hit-today/"
+    },
+    {
+     "t": "Meta Stock Falls 5.9% as AI Stocks Slide (Nov 20)",
+     "src": "Gotrade",
+     "u": "https://www.heygotrade.com/en/news/meta-meta-stock-news-november-23-2026/"
+    },
+    {
+     "t": "Meta Soars 6%, Cipher Up 17% as AI Stocks Rebound With Jensen Huang Back at Nvidia",
+     "src": "TIKR",
+     "u": "https://www.tikr.com/blog/meta-soars-6-cipher-up-17-as-ai-stocks-rebound-with-jensen-huang-back-at-nvidia"
+    },
+    {
+     "t": "Meta Platforms’ (META) Unmatched Distribution Powers Muse to 5 Million U.S. Downloads in Record 22 Days",
+     "src": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-unmatched-distribution-160658946.html"
+    },
+    {
+     "t": "OpenAI widens Dots AI agent rollout to challenge Meta in digital assistants",
+     "src": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/technology/ai/articles/openai-widens-dots-ai-agent-155756348.html"
+    },
+    {
+     "t": "Instagram cracks down on undisclosed realistic AI-generated content",
+     "src": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+    }
+   ],
+   "despues": [
+    {
+     "t": "Meet Muse: Your Personal AI Agent, Now in the EU",
+     "src": "About Meta (sala de prensa)",
+     "u": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+    },
+    {
+     "t": "One-year update on Meta’s compliance with Australia’s social media ban",
+     "src": "About Meta (sala de prensa)",
+     "u": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/"
+    },
+    {
+     "t": "Meta Stock Falls 5.9% as AI Stocks Slide (Nov 20)",
+     "src": "Gotrade",
+     "u": "https://www.heygotrade.com/en/news/meta-meta-stock-news-november-23-2026/"
+    },
+    {
+     "t": "Meta Soars 6%, Cipher Up 17% as AI Stocks Rebound With Jensen Huang Back at Nvidia",
+     "src": "TIKR",
+     "u": "https://www.tikr.com/blog/meta-soars-6-cipher-up-17-as-ai-stocks-rebound-with-jensen-huang-back-at-nvidia"
+    },
+    {
+     "t": "Meta Platforms’ (META) Unmatched Distribution Powers Muse to 5 Million U.S. Downloads in Record 22 Days",
+     "src": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-unmatched-distribution-160658946.html"
+    },
+    {
+     "t": "OpenAI widens Dots AI agent rollout to challenge Meta in digital assistants",
+     "src": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/technology/ai/articles/openai-widens-dots-ai-agent-155756348.html"
+    },
+    {
+     "t": "Instagram cracks down on undisclosed realistic AI-generated content",
+     "src": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+    }
+   ],
+   "porque": "Entran las dos notas oficiales de la semana (Muse en la UE y el año de la prohibición australiana) y salen las dos noticias más antiguas (21–22-oct).",
+   "fuente": {
+    "t": "About Meta: «Meet Muse: Your Personal AI Agent, Now in the EU»",
+    "u": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+    "d": "7-dic-2026"
+   },
+   "verificacion": "Las dos notas de About Meta están en data/META.json → noticias (7-dic) y se abren; Australia: más de 1.530.000 cuentas retiradas a 30-nov-2026.",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-09",
+   "campo": "meta.asOf",
+   "antes": "5-dic-2026",
+   "despues": "9-dic-2026",
+   "porque": "Repaso semanal a fondo con la lista de comprobación completa.",
+   "fuente": {
+    "t": "10-Q 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+    "d": "22-oct-2026"
+   },
+   "verificacion": "Fecha del repaso; sin cifras que comprobar.",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-09",
+   "campo": "meta.repasoFondo",
+   "antes": "3-dic-2026",
+   "despues": "9-dic-2026",
+   "porque": "Repaso semanal a fondo de hoy.",
+   "fuente": {
+    "t": "10-Q 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+    "d": "22-oct-2026"
+   },
+   "verificacion": "Fecha del repaso; sin cifras que comprobar.",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
   }
  ],
  "avisos_aprobados": [],
