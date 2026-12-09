@@ -149,9 +149,9 @@
    "medio": "Fierce Biotech",
    "url": "https://www.fiercebiotech.com/rss/xml",
    "tipo": "sectorial",
-   "ok": true,
+   "ok": false,
    "titulares": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "sala:RDDT": {
    "medio": "Sala de prensa de Reddit",
@@ -197,9 +197,9 @@
    "medio": "Sala de prensa de Vistra",
    "url": "https://vistracorp.com/feed/",
    "tipo": "nota_prensa",
-   "ok": false,
-   "titulares": 0,
-   "error": "https://vistracorp.com/feed/: URLError: <urlopen error [Errno 111] Connection refused>"
+   "ok": true,
+   "titulares": 10,
+   "error": null
   },
   "sala:AVGO": {
    "medio": "Sala de prensa de Broadcom",
@@ -214,7 +214,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Apepsico.com%2Fnewsroom+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 4,
+   "titulares": 5,
    "error": null
   },
   "sala:PATH": {
@@ -230,7 +230,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Aoracle.com%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 4,
+   "titulares": 1,
    "error": null
   },
   "sala:MRNA": {
@@ -238,7 +238,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Amodernatx.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 14,
+   "titulares": 13,
    "error": null
   },
   "cnbc_mercados": {
@@ -334,7 +334,7 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada",
    "tipo": "prensa",
    "ok": true,
-   "titulares": 84,
+   "titulares": 85,
    "error": null
   },
   "constructiondive": {
@@ -379,11 +379,11 @@
   },
   "sala:MRVL": {
    "medio": "Sala de prensa de Marvell Technology",
-   "url": "gnews:site:marvell.com/company/newsroom",
+   "url": "https://news.google.com/rss/search?q=site%3Amarvell.com%2Fcompany%2Fnewsroom+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
-   "ok": false,
-   "titulares": 0,
-   "error": "https://news.google.com/rss/search?q=site%3Amarvell.com%2Fcompany%2Fnewsroom+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen: feed vacío"
+   "ok": true,
+   "titulares": 1,
+   "error": null
   },
   "sala:MLM": {
    "medio": "Sala de prensa de Martin Marietta Materials",
@@ -398,7 +398,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Anewsroom.amd.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 5,
+   "titulares": 7,
    "error": null
   },
   "sala:BE": {
@@ -425,5 +425,5 @@
   "Marketaux"
  ],
  "puente_google": null,
- "generado": "2026-12-09T06:10:55+00:00"
+ "generado": "2026-12-09T07:49:43+00:00"
 }

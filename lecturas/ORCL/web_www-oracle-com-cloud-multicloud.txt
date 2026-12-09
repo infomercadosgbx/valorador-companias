@@ -1,0 +1,521 @@
+# fuente: Base de datos multicloud (Database@AWS, Azure y Google Cloud)
+# url: https://www.oracle.com/cloud/multicloud/
+# copiado: 2026-12-09T07:49Z
+# hash: bd3fc607e3c7377d
+
+Multicloud AI Database | Oracle
+
+Skip to content
+
+Accessibility Policy
+
+Menu
+
+QUICK LINKS
+
+Cloud
+
+Database
+
+Java
+
+AI
+
+SUGGESTED LINKS
+
+SUGGESTED SEARCHES
+
+Country
+
+Sign in to your Oracle account
+
+Create an Oracle account
+
+Signed in to Oracle (SSO) as:
+
+Oracle account
+
+Help
+
+Sign out
+
+Go to the OCI/Cloud console
+
+Overview
+
+Multicloud
+
+Multicloud
+
+Oracle AI Database@AWS
+
+Oracle AI Database@Azure
+
+Oracle AI Database@Google Cloud
+
+Multicloud Universal Credits
+
+FedRAMP Class D for Multicloud
+
+Dedicated Cloud
+
+Dedicated Cloud
+
+Dedicated Region
+
+Isolated Region
+
+US Government Cloud
+
+EU Sovereign Cloud
+
+Australian Government Cloud
+
+UK Sovereign Cloud
+
+Hybrid Cloud
+
+Hybrid Cloud
+
+Base Database Cloud@Customer
+
+Exadata Cloud@Customer
+
+Roving Edge Infrastructure
+
+Cloud
+
+Distributed Cloud
+
+Multicloud AI Database
+
+Run your most critical Oracle databases everywhere your business runs.
+
+Contact an Oracle multicloud expert
+
+Read the cloud migration guide (PDF)
+
+Your business runs in the cloud
+
+Your Oracle data should too. Get more from your Oracle data by leveraging cloud-based tools, services, and applications.
+
+AI happens where your data lives
+
+With Oracle’s multicloud solutions, all your data is in one place in the cloud of your choice, with Oracle’s AI built in.
+
+Migrate to simplify and save
+
+The same Oracle Database you know and trust now runs natively on one platform across your preferred hyperscale clouds. Lower costs up to 30% * when you make the move.
+
+Improve data security and resilience
+
+Oracle AI Database has built-in security with automated patching and integrated disaster recovery. And get physical, network, and identity security from your cloud service provider.
+
+Webinar: Oracle AI Database Migration to the Cloud Done Right
+
+Watch the expert-led session and join a live Q&A on December 2 or 3.
+
+Register today for Oracle AI Database Migration to the Cloud Done Right Webinar
+
+Oracle AI Database now runs natively everywhere
+
+Run mission-critical workloads across leading clouds and unlock AI innovation with your trusted Oracle data.
+
+Develop applications faster with Oracle and AWS
+
+Build new scalable microservices-based applications by combining Amazon EC2, Amazon EKS, and Amazon ECS with Oracle AI Database services to accelerate time to market for new features.
+
+Explore Oracle AI Database@AWS
+
+Innovate with Oracle AI Database running in Google Cloud
+
+Build with Google Cloud services, including Gemini foundation models, Gemini Enterprise Agent Platform, and BigQuery.
+
+Explore Oracle AI Database@Google Cloud
+
+Drive innovation by migrating Oracle AI Database to Azure
+
+Unlock AI-powered innovation and optimize expenses, agility, and performance with Oracle AI Database in Azure.
+
+Explore Oracle AI Database@Azure
+
+Maximize Oracle performance and choice with OCI
+
+Access the broadest portfolio of Oracle services with full Oracle Maximum Availability Architecture Diamond certification, Oracle Exadata Cloud@Customer, OCI Dedicated Region, and migration support.
+
+Explore Oracle Cloud Infrastructure
+
+Plan your Oracle AI Database cloud migration
+
+Get the practical guide to migration across AWS, Google Cloud, Microsoft Azure, and OCI.
+
+Access the ebook (PDF)
+
+Customers enable business growth with OCI multicloud solutions
+
+Oracle Multicloud AI Database Test Drives
+
+Join us to explore the latest Oracle AI Database 26ai innovations and multicloud deployment options through expert-led sessions, demos, and hands-on labs.
+
+Register for an event near you for Oracle Multicloud AI Database Test Drives
+
+Explore multicloud use cases
+
+SaaS integration
+
+Split stack
+
+Single stack
+
+App to app
+
+Data analytics pipeline
+
+Distributed workload
+
+Leverage the Oracle AI Database Services on OCI running inside another hyperscaler’s data centers to run the entire stack in one cloud with the highest performance, availability, and scalability. This architecture eliminates the network latency and cost of moving large amounts of data across clouds. Oracle manages the private network connection between OCI child site and Oracle data center in the region, allowing other OCI services direct access to the Oracle AI Database Services in the respective hyperscaler for integration.
+
+Conduent powers a large US tolling authority with Oracle AI Database@Azure
+
+This multicloud use case diagram shows Microsoft Azure Cloud and Oracle Cloud Infrastructure side by side, with IoT displayed to the left of Microsoft Azure Cloud.
+
+The services under Microsoft Azure Cloud are apps and services in a container, Microsoft Dynamics 365, and Oracle AI Database@Azure.
+
+The services under Oracle Cloud Infrastructure are Fusion and Oracle Analytics Cloud.
+
+IoT connects to the apps and services in the container. The apps and services in the container connect to Oracle AI Database@Azure; they also connect to Fusion via OCI Integration.
+
+Microsoft Dynamics 365 connects to Oracle AI Database@Azure.
+
+Oracle AI Database@Azure connects to Oracle Analytics Cloud via Data Guard.
+
+Support specific development environments and toolsets while using best-of-breed data management technology.
+
+Architecture
+
+PowerBuilder, .NET, and Go applications are on the front end on AWS and GCP, and Autonomous AI Database is on the back end on OCI.
+
+An OCI FastConnect partner connects FastConnect to AWS Direct Connect and Google Interconnect.
+
+A home service plan customer with 2 million users deploys a multicloud split-stack solution across OCI, AWS, and GCP
+
+The split-stack architecture diagram includes three main components: Oracle Cloud Infrastructure, AWS, and GCP. Oracle Cloud Infrastructure connects to AWS via OCI FastConnect, Equinix Fabric, and AWS Direct Connect. Oracle Cloud Infrastructure connects to GCP via OCI FastConnect, Equinix Fabric, and Google Interconnect. Equinix Fabric is at the center of the network connections. The Oracle Cloud Infrastructure component includes Autonomous AI Database and OCI GoldenGate. The AWS component includes an app in a container and an app in a VM. The GCP component includes and app in a container and an app in a VM.
+
+Modernize data transformation pipelines with real-time data analysis and faster delivery of data
+reports to make more informed and timely business decisions.
+
+Architecture
+
+Data analytics on the frontend on Azure with Oracle Autonomous AI Lakehouse on the backend
+in Oracle Database Service for Azure on OCI for
+real-time data insight
+
+Data feed from Oracle E-Business Suite to Oracle Autonomous AI Lakehouse using OCI
+GoldenGate
+
+Data transfer to Azure Data Lake via Oracle Interconnect for Microsoft Azure and Azure data
+gateway for batch data upload
+
+Veritas achieves 20X better performance using OCI databases with Azure
+
+The data analytics pipeline architecture diagram includes three main
+components: Oracle Cloud Infrastructure, Oracle Database Services for Microsoft Azure, and
+Microsoft Azure. Oracle Cloud Infrastructure and Microsoft Azure are bidirectionally linked
+via Oracle Interconnect for Microsoft Azure. Oracle Cloud Infrastructure component includes
+E-Business Suite, GoldenGate and Autonomous AI Lakehouse. E-Business Suite data are feed
+into Autonomous AI Lakehouse via GoldenGate. Oracle Database Services for Microsoft Azure
+component includes Autonomous AI Lakehouse and Oracle Interconnect for Microsoft Azure.
+Oracle Interconnect for Microsoft Azure is a network service that connects OCI FastConnect
+directly with Azure ExpressRoute. Microsoft Azure component includes Synapse, Data Lake, and
+Data gateway.
+
+Integrate SaaS applications with applications on different clouds to achieve business agility and
+innovation.
+
+Architecture
+
+Replicate an Oracle Retail cloud database to a SQL server to run the custom application on
+Azure.
+
+Achieve near real-time integration of customer apps with the SaaS application.
+
+The data is also replicated from OCI GoldenGate to GoldenGate for a SQL server running in
+Azure and subsequently loaded into an Azure SQL database.
+
+Replicate and integrate retail merchandising data access
+schema (DAS) in near real time
+
+The SaaS integration architecture diagram includes four main
+components: SaaS, Oracle Cloud Infrastructure, Oracle Interconnect for Azure, and Azure.
+SaaS component connects to Oracle Cloud Infrastructure and Oracle Interconnect for Azure via
+one-way replication. Oracle Cloud Infrastructure connects to Azure via Oracle Interconnect
+for Azure. SaaS component includes SaaS app, SaaS Database which is an Autonomous AI Database,
+and GoldenGate. Oracle Cloud Infrastructure component includes Database and GoldenGate.
+Oracle Interconnect for Azure includes OCI FastConnect and Azure ExpressRoute. Azure
+includes Application VM, SQL server, and GoldenGate. The data replication of SaaS Database
+has two options: One option is replicated by GoldenGate in SaaS component to GoldenGate and
+Database in Oracle Cloud Infrastructure; The other option is replicated by GoldenGate in
+SaaS component to Oracle Interconnect for Azure to GoldenGate and SQL server in Azure. The
+data replication of the Database in Oracle Cloud Infrastructure component can be replicated
+by GoldenGate in Oracle Cloud Infrastructure component to Oracle Interconnect for Azure to
+GoldenGate and SQL server in Azure component.
+
+Integrate ERP on one cloud with applications running on other clouds to meet business agility and
+IT modernization needs.
+
+Architecture
+
+Application stacks on OCI and Azure interoperate and share data.
+
+Maintain high performance connectivity between dependent applications in the cloud with no
+re-architecture.
+
+Siebel CRM 22.8 in OCI Container Engine for Kubernetes with Oracle Exadata Database Service
+on OCI.
+
+Low-latency, high-speed integration with Azure-hosted apps using Oracle Interconnect for
+Azure.
+
+How American Airlines
+transformed legacy apps and migrated to OCI (PDF)
+
+The App to app architecture diagram has three main components:
+Oracle Cloud Infrastructure, Oracle Interconnect for Azure, and Microsoft Azure. Oracle
+Cloud Infrastructure connects to Microsoft Azure via Oracle Interconnect for Azure. The
+Oracle Cloud Infrastructure component includes Container Engine for Kubernetes with Siebel
+application in it, Exadata database, API Gateway and Integrations. Oracle Interconnect for
+Azure component includes OCI FastConnect and Azure ExpressRoute. Microsoft Azure component
+includes Virtual Desktop Infrastructure, Mobile and Apps.
+
+Distribute workloads to run on different clouds to achieve the best price-performance.
+
+Architecture
+
+Run workload orchestration on OCI and run a distributed Kubernetes or VM workload on OCI,
+AWS, and Azure.
+
+Achieve a high level of parallel computing and good price-performance.
+
+YellowDog deploys workload management platforms on Oracle Cloud Infrastructure
+
+Mynet delivers exceptional mobile gaming experiences with Oracle Cloud Infrastructure and cuts costs by 80%
+
+The Distributed workload architecture diagram has three main
+components with network connections in between: Oracle Cloud Infrastructure, AWS, and Azure.
+Oracle cloud infrastructure component includes Workload management, Container Engine for
+Kubernetes, and Workload in VM. AWS component includes App in container and App in VM. Azure
+component includes App in container and App in VM. Oracle Cloud Infrastructure and AWS have
+two options to connect: One option is via Site-to-site VPN; The other option is via OCI
+FastConnect to Equinix Fabric to AWS Direct Connect. Oracle Cloud Infrastructure and Azure
+have two options to connect: One option is via Site-to-site VPN; The other option is via OCI
+FastConnect to Equinix Fabric to Azure ExpressRoute.
+
+FedRAMP Class D certification
+
+Coming soon for Oracle AI Database@AWS, Oracle AI Database@Azure, and Oracle AI Database@Google Cloud.
+
+Read the press release
+
+2026 Gartner® Magic Quadrant™ for Strategic Cloud Platform Services
+
+Oracle is the only hyperscaler capable of delivering more than 200 AI and cloud services across public, dedicated, and hybrid cloud environments, anywhere in the world. Read the report to see why Oracle is named a Leader.
+
+Access the Gartner report for 2025 Gartner® Magic Quadrant™ for Strategic Cloud Platform Services
+
+2026 Gartner® Magic Quadrant™ for Distributed Hybrid Infrastructure
+
+With a range of deployment models available, Oracle's distributed cloud offerings deliver the public cloud to customer data centers and edge locations to help meet sovereign or regulatory requirements. Read why Oracle has been named a Leader for four consecutive years in a row.
+
+Access the Gartner report for 2026 Gartner® Magic Quadrant™ for Distributed Hybrid Infrastructure
+
+Benefits of OCI’s multicloud services
+
+Open all
+Close all
+
+Run your workloads anywhere
+
+Leverage the best cloud providers have to offer. Run Oracle’s database services inside Microsoft Azure and Google Cloud in more than 20 global regions or OCI FastConnect and its more than 100 partners.
+
+Modernize databases and applications
+
+Run Oracle’s multicloud database services and applications in the same cloud with the full capabilities of Oracle Real Application Clusters , Oracle Autonomous AI Database , and Oracle Exadata Database Service .
+
+Address regulatory and data residency needs
+
+Take advantage of OCI’s global cloud regions to address your data residency requirements.
+
+Optimize cost, functionality, and performance
+
+Combine services and data from any cloud with rich integration , data replication, and streaming capabilities to run analytics and applications that cost as much as 30% less.
+
+Secure applications and data
+
+Deploy a layered security strategy using built-in cloud identity and access management and data security services that can seamlessly integrate with third-party vendors.
+
+Manage and govern
+
+Establish standard operations and management practices, procedures, and tools across cloud platforms to address multicloud barriers related to people, processes, and technology.
+
+Grow your organization’s multicloud knowledge
+
+Take free multicloud training and become an OCI multicloud architect associate .
+
+Discover our latest architectures in multicloud
+
+Learn more about Discover our latest architectures in multicloud
+
+Get started with multicloud
+
+Expert analysis and research
+
+IDC Spotlight: 4 Reasons to Adopt Multicloud Now
+
+2026 Gartner® Magic Quadrant™ for Distributed Hybrid Infrastructure
+
+Products and services
+
+Oracle Database@Azure
+
+Oracle Database@Google Cloud
+
+Oracle Database@AWS
+
+Oracle Interconnect for Azure
+
+Oracle Interconnect for Google Cloud
+
+MySQL HeatWave on AWS (PDF)
+
+Oracle Database Service for Azure
+
+OCI Data Integration
+
+OCI Integration Services
+
+OCI GoldenGate
+
+Oracle Cloud Observability and Management Platform
+
+Oracle Data Safe
+
+Graal Development Kit for Micronaut
+
+Engagement
+
+Free Multicloud Training
+
+Community
+
+Webinars
+
+ACE program
+
+Resources
+
+Oracle multicloud overview (7:17)
+
+* The Modernization Benefits of Migrating from a Fragmented On-Premises Data Estate to Oracle Autonomous AI Database on Multicloud, July 2026, theCUBE Research
+
+© 2026 Oracle
+
+Privacy
+/
+Do Not Sell My Info
+
+Ad Choices
+
+Careers
+
+Subscribe to emails
+
+Integrity Helpline
+
+Resources
+
+Contact Us
+
+Facebook
+
+X
+
+LinkedIn
+
+YouTube
+
+## Enlaces de la página
+- Accessibility Policy — https://www.oracle.com/corporate/accessibility/
+- Menu — https://www.oracle.com/u38-global-menu/
+- Cloud — https://www.oracle.com/cloud/
+- Database — https://www.oracle.com/database/
+- Java — https://www.oracle.com/java/
+- AI — https://www.oracle.com/artificial-intelligence/
+- Sign in to your Oracle account — https://www.oracle.com/webapps/redirect/signon?nexturl=
+- Create an Oracle account — https://profile.oracle.com/myprofile/account/create-account.jspx
+- Oracle account — https://profile.oracle.com/myprofile/account/secure/update-account.jspx?nexturl=https%3A%2F%2Fwww.oracle.com%2F
+- Help — https://www.oracle.com/corporate/contact/help.html
+- Sign out — https://www.oracle.com/webapps/cloudgate/logout.html?postlogouturl=
+- Go to the OCI/Cloud console — https://www.oracle.com/cloud/sign-in.html
+- Overview — https://www.oracle.com/cloud/distributed-cloud/
+- Multicloud — https://www.oracle.com/cloud/multicloud/
+- Oracle AI Database@AWS — https://www.oracle.com/cloud/aws/
+- Oracle AI Database@Azure — https://www.oracle.com/cloud/azure/oracle-database-at-azure/
+- Oracle AI Database@Google Cloud — https://www.oracle.com/cloud/google/oracle-database-at-google-cloud/
+- Multicloud Universal Credits — https://www.oracle.com/cloud/multicloud-universal-credits/
+- FedRAMP Class D for Multicloud — https://www.oracle.com/cloud/multicloud/fedramp/
+- Dedicated Cloud — https://www.oracle.com/cloud/dedicated-cloud/
+- Dedicated Region — https://www.oracle.com/cloud/cloud-at-customer/dedicated-region/
+- Isolated Region — https://www.oracle.com/government/govcloud/isolated/
+- US Government Cloud — https://www.oracle.com/government/govcloud/
+- EU Sovereign Cloud — https://www.oracle.com/cloud/eu-sovereign-cloud/
+- Australian Government Cloud — https://www.oracle.com/au/government/govcloud/
+- UK Sovereign Cloud — https://www.oracle.com/cloud/uk-sovereign-cloud/
+- Hybrid Cloud — https://www.oracle.com/cloud/hybrid-cloud/
+- Base Database Cloud@Customer — https://www.oracle.com/database/base-database-service/
+- Exadata Cloud@Customer — https://www.oracle.com/engineered-systems/exadata/cloud-at-customer/
+- Roving Edge Infrastructure — https://www.oracle.com/cloud/roving-edge-infrastructure/
+- Contact an Oracle multicloud expert — https://www.oracle.com/cloud/multicloud/contact-us/
+- Read the cloud migration guide (PDF) — https://go.oracle.com/LP=154078?elqCampaignId=674325
+- Register today for Oracle AI Database Migration to the Cloud Done Right Webinar — https://go.oracle.com/LP=155467?elqCampaignId=684928 &src1=&intcmp=WWMK261014P00031:ow:o:s:po:::Multicloud
+- Register for an event near you for Oracle Multicloud AI Database Test Drives — https://www.oracle.com/cloud/multicloud/multicloud-test-drive/
+- Conduent powers a large US tolling authority with Oracle AI Database@Azure — https://www.oracle.com/customers/conduent/
+- A home service plan customer with 2 million users deploys a multicloud split-stack solution across OCI, AWS, and GCP — https://docs.oracle.com/en/solutions/oci-aws-gcp-multicloud/index.html
+- Oracle Database Service for Azure — https://www.oracle.com/cloud/azure/oracle-database-for-azure/
+- Veritas achieves 20X better performance using OCI databases with Azure — https://www.oracle.com/customers/veritas/
+- Replicate and integrate retail merchandising data access schema (DAS) in near real time — https://docs.oracle.com/en/solutions/retail-das-on-oci/index.html
+- YellowDog deploys workload management platforms on Oracle Cloud Infrastructure — https://docs.oracle.com/en/solutions/yellowdog-on-oci/index.html
+- Mynet delivers exceptional mobile gaming experiences with Oracle Cloud Infrastructure and cuts costs by 80% — https://blogs.oracle.com/cloud-infrastructure/post/oci-enables-mynet-to-deliver-an-exceptional-gaming-experience-to-mobile-gamers
+- Read the press release — https://www.oracle.com/news/announcement/ai-world-oracle-plans-to-expand-multicloud-ai-database-services-to-us-government-and-public-sector-workloads-2026-10-27/
+- Access the Gartner report for 2025 Gartner® Magic Quadrant™ for Strategic Cloud Platform Services — https://www.oracle.com/cloud/gartner-mq-strategic-cloud-platform-services-leader/
+- Access the Gartner report for 2026 Gartner® Magic Quadrant™ for Distributed Hybrid Infrastructure — https://www.oracle.com/cloud/distributed-cloud/gartner-leadership-report/
+- Oracle Real Application Clusters — https://www.oracle.com/database/real-application-clusters/
+- Oracle Autonomous AI Database — https://www.oracle.com/autonomous-database/
+- Oracle Exadata Database Service — https://www.oracle.com/engineered-systems/exadata/database-service/
+- global cloud regions — https://www.oracle.com/cloud/public-cloud-regions/
+- integration — https://www.oracle.com/integration/
+- data replication, and streaming — https://www.oracle.com/integration/goldengate/
+- analytics — https://www.oracle.com/analytics/
+- applications — https://www.oracle.com/applications/applications-unlimited/
+- cost — https://www.oracle.com/cloud/costestimator.html
+- identity and access management — https://www.oracle.com/security/cloud-security/identity-cloud/
+- data security — https://www.oracle.com/security/database-security/data-safe/
+- operations and management — https://www.oracle.com/manageability/
+- OCI multicloud architect associate — https://mylearn.oracle.com/ou/learning-path/become-an-oci-multicloud-architect/120606
+- Learn more about Discover our latest architectures in multicloud — https://docs.oracle.com/solutions/?q=&cType=reference-architectures&services=Multicloud&sort=date-desc&lang=en
+- IDC Spotlight: 4 Reasons to Adopt Multicloud Now — https://www.oracle.com/cloud/multicloud/reasons-to-adopt-multicloud/
+- Oracle Interconnect for Azure — https://www.oracle.com/cloud/azure/interconnect/
+- Oracle Interconnect for Google Cloud — https://www.oracle.com/cloud/google/interconnect/
+- MySQL HeatWave on AWS (PDF) — https://www.oracle.com/a/ocom/docs/mysql/mysql-heatwave-on-aws-brief.pdf
+- OCI Data Integration — https://www.oracle.com/integration/data-integration/
+- Free Multicloud Training — https://mylearn.oracle.com/ou/learning-path/become-an-oci-multicloud-architect-professional-2025/144472
+- Community — https://community.oracle.com/customerconnect/categories/oci-multicloud
+- ACE program — https://ace.oracle.com/ords/r/ace/oracle-aces/home
+- Resources — https://www.oracle.com/cloud/multicloud/resources/
+- Oracle multicloud overview (7:17) — https://www.oracle.com/cloud/multicloud/?ytid=uK1QJlbprHQ
+- © 2026 Oracle — https://www.oracle.com/legal/copyright.html
+- Privacy — https://www.oracle.com/legal/privacy/
+- Do Not Sell My Info — https://www.oracle.com/legal/privacy/privacy-choices.html
+- Careers — https://www.oracle.com/corporate/careers/
+- Subscribe to emails — https://go.oracle.com/subscribe/?l_code=en&src1=OW:O:FO
+- Resources — https://www.oracle.com/corporate/resources/
+- Contact Us — https://www.oracle.com/corporate/contact/
