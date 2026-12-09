@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "generado": "2026-12-09T04:45:07+00:00",
+ "generado": "2026-12-09T08:01:26+00:00",
  "grupos": {
   "bolsa": "Bolsa",
   "volatilidad": "Volatilidad y divisas",
@@ -2003,12 +2003,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1.0865,
+   "valor": 1.0864,
    "anterior": 1.0866,
    "fecha": "2026-12-09",
    "url": "https://twelvedata.com/",
-   "var": -0.0,
-   "var_pct": -0.0
+   "var": -0.0002,
+   "var_pct": -0.02
   },
   {
    "id": "usdjpy",
@@ -2019,12 +2019,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 160.9499,
+   "valor": 161.2139,
    "anterior": 160.7839,
    "fecha": "2026-12-09",
    "url": "https://twelvedata.com/",
-   "var": 0.1659,
-   "var_pct": 0.1
+   "var": 0.43,
+   "var_pct": 0.27
   },
   {
    "id": "gbpusd",
@@ -2035,12 +2035,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1.3019,
+   "valor": 1.3024,
    "anterior": 1.3013,
    "fecha": "2026-12-09",
    "url": "https://twelvedata.com/",
-   "var": 0.0006,
-   "var_pct": 0.05
+   "var": 0.0012,
+   "var_pct": 0.09
   },
   {
    "id": "usdcny",
@@ -2051,12 +2051,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 6.6747,
+   "valor": 6.6763,
    "anterior": 6.6746,
    "fecha": "2026-12-09",
    "url": "https://twelvedata.com/",
-   "var": 0.0001,
-   "var_pct": 0.0
+   "var": 0.0017,
+   "var_pct": 0.03
   },
   {
    "id": "us3m",
@@ -3719,7 +3719,8 @@
      "2026-12-07",
      3.2559
     ]
-   ]
+   ],
+   "desactualizado": true
   },
   {
    "id": "dif_hy",
@@ -4621,12 +4622,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 3783.0806,
+   "valor": 3771.2512,
    "anterior": 3762.7722,
    "fecha": "2026-12-09",
    "url": "https://twelvedata.com/",
-   "var": 20.3084,
-   "var_pct": 0.54
+   "var": 8.479,
+   "var_pct": 0.23
   },
   {
    "id": "plata",
@@ -5544,12 +5545,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 47447.01,
+   "valor": 48266.51,
    "anterior": 47328.08,
    "fecha": "2026-12-09",
    "url": "https://twelvedata.com/",
-   "var": 118.93,
-   "var_pct": 0.25
+   "var": 938.43,
+   "var_pct": 1.98
   },
   {
    "id": "ethereum",
@@ -5560,12 +5561,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1420.89,
+   "valor": 1438.14,
    "anterior": 1429.18,
    "fecha": "2026-12-09",
    "url": "https://twelvedata.com/",
-   "var": -8.29,
-   "var_pct": -0.58
+   "var": 8.96,
+   "var_pct": 0.63
   }
  ],
  "sentimiento": {
@@ -7559,6 +7560,7 @@
   }
  },
  "avisos": [
+  "Bono AAA zona euro 10 años: no disponible (data-api.ecb.europa.eu: HTTP 503).",
   "Encuesta AAII: no se ha podido leer (www.aaii.com: HTTP 403). Puedes apuntarla en manual/_mercado.json."
  ],
  "_series": {
