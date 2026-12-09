@@ -1,0 +1,90 @@
+{
+ "ticker": "ORCL",
+ "creada": "2026-12-09",
+ "alcance": "repaso",
+ "motivo": "Repaso semanal a fondo (software y publicidad)",
+ "informe_accn": "0001193125-26-387905",
+ "resumen": "Semana sin documentos nuevos en la SEC (oficial al día; resultados del 2T FY27 el 14-dic, fecha estimada). La acción cayó un 9,4% el 4-dic tras un artículo del WSJ sobre el estancamiento de los ingresos de OpenAI en noviembre (OpenAI no ha cambiado su contrato) y un 5,1% el 25-nov por dudas sobre el capex y la caja. Se añade al motor de OCI la llegada de las TPU de Google en 2027 (AI World, 27-oct), se añade el riesgo de la demanda colectiva de accionistas que recoge el 10-Q y se ponen al día las noticias y los textos del veredicto. Consenso: MarketBeat 243,16 $ de media con 44 analistas (Citigroup baja a 270 $, RBC a 100 $, Cantor a 207 $); la tendencia de los objetivos es claramente a la baja, aunque la media sigue muy por encima del precio de compra del usuario (100 $), que la cotización ya roza. Sin respaldo oficial: tipo de cliente «Pymes» (44.000 compañías en NetSuite) y fuentes del MOAT «Activos intangibles» y «Efecto red». Según la prensa, un juez de Nueva York permitió seguir una demanda colectiva de bonistas (~18.000 M$ de bonos); no hay documento oficial, no entra en las pestañas.",
+ "fuentes": [
+  {
+   "t": "10-Q 1T FY27",
+   "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+   "d": "11-sep-2026"
+  },
+  {
+   "t": "Oracle: TPU de Google en OCI",
+   "u": "https://www.oracle.com/news/announcement/ai-world-oracle-brings-google-tpus-to-oracle-cloud-infrastructure-2026-10-27/",
+   "d": "27-oct-2026"
+  },
+  {
+   "t": "Oracle: Kern Medical y Oracle Health",
+   "u": "https://www.oracle.com/news/announcement/kern-medical-expands-relationship-with-oracle-health-2026-12-03/",
+   "d": "3-dic-2026"
+  },
+  {
+   "t": "The Motley Fool: por qué cae Oracle",
+   "u": "https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/",
+   "d": "4-dic-2026"
+  },
+  {
+   "t": "MarketBeat: Citigroup y consenso",
+   "u": "https://www.marketbeat.com/instant-alerts/analyst-oracle-nyse-orcl-given-new-27000-price-target-at-citigroup-2026-12-08/",
+   "d": "8-dic-2026"
+  }
+ ],
+ "cambios": [
+  {
+   "campo": "sources.news",
+   "valor": [
+    {
+     "t": "Oracle cae un 9,4% el 4-dic tras publicar el WSJ que los ingresos de OpenAI se estancaron en noviembre; el contrato con Oracle no cambia",
+     "src": "The Motley Fool",
+     "u": "https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/"
+    },
+    {
+     "t": "Kern Medical (222 camas, Bakersfield) amplía su relación con Oracle Health: agentes de IA, gestión de camas y portal del paciente",
+     "src": "Oracle (sala de prensa)",
+     "u": "https://www.oracle.com/news/announcement/kern-medical-expands-relationship-with-oracle-health-2026-12-03/"
+    },
+    {
+     "t": "Oracle y Google: las TPU de Google llegarán a OCI en 2027",
+     "src": "Oracle (sala de prensa)",
+     "u": "https://www.oracle.com/news/announcement/ai-world-oracle-brings-google-tpus-to-oracle-cloud-infrastructure-2026-10-27/"
+    },
+    {
+     "t": "Citigroup baja su precio objetivo de 330 a 270 $ (compra) y RBC de 165 a 100 $ (sector perform); consenso «Moderate Buy» de 44 analistas",
+     "src": "MarketBeat",
+     "u": "https://www.marketbeat.com/instant-alerts/analyst-oracle-nyse-orcl-given-new-27000-price-target-at-citigroup-2026-12-08/"
+    },
+    {
+     "t": "Cantor Fitzgerald mantiene sobreponderar y baja el precio objetivo a 207 $",
+     "src": "Benzinga",
+     "u": "https://www.benzinga.com/news/26/12/63907386/cantor-fitzgerald-maintains-overweight-oracle-lowers-price-target"
+    },
+    {
+     "t": "Oracle: el lastre de OpenAI no se acaba (análisis)",
+     "src": "Seeking Alpha",
+     "u": "https://seekingalpha.com/article/4975586-oracle-no-end-in-sight-for-the-openai-overhang"
+    },
+    {
+     "t": "Oracle comunica que tiene asegurada toda la financiación para cumplir su contrato con OpenAI",
+     "src": "Oracle (sala de prensa)",
+     "u": "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/"
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Noticias de impacto de la semana (25-nov a 9-dic): caída del 4-dic, sala de prensa y analistas.",
+   "fuente": {
+    "t": "The Motley Fool: Why Oracle Stock Is Falling Today",
+    "u": "https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/",
+    "d": "4-dic-2026"
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "El contenido cuadra (Motley Fool, Kern Medical 222 camas en Bakersfield, TPU, MarketBeat Citi 330→270 y RBC 165→100 con 44 analistas, Cantor 284→207 en data/ORCL.json), pero el enlace de Cantor no es el real: data/ORCL.json da .../63907386/cantor-fitzgerald-maintains-overweight-oracle-lowers-price-target-207 (falta «-207»)."
+   },
+   "fallo_verificacion": "El contenido cuadra (Motley Fool, Kern Medical 222 camas en Bakersfield, TPU, MarketBeat Citi 330→270 y RBC 165→100 con 44 analistas, Cantor 284→207 en data/ORCL.json), pero el enlace de Cantor no es el real: data/ORCL.json da .../63907386/cantor-fitzgerald-maintains-overweight-oracle-lowers-price-target-207 (falta «-207»).",
+   "procesado": "2026-12-09"
+  }
+ ]
+}
