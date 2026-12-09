@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-09
+
+_Lo útil salió de las webs oficiales (blog de UiPath sobre Automation Suite 2.2610, about.fb.com con Muse en la UE, web de marcas de AppLovin), de la SEC (10-Q de Oracle: demanda colectiva) y de la búsqueda web para causas y consenso (The Motley Fool, TipRanks, MarketBeat, Simply Wall St). Gmail solo trajo el resumen semanal de Investing y una alerta de Bloomberg sobre el Muse Charm, sin hechos nuevos; ruido en Benzinga/TradingKey. No se pudieron abrir la nota de prensa de ir.uipath.com ni un artículo de Yahoo sobre Oracle (quedan como lecturas pendientes); las copias de investors.applovin.com salen casi vacías._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 1, MarketWatch 0, Morningstar 0, CNBC 0, Reuters 0, FT 0, Investing 1, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 36, Google News 5, Seeking Alpha 2, Yahoo Finance 0, Marketaux 3, Medios (prensa, sector y agencias) 1.
+- **Fuentes con fallo** (nº de compañías): Sala de prensa 3.
+- **Compañías con señal para la revisión de internet:** RDDT (1 nota(s) de prensa o noticia(s) sectorial(es), 1 publicación(es) en la sala de prensa de la compañía); AVGO (resultados el 2026-12-09); PEP (1 publicación(es) en la sala de prensa de la compañía); ORCL (resultados el 2026-12-14); MRNA (3 publicación(es) en la sala de prensa de la compañía); AMD (1 publicación(es) en la sala de prensa de la compañía); BE (cotización -9.4 % el 2026-12-07, 1 nota(s) de prensa o noticia(s) sectorial(es)).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 67 % alc. | — | 1 |
+| GOOGL | 6 | 5 | 0 | 0 | 0 | 0 | 1 | 50 % alc. | — | 0 |
+| RDDT | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 50 % alc. | — | 0 |
+| AMZN | 9 | 6 | 2 | 0 | 0 | 1 | 0 | 91 % alc. | — | 0 |
+| VST | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 89 % alc. | — | 0 |
+| AVGO | 14 | 12 | 0 | 1 | 0 | 1 | 0 | 45 % alc. | — | 0 |
+| PEP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 62 % alc. | — | 0 |
+| PATH | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 1 |
+| ORCL | 3 | 1 | 1 | 0 | 0 | 1 | 0 | 70 % alc. | — | 1 |
+| MRNA | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 53 % alc. | — | 0 |
+| MRVL | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 56 % alc. | — | 0 |
+| AGX | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| MLM | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 80 % alc. | — | 0 |
+| AMD | 5 | 4 | 1 | 0 | 0 | 0 | 0 | 95 % alc. | — | 0 |
+| BE | 2 | 1 | 1 | 0 | 0 | 0 | 0 | 28 % alc. | — | 0 |
+| META | 6 | 4 | 0 | 1 | 0 | 0 | 0 | 67 % alc. | — | 1 |
+
 ## 2026-12-08
 
 _Aportaron lo oficial: el 8-K de Amazon (bonos convertibles de 13.000 M$), la página de re:Invent de aboutamazon.com, el 425 de Marvell con la charla de UBS y el 10-Q de Broadcom; The Motley Fool dio las transcripciones de UiPath y Argan, y Unusual Whales y TipRanks la causa de la caída de Broadcom y los precios objetivo. Ruido: los titulares de Google News sin enlace real y los de criptomonedas en precio_objetivo; Gmail solo dio la alerta de Bloomberg sobre OpenAI. Falla la página de notas de prensa financieras de Broadcom (tiempo agotado)._
