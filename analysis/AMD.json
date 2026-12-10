@@ -472,15 +472,15 @@
    },
    {
     "n": "Mark Papermaster",
-    "role": "Director de tecnología (EVP)",
-    "since": "",
-    "note": "Responsable de la hoja de ruta técnica."
+    "role": "Presidente y director de tecnología",
+    "since": "dic-2026",
+    "note": "Nombrado presidente de AMD el 8-dic-2026; sigue como director de tecnología (EVP y CTO desde ene-2019). Responsable de la hoja de ruta técnica."
    },
    {
     "n": "Forrest Norrod",
-    "role": "EVP y director general (centro de datos y embebidos)",
+    "role": "EVP, estrategia de redes y sistemas (asesor hasta su jubilación)",
     "since": "",
-    "note": "Vendió 10.000 acciones el 16-nov con plan 10b5-1."
+    "note": "Comunicó el 2-dic-2026 que se jubila el 16-sep-2027; desde el 8-dic deja la dirección del grupo de centro de datos y sigue como asesor. Vendió 10.000 acciones el 16-nov con plan 10b5-1."
    },
    {
     "n": "Fei-Fei Li",
@@ -1834,6 +1834,94 @@
    "verificacion": "Fecha de repaso a fondo; último 10-Q (4-nov-2026) en data/AMD.json → ultimo_informe.",
    "motivo": "Alta de Advanced Micro Devices",
    "visto": "2026-12-09"
+  },
+  {
+   "fecha": "2026-12-10",
+   "campo": "mgmt.people",
+   "antes": [
+    {
+     "n": "Lisa Su",
+     "role": "Presidenta del consejo y consejera delegada",
+     "since": "2014",
+     "note": "CEO desde oct-2014 y presidenta desde feb-2022. Vende con plan 10b5-1 (16-nov: 70.000 acciones por 35,5 M$); conserva ~2,95 M de acciones."
+    },
+    {
+     "n": "Jean Hu",
+     "role": "Directora financiera y tesorera (EVP)",
+     "since": "",
+     "note": "Firma la guía y las cifras de la nota de resultados."
+    },
+    {
+     "n": "Mark Papermaster",
+     "role": "Director de tecnología (EVP)",
+     "since": "",
+     "note": "Responsable de la hoja de ruta técnica."
+    },
+    {
+     "n": "Forrest Norrod",
+     "role": "EVP y director general (centro de datos y embebidos)",
+     "since": "",
+     "note": "Vendió 10.000 acciones el 16-nov con plan 10b5-1."
+    },
+    {
+     "n": "Fei-Fei Li",
+     "role": "EVP y científica jefe",
+     "since": "nov-2026",
+     "note": "Llega con la compra de World Labs; depende directamente de Lisa Su."
+    },
+    {
+     "n": "Jeff Wittich",
+     "role": "SVP y director general del negocio de GPU de centro de datos",
+     "since": "dic-2026",
+     "note": "Antes co-CEO de Ampere Computing y 15 años en Intel; depende de Vamsi Boppana (grupo de IA)."
+    }
+   ],
+   "despues": [
+    {
+     "n": "Lisa Su",
+     "role": "Presidenta del consejo y consejera delegada",
+     "since": "2014",
+     "note": "CEO desde oct-2014 y presidenta desde feb-2022. Vende con plan 10b5-1 (16-nov: 70.000 acciones por 35,5 M$); conserva ~2,95 M de acciones."
+    },
+    {
+     "n": "Jean Hu",
+     "role": "Directora financiera y tesorera (EVP)",
+     "since": "",
+     "note": "Firma la guía y las cifras de la nota de resultados."
+    },
+    {
+     "n": "Mark Papermaster",
+     "role": "Presidente y director de tecnología",
+     "since": "dic-2026",
+     "note": "Nombrado presidente de AMD el 8-dic-2026; sigue como director de tecnología (EVP y CTO desde ene-2019). Responsable de la hoja de ruta técnica."
+    },
+    {
+     "n": "Forrest Norrod",
+     "role": "EVP, estrategia de redes y sistemas (asesor hasta su jubilación)",
+     "since": "",
+     "note": "Comunicó el 2-dic-2026 que se jubila el 16-sep-2027; desde el 8-dic deja la dirección del grupo de centro de datos y sigue como asesor. Vendió 10.000 acciones el 16-nov con plan 10b5-1."
+    },
+    {
+     "n": "Fei-Fei Li",
+     "role": "EVP y científica jefe",
+     "since": "nov-2026",
+     "note": "Llega con la compra de World Labs; depende directamente de Lisa Su."
+    },
+    {
+     "n": "Jeff Wittich",
+     "role": "SVP y director general del negocio de GPU de centro de datos",
+     "since": "dic-2026",
+     "note": "Antes co-CEO de Ampere Computing y 15 años en Intel; depende de Vamsi Boppana (grupo de IA)."
+    }
+   ],
+   "porque": "8-K Item 5.02: Papermaster presidente desde el 8-dic-2026; Norrod se jubila el 16-sep-2027 y pasa a asesor",
+   "fuente": {
+    "t": "8-K de AMD (Item 5.02), presentado el 8-dic-2026",
+    "u": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+    "d": "8-dic-2026"
+   },
+   "verificacion": "8-K Item 5.02 (lecturas/AMD): Papermaster presidente desde 8-dic-2026, sigue CTO, EVP y CTO desde ene-2019; Norrod comunica el 2-dic su jubilación el 16-sep-2027 y desde el 8-dic es asesor como EVP Networking and Systems Strategy; resto de personas sin cambios",
+   "motivo": "8-K del 8-dic-2026: Papermaster, presidente; jubilación de Norrod"
   }
  ],
  "avisos_aprobados": [
