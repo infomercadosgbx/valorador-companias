@@ -5,9 +5,9 @@
    "medio": "The Next Platform",
    "url": "https://www.nextplatform.com/feed/",
    "tipo": "sectorial",
-   "ok": true,
-   "titulares": 86,
-   "error": null
+   "ok": false,
+   "titulares": 0,
+   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
   },
   "dcd": {
    "medio": "Data Center Dynamics",
@@ -77,9 +77,9 @@
    "medio": "The Register",
    "url": "https://www.theregister.com/headlines.atom",
    "tipo": "sectorial",
-   "ok": true,
-   "titulares": 50,
-   "error": null
+   "ok": false,
+   "titulares": 0,
+   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
   },
   "digiday": {
    "medio": "Digiday",
@@ -230,7 +230,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Aoracle.com%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 1,
+   "titulares": 5,
    "error": null
   },
   "sala:MRNA": {
@@ -238,7 +238,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Amodernatx.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 13,
+   "titulares": 12,
    "error": null
   },
   "cnbc_mercados": {
@@ -334,7 +334,7 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada",
    "tipo": "prensa",
    "ok": true,
-   "titulares": 86,
+   "titulares": 88,
    "error": null
   },
   "constructiondive": {
@@ -398,7 +398,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Anewsroom.amd.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 7,
+   "titulares": 5,
    "error": null
   },
   "sala:BE": {
@@ -425,5 +425,5 @@
   "Marketaux"
  ],
  "puente_google": null,
- "generado": "2026-12-10T05:07:29+00:00"
+ "generado": "2026-12-10T11:25:12+00:00"
 }

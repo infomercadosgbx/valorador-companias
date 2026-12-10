@@ -143,8 +143,8 @@
   "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (texto original)",
   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
   "texto_es": [
-   null,
-   null
+   "Según las tendencias y condiciones actuales del negocio, las previsiones para el primer trimestre del ejercicio 2027, que termina el 31 de enero de 2027, son las siguientes:",
+   "Previsión de ingresos del primer trimestre de unos 38.700 M$;"
   ]
  },
  "reaccion": {
@@ -157,28 +157,28 @@
   "fuera_de_hora": {
    "fuente": "Alpaca Markets (API oficial, plan gratuito) · SIP con 15 min de retraso",
    "url": "https://docs.alpaca.markets/docs/historical-stock-data-1",
-   "volumen": 18455658,
+   "volumen": 18927577,
    "after_hours": {
-    "precio": 323.5,
-    "hora_utc": "2026-12-10T04:50:00Z",
-    "hora_ny": "2026-12-09 23:50",
+    "precio": 322.72,
+    "hora_utc": "2026-12-10T04:55:00Z",
+    "hora_ny": "2026-12-09 23:55",
     "sesion": "after-hours",
-    "variacion_pct": 2.25
+    "variacion_pct": 2.01
    },
    "ultimo": {
-    "precio": 323.5,
-    "hora_utc": "2026-12-10T04:50:00Z",
-    "hora_ny": "2026-12-09 23:50",
-    "sesion": "after-hours",
-    "variacion_pct": 2.25
+    "precio": 323.09,
+    "hora_utc": "2026-12-10T11:00:00Z",
+    "hora_ny": "2026-12-10 06:00",
+    "sesion": "premercado",
+    "variacion_pct": 2.12
    }
   },
-  "variacion_pct": 2.25,
-  "cierre_despues": 323.5,
+  "variacion_pct": 2.12,
+  "cierre_despues": 323.09,
   "fecha_despues": "2026-12-10",
   "fuente_despues": "Alpaca Markets (API oficial, plan gratuito) · SIP con 15 min de retraso",
-  "sesion_despues": "after-hours",
-  "hora_despues_ny": "2026-12-09 23:50"
+  "sesion_despues": "premercado",
+  "hora_despues_ny": "2026-12-10 06:00"
  },
  "cotizacion": {
   "serie": [
@@ -1400,7 +1400,7 @@
  "cita": {
   "cita": "The fundamentals of our AI business continue to be strong. In Q4, AI semiconductor revenue of $22.3 billion increased 245% year-over-year",
   "quien": "Hock Tan, President and CEO of Broadcom Inc",
-  "cita_es": null
+  "cita_es": "Los fundamentos de nuestro negocio de IA siguen siendo sólidos. En el 4T, los ingresos de semiconductores de IA, de 22.300 M$, crecieron un 245% interanual"
  },
  "destacados": {
   "titulo": "Fourth Quarter Fiscal Year 2026 Financial Highlights",
@@ -1574,13 +1574,40 @@
   "cabecera": "(Dollars in millions, except per share data) Q4 26 Q4 25 Change Q4 26 Q4 25 Change",
   "unidad": "million",
   "texto_es": [
-   null,
-   null,
-   null
+   "La caja y equivalentes de la compañía al cierre del trimestre fiscal eran de 28.600 M$, frente a 24.000 M$ al cierre del trimestre fiscal anterior.",
+   "En el cuarto trimestre fiscal, la compañía generó 14.300 M$ de caja de las operaciones y gastó 900 M$ en inversiones de capital, lo que dio 13.300 M$ de flujo de caja libre.",
+   "El 30 de septiembre de 2026, la compañía pagó un dividendo en efectivo de 0,65 $ por acción, 3.100 M$ en total."
   ],
   "cabecera_es": "(millones de $, salvo datos por acción) 4T26 4T25 Var. 4T26 4T25 Var."
  },
- "lectura": null,
+ "lectura": {
+  "estado": "revisada",
+  "fuente": "Tu resumen de la presentación (Directiva)",
+  "q": "4T FY2026 (cierre 1-nov-2026)",
+  "date": "9-dic-2026",
+  "doc": "Nota de resultados (8-K, Exhibit 99.1)",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+  "nota": "Resumen de la nota de resultados. La transcripción de la llamada del 9-dic aún no se ha podido leer: se completará con los comentarios de la dirección (objetivos de IA, clientes de XPU, garantías a clientes).",
+  "dir": [
+   "Hock Tan: «los fundamentos de nuestro negocio de IA siguen siendo sólidos»; ingresos de semiconductores de IA de 22.300 M$ en el 4T (+245%) y crecimiento «robusto» en el 1T FY27.",
+   "Ingresos récord de 35.442 M$ (+97%): semiconductores 26.534 M$ (+140%) y software de infraestructura 8.908 M$ (+28%).",
+   "La CFO Amie Thuener destaca ingresos y beneficio operativo récord y un BPA ajustado de 3,91 $ (+101%); FY26: 106.531 M$ de ingresos (+67%) y 45.281 M$ de FCF (+68%)."
+  ],
+  "ret": [
+   "Margen bruto ajustado de 72,6% en el 4T frente a 75,0% en el 3T, con más peso de la IA.",
+   "Dependencia de pocos clientes grandes, de fabricantes y proveedores externos y del proceso de diseño de chips (factores de riesgo de la nota).",
+   "Deuda elevada y posibles pasivos fiscales ligados a la compra de VMware."
+  ],
+  "guia": [
+   "1T FY27: ingresos de ~38.700 M$ (+100%), de ellos 26.000 M$ de IA.",
+   "Margen operativo ajustado de ~66% de los ingresos, igual que en el 4T."
+  ],
+  "cap": [
+   "Dividendo trimestral sube un 11%, a 0,72 $ por acción (pago el 31-dic-2026); en el 4T pagó 3.109 M$.",
+   "Nueva autorización de recompras de hasta 20.000 M$ hasta el 31-dic-2027; en FY26 recompró 8.450 M$ (nada en el 4T).",
+   "Devolvió 2.252 M$ de deuda en el 4T: deuda a largo plazo de 57.223 M$ y sin deuda a corto; caja de 28.624 M$."
+  ]
+ },
  "estimaciones": {
   "foto": {
    "fecha_resultados": "2026-12-09",
@@ -1649,8 +1676,8 @@
   }
  },
  "traduccion": {
-  "pendientes": 6,
-  "completa": false,
+  "pendientes": 0,
+  "completa": true,
   "fuente": "Glosario automático y i18n/notas_es.json (revisión tras resultados)"
  }
 }
