@@ -1,0 +1,178 @@
+{
+ "ticker": "BE",
+ "creada": "2026-12-10",
+ "alcance": "completa",
+ "motivo": "Repaso semanal a fondo (consumo, salud y pilas de combustible)",
+ "informe_accn": "0001628280-26-066890",
+ "resumen": "Ventana desde el 3-dic: la acción cayó un 5,1% el 4-dic y un 9,4% el 7-dic sin noticia oficial de Bloom; la prensa (Benzinga, MarketBeat) lo atribuye a la toma de beneficios tras subir más de un 30% la semana anterior por la solicitud de permiso de SpaceX en Texas, que sigue sin contrato confirmado por ninguna de las dos compañías, y a la debilidad del Nasdaq; el 8-dic se citó además que algunos prestamistas de Oracle buscan vender parte de 18.000 M$ de préstamos para centros de datos (artículo de TIKR no leído). Sin 8-K, presentaciones a la SEC ni notas de prensa materiales en la ventana (sala de prensa: última nota, 25-nov). El repaso corrige un dato viejo: Brookfield amplió el 30-jun-2026 su marco de financiación de 5.000 M$ a 25.000 M$ (nota oficial), y añade a NTT DATA (900 MW, envíos desde 2027) a clientes, motores y catalizadores; también pone al día las ventas de directivos con data/BE.json. Un despacho de abogados (Kahn Swick & Foti) anunció el 5-dic una «investigación» a consejeros y directivos: es publicidad del despacho, sin demanda ni comunicación de Bloom; no entra en riesgos. Consenso (TipRanks, cierre del 8-dic): 290,56 $ de media (20 analistas, 12 comprar y 8 mantener), frente a 292,63 $ el 1-dic. Sin supuestos del DCF que tocar; recomendación y precio de compra siguen vacíos y los decide el usuario.",
+ "fuentes": [
+  {
+   "t": "10-Q del 3T26",
+   "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+   "d": "22-oct-2026"
+  },
+  {
+   "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm"
+  },
+  {
+   "t": "Nota de prensa de Bloom: Brookfield amplía la alianza a 25.000 M$",
+   "u": "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-expand-ai-infrastructure-partnership/",
+   "d": "30-jun-2026"
+  },
+  {
+   "t": "Nota de prensa de Bloom: acuerdo con NTT DATA por 900 MW",
+   "u": "https://www.bloomenergy.com/news/ntt-data-announces-agreement-with-bloom-energy-for-900-mw-of-onsite-power-generation-across-multiple-data-center-projects/",
+   "d": "5-nov-2026"
+  },
+  {
+   "t": "Sala de prensa de Bloom",
+   "u": "https://www.bloomenergy.com/newsroom/"
+  },
+  {
+   "t": "Formularios 4 de directivos (SEC EDGAR, en data/BE.json → directivos)",
+   "u": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001664703&type=4",
+   "d": "2-dic-2026"
+  }
+ ],
+ "cambios": [
+  {
+   "campo": "business.customerTypes",
+   "valor": [
+    {
+     "n": "Centros de datos de IA",
+     "d": "Hiperescala, neoclouds y colocation que necesitan electricidad antes de que llegue la red: Oracle (hasta 2,8 GW), CoreWeave, Equinix, CoreSite y NTT DATA (900 MW).",
+     "u": "https://www.bloomenergy.com/industries/data-center-power/",
+     "f": "dic-2026",
+     "fu": "bloomenergy.com · Data Center Power"
+    },
+    {
+     "n": "Vehículos de financiación de proyectos",
+     "d": "Sociedades conjuntas dentro del fondo de infraestructura de IA de Brookfield que compran los equipos para el usuario final. Brookfield amplió el 30-jun-2026 su compromiso de financiación de 5.000 M$ a 25.000 M$.",
+     "u": "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-expand-ai-infrastructure-partnership/",
+     "f": "jun-2026",
+     "fu": "bloomenergy.com · Brookfield 25.000 M$"
+    },
+    {
+     "n": "Eléctricas",
+     "d": "Instalaciones delante del contador: AEP prevé comprar hasta 1 GW, con un primer pedido de 100 MW.",
+     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
+     "f": "feb-2026",
+     "fu": "10-K 2025 · Item 1"
+    },
+    {
+     "n": "Industria y comercio",
+     "d": "Fábricas de semiconductores, hospitales, campus y comercio que buscan electricidad fiable en el sitio (unas 1.100 instalaciones en 9 países a cierre de 2025).",
+     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
+     "f": "feb-2026",
+     "fu": "10-K 2025 · Item 1"
+    },
+    {
+     "n": "Internacional vía socios",
+     "d": "Corea del Sur con SK ecoplant (socio de distribución y de la sociedad conjunta coreana), Japón, India, Taiwán y Europa: solo el 3% de los ingresos del 3T26.",
+     "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+     "f": "oct-2026",
+     "fu": "10-Q 3T26 · Nota 1"
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "El análisis aún daba los 5.000 M$ de oct-2025; Brookfield amplió el marco a 25.000 M$ el 30-jun-2026 (nota oficial). El resto de elementos ya tiene enlace y no cambia.",
+   "fuente": {
+    "t": "Nota de prensa de Bloom: Brookfield amplía la alianza a 25.000 M$",
+    "u": "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-expand-ai-infrastructure-partnership/",
+    "d": "30-jun-2026"
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "La cifra cuadra con la nota del 30-jun-2026: de 5.000 a 25.000 M$ dentro del AI Infrastructure Fund. Pero el nuevo u (nota de prensa) no respalda «sociedades conjuntas que compran los equipos para el usuario final»; eso lo decía el 10-Q (notas 1 y 7), que era el u anterior. Hay que mantener el u del 10-Q o quitar esa parte del texto"
+   },
+   "fallo_verificacion": "La cifra cuadra con la nota del 30-jun-2026: de 5.000 a 25.000 M$ dentro del AI Infrastructure Fund. Pero el nuevo u (nota de prensa) no respalda «sociedades conjuntas que compran los equipos para el usuario final»; eso lo decía el 10-Q (notas 1 y 7), que era el u anterior. Hay que mantener el u del 10-Q o quitar esa parte del texto",
+   "procesado": "2026-12-10"
+  },
+  {
+   "campo": "business.clients",
+   "valor": {
+    "nota": "Pocos clientes muy grandes: en el 3T26 dos suman el 69% de los ingresos y tres concentran el 70% de las cuentas por cobrar (31%, 24% y 15%). Cartera pendiente de reconocer: 661,2 M$ en equipos e instalación (1–2 años) y 56,2 M$ en servicio; la compañía no publica una cifra total de pedidos.",
+    "kpis": [
+     {
+      "k": "Cliente 1",
+      "v": "43% de los ingresos 3T26",
+      "d": "10-Q, Nota 1"
+     },
+     {
+      "k": "Cliente 2 (parte vinculada)",
+      "v": "26% de los ingresos 3T26",
+      "d": "10-Q, Nota 1"
+     },
+     {
+      "k": "Obligaciones pendientes",
+      "v": "661,2 M$ + 56,2 M$",
+      "d": "equipos e instalación / servicio (10-Q, Nota 3)"
+     },
+     {
+      "k": "Depósitos de clientes",
+      "v": "661,4 M$",
+      "d": "sep-26, frente a 78,2 M$ en dic-25"
+     }
+    ],
+    "conocidos": [
+     {
+      "n": "Oracle",
+      "t": "ORCL",
+      "sector": "Nube e IA",
+      "cifra": "hasta 2,8 GW (1,2 GW contratados)",
+      "d": "Acuerdo marco de abr-26; recibió un warrant que ejerció el 1-may-26 (2,15 M de acciones)."
+     },
+     {
+      "n": "Brookfield",
+      "t": "BN",
+      "sector": "Infraestructura",
+      "cifra": "hasta 25.000 M$",
+      "d": "Financia y compra equipos para sus centros de IA mediante su fondo de infraestructura de IA; amplió el marco de 5.000 M$ (oct-25) a 25.000 M$ el 30-jun-2026."
+     },
+     {
+      "n": "AEP",
+      "t": "AEP",
+      "sector": "Eléctrica",
+      "cifra": "hasta 1 GW",
+      "d": "Primer pedido de 100 MW (10-K 2025)."
+     },
+     {
+      "n": "SK ecoplant",
+      "t": "",
+      "sector": "Distribución en Corea",
+      "cifra": "~2,5% del capital",
+      "d": "Socio de distribución y de la sociedad conjunta coreana (10-K 2025)."
+     },
+     {
+      "n": "Nebius",
+      "t": "NBIS",
+      "sector": "Neocloud",
+      "cifra": "300 MW",
+      "d": "Emplazamiento en Nueva Jersey; el primer bloque estaba casi listo en oct-26 (llamada)."
+     },
+     {
+      "n": "NTT DATA",
+      "t": "",
+      "sector": "Centros de datos y servicios digitales",
+      "cifra": "900 MW",
+      "d": "Acuerdo del 5-nov-2026 para varios proyectos de centros de datos en el mundo; primeros envíos en 2027. Su mayor proyecto internacional."
+     }
+    ]
+   },
+   "tipo": "hecho",
+   "porque": "Corrige la cifra de Brookfield (25.000 M$ desde el 30-jun-2026) y añade a NTT DATA (900 MW, 5-nov-2026) como cliente con nombre.",
+   "fuente": {
+    "t": "Nota de prensa de Bloom: Brookfield amplía la alianza a 25.000 M$",
+    "u": "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-expand-ai-infrastructure-partnership/",
+    "d": "30-jun-2026"
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "Brookfield 25.000 M$ (30-jun-2026) y NTT DATA 900 MW con envíos en 2027 (5-nov-2026) cuadran. Pero en la ficha de NTT DATA, «Su mayor proyecto internacional» se lee como de NTT DATA, y la nota dice que es el mayor proyecto internacional de Bloom. Debe decir «el mayor proyecto internacional de Bloom»"
+   },
+   "fallo_verificacion": "Brookfield 25.000 M$ (30-jun-2026) y NTT DATA 900 MW con envíos en 2027 (5-nov-2026) cuadran. Pero en la ficha de NTT DATA, «Su mayor proyecto internacional» se lee como de NTT DATA, y la nota dice que es el mayor proyecto internacional de Bloom. Debe decir «el mayor proyecto internacional de Bloom»",
+   "procesado": "2026-12-10"
+  }
+ ]
+}

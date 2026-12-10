@@ -1,0 +1,79 @@
+{
+ "ticker": "PEP",
+ "creada": "2026-12-10",
+ "motivo": "Repaso semanal a fondo (consumo, salud y pilas de combustible)",
+ "informe_accn": "0000077476-26-000050",
+ "resumen": "Semana sin documentos nuevos de resultados (último 10-Q y nota del 8-oct ya revisados). Novedades: PepsiCo fija los resultados del 4T26 para el 10-feb-2027 (no el 1-feb); Coca-Cola anuncia el 2-dic su alianza global con Regal Global Entertainment (más de 7.600 pantallas en 9 países, desde ene-27), segundo contrato de restauración perdido tras KFC en EE. UU.; Doritos Protein suma sabor (8-dic); Joaquin Duato (presidente y CEO de J&J) entra en el consejo el 1-dic (formulario 3 del 3-dic; comité de auditoría). Formularios 4: solo concesiones de acciones a consejeros. Cotización sin movimientos de un día ≥5% en la ventana (de 141,37 $ a 137,10 $). Se quitan del veredicto el valor del modelo y el nivel de compra con cifra (regla 8.1). Consenso TipRanks sin cambio: 139,75 $ (18 analistas; 4 comprar, 13 mantener, 1 vender; RBC reitera mantener con 150 $ el 7-dic). Para tu criterio: el DCF actual da 164,91 $ por acción frente a 139,75 $ de consenso; la pérdida de contratos de fuente no cambia por sí sola los supuestos, pero refuerza el escenario de volumen débil en Norteamérica. Hecho posterior al 10-Q no ajustado: 1.100 M$ de bonos vencidos y pagados tras el 5-sep (no se propone ajuste porque se desconoce si se refinanció con papel comercial). Sin respaldo oficial leído: customerTypes «Grandes superficies» y «Conveniencia y gasolineras» y moat.sources (las 23 marcas de más de 1.000 M$, ventaja de costes y DSD están en el 10-K 2025, que no está en lecturas/).",
+ "fuentes": [
+  {
+   "t": "10-Q del 3T26",
+   "u": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm"
+  },
+  {
+   "t": "PepsiCo: fecha de resultados 4T26 (7-dic-2026)",
+   "u": "https://www.pepsico.com/newsroom/press-releases/2026/pepsico-announces-timing-and-availability-of-fourth-quarter-full-year-2026-financial-results"
+  },
+  {
+   "t": "PepsiCo: Doritos Protein Spicy Sweet Chili (8-dic-2026)",
+   "u": "https://www.pepsico.com/newsroom/press-releases/2026/doritos-welcomes-fan-favorite-spicy-sweet-chili-to-protein-lineup"
+  },
+  {
+   "t": "Coca-Cola: alianza global de bebidas con Regal (2-dic-2026)",
+   "u": "https://www.coca-colacompany.com/media-center/regal-coca-cola-global-beverage-partnership"
+  },
+  {
+   "t": "PepsiCo Away From Home",
+   "u": "https://www.pepsico.com/en/away-from-home-foodservice"
+  },
+  {
+   "t": "PepsiCo elige a Joaquin Duato consejero (17-sep-2026)",
+   "u": "https://www.pepsico.com/en/newsroom/press-releases/2026/pepsico-elects-joaquin-duato-to-board-of-directors"
+  },
+  {
+   "t": "Formulario 3 de Joaquin Duato (3-dic-2026)",
+   "u": "https://www.sec.gov/Archives/edgar/data/77476/000162828026077065/xslF345X06/wk-form3_1796331828.xml"
+  }
+ ],
+ "cambios": [
+  {
+   "campo": "business.customerTypes",
+   "valor": [
+    {
+     "n": "Grandes superficies",
+     "d": "Walmart y cadenas de supermercados: volumen alto, negociación dura de precios y promociones."
+    },
+    {
+     "n": "Conveniencia y gasolineras",
+     "d": "Canal de impulso y bebida fría; donde más pesan Gatorade, energéticas y snacks individuales."
+    },
+    {
+     "n": "Restauración y fuera del hogar",
+     "d": "PepsiCo Away From Home sirve restaurantes, ocio y eventos, comedores escolares (K-12), hospitales y residencias, y vending y micromercados, con alimentos y bebidas de toda su cartera.",
+     "u": "https://www.pepsico.com/en/away-from-home-foodservice",
+     "f": "dic-2026",
+     "fu": "pepsico.com · Away From Home"
+    },
+    {
+     "n": "Embotelladores franquiciados",
+     "d": "Fuera de EE. UU. compran concentrado (franquicia internacional: 1.401 M$ en 3T26 con margen del 40%).",
+     "u": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm",
+     "f": "dic-2026",
+     "fu": "10-Q 3T26 · Nota de segmentos"
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Restauración: se describe con los canales que publica la web oficial (se quita la mención a Alani Nu, sin respaldo oficial). Franquicia: 1.401 M$ de ingresos y 562 M$ de beneficio (40%) en el 3T26 según el 10-Q. Grandes superficies y conveniencia, sin cambios y sin enlace.",
+   "fuente": {
+    "t": "PepsiCo Away From Home; 10-Q del 3T26 (segmentos)",
+    "u": "https://www.pepsico.com/en/away-from-home-foodservice",
+    "d": "8-dic-2026"
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "Restauración: cuadra con la copia de pepsico.com/en/away-from-home-foodservice (Restaurants, eventos, K-12, Healthcare con hospitales y residencias, Vending & Micromarts). Franquicia: 1.401 y 562 M$ (40%) cuadran con el 10-Q, pero f «dic-2026» no cuadra porque el 10-Q 3T26 se presentó el 8-oct-2026 (f debería ser «oct-2026»)"
+   },
+   "fallo_verificacion": "Restauración: cuadra con la copia de pepsico.com/en/away-from-home-foodservice (Restaurants, eventos, K-12, Healthcare con hospitales y residencias, Vending & Micromarts). Franquicia: 1.401 y 562 M$ (40%) cuadran con el 10-Q, pero f «dic-2026» no cuadra porque el 10-Q 3T26 se presentó el 8-oct-2026 (f debería ser «oct-2026»)",
+   "procesado": "2026-12-10"
+  }
+ ]
+}
