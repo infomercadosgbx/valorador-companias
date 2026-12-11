@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-11
+
+_Lo útil salió de la SEC (10-Q de Argan y Vistra, nota de Broadcom), de las webs oficiales (sala de prensa de AMD: compra de Robotec.ai; IR de Martin Marietta), del calendario de ERCOT, de la transcripción de Broadcom en The Motley Fool y de TipRanks/MarketBeat para el consenso; se leyeron 8 de las 9 lecturas pendientes. Gmail solo aportó el resumen semanal de Investing (sin hechos); ruido en Finnhub y GuruFocus. Fallaron redditinc.com (búsqueda rechazada por el proxy), la transcripción de AMD en GuruFocus, ir.martinmarietta.com/press-releases y /events-presentations en el robot, y el robot de datos de la noche del 10-dic no se ejecutó (los datos son del 10-dic a las 11:17 UTC)._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 0, MarketWatch 0, Morningstar 0, CNBC 0, Reuters 0, FT 0, Investing 1, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 29, Google News 8, Seeking Alpha 0, Yahoo Finance 4, Marketaux 9, Medios (prensa, sector y agencias) 4.
+- **Fuentes con fallo** (nº de compañías): Sala de prensa 1.
+- **Compañías con señal para la revisión de internet:** GOOGL (2 titular(es) con sentimiento muy marcado, 7 nota(s) de prensa o noticia(s) sectorial(es)); AMZN (2 nota(s) de prensa o noticia(s) sectorial(es)); AVGO (1 publicación(es) en la sala de prensa de la compañía, resultados presentados el 2026-12-09); ORCL (resultados el 2026-12-14).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 64 % alc. | — | 0 |
+| GOOGL | 10 | 6 | 1 | 0 | 0 | 1 | 1 | 62 % alc. | — | 0 |
+| RDDT | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 % alc. | — | 0 |
+| AMZN | 11 | 6 | 2 | 0 | 0 | 1 | 2 | 62 % alc. | — | 0 |
+| VST | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 1 |
+| AVGO | 13 | 7 | 3 | 0 | 0 | 3 | 0 | 93 % alc. | — | 0 |
+| PEP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 33 % alc. | — | 0 |
+| PATH | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 73 % alc. | — | 0 |
+| ORCL | 7 | 3 | 0 | 0 | 2 | 1 | 1 | 100 % alc. | — | 0 |
+| MRNA | 4 | 1 | 0 | 0 | 0 | 0 | 0 | 55 % alc. | — | 0 |
+| MRVL | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 89 % alc. | — | 0 |
+| AGX | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 100 % alc. | — | 0 |
+| MLM | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 80 % alc. | — | 0 |
+| AMD | 6 | 2 | 1 | 0 | 1 | 2 | 0 | 94 % alc. | — | 0 |
+| BE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| META | 4 | 2 | 1 | 0 | 1 | 0 | 0 | 67 % alc. | — | 0 |
+
 ## 2026-12-10
 
 _Lo útil salió de la SEC (nota del 4T FY26 de Broadcom, 10-Q de UiPath y 8-K 5.02 de AMD y Meta), de las webs oficiales (business.reddit.com, salas de prensa de PepsiCo y Bloom, pipeline de Moderna), de fda.gov y de TipRanks para el consenso; Gmail solo aportó contexto (Investing semanal, Morningstar previo a Broadcom, TIKR sobre Bloom y SpaceX). Ruido en Finnhub (ChartMill, Zacks, comparativas de Yahoo/Fool/Trefis) y Benzinga. WebFetch de los agentes falló en 9 páginas (transcripción de Broadcom en Seeking Alpha, artículos de TIKR, notas de Reddit, PepsiCo y Bloom, 10-K de Moderna), que quedan como lecturas pendientes; se leyeron las dos pendientes de ayer (UiPath y Oracle)._
