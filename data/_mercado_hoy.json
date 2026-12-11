@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "generado": "2026-12-11T00:02:19+00:00",
+ "generado": "2026-12-11T12:22:44+00:00",
  "grupos": {
   "bolsa": "Bolsa",
   "volatilidad": "Volatilidad y divisas",
@@ -330,17 +330,13 @@
    "unidad": "pts",
    "fuente": "Cboe",
    "corto": "Cboe · S&P 500 a 30 días",
-   "valor": 20.73,
-   "anterior": 21.83,
-   "fecha": "2026-12-09",
+   "valor": 26.23,
+   "anterior": 20.73,
+   "fecha": "2026-12-10",
    "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-   "var": -1.1,
-   "var_pct": -5.04,
+   "var": 5.5,
+   "var_pct": 26.53,
    "serie": [
-    [
-     "2026-09-10",
-     17.84
-    ],
     [
      "2026-09-11",
      15.84
@@ -596,6 +592,10 @@
     [
      "2026-12-09",
      20.73
+    ],
+    [
+     "2026-12-10",
+     26.23
     ]
    ]
   },
@@ -2003,12 +2003,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1.076,
+   "valor": 1.0831,
    "anterior": 1.0764,
    "fecha": "2026-12-11",
    "url": "https://twelvedata.com/",
-   "var": -0.0004,
-   "var_pct": -0.04
+   "var": 0.0067,
+   "var_pct": 0.62
   },
   {
    "id": "usdjpy",
@@ -2019,12 +2019,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 161.6414,
+   "valor": 161.1773,
    "anterior": 161.6776,
    "fecha": "2026-12-11",
    "url": "https://twelvedata.com/",
-   "var": -0.0362,
-   "var_pct": -0.02
+   "var": -0.5004,
+   "var_pct": -0.31
   },
   {
    "id": "gbpusd",
@@ -2035,12 +2035,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1.2906,
+   "valor": 1.2962,
    "anterior": 1.2913,
    "fecha": "2026-12-11",
    "url": "https://twelvedata.com/",
-   "var": -0.0007,
-   "var_pct": -0.06
+   "var": 0.0049,
+   "var_pct": 0.38
   },
   {
    "id": "usdcny",
@@ -2051,12 +2051,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 6.679,
+   "valor": 6.6804,
    "anterior": 6.6782,
    "fecha": "2026-12-11",
    "url": "https://twelvedata.com/",
-   "var": 0.0008,
-   "var_pct": 0.01
+   "var": 0.0022,
+   "var_pct": 0.03
   },
   {
    "id": "us3m",
@@ -3452,17 +3452,13 @@
    "unidad": "%",
    "fuente": "BCE",
    "corto": "BCE · curva AAA",
-   "valor": 3.2302,
-   "anterior": 3.2292,
-   "fecha": "2026-12-09",
+   "valor": 3.2007,
+   "anterior": 3.2302,
+   "fecha": "2026-12-10",
    "url": "https://data.ecb.europa.eu/data/datasets/YC/YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
-   "var": 0.001,
+   "var": -0.0295,
    "nota": "Curva de los bonos con calificación AAA de la zona euro (en la práctica, sobre todo Alemania).",
    "serie": [
-    [
-     "2026-09-10",
-     3.5032
-    ],
     [
      "2026-09-11",
      3.5227
@@ -3718,6 +3714,10 @@
     [
      "2026-12-09",
      3.2302
+    ],
+    [
+     "2026-12-10",
+     3.2007
     ]
    ]
   },
@@ -4621,12 +4621,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 3666.1052,
+   "valor": 3730.0622,
    "anterior": 3698.101,
    "fecha": "2026-12-11",
    "url": "https://twelvedata.com/",
-   "var": -31.9959,
-   "var_pct": -0.87
+   "var": 31.9612,
+   "var_pct": 0.86
   },
   {
    "id": "plata",
@@ -5544,12 +5544,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 46941.02,
-   "anterior": 50433.05,
-   "fecha": "2026-12-10",
+   "valor": 46858.28,
+   "anterior": 46920.25,
+   "fecha": "2026-12-11",
    "url": "https://twelvedata.com/",
-   "var": -3492.03,
-   "var_pct": -6.92
+   "var": -61.97,
+   "var_pct": -0.13
   },
   {
    "id": "ethereum",
@@ -5560,12 +5560,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1450.12,
-   "anterior": 1510.15,
-   "fecha": "2026-12-10",
+   "valor": 1455.87,
+   "anterior": 1449.36,
+   "fecha": "2026-12-11",
    "url": "https://twelvedata.com/",
-   "var": -60.03,
-   "var_pct": -3.98
+   "var": 6.51,
+   "var_pct": 0.45
   }
  ],
  "sentimiento": {
@@ -5579,7 +5579,7 @@
    "url": "https://www.financialresearch.gov/financial-stress-index/"
   },
   "miedo_codicia": {
-   "valor": 22.0,
+   "valor": 16.0,
    "etiqueta": "Miedo extremo",
    "fecha": "2026-12-10",
    "n_componentes": 5,
@@ -5610,9 +5610,9 @@
      "id": "volatilidad",
      "nombre": "Volatilidad",
      "descripcion": "VIX frente a su media de 50 sesiones. Si sube por encima, miedo.",
-     "puntuacion": 39.3,
-     "etiqueta": "Miedo",
-     "bruto": 0.023,
+     "puntuacion": 10.7,
+     "etiqueta": "Miedo extremo",
+     "bruto": 0.282,
      "fuente": "VIX · Cboe",
      "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
     },
@@ -5640,9 +5640,9 @@
      "id": "put_call",
      "nombre": "Ratio put/call",
      "descripcion": "Media de 5 sesiones del ratio put/call total del Cboe. Muchas puts, miedo.",
-     "puntuacion": 60.5,
+     "puntuacion": 59.0,
      "etiqueta": "Codicia",
-     "bruto": 0.908,
+     "bruto": 0.914,
      "fuente": "Cboe · estadísticas diarias",
      "url": "https://www.cboe.com/us/options/market_statistics/daily/"
     }
@@ -5886,7 +5886,7 @@
     ],
     [
      "2026-12-10",
-     22.0
+     16.0
     ]
    ],
    "metodo": "Media de los componentes disponibles, cada uno puntuado de 0 a 100 según su percentil frente a los dos últimos años de sesiones (el put/call, por tramos fijos). Misma receta que el índice de CNN, sin los dos componentes de amplitud de la NYSE, que no tienen fuente gratuita."
@@ -5901,7 +5901,7 @@
      "fin": "2027-01-27",
      "proyecciones": false,
      "hora_madrid": "20:00",
-     "dias": 48,
+     "dias": 47,
      "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20270127a.htm",
      "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20270127.htm",
      "actas_fecha": "2027-02-17"
@@ -5911,7 +5911,7 @@
      "fin": "2027-03-17",
      "proyecciones": true,
      "hora_madrid": "19:00",
-     "dias": 97,
+     "dias": 96,
      "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20270317a.htm",
      "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20270317.htm",
      "actas_fecha": "2027-04-07",
@@ -5922,7 +5922,7 @@
      "fin": "2027-04-28",
      "proyecciones": false,
      "hora_madrid": "20:00",
-     "dias": 139,
+     "dias": 138,
      "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20270428a.htm",
      "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20270428.htm",
      "actas_fecha": "2027-05-19"
@@ -5932,7 +5932,7 @@
      "fin": "2027-06-09",
      "proyecciones": true,
      "hora_madrid": "20:00",
-     "dias": 181,
+     "dias": 180,
      "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20270609a.htm",
      "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20270609.htm",
      "actas_fecha": "2027-06-30",
@@ -5944,7 +5944,7 @@
     "fin": "2026-12-09",
     "proyecciones": true,
     "hora_madrid": "20:00",
-    "dias": -1,
+    "dias": -2,
     "comunicado": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "rueda_prensa": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm",
     "actas_fecha": "2026-12-30",
@@ -6109,355 +6109,6 @@
   },
   "agenda": {
    "items": [
-    {
-     "id": "ipc",
-     "nombre": "IPC (inflación)",
-     "fuente": "BLS",
-     "url": "https://www.bls.gov/cpi/",
-     "ultimo": "3,7% interanual (nov-26)",
-     "graficos": [
-      {
-       "id": "CPIAUCSL",
-       "nombre": "IPC general",
-       "modo": "ia",
-       "puntos": [
-        [
-         "2024-11",
-         2.72
-        ],
-        [
-         "2024-12",
-         2.87
-        ],
-        [
-         "2025-01",
-         2.99
-        ],
-        [
-         "2025-02",
-         2.8
-        ],
-        [
-         "2025-03",
-         2.38
-        ],
-        [
-         "2025-04",
-         2.33
-        ],
-        [
-         "2025-05",
-         2.38
-        ],
-        [
-         "2025-06",
-         2.68
-        ],
-        [
-         "2025-07",
-         2.74
-        ],
-        [
-         "2025-08",
-         2.94
-        ],
-        [
-         "2025-09",
-         3.02
-        ],
-        [
-         "2025-11",
-         2.7
-        ],
-        [
-         "2025-12",
-         2.65
-        ],
-        [
-         "2026-01",
-         2.39
-        ],
-        [
-         "2026-02",
-         2.43
-        ],
-        [
-         "2026-03",
-         3.29
-        ],
-        [
-         "2026-04",
-         3.78
-        ],
-        [
-         "2026-05",
-         4.17
-        ],
-        [
-         "2026-06",
-         3.46
-        ],
-        [
-         "2026-07",
-         3.3
-        ],
-        [
-         "2026-08",
-         3.35
-        ],
-        [
-         "2026-09",
-         3.72
-        ],
-        [
-         "2026-10",
-         3.95,
-         1
-        ],
-        [
-         "2026-11",
-         3.73
-        ]
-       ],
-       "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
-      },
-      {
-       "id": "CPILFESL",
-       "nombre": "IPC subyacente",
-       "modo": "ia",
-       "puntos": [
-        [
-         "2024-11",
-         3.29
-        ],
-        [
-         "2024-12",
-         3.21
-        ],
-        [
-         "2025-01",
-         3.28
-        ],
-        [
-         "2025-02",
-         3.14
-        ],
-        [
-         "2025-03",
-         2.81
-        ],
-        [
-         "2025-04",
-         2.78
-        ],
-        [
-         "2025-05",
-         2.77
-        ],
-        [
-         "2025-06",
-         2.91
-        ],
-        [
-         "2025-07",
-         3.05
-        ],
-        [
-         "2025-08",
-         3.11
-        ],
-        [
-         "2025-09",
-         3.02
-        ],
-        [
-         "2025-11",
-         2.6
-        ],
-        [
-         "2025-12",
-         2.65
-        ],
-        [
-         "2026-01",
-         2.51
-        ],
-        [
-         "2026-02",
-         2.47
-        ],
-        [
-         "2026-03",
-         2.6
-        ],
-        [
-         "2026-04",
-         2.74
-        ],
-        [
-         "2026-05",
-         2.82
-        ],
-        [
-         "2026-06",
-         2.57
-        ],
-        [
-         "2026-07",
-         2.47
-        ],
-        [
-         "2026-08",
-         2.45
-        ],
-        [
-         "2026-09",
-         2.57
-        ],
-        [
-         "2026-10",
-         2.77,
-         1
-        ],
-        [
-         "2026-11",
-         2.93
-        ]
-       ],
-       "url": "https://fred.stlouisfed.org/series/CPILFESL"
-      }
-     ],
-     "principal": true,
-     "fecha": "2026-12-10",
-     "hora_madrid": "14:30",
-     "anterior": "2026-11-10"
-    },
-    {
-     "id": "paro_sem",
-     "nombre": "Peticiones semanales de paro",
-     "fuente": "Dpto. de Trabajo",
-     "url": "https://www.dol.gov/ui/data.pdf",
-     "ultimo": "193 mil (semana del 5 dic)",
-     "graficos": [
-      {
-       "id": "ICSA",
-       "nombre": "Peticiones iniciales (miles)",
-       "modo": "sem",
-       "puntos": [
-        [
-         "2026-06-13",
-         227.0
-        ],
-        [
-         "2026-06-20",
-         216.0
-        ],
-        [
-         "2026-06-27",
-         217.0
-        ],
-        [
-         "2026-07-04",
-         217.0
-        ],
-        [
-         "2026-07-11",
-         209.0
-        ],
-        [
-         "2026-07-18",
-         189.0
-        ],
-        [
-         "2026-07-25",
-         198.0
-        ],
-        [
-         "2026-08-01",
-         200.0
-        ],
-        [
-         "2026-08-08",
-         212.0
-        ],
-        [
-         "2026-08-15",
-         207.0
-        ],
-        [
-         "2026-08-22",
-         204.0
-        ],
-        [
-         "2026-08-29",
-         207.0
-        ],
-        [
-         "2026-09-05",
-         207.0
-        ],
-        [
-         "2026-09-12",
-         198.0
-        ],
-        [
-         "2026-09-19",
-         198.0
-        ],
-        [
-         "2026-09-26",
-         199.0
-        ],
-        [
-         "2026-10-03",
-         198.0
-        ],
-        [
-         "2026-10-10",
-         200.0
-        ],
-        [
-         "2026-10-17",
-         195.0
-        ],
-        [
-         "2026-10-24",
-         195.0
-        ],
-        [
-         "2026-10-31",
-         191.0
-        ],
-        [
-         "2026-11-07",
-         202.0
-        ],
-        [
-         "2026-11-14",
-         202.0
-        ],
-        [
-         "2026-11-21",
-         191.0
-        ],
-        [
-         "2026-11-28",
-         181.0
-        ],
-        [
-         "2026-12-05",
-         193.0
-        ]
-       ],
-       "url": "https://fred.stlouisfed.org/series/ICSA"
-      }
-     ],
-     "principal": false,
-     "fecha": "2026-12-10",
-     "hora_madrid": "14:30",
-     "siguiente": "2026-12-17",
-     "anterior": "2026-12-03"
-    },
     {
      "id": "ipp",
      "nombre": "Precios de producción (IPP)",
@@ -6691,6 +6342,132 @@
      "fecha": "2026-12-16",
      "hora_madrid": "14:30",
      "anterior": "2026-11-17"
+    },
+    {
+     "id": "paro_sem",
+     "nombre": "Peticiones semanales de paro",
+     "fuente": "Dpto. de Trabajo",
+     "url": "https://www.dol.gov/ui/data.pdf",
+     "ultimo": "193 mil (semana del 5 dic)",
+     "graficos": [
+      {
+       "id": "ICSA",
+       "nombre": "Peticiones iniciales (miles)",
+       "modo": "sem",
+       "puntos": [
+        [
+         "2026-06-13",
+         227.0
+        ],
+        [
+         "2026-06-20",
+         216.0
+        ],
+        [
+         "2026-06-27",
+         217.0
+        ],
+        [
+         "2026-07-04",
+         217.0
+        ],
+        [
+         "2026-07-11",
+         209.0
+        ],
+        [
+         "2026-07-18",
+         189.0
+        ],
+        [
+         "2026-07-25",
+         198.0
+        ],
+        [
+         "2026-08-01",
+         200.0
+        ],
+        [
+         "2026-08-08",
+         212.0
+        ],
+        [
+         "2026-08-15",
+         207.0
+        ],
+        [
+         "2026-08-22",
+         204.0
+        ],
+        [
+         "2026-08-29",
+         207.0
+        ],
+        [
+         "2026-09-05",
+         207.0
+        ],
+        [
+         "2026-09-12",
+         198.0
+        ],
+        [
+         "2026-09-19",
+         198.0
+        ],
+        [
+         "2026-09-26",
+         199.0
+        ],
+        [
+         "2026-10-03",
+         198.0
+        ],
+        [
+         "2026-10-10",
+         200.0
+        ],
+        [
+         "2026-10-17",
+         195.0
+        ],
+        [
+         "2026-10-24",
+         195.0
+        ],
+        [
+         "2026-10-31",
+         191.0
+        ],
+        [
+         "2026-11-07",
+         202.0
+        ],
+        [
+         "2026-11-14",
+         202.0
+        ],
+        [
+         "2026-11-21",
+         191.0
+        ],
+        [
+         "2026-11-28",
+         181.0
+        ],
+        [
+         "2026-12-05",
+         193.0
+        ]
+       ],
+       "url": "https://fred.stlouisfed.org/series/ICSA"
+      }
+     ],
+     "principal": false,
+     "fecha": "2026-12-17",
+     "hora_madrid": "14:30",
+     "siguiente": "2026-12-24",
+     "anterior": "2026-12-10"
     },
     {
      "id": "vivienda",
@@ -7218,6 +6995,227 @@
      "anterior": "2026-11-25"
     },
     {
+     "id": "ipc",
+     "nombre": "IPC (inflación)",
+     "fuente": "BLS",
+     "url": "https://www.bls.gov/cpi/",
+     "ultimo": "3,7% interanual (nov-26)",
+     "graficos": [
+      {
+       "id": "CPIAUCSL",
+       "nombre": "IPC general",
+       "modo": "ia",
+       "puntos": [
+        [
+         "2024-11",
+         2.72
+        ],
+        [
+         "2024-12",
+         2.87
+        ],
+        [
+         "2025-01",
+         2.99
+        ],
+        [
+         "2025-02",
+         2.8
+        ],
+        [
+         "2025-03",
+         2.38
+        ],
+        [
+         "2025-04",
+         2.33
+        ],
+        [
+         "2025-05",
+         2.38
+        ],
+        [
+         "2025-06",
+         2.68
+        ],
+        [
+         "2025-07",
+         2.74
+        ],
+        [
+         "2025-08",
+         2.94
+        ],
+        [
+         "2025-09",
+         3.02
+        ],
+        [
+         "2025-11",
+         2.7
+        ],
+        [
+         "2025-12",
+         2.65
+        ],
+        [
+         "2026-01",
+         2.39
+        ],
+        [
+         "2026-02",
+         2.43
+        ],
+        [
+         "2026-03",
+         3.29
+        ],
+        [
+         "2026-04",
+         3.78
+        ],
+        [
+         "2026-05",
+         4.17
+        ],
+        [
+         "2026-06",
+         3.46
+        ],
+        [
+         "2026-07",
+         3.3
+        ],
+        [
+         "2026-08",
+         3.35
+        ],
+        [
+         "2026-09",
+         3.72
+        ],
+        [
+         "2026-10",
+         3.95,
+         1
+        ],
+        [
+         "2026-11",
+         3.73
+        ]
+       ],
+       "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+      },
+      {
+       "id": "CPILFESL",
+       "nombre": "IPC subyacente",
+       "modo": "ia",
+       "puntos": [
+        [
+         "2024-11",
+         3.29
+        ],
+        [
+         "2024-12",
+         3.21
+        ],
+        [
+         "2025-01",
+         3.28
+        ],
+        [
+         "2025-02",
+         3.14
+        ],
+        [
+         "2025-03",
+         2.81
+        ],
+        [
+         "2025-04",
+         2.78
+        ],
+        [
+         "2025-05",
+         2.77
+        ],
+        [
+         "2025-06",
+         2.91
+        ],
+        [
+         "2025-07",
+         3.05
+        ],
+        [
+         "2025-08",
+         3.11
+        ],
+        [
+         "2025-09",
+         3.02
+        ],
+        [
+         "2025-11",
+         2.6
+        ],
+        [
+         "2025-12",
+         2.65
+        ],
+        [
+         "2026-01",
+         2.51
+        ],
+        [
+         "2026-02",
+         2.47
+        ],
+        [
+         "2026-03",
+         2.6
+        ],
+        [
+         "2026-04",
+         2.74
+        ],
+        [
+         "2026-05",
+         2.82
+        ],
+        [
+         "2026-06",
+         2.57
+        ],
+        [
+         "2026-07",
+         2.47
+        ],
+        [
+         "2026-08",
+         2.45
+        ],
+        [
+         "2026-09",
+         2.57
+        ],
+        [
+         "2026-10",
+         2.77,
+         1
+        ],
+        [
+         "2026-11",
+         2.93
+        ]
+       ],
+       "url": "https://fred.stlouisfed.org/series/CPILFESL"
+      }
+     ],
+     "principal": true,
+     "anterior": "2026-12-10"
+    },
+    {
      "id": "empleo",
      "nombre": "Informe de empleo",
      "fuente": "BLS",
@@ -7684,6 +7682,10 @@
    [
     "2026-12-09",
     0.99
+   ],
+   [
+    "2026-12-10",
+    0.83
    ]
   ]
  }
