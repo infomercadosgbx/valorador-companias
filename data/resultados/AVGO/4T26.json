@@ -157,7 +157,7 @@
   "fuera_de_hora": {
    "fuente": "Alpaca Markets (API oficial, plan gratuito) · SIP con 15 min de retraso",
    "url": "https://docs.alpaca.markets/docs/historical-stock-data-1",
-   "volumen": 38695250,
+   "volumen": 75620114,
    "after_hours": {
     "precio": 322.72,
     "hora_utc": "2026-12-10T04:55:00Z",
@@ -166,19 +166,19 @@
     "variacion_pct": 2.01
    },
    "ultimo": {
-    "precio": 329.1825,
-    "hora_utc": "2026-12-10T15:35:00Z",
-    "hora_ny": "2026-12-10 10:35",
-    "sesion": "sesión",
-    "variacion_pct": 4.05
+    "precio": 325.4756,
+    "hora_utc": "2026-12-11T11:10:00Z",
+    "hora_ny": "2026-12-11 06:10",
+    "sesion": "premercado",
+    "variacion_pct": 2.88
    }
   },
-  "variacion_pct": 4.05,
-  "cierre_despues": 329.1825,
-  "fecha_despues": "2026-12-10",
+  "variacion_pct": 2.88,
+  "cierre_despues": 325.4756,
+  "fecha_despues": "2026-12-11",
   "fuente_despues": "Alpaca Markets (API oficial, plan gratuito) · SIP con 15 min de retraso",
-  "sesion_despues": "sesión",
-  "hora_despues_ny": "2026-12-10 10:35"
+  "sesion_despues": "premercado",
+  "hora_despues_ny": "2026-12-11 06:10"
  },
  "cotizacion": {
   "serie": [
@@ -1585,27 +1585,34 @@
   "fuente": "Tu resumen de la presentación (Directiva)",
   "q": "4T FY2026 (cierre 1-nov-2026)",
   "date": "9-dic-2026",
-  "doc": "Nota de resultados (8-K, Exhibit 99.1)",
+  "doc": "Nota de resultados (8-K, Exhibit 99.1) y transcripción de la llamada",
   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-  "nota": "Resumen de la nota de resultados. La transcripción de la llamada del 9-dic aún no se ha podido leer: se completará con los comentarios de la dirección (objetivos de IA, clientes de XPU, garantías a clientes).",
+  "nota": "Resumen de la nota de resultados y de la llamada del 9-dic-2026 (transcripción de The Motley Fool). La dirección sube el objetivo de IA de FY27 y detalla las garantías de valor residual a dos clientes.",
   "dir": [
    "Hock Tan: «los fundamentos de nuestro negocio de IA siguen siendo sólidos»; ingresos de semiconductores de IA de 22.300 M$ en el 4T (+245%) y crecimiento «robusto» en el 1T FY27.",
    "Ingresos récord de 35.442 M$ (+97%): semiconductores 26.534 M$ (+140%) y software de infraestructura 8.908 M$ (+28%).",
-   "La CFO Amie Thuener destaca ingresos y beneficio operativo récord y un BPA ajustado de 3,91 $ (+101%); FY26: 106.531 M$ de ingresos (+67%) y 45.281 M$ de FCF (+68%)."
+   "La CFO Amie Thuener destaca ingresos y beneficio operativo récord y un BPA ajustado de 3,91 $ (+101%); FY26: 106.531 M$ de ingresos (+67%) y 45.281 M$ de FCF (+68%).",
+   "Hock Tan sube la guía de ingresos de IA de FY27 a 125.000 M$ (antes 115.000 M$); para FY28 dice que el impulso seguirá «en línea con lo que dimos», sin cifra nueva.",
+   "XPU: 3 en producción para 3 clientes en FY26, 4 para 4 clientes en FY27 y al menos 5 de nueva generación para 4 clientes en FY28; trabaja con los 5 grandes creadores de modelos de frontera.",
+   "Redes: Tomahawk 6 se envía en volumen; Tomahawk 7 (200 Tb) para finales de 2027."
   ],
   "ret": [
-   "Margen bruto ajustado de 72,6% en el 4T frente a 75,0% en el 3T, con más peso de la IA.",
+   "Margen bruto ajustado de ~71% en el 1T FY27 por más peso de XPU con más memoria; Tan avisa de que el margen bruto «no será estático».",
+   "La demanda supera la capacidad de suministro (obleas y memoria); habrá prepagos a proveedores en FY27–28, compensados en gran parte con depósitos de clientes.",
+   "Garantías de valor residual con 2 clientes: exposición de 1.500 M$ a 1-nov-2026 que llegaría a ~50.000 M$ al cierre de FY27; la CFO dice que solo se activarían en circunstancias «improbables».",
    "Dependencia de pocos clientes grandes, de fabricantes y proveedores externos y del proceso de diseño de chips (factores de riesgo de la nota).",
    "Deuda elevada y posibles pasivos fiscales ligados a la compra de VMware."
   ],
   "guia": [
-   "1T FY27: ingresos de ~38.700 M$ (+100%), de ellos 26.000 M$ de IA.",
-   "Margen operativo ajustado de ~66% de los ingresos, igual que en el 4T."
+   "1T FY27: ingresos de ~38.700 M$ (+100%): semiconductores 30.100 M$ (+140%), de ellos 26.000 M$ de IA (+209%), y software de infraestructura 8.600 M$ (+27%).",
+   "Margen bruto ajustado de ~71% y margen operativo ajustado de ~66%.",
+   "FY27: ingresos de IA de 125.000 M$ (antes 115.000 M$)."
   ],
   "cap": [
    "Dividendo trimestral sube un 11%, a 0,72 $ por acción (pago el 31-dic-2026); en el 4T pagó 3.109 M$.",
    "Nueva autorización de recompras de hasta 20.000 M$ hasta el 31-dic-2027; en FY26 recompró 8.450 M$ (nada en el 4T).",
-   "Devolvió 2.252 M$ de deuda en el 4T: deuda a largo plazo de 57.223 M$ y sin deuda a corto; caja de 28.624 M$."
+   "Devolvió 2.252 M$ de deuda en el 4T: deuda a largo plazo de 57.223 M$ y sin deuda a corto; caja de 28.624 M$.",
+   "FY27: dividendos de ~14.000 M$ y devolución total al accionista de ~34.000 M$ con la recompra de hasta 20.000 M$ (llamada)."
   ]
  },
  "estimaciones": {
