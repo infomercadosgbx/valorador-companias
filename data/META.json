@@ -12198,7 +12198,7 @@
    "n_ventas": 183,
    "ventas_con_plan": 126359517.36,
    "compradores": [],
-   "desde": "2026-06-10"
+   "desde": "2026-06-11"
   },
   "operaciones": [
    {
@@ -19594,11 +19594,11 @@
  "precio": {
   "minimo_52s": 520.26,
   "maximo_52s": 779.8192,
-  "beta": 1.249307,
-  "valor": 651.17,
-  "cierre_anterior": 660.62,
+  "beta": 1.2496455,
+  "valor": 649.34,
+  "cierre_anterior": 651.17,
   "moneda": "USD",
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
@@ -19756,36 +19756,213 @@
    "url_indice": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526436405/0001193125-26-436405-index.htm",
    "url_documento": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526436405/d133631dexfilingfees.htm",
    "fuente": "SEC EDGAR · 424B5"
-  },
-  {
-   "formulario": "424B5",
-   "descripcion": "folleto de una emisión (424B)",
-   "fecha_presentacion": "2026-10-26",
-   "accn": "0001193125-26-431043",
-   "url_indice": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526431043/0001193125-26-431043-index.htm",
-   "url_documento": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526431043/d133631d424b5.htm",
-   "fuente": "SEC EDGAR · 424B5"
-  },
-  {
-   "formulario": "424B5",
-   "descripcion": "folleto de una emisión (424B)",
-   "fecha_presentacion": "2026-10-26",
-   "accn": "0001193125-26-431040",
-   "url_indice": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526431040/0001193125-26-431040-index.htm",
-   "url_documento": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526431040/d94886d424b5.htm",
-   "fuente": "SEC EDGAR · 424B5"
-  },
-  {
-   "formulario": "S-3ASR",
-   "descripcion": "registro automático de emisión (S-3ASR)",
-   "fecha_presentacion": "2026-10-26",
-   "accn": "0001193125-26-431009",
-   "url_indice": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526431009/0001193125-26-431009-index.htm",
-   "url_documento": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526431009/d127909dexfilingfees.htm",
-   "fuente": "SEC EDGAR · S-3ASR"
   }
  ],
  "noticias": [
+  {
+   "titular": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "fecha": "2026-12-11",
+   "resumen": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+   "medio": "TechCrunch",
+   "tipo": "sectorial",
+   "via": "RSS del medio"
+  },
+  {
+   "titular": "Meta Platforms (META) is Amongst the Most Promising Names Within the Trillion Dollar Club",
+   "url": "https://www.insidermonkey.com/news/meta-platforms-meta-is-amongst-the-most-promising-names-within-the-trillion-dollar-club-1876632/",
+   "fecha": "2026-12-11",
+   "resumen": "We just published the list of the 15 Biggest Companies in the World by Market Cap Heading into 2027 and Meta Platforms Inc. (NASDAQ:META) ranked 8th on this list.",
+   "medio": "insidermonkey.com",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.0,
+    "etiqueta": "Neutral"
+   }
+  },
+  {
+   "titular": "Meta Platforms (NASDAQ:META): Strong Growth Meets Technical Setup Quality",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/META/Chartmill-59766-Meta-Platforms-NASDAQMETA-Strong-Growth-Meets-Technical-Setup-Quality",
+   "fecha": "2026-12-11",
+   "resumen": "META fits a strong-growth screen with solid fundamentals and a consolidating chart below resistance, though a breakout still needs confirmation.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=42c983ee9607279af2e378fdb6912e5b3308a164515279d4c3cf1c86fb021f4b"
+  },
+  {
+   "titular": "Wall Street Drops 3% on a Hawkish Fed and AI Funding Fears as Birkenstock (BIRK) Loses a Fifth of Its Value",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/GS/Chartmill-59760-wall-street-drops-hawkish-fed-ai-financing-cracks",
+   "fecha": "2026-12-11",
+   "resumen": "US stocks fell about 3% on Thursday as the Fed signaled more hikes, banks slid into a bear market, Nvidia's 10-Q raised fresh questions and a $45 billion data center project was put on hold.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=94430d5dfaffbd100bfb4e51592b56e8e157febd890231bdaa6f0b9be447d028"
+  },
+  {
+   "titular": "Infrastructure Outlook: Capex Supercycle Just Beginning",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4976977-infrastructure-outlook-capex-supercycle-just-beginning",
+   "fecha": "2026-12-11",
+   "resumen": "",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=c17723f41c202f44b9703c7bdcab76202e8f9591c2bd6c7e6922acc34ad8faa3"
+  },
+  {
+   "titular": "Large Cap Growth Outlook: Positioning For Stabilization",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4976970-large-cap-growth-outlook-positioning-for-stabilization",
+   "fecha": "2026-12-11",
+   "resumen": "Large-cap growth weighs strong AI demand against 2026 volatility; the 2027 buildout hinges on policy and financing, with tech at 50% of the Russell 1000...",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=f833214fa8e138cf085cd421fb9d7c7c36439ecaa7cf776bcaff1d72ec118ccc"
+  },
+  {
+   "titular": "AI startup Instinct expands beyond WhatsApp as restrictions loom",
+   "url": "https://seekingalpha.com/symbol/META/news?source=feed_symbol_META",
+   "fecha": "2026-12-11",
+   "resumen": "",
+   "medio": "Seeking Alpha",
+   "tipo": "prensa",
+   "via": "RSS de Seeking Alpha"
+  },
+  {
+   "titular": "Anthropic CEO flags mounting AI risks, bashes tech CEOs for misunderstanding AI",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-flags-mounting-ai-065626320.html",
+   "fecha": "2026-12-11",
+   "resumen": "Investing.com-- Anthropic CEO Dario Amodei on Thursday took aim at major tech leaders, including Meta’s Mark Zuckerberg and Nvidia’s Jensen Huang, for allegedly failing to understand artificial intelligence systems.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=44c96b9fb9f1108329fe276343d008e3fe0014c60b68eb128983f96c163d3d9e"
+  },
+  {
+   "titular": "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/activists-invoke-u-law-challenge-021909356.html",
+   "fecha": "2026-12-11",
+   "resumen": "Investing.com -- Environmental group Sierra Club has asked Louisiana regulators to restart their review of a utility’s plans to build gas-fired power plants for Meta Platforms’ data centre, arguing that a newly enacted U.S. permitting law requires the project to meet stricter pro",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=aec8475ee44d841c93b567c3b0c404a2399cf20c32090224b6121c294f71bdf8"
+  },
+  {
+   "titular": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
+   "medio": "Yahoo Finance",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/",
+   "fecha": "2026-12-11",
+   "resumen": "Constellation's nuclear deals with Microsoft and Meta stand against GE Vernova's turbines and grid gear, which help generate about 25% of the world's electricity.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=3f5b1a7c1d42f86614ef1deddbca45b0acc9fe2d6b37a899a605445461976925"
+  },
+  {
+   "titular": "Why Meta will win the AI agent race",
+   "url": "https://finance.yahoo.com/video/why-meta-win-ai-agent-120000739.html?.tsrc=rss",
+   "fecha": "2026-12-11",
+   "resumen": "Meta may be the best-placed company to win consumer AI agents. Host Ejaaz Ahamadeen explains why Muse's reach across Instagram, WhatsApp and Facebook, huge compute and cheap models give Meta an edge over OpenAI's Dots and SpaceX's Grok Bot, and what agents doing your admin work m",
+   "medio": "Yahoo Finance",
+   "tipo": "prensa",
+   "via": "RSS de Yahoo Finance"
+  },
+  {
+   "titular": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+   "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+   "fecha": "2026-12-10",
+   "resumen": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The post Less busywork, more room to grow: Muse for Small Business launches in Australia appeared first on Meta Newsroom .",
+   "medio": "Meta Platforms (sala de prensa)",
+   "tipo": "nota_prensa",
+   "via": "Sala de prensa de la compañía"
+  },
+  {
+   "titular": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+   "url": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
+   "fecha": "2026-12-10",
+   "resumen": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances. The post Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration appeared",
+   "medio": "Meta Platforms (sala de prensa)",
+   "tipo": "nota_prensa",
+   "via": "Sala de prensa de la compañía"
+  },
+  {
+   "titular": "Meta Platforms Inc (META): GF Score of 99 Signals Strong Outperformance Potential",
+   "url": "https://www.gurufocus.com/news/9250328/meta-platforms-inc-meta-gf-score-of-99-signals-strong-outperformance-potential",
+   "fecha": "2026-12-10",
+   "resumen": "Meta Platforms Inc (META) has recently drawn heightened attention from investors and financial analysts, and the reason is not hard to find: the company's…",
+   "medio": "gurufocus.com",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.702,
+    "etiqueta": "Alcista"
+   }
+  },
+  {
+   "titular": "(META) Meta Launches Muse AI Agent in South Korea",
+   "url": "https://www.gurufocus.com/news/9249826/meta-meta-launches-muse-ai-agent-in-south-korea",
+   "fecha": "2026-12-10",
+   "resumen": "Meta Platforms (NASDAQ: META) rolled out its AI agent, Muse, in South Korea, with its chief AI officer announcing the launch on social med",
+   "medio": "gurufocus.com",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.612,
+    "etiqueta": "Alcista"
+   }
+  },
+  {
+   "titular": "From Rotation To Liquidation",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4976934-from-rotation-to-liquidation",
+   "fecha": "2026-12-10",
+   "resumen": "U.S. stocks trade at 17.3x forward earnings versus a 23.1x ten-year average, while credit-market stress and AI funding risks cloud earnings forecasts.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=dbfb320a0dc935fd1d79e66aa00c74d7c4b01c65b8b871d21f02a7c3c29857a9"
+  },
+  {
+   "titular": "Nvidia's 10-Q Points To New Chip Leaders In 2027",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4976837-nvidias-10q-points-to-new-chip-leaders-in-2027",
+   "fecha": "2026-12-10",
+   "resumen": "The bull case for semiconductors: AI spending shifts to lower-cost custom chips, with shipments expected to ramp in 2027 amid financing risks.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=9c1142ac3d1192510c5f6bcdc21cc7542f91f5e6bc059598093860b0bc224614"
+  },
+  {
+   "titular": "Why Is CoreWeave Stock Falling Thursday?",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64029136/why-is-coreweave-stock-falling-thursday",
+   "fecha": "2026-12-10",
+   "resumen": "CoreWeave stock falls as a Fed rate hike and NVIDIA&#39;s warning on neocloud financing risks fuel AI infrastructure debt fears.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=8a397da2a7645de6bfea4d94e67dbdc93267d4fc75a38db0dd7ca382449a7997"
+  },
+  {
+   "titular": "Scared of getting fired by AI? In Europe, it could soon be banned",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+   "fecha": "2026-12-10",
+   "resumen": "\"That machines have no say in these contexts is not a victory, it's a bare minimum of decency,\" Antonio Aloisi, associate professor at IE University Law School said.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=a0e99706e0b7dc75edd1c553119f1ab8a3c17ae1ce9e3ba7d7125942354df350"
+  },
+  {
+   "titular": "The Fed Added Two More Rate Hikes For 2027",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4976581-the-fed-added-two-more-rate-hikes-for-2027",
+   "fecha": "2026-12-10",
+   "resumen": "",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=d77059c38e11c9b6d96c04b4268a5ffddb3b6df1c9938e324f24d4ba573cb907"
+  },
   {
    "titular": "More Australian Kids on Instagram, Tiktok After Social Media Ban",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVVZvUHFQSDJSX2hqNEZ5NkpDNWU5OF80Yzd4TzR6R0daOHBnc194d1RRMnUzUGFQYmo5QUFYRG5JZlp0N2FpbEFUa1p5V3BacE8yUG8yUzBuRGtYVWxjcG5DY3V6MzhxczNDQlNnbjhVdXI5LXJQbWkxMjlLd0x6SzlVWWpuUHh6MHdkSFIxUjdLU2xjdHhRaU1ZUE9femcxYWlIN251dmJYYU1WOXdRWk0xLWU?oc=5",
@@ -19796,33 +19973,24 @@
    "via": "Google News"
   },
   {
-   "titular": "Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp",
+   "titular": "Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq",
    "medio": "Yahoo Finance",
-   "url": "https://www.ibtimes.com/uk-antitrust-probe-meta-whatsapp-ai-assistants-3810702",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-issue-vinson-elkins-215644294.html",
    "fecha": "2026-12-10",
-   "resumen": "The UK is examining whether Meta blocked competing AI agents while giving its own Muse assistant prominent access to millions of WhatsApp users.",
+   "resumen": "CorpGov hosted a fireside chat at Nasdaq MarketSite on Dec. 8 with Zach Swartz, Partner, Real Estate Capital Markets and Mergers & Acquisitions at Vinson & Elkins. The in-person interview was joined by Editor-in-Chief John Jannarone and they discussed corporate governance issues ",
    "tipo": "prensa",
    "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=74026f927cbaf8080751578388a5e6d8bde661e21ce277b0dd702720c9a8379d"
+   "url_finnhub": "https://finnhub.io/api/news?id=7500cd208fc6852169fa5345805d572e1138a0dd714cb866aff43dd97d2452cd"
   },
   {
-   "titular": "Trackbill Turns WhatsApp Into a Finance Manager for One-Person Companies and Users (OPCs)",
+   "titular": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?",
    "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/small-business/articles/trackbill-turns-whatsapp-finance-manager-001400882.html",
+   "url": "https://www.fool.com/investing/2026/12/10/meta-s-2-for-1-stock-split-arrives-in-january-is-it-a-buy-before-2026-is-over/",
    "fecha": "2026-12-10",
-   "resumen": "Trackbill today launched an AI financial manager that lets one-person companies and users (OPCs) log receipts and expenses by sending a photo on WhatsApp, the app used by more than 3 billion people.",
+   "resumen": "Meta Platforms could beat the market in 2027.",
    "tipo": "prensa",
    "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=e8b10db0aa004d5030de97a815685a657df16ba386dd22378bcda3db2e31c710"
-  },
-  {
-   "titular": "EU Court Rejects Meta’s Challenge to Information Requests in Two Antitrust Investigations",
-   "url": "https://investorshub.advfn.com/market-news/article/41614/eu-court-rejects-metas-challenge-to-information-requests-in-two-antitrust-investigations?.tsrc=rss",
-   "fecha": "2026-12-10",
-   "resumen": "Meta (NASDAQ:META) lost its legal challenge against European Union antitrust regulators on Thursday after the Court of Justice of the European Union upheld the legality of information requests issued by the European Commission. The US technology company had contested the Commissi",
-   "medio": "Yahoo Finance",
-   "tipo": "prensa",
-   "via": "RSS de Yahoo Finance"
+   "url_finnhub": "https://finnhub.io/api/news?id=0e8be3673241bb145297afe3a396a8b83b9f80ab0d9569d6791aefd29b4dbee0"
   },
   {
    "titular": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
@@ -19878,170 +20046,6 @@
    }
   },
   {
-   "titular": "The Hyperscalers Are Not Nearly As Safe As You Think",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4976489-the-hyperscalers-are-not-nearly-as-safe-as-you-think",
-   "fecha": "2026-12-09",
-   "resumen": "The bear case on Amazon, Microsoft, Meta and Alphabet: after outsized benefits from the AI bubble's growth, they could suffer as it unravels.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=64f882cec5917516d0e33cc95251221559b15d7f579f2879470732a5c3959491"
-  },
-  {
-   "titular": "Adding Another Big Name To My First AI Casualties List",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4976442-adding-another-big-name-to-my-first-ai-casualties-list",
-   "fecha": "2026-12-09",
-   "resumen": "CoreWeave, Oracle, and OpenAI bear case: CDS implies two-thirds default odds for CoreWeave and 30% for Oracle; OpenAI revenue ran nearly 20% below forecasts.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=ad69c02c61155518933cc74c047f39753fa7b5a7c0661bf93eecbe5c9dc186d5"
-  },
-  {
-   "titular": "CoreWeave: The Worst Of The Neoclouds",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4976240-coreweave-the-worst-of-the-neoclouds",
-   "fecha": "2026-12-09",
-   "resumen": "",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=3c3858019645d8117c57da8fd6bad7fca69f482d939f1b32f905c16e5c86c865"
-  },
-  {
-   "titular": "2027 S&P 500 Outlook: The Year Investors Prioritize Income",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4975535-2027-sp500-outlook-year-investors-prioritize-income",
-   "fecha": "2026-12-09",
-   "resumen": "The bull case for the S&P 500 in 2027: earnings growth could drive returns, and dividend stocks may outperform with payout ratios below 70%.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=1087ff73e4d2145254260aef904696cba5757bf8b5346ce8bbb3f78c416929e8"
-  },
-  {
-   "titular": "Broadcom And The Fight For The Inside Of The Rack (Rating Upgrade)",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4975676-broadcom-stock-and-fight-for-inside-of-rack-rating-upgrade",
-   "fecha": "2026-12-09",
-   "resumen": "Broadcom (AVGO) stock is upgraded to buy: networking was 27% of $16.7 billion in Q3 FY26 AI revenue, with management guiding $115 billion for FY27.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=a9567528a51dc01c4da711765ae6d16bb70bec2c224222ae53445335e91fee77"
-  },
-  {
-   "titular": "Meta And The American Society On Aging Launch Guides For Older Adults And Their Loved Ones To Stay Safe From Scams",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/12/63986114/meta-and-american-society-aging-launch-guides-older-adults-and-their-loved-ones-stay-safe-scams",
-   "fecha": "2026-12-09",
-   "resumen": "https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=7c99a5492b276bcd50c9ab11d0e837a8d6f7dc237178313a0045db3f5b5a6706"
-  },
-  {
-   "titular": "'Elizabeth Warren's Next Target: AI Companies' - WSJ",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/12/63984397/dj-elizabeth-warrens-next-target-ai-companies-wsj",
-   "fecha": "2026-12-09",
-   "resumen": "https://www.wsj.com/politics/policy/elizabeth-warrens-next-target-ai-companies-e7e9ce4f",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=682b9293968e17d1e04c33a614a1c45e67f8a59d8d1e535c0b6cf0a1d730f40f"
-  },
-  {
-   "titular": "Everyone Is Watching AI, But I'm Betting Big On What AI Cannot Replace",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4976160-everyone-is-watching-ai-but-im-betting-big-on-what-ai-cannot-replace",
-   "fecha": "2026-12-09",
-   "resumen": "I think many investors are overlooking one of the most dangerous risks of the AI revolution.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=f81b07d6cc049e69ea48f45a0902fcfab5cd8b603257f12f7231000451068aa5"
-  },
-  {
-   "titular": "'Trump administration is recruiting AI engineers to defend federal systems' - Axios Exclusive",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/12/63983918/trump-administration-recruiting-ai-engineers-defend-federal-systems-axios-exclusive",
-   "fecha": "2026-12-09",
-   "resumen": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=e75bdb256e3f62cf9701c821dbb71ccac0e400bac0e10dde98ef00f585fb9954"
-  },
-  {
-   "titular": "CIA Creates Secretive Unit to Brief OpenAI, Anthropic, Google, Meta and Elon Musk’s SpaceXSI on China’s AI Advances and Espionage Threats: Report",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/politics/26/12/63982575/cia-creates-secretive-unit-to-brief-openai-anthropic-google-meta-and-elon-musks-spacexsi-on-chinas-ai-advances-and-espionage-threats-report",
-   "fecha": "2026-12-09",
-   "resumen": "CIA creates unit to share classified intelligence on China’s AI advances and espionage threats with OpenAI, Anthropic, Google, Meta and SpaceXSI.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=0498f4f5211d09568c2e4f3f5162a812ff8a8e7d6c712a467642226030289c6b"
-  },
-  {
-   "titular": "Meta Investigated Over Curbs on AI Rivals’ WhatsApp Access",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSktqdHF2QUxPc0dTalMxY2JOYmJDejZLaTkzSEU5VXFaWTdBU0Q3VEJKLWFMY0tzSWdBaE5kVnBERi1VVEVYMnpVSGVlYkJiZmh3SUJUaFlQelNNV0dOQWhadkZIazR1YlYwbS1pbDJvVlEtZFRDMUlkLUlXUnZVM1h6TlJCcDlUak1CejJsbVpRTEtPZWRWa19WZVpBQ3JXWnhrQ3Fmc04yaEI3?oc=5",
-   "fecha": "2026-12-09",
-   "resumen": "",
-   "medio": "Bloomberg",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Meta Loses EU Court Fight Over Facebook, Instagram Ad Data",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzN1WjNGOUh3Rko0M1VLVG52R3ZCWExYNjNnTEJMeHFYYmh2R21ZeFB3NmFGSkFFSXdqRXNQZkx2TU5qRmE5WWJ4NlhaWlBjV3NQQlEzaGZOd0lvazNPTnFYZVNDVUl5RVhCRHN2UmlxWlJabGlZRVdFMWN6Qm9BSEJ4dlpIZ0pXYTJLcnVOXzNyNlJ1YTMwYk5hTHFyZl9HR2pMcmlUVzc3TDM0?oc=5",
-   "fecha": "2026-12-09",
-   "resumen": "",
-   "medio": "Bloomberg",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Britain probes Meta over access for rival AI agents on WhatsApp",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVWY0UzFwd2RYNVVmX1MxQi1kTWtYOHEwTTNNVXMwSTBNLUJMenBXcVBJcXJSc3NDQUE0ZlNjYnhLZ3BDMVpqYmZ0SVI0R2ctbVlEb2YwNmJtMUEwTVI0VzhNckJ6NXpreFBXYS0xNk9EdU5qS3VVQVhPRVFadDFtd2NJV253N0t3eEZLV0tBY2c5T193N3FYVDkwdGE0RTBuanlsd2ZaUjRZc3NDLVJB?oc=5",
-   "fecha": "2026-12-09",
-   "resumen": "",
-   "medio": "Reuters",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Meta Faces U.K. Antitrust Scrutiny Over AI Agents",
-   "url": "https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1?mod=rss_Technology",
-   "fecha": "2026-12-09",
-   "resumen": "U.K. antitrust officials launched an investigation into Meta Platforms, saying the company behind the Muse artificial-intelligence agent might be stifling competition.",
-   "medio": "The Wall Street Journal",
-   "tipo": "prensa",
-   "via": "RSS del medio"
-  },
-  {
-   "titular": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why",
-   "medio": "Yahoo Finance",
-   "url": "https://finnhub.io/api/news?id=e34b1fb58725913e47b14d515bc9102b73313663241509c4ba63d26263602571",
-   "fecha": "2026-12-09",
-   "resumen": "Meta Platforms (META) concluded the recent trading session at $651.17, signifying a -1.43% move from its prior day's close.",
-   "tipo": "prensa",
-   "via": "Finnhub"
-  },
-  {
-   "titular": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/video/deirdre-bosa-on-what-the-feds-25-bps-hike-means-for-ai-stocks-212403622.html",
-   "fecha": "2026-12-09",
-   "resumen": "Deirdre Bosa opens her show, Deirdre Bosa Live, by breaking down what the Fed's 25 basis point rate hike means for the AI trade going forward, and whether the market could be gearing up for an AI slowdown.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=7498396c974d2046a8a1513ecc396f212ef0da5a0eaca463785b7ec6c20d5a14"
-  },
-  {
-   "titular": "Meta Platforms (META) Moves Deeper Into AI Coding Tools",
-   "medio": "Yahoo Finance",
-   "url": "https://finnhub.io/api/news?id=a782f711d9e531876e79f007a2728ff160b5d42f143e362fb3bbfbcd7381049f",
-   "fecha": "2026-12-09",
-   "resumen": "Meta Platforms (NasdaqGS:META) agreed to acquire Conductor, a startup focused on coordinating multiple AI coding assistants for software engineers. Conductor's app lets developers manage several AI code generators inside one workspace, centralizing prompts, outputs, and review wo",
-   "tipo": "prensa",
-   "via": "Finnhub"
-  },
-  {
    "titular": "8-K a la SEC: Cambios en directivos o consejeros",
    "medio": "SEC · 8-K (oficial)",
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
@@ -20049,24 +20053,6 @@
    "resumen": "Comunicación oficial de la compañía. Items: 5.02.",
    "oficial": true,
    "tipo": "prensa"
-  },
-  {
-   "titular": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
-   "url": "https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/",
-   "fecha": "2026-12-08",
-   "resumen": "Today Instagram dropped a new episode of its original series Close Friends Only with Indian actors Aneet Padda and Ahaan Panday. Close Friends Only is Instagram’s original series, where your favorite duos and friend groups connect a little deeper, reveal a little more about thems",
-   "medio": "Meta Platforms (sala de prensa)",
-   "tipo": "nota_prensa",
-   "via": "Sala de prensa de la compañía"
-  },
-  {
-   "titular": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
-   "url": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
-   "fecha": "2026-12-08",
-   "resumen": "The Securities and Exchange Board of India (SEBI) and WhatsApp have reinforced their ongoing collaboration to combat frauds and scams, with a continued focus on investor awareness and helping people make informed choices online. The post WhatsApp Launches Scam Alert; Strengthens ",
-   "medio": "Meta Platforms (sala de prensa)",
-   "tipo": "nota_prensa",
-   "via": "Sala de prensa de la compañía"
   },
   {
    "titular": "8-K a la SEC: Otros hechos relevantes",
@@ -20078,19 +20064,24 @@
    "tipo": "prensa"
   }
  ],
- "noticias_sentimiento": null,
+ "noticias_sentimiento": {
+  "puntuacion": 0.442,
+  "etiqueta": "Alcista",
+  "noticias": 5,
+  "fuente": "Alpha Vantage / Marketaux (puntuación media de las noticias del último mes)"
+ },
  "redes": {
   "stocktwits": {
    "fuente": "StockTwits (API pública)",
    "url": "https://stocktwits.com/symbol/META",
    "mensajes": 30,
-   "alcistas": 6,
-   "bajistas": 3,
-   "pct_alcista": 67,
-   "seguidores": 621736,
-   "desde": "2026-12-10",
-   "hasta": "2026-12-10",
-   "fecha": "2026-12-10"
+   "alcistas": 7,
+   "bajistas": 6,
+   "pct_alcista": 54,
+   "seguidores": 621849,
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "fecha": "2026-12-11"
   }
  },
  "noticias_fuentes": {
@@ -20113,11 +20104,11 @@
    },
    "Google News": {
     "ok": true,
-    "titulares": 8
+    "titulares": 6
    },
    "Seeking Alpha": {
     "ok": true,
-    "titulares": 6
+    "titulares": 7
    },
    "Yahoo Finance": {
     "ok": true,
@@ -20129,7 +20120,7 @@
    },
    "RSS de medios": {
     "ok": true,
-    "titulares": 2
+    "titulares": 1
    },
    "Sala de prensa": {
     "ok": true,
@@ -20143,10 +20134,6 @@
  },
  "historico_precio": {
   "serie": [
-   [
-    "2021-09-08",
-    377.57
-   ],
    [
     "2021-09-09",
     378.0
@@ -25422,18 +25409,22 @@
    [
     "2026-12-09",
     651.17
+   ],
+   [
+    "2026-12-10",
+    649.34
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "ajuste": "splits"
  },
- "generado": "2026-12-10T11:25:04+00:00",
+ "generado": "2026-12-11T12:09:43+00:00",
  "peers": {
   "fuente_lista": "Finnhub (misma industria)",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "propia": {
    "ingresos": 241607000000,
    "crecimiento": 27.53,
@@ -25451,12 +25442,12 @@
    "informe": "10-Q",
    "informe_fecha": "2026-10-22",
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
-   "precio": 651.17,
-   "capitalizacion": 1675460410000.0,
-   "ev": 1676680410000.0,
-   "per": 22.27,
-   "precio_ventas": 6.93,
-   "ev_ebitda": 16.08,
+   "precio": 649.34,
+   "capitalizacion": 1670751820000.0,
+   "ev": 1671971820000.0,
+   "per": 22.2,
+   "precio_ventas": 6.92,
+   "ev_ebitda": 16.03,
    "rentabilidad_fcf": 1.71,
    "deuda_neta_ebitda": 0.01,
    "ticker": "META",
@@ -25491,13 +25482,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-29",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
-    "precio": 282.54,
-    "capitalizacion": 3473546760000.0005,
-    "ev": 3334566760000.0005,
-    "per": 14.74,
-    "precio_ventas": 7.37,
-    "ev_ebitda": 18.03,
-    "rentabilidad_fcf": 0.57,
+    "precio": 271.98,
+    "capitalizacion": 3343722120000.0,
+    "ev": 3204742120000.0,
+    "per": 14.19,
+    "precio_ventas": 7.1,
+    "ev_ebitda": 17.33,
+    "rentabilidad_fcf": 0.59,
     "deuda_neta_ebitda": -0.75
    },
    {
@@ -25527,13 +25518,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-30",
     "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/0001713445-26-000116-index.htm",
-    "precio": 96.29,
-    "capitalizacion": 19437122991.050003,
-    "ev": 16403690991.050003,
-    "per": 19.6,
-    "precio_ventas": 6.29,
-    "ev_ebitda": 17.74,
-    "rentabilidad_fcf": 6.16,
+    "precio": 93.52,
+    "capitalizacion": 18877970112.399998,
+    "ev": 15844538112.399998,
+    "per": 19.04,
+    "precio_ventas": 6.11,
+    "ev_ebitda": 17.13,
+    "rentabilidad_fcf": 6.35,
     "deuda_neta_ebitda": -3.28
    },
    {
@@ -25563,13 +25554,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-29",
     "url": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000153/0001506293-26-000153-index.htm",
-    "precio": 20.16,
-    "capitalizacion": 11746264320.0,
-    "ev": 10276243320.0,
-    "per": 65.87,
-    "precio_ventas": 2.51,
-    "ev_ebitda": 44.56,
-    "rentabilidad_fcf": 10.75,
+    "precio": 20.39,
+    "capitalizacion": 11880274280.0,
+    "ev": 10410253280.0,
+    "per": 66.62,
+    "precio_ventas": 2.54,
+    "ev_ebitda": 45.15,
+    "rentabilidad_fcf": 10.62,
     "deuda_neta_ebitda": -6.37
    },
    {
@@ -25599,13 +25590,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-03",
     "url": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000163/0000891103-26-000163-index.htm",
-    "precio": 42.46,
-    "capitalizacion": 9660901041.44,
-    "ev": 12485066041.44,
+    "precio": 42.19,
+    "capitalizacion": 9599468086.16,
+    "ev": 12423633086.16,
     "per": null,
-    "precio_ventas": 2.77,
-    "ev_ebitda": 11.44,
-    "rentabilidad_fcf": 11.8,
+    "precio_ventas": 2.75,
+    "ev_ebitda": 11.38,
+    "rentabilidad_fcf": 11.87,
     "deuda_neta_ebitda": 2.59
    },
    {
@@ -25635,13 +25626,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-05",
     "url": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000067/0001564408-26-000067-index.htm",
-    "precio": 5.33,
-    "capitalizacion": 9382068540.0,
-    "ev": 10097839540.0,
+    "precio": 5.24,
+    "capitalizacion": 9223647120.0,
+    "ev": 9939418120.0,
     "per": null,
-    "precio_ventas": 1.43,
-    "ev_ebitda": 165.78,
-    "rentabilidad_fcf": 8.28,
+    "precio_ventas": 1.4,
+    "ev_ebitda": 163.18,
+    "rentabilidad_fcf": 8.42,
     "deuda_neta_ebitda": 11.75
    },
    {
@@ -25671,7 +25662,7 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-02",
     "url": "https://www.sec.gov/Archives/edgar/data/1800227/000162828026068882/0001628280-26-068882-index.htm",
-    "precio": 43.43
+    "precio": 41.48
    }
   ]
  },
