@@ -372,7 +372,7 @@
   ]
  },
  "mgmt": {
-  "note": "Huffman controla cerca del 70,7% del voto gracias a un pacto con Advance (familia Newhouse), que posee ~22% del capital. Su participación económica propia es del 3%. Las acciones de clase B tienen 10 votos. Tras los resultados, la consejera Porter Gale vendió 10.000 acciones entre el 3 y el 6-nov a 96–100 $, fuera de un plan 10b5-1; no hay compras de directivos en el mercado desde mayo.",
+  "note": "Huffman controla cerca del 70,7% del voto gracias a un pacto con Advance (familia Newhouse), que posee ~22% del capital. Su participación económica propia es del 3%. Las acciones de clase B tienen 10 votos. Tras los resultados, la consejera Porter Gale vendió 10.000 acciones entre el 3 y el 6-nov a 96–100 $, fuera de un plan 10b5-1, y otras 5.000 el 9-dic a 98 $ (490.000 $), también fuera de plan; no hay compras de directivos en el mercado desde mayo.",
   "people": [
    {
     "n": "Steve Huffman",
@@ -2940,6 +2940,20 @@
    "verificacion": "Fecha del repaso semanal",
    "motivo": "Repaso semanal a fondo (consumo, salud y pilas de combustible)",
    "visto": "2026-12-14"
+  },
+  {
+   "fecha": "2026-12-15",
+   "campo": "mgmt.note",
+   "antes": "Huffman controla cerca del 70,7% del voto gracias a un pacto con Advance (familia Newhouse), que posee ~22% del capital. Su participación económica propia es del 3%. Las acciones de clase B tienen 10 votos. Tras los resultados, la consejera Porter Gale vendió 10.000 acciones entre el 3 y el 6-nov a 96–100 $, fuera de un plan 10b5-1; no hay compras de directivos en el mercado desde mayo.",
+   "despues": "Huffman controla cerca del 70,7% del voto gracias a un pacto con Advance (familia Newhouse), que posee ~22% del capital. Su participación económica propia es del 3%. Las acciones de clase B tienen 10 votos. Tras los resultados, la consejera Porter Gale vendió 10.000 acciones entre el 3 y el 6-nov a 96–100 $, fuera de un plan 10b5-1, y otras 5.000 el 9-dic a 98 $ (490.000 $), también fuera de plan; no hay compras de directivos en el mercado desde mayo.",
+   "porque": "Nueva venta en mercado de la consejera Porter Gale fuera de plan 10b5-1 (5.000 acciones a 98 $ el 9-dic-2026).",
+   "fuente": {
+    "t": "Formulario 4 de Porter Gale (SEC, presentado el 11-dic-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000132/0001713445-26-000132-index.htm",
+    "d": "11-dic-2026"
+   },
+   "verificacion": "data/RDDT.json directivos: Gale vendió 5.000 acciones a 98 $ (490.000 $) el 9-dic, presentado el 11-dic, sin plan 10b5-1; ventas de nov. coinciden (10.000 acciones, 96–100 $)",
+   "motivo": "Formulario 4 del 11-dic-2026: venta de la consejera Porter Gale fuera de plan"
   }
  ]
 }
