@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "generado": "2026-12-16T02:55:54+00:00",
+ "generado": "2026-12-16T10:30:51+00:00",
  "grupos": {
   "bolsa": "Bolsa",
   "volatilidad": "Volatilidad y divisas",
@@ -2003,12 +2003,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1.0744,
+   "valor": 1.0717,
    "anterior": 1.0774,
    "fecha": "2026-12-16",
    "url": "https://twelvedata.com/",
-   "var": -0.003,
-   "var_pct": -0.28
+   "var": -0.0057,
+   "var_pct": -0.53
   },
   {
    "id": "usdjpy",
@@ -2019,12 +2019,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 161.9015,
+   "valor": 162.0604,
    "anterior": 161.7723,
    "fecha": "2026-12-16",
    "url": "https://twelvedata.com/",
-   "var": 0.1292,
-   "var_pct": 0.08
+   "var": 0.2881,
+   "var_pct": 0.18
   },
   {
    "id": "gbpusd",
@@ -2035,12 +2035,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1.2826,
+   "valor": 1.2775,
    "anterior": 1.2852,
    "fecha": "2026-12-16",
    "url": "https://twelvedata.com/",
-   "var": -0.0026,
-   "var_pct": -0.2
+   "var": -0.0077,
+   "var_pct": -0.6
   },
   {
    "id": "usdcny",
@@ -2051,12 +2051,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 6.7084,
+   "valor": 6.7122,
    "anterior": 6.702,
    "fecha": "2026-12-16",
    "url": "https://twelvedata.com/",
-   "var": 0.0063,
-   "var_pct": 0.09
+   "var": 0.0101,
+   "var_pct": 0.15
   },
   {
    "id": "us3m",
@@ -4621,12 +4621,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 3684.8023,
+   "valor": 3654.6687,
    "anterior": 3715.0075,
    "fecha": "2026-12-16",
    "url": "https://twelvedata.com/",
-   "var": -30.2052,
-   "var_pct": -0.81
+   "var": -60.3389,
+   "var_pct": -1.62
   },
   {
    "id": "plata",
@@ -5544,12 +5544,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 44938.85,
+   "valor": 43787.57,
    "anterior": 44306.35,
    "fecha": "2026-12-16",
    "url": "https://twelvedata.com/",
-   "var": 632.5,
-   "var_pct": 1.43
+   "var": -518.78,
+   "var_pct": -1.17
   },
   {
    "id": "ethereum",
@@ -5560,12 +5560,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1400.14,
+   "valor": 1368.02,
    "anterior": 1381.24,
    "fecha": "2026-12-16",
    "url": "https://twelvedata.com/",
-   "var": 18.9,
-   "var_pct": 1.37
+   "var": -13.22,
+   "var_pct": -0.96
   }
  ],
  "sentimiento": {
@@ -5579,7 +5579,7 @@
    "url": "https://www.financialresearch.gov/financial-stress-index/"
   },
   "miedo_codicia": {
-   "valor": 15.5,
+   "valor": 14.3,
    "etiqueta": "Miedo extremo",
    "fecha": "2026-12-15",
    "n_componentes": 5,
@@ -5640,9 +5640,9 @@
      "id": "put_call",
      "nombre": "Ratio put/call",
      "descripcion": "Media de 5 sesiones del ratio put/call total del Cboe. Muchas puts, miedo.",
-     "puntuacion": 54.5,
+     "puntuacion": 48.5,
      "etiqueta": "Neutral",
-     "bruto": 0.932,
+     "bruto": 0.956,
      "fuente": "Cboe · estadísticas diarias",
      "url": "https://www.cboe.com/us/options/market_statistics/daily/"
     }
@@ -5886,7 +5886,7 @@
     ],
     [
      "2026-12-15",
-     15.5
+     14.3
     ]
    ],
    "metodo": "Media de los componentes disponibles, cada uno puntuado de 0 a 100 según su percentil frente a los dos últimos años de sesiones (el put/call, por tramos fijos). Misma receta que el índice de CNN, sin los dos componentes de amplitud de la NYSE, que no tienen fuente gratuita."
@@ -7692,6 +7692,10 @@
    [
     "2026-12-14",
     1.01
+   ],
+   [
+    "2026-12-15",
+    1.04
    ]
   ]
  }
