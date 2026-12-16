@@ -9,8 +9,8 @@
  "periodo": "2T27",
  "periodo_fin": "2026-11-30",
  "fecha_resultados": "2026-12-14",
- "estado": "provisional",
- "fuente_cifras": "Nota de resultados (8-K, Exhibit 99.1), provisional hasta el 10-Q",
+ "estado": "definitivo",
+ "fuente_cifras": "SEC EDGAR · 10-Q (XBRL)",
  "informe": {
   "accn_8k": "0001193125-26-495937",
   "url_8k": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/0001193125-26-495937-index.htm",
@@ -22,7 +22,12 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
    }
   ],
-  "periodico": null
+  "periodico": {
+   "formulario": "10-Q",
+   "fecha_presentacion": "2026-12-15",
+   "url_indice": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm",
+   "url_documento": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+  }
  },
  "tabla": [
   {
@@ -30,13 +35,15 @@
    "nombre": "Ingresos",
    "tipo": "total",
    "reportado": {
-    "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-    "fecha_presentacion": "2026-12-14",
+    "valor": 22089000000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm",
+    "fecha_presentacion": "2026-12-15",
+    "etiqueta": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
     "periodo": "2T27",
-    "provisional": true,
-    "valor": 22089000000.0,
-    "etiqueta": "Nota de resultados: fila «Total revenues»"
+    "periodo_inicio": "2026-09-01",
+    "periodo_fin": "2026-11-30",
+    "formulario": "10-Q"
    },
    "estimado": {
     "valor": 21747851113,
@@ -49,17 +56,38 @@
    "interanual_pct": 37.56
   },
   {
+   "concepto": "segmento",
+   "nombre": "Cloud And Software Business",
+   "tipo": "segmento",
+   "reportado": {
+    "valor": 19965000000.0,
+    "fuente": "SEC EDGAR · 10-Q (XBRL, segmentos)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm",
+    "fecha_presentacion": "2026-12-15",
+    "periodo": "2T27",
+    "etiqueta": "orcl:CloudAndSoftwareBusinessMember"
+   },
+   "estimado": null,
+   "dif_pct": null,
+   "resultado": null,
+   "anio_anterior": 13854000000.0,
+   "interanual_pct": 44.11,
+   "pendiente": null
+  },
+  {
    "concepto": "beneficio_operativo",
    "nombre": "Beneficio operativo (EBIT)",
    "tipo": "total",
    "reportado": {
-    "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-    "fecha_presentacion": "2026-12-14",
+    "valor": 7430000000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm",
+    "fecha_presentacion": "2026-12-15",
+    "etiqueta": "us-gaap:OperatingIncomeLoss",
     "periodo": "2T27",
-    "provisional": true,
-    "valor": 7430000000.0,
-    "etiqueta": "Nota de resultados: fila «OPERATING INCOME»"
+    "periodo_inicio": "2026-09-01",
+    "periodo_fin": "2026-11-30",
+    "formulario": "10-Q"
    },
    "estimado": null,
    "dif_pct": null,
@@ -72,13 +100,15 @@
    "nombre": "Beneficio neto",
    "tipo": "total",
    "reportado": {
-    "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-    "fecha_presentacion": "2026-12-14",
+    "valor": 4958000000,
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm",
+    "fecha_presentacion": "2026-12-15",
+    "etiqueta": "us-gaap:NetIncomeLoss",
     "periodo": "2T27",
-    "provisional": true,
-    "valor": 4958000000.0,
-    "etiqueta": "Nota de resultados: fila «NET INCOME»"
+    "periodo_inicio": "2026-09-01",
+    "periodo_fin": "2026-11-30",
+    "formulario": "10-Q"
    },
    "estimado": null,
    "dif_pct": null,
@@ -91,13 +121,15 @@
    "nombre": "BPA diluido",
    "tipo": "total",
    "reportado": {
-    "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-    "fecha_presentacion": "2026-12-14",
-    "periodo": "2T27",
-    "provisional": true,
     "valor": 1.58,
-    "etiqueta": "Nota de resultados: fila «Diluted»"
+    "fuente": "SEC EDGAR · 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm",
+    "fecha_presentacion": "2026-12-15",
+    "etiqueta": "us-gaap:EarningsPerShareDiluted",
+    "periodo": "2T27",
+    "periodo_inicio": "2026-09-01",
+    "periodo_fin": "2026-11-30",
+    "formulario": "10-Q"
    },
    "estimado": {
     "valor": 1.9338,
@@ -128,10 +160,10 @@
   "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (texto original)",
   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
   "texto_es": [
-   null,
-   null,
-   null,
-   null
+   "Ingresos totales del 2T: +38% en dólares y a tipo constante, hasta 22.100 M$",
+   "Ingresos totales de la nube del 2T: +80% en dólares y a tipo constante, hasta 14.300 M$",
+   "o Ingresos de infraestructura en la nube (IaaS) del 2T: +146% en dólares y a tipo constante, hasta 10.000 M$",
+   "o Ingresos de aplicaciones en la nube (SaaS) del 2T: +10% en dólares y a tipo constante, hasta 4.300 M$"
   ]
  },
  "reaccion": {
@@ -141,8 +173,8 @@
   "cierre_antes": 98.6,
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "fecha_despues": "2026-12-15",
-  "cierre_despues": 109.075,
-  "variacion_pct": 10.62,
+  "cierre_despues": 108.32,
+  "variacion_pct": 9.86,
   "provisional": false
  },
  "cotizacion": {
@@ -1153,22 +1185,200 @@
    ],
    [
     "2026-12-15",
-    109.08
+    108.32
    ]
   ],
-  "precio": 109.075,
+  "precio": 108.32,
   "fecha_precio": "2026-12-15",
-  "capitalizacion": 329814004200.0,
+  "capitalizacion": 340064899040.0,
   "minimo_12m": 94.8,
   "maximo_12m": 248.15,
-  "variacion_12m_pct": -41.01,
+  "variacion_12m_pct": -41.42,
   "fuente": "Twelve Data (API oficial, plan gratuito)"
  },
  "desglose": {
-  "producto": [],
-  "segmento": []
+  "producto": [
+   {
+    "nombre": "Cloud Revenues",
+    "miembro": "orcl:CloudRevenuesMember",
+    "valor": 14328000000.0,
+    "anio_anterior": 7977000000.0,
+    "interanual_pct": 79.62,
+    "peso_pct": 64.9,
+    "margen_operativo_pct": null,
+    "margen_operativo_ya_pct": null
+   },
+   {
+    "nombre": "Cloud Infrastructure",
+    "miembro": "orcl:CloudInfrastructureMember",
+    "valor": 10037000000.0,
+    "anio_anterior": 4079000000.0,
+    "interanual_pct": 146.07,
+    "peso_pct": 45.4,
+    "margen_operativo_pct": null,
+    "margen_operativo_ya_pct": null
+   },
+   {
+    "nombre": "Software Revenues",
+    "miembro": "orcl:SoftwareRevenuesMember",
+    "valor": 5637000000.0,
+    "anio_anterior": 5877000000.0,
+    "interanual_pct": -4.08,
+    "peso_pct": 25.5,
+    "margen_operativo_pct": null,
+    "margen_operativo_ya_pct": null
+   },
+   {
+    "nombre": "Software Support",
+    "miembro": "orcl:SoftwareSupportMember",
+    "valor": 4844000000.0,
+    "anio_anterior": 4938000000.0,
+    "interanual_pct": -1.9,
+    "peso_pct": 21.9,
+    "margen_operativo_pct": null,
+    "margen_operativo_ya_pct": null
+   },
+   {
+    "nombre": "Cloud Applications",
+    "miembro": "orcl:CloudApplicationsMember",
+    "valor": 4291000000.0,
+    "anio_anterior": 3898000000.0,
+    "interanual_pct": 10.08,
+    "peso_pct": 19.4,
+    "margen_operativo_pct": null,
+    "margen_operativo_ya_pct": null
+   },
+   {
+    "nombre": "Software License",
+    "miembro": "orcl:SoftwareLicenseMember",
+    "valor": 793000000.0,
+    "anio_anterior": 939000000.0,
+    "interanual_pct": -15.55,
+    "peso_pct": 3.6,
+    "margen_operativo_pct": null,
+    "margen_operativo_ya_pct": null
+   }
+  ],
+  "segmento": [
+   {
+    "nombre": "Cloud And Software Business",
+    "miembro": "orcl:CloudAndSoftwareBusinessMember",
+    "valor": 19965000000.0,
+    "anio_anterior": 13854000000.0,
+    "interanual_pct": 44.11,
+    "peso_pct": 90.4,
+    "margen_operativo_pct": 53.9,
+    "margen_operativo_ya_pct": 59.0
+   },
+   {
+    "nombre": "Services Business",
+    "miembro": "orcl:ServicesBusinessMember",
+    "valor": 1401000000.0,
+    "anio_anterior": 1428000000.0,
+    "interanual_pct": -1.89,
+    "peso_pct": 6.3,
+    "margen_operativo_pct": 28.4,
+    "margen_operativo_ya_pct": 24.1
+   },
+   {
+    "nombre": "Hardware Business",
+    "miembro": "orcl:HardwareBusinessMember",
+    "valor": 723000000.0,
+    "anio_anterior": 776000000.0,
+    "interanual_pct": -6.83,
+    "peso_pct": 3.3,
+    "margen_operativo_pct": 59.9,
+    "margen_operativo_ya_pct": 66.0
+   }
+  ]
  },
- "estrella": null,
+ "estrella": {
+  "nombre": "Cloud And Software Business",
+  "miembro": "orcl:CloudAndSoftwareBusinessMember",
+  "elegido": "automático",
+  "serie": [
+   {
+    "periodo": "1T25",
+    "periodo_fin": "2024-08-31",
+    "valor": 11389000000.0,
+    "run_rate": 45556000000.0,
+    "interanual_pct": null,
+    "margen_operativo_pct": 63.2
+   },
+   {
+    "periodo": "2T25",
+    "periodo_fin": "2024-11-30",
+    "valor": 12001000000.0,
+    "run_rate": 48004000000.0,
+    "interanual_pct": null,
+    "margen_operativo_pct": 63.0
+   },
+   {
+    "periodo": "3T25",
+    "periodo_fin": "2025-02-28",
+    "valor": 12136000000.0,
+    "run_rate": 48544000000.0,
+    "interanual_pct": null,
+    "margen_operativo_pct": 62.9
+   },
+   {
+    "periodo": "4T25",
+    "periodo_fin": "2025-05-31",
+    "valor": 13704000000.0,
+    "run_rate": 54816000000.0,
+    "interanual_pct": null,
+    "margen_operativo_pct": 62.4
+   },
+   {
+    "periodo": "1T26",
+    "periodo_fin": "2025-08-31",
+    "valor": 12907000000.0,
+    "run_rate": 51628000000.0,
+    "interanual_pct": 13.33,
+    "margen_operativo_pct": 59.6
+   },
+   {
+    "periodo": "2T26",
+    "periodo_fin": "2025-11-30",
+    "valor": 13854000000.0,
+    "run_rate": 55416000000.0,
+    "interanual_pct": 15.44,
+    "margen_operativo_pct": 59.0
+   },
+   {
+    "periodo": "3T26",
+    "periodo_fin": "2026-02-28",
+    "valor": 15033000000.0,
+    "run_rate": 60132000000.0,
+    "interanual_pct": 23.87,
+    "margen_operativo_pct": 57.9
+   },
+   {
+    "periodo": "4T26",
+    "periodo_fin": "2026-05-31",
+    "valor": 16736000000.0,
+    "run_rate": 66944000000.0,
+    "interanual_pct": 22.12,
+    "margen_operativo_pct": 59.1
+   },
+   {
+    "periodo": "1T27",
+    "periodo_fin": "2026-08-31",
+    "valor": 17157000000.0,
+    "run_rate": 68628000000.0,
+    "interanual_pct": 32.93,
+    "margen_operativo_pct": 54.5
+   },
+   {
+    "periodo": "2T27",
+    "periodo_fin": "2026-11-30",
+    "valor": 19965000000.0,
+    "run_rate": 79860000000.0,
+    "interanual_pct": 44.11,
+    "margen_operativo_pct": 53.9
+   }
+  ]
+ },
  "margenes": {
   "trimestral": [
    {
@@ -1217,19 +1427,13 @@
    },
    {
     "periodo": "2T27",
-    "margen_pct": 33.64,
-    "provisional": true
+    "margen_pct": 33.64
    }
   ]
  },
  "dentro": {
-  "periodo": "1T27",
+  "periodo": "2T27",
   "ingresos": [
-   {
-    "periodo": "1T25",
-    "valor": 13307000000,
-    "interanual_pct": 6.86
-   },
    {
     "periodo": "2T25",
     "valor": 14059000000,
@@ -1269,17 +1473,14 @@
     "periodo": "1T27",
     "valor": 19345000000,
     "interanual_pct": 29.61
+   },
+   {
+    "periodo": "2T27",
+    "valor": 22089000000,
+    "interanual_pct": 37.56
    }
   ],
   "caja": [
-   {
-    "periodo": "1T26",
-    "beneficio_neto": 2927000000,
-    "caja_operativa": 8140000000,
-    "capex": 8502000000,
-    "fcf": -362000000,
-    "conversion_pct": 278.0
-   },
    {
     "periodo": "2T26",
     "beneficio_neto": 6135000000,
@@ -1311,6 +1512,14 @@
     "capex": 28499000000,
     "fcf": -5396000000,
     "conversion_pct": 485.0
+   },
+   {
+    "periodo": "2T27",
+    "beneficio_neto": 4958000000,
+    "caja_operativa": 6407000000,
+    "capex": 30825000000,
+    "fcf": -24418000000,
+    "conversion_pct": 129.0
    }
   ],
   "capex_solo_anual": false,
@@ -1318,51 +1527,83 @@
    {
     "clave": "investigacion_desarrollo",
     "nombre": "I+D",
-    "valor": 2401000000,
-    "pct": 12.4,
-    "pct_ya": 16.7
+    "valor": 2524000000,
+    "pct": 11.4,
+    "pct_ya": 15.9
    },
    {
     "clave": "ventas_marketing",
     "nombre": "Ventas y marketing",
-    "valor": 1811000000,
-    "pct": 9.4,
-    "pct_ya": 13.8
+    "valor": 1823000000,
+    "pct": 8.3,
+    "pct_ya": 13.4
    },
    {
     "clave": "gastos_admin",
     "nombre": "Generales y administración",
-    "valor": 376000000,
+    "valor": 425000000,
     "pct": 1.9,
     "pct_ya": 2.5
    },
    {
     "clave": "remuneracion_acciones",
     "nombre": "Remuneración en acciones (incluida arriba)",
-    "valor": 1127000000,
-    "pct": 5.8,
-    "pct_ya": 7.5
+    "valor": 1140000000,
+    "pct": 5.2,
+    "pct_ya": 7.2
    }
   ],
   "accionista": {
    "recompras": null,
-   "recompras_ya": 95000000,
+   "recompras_ya": 0,
    "recompras_12m": null,
-   "dividendos": 1565000000,
-   "dividendos_12m": 5939000000,
-   "acciones_diluidas": 3000000000,
-   "acciones_diluidas_ya": 2909000000,
-   "acciones_var_pct": 3.13,
-   "remuneracion_acciones": 1127000000,
-   "remuneracion_pct_ingresos": 5.8
+   "dividendos": 1606000000,
+   "dividendos_12m": 6110000000,
+   "acciones_diluidas": 3092000000,
+   "acciones_diluidas_ya": 2922000000,
+   "acciones_var_pct": 5.82,
+   "remuneracion_acciones": 1140000000,
+   "remuneracion_pct_ingresos": 5.2
   },
   "fuente": "SEC EDGAR · XBRL (10-Q/10-K)",
-  "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/0001193125-26-389274-index.htm",
-  "fecha_presentacion": "2026-09-11"
+  "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm",
+  "fecha_presentacion": "2026-12-15"
  },
  "cita": null,
  "destacados": null,
- "lectura": null,
+ "lectura": {
+  "estado": "revisada",
+  "fuente": "Tu resumen de la presentación (Directiva)",
+  "q": "2T FY2027",
+  "date": "14-dic-2026",
+  "doc": "Nota de resultados (8-K, Exhibit 99.1) y 10-Q del 2T FY27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+  "nota": "Resumen de la nota de resultados del 14-dic-2026 y del 10-Q; la transcripción de la llamada con analistas aún no se ha podido leer.",
+  "dir": [
+   "Ingresos +38% (22.089 M$) y nube +80% (14.300 M$); la infraestructura (OCI) crece +146% hasta 10.000 M$ y las aplicaciones +10% (4.300 M$).",
+   "42.000 M$ de contratos nuevos de OCI con Google, Meta y otros clientes; cartera (RPO) de 638.000 M$.",
+   "Campus de escala de GW de Abilene (Texas) terminado antes de plazo: la entrega anticipada de capacidad adelantó ingresos.",
+   "Beneficio operativo GAAP +57% (7.430 M$) y ajustado +39%."
+  ],
+  "ret": [
+   "Caja libre de −24.418 M$ en el trimestre por el capex adelantado (30.825 M$).",
+   "Oracle devolverá 13.300 M$ de prepagos de clientes por normas de EE. UU. publicadas en noviembre (10-Q).",
+   "La cartera baja frente a los 664.000 M$ del 1T.",
+   "Software −4%, hardware −7% y servicios −2%; gastos por intereses de 1.531 M$ (+45%)."
+  ],
+  "guia": [
+   "3T FY27: ingresos +36–40% en dólares, nube +75–81% y BPA ajustado 2,03–2,11 $.",
+   "FY27: ingresos por encima de 90.000 M$ y BPA ajustado por encima de 8,10 $; capex de 90.000–95.000 M$ (unos 70.000 M$ netos).",
+   "Caja libre del 2S FY27 de unos −5.000 M$; positiva en el 2S FY28 y más de 30.000 M$ en FY29.",
+   "FY30: ingresos de 225.000 M$ o más."
+  ],
+  "cap": [
+   "Completados los 20.000 M$ del día del inversor: 86,2 M de acciones a 116 $ (unos 10.000 M$) y 10.000 M$ en bonos.",
+   "Se declara financiada para el ciclo FY27–FY30 (sin contar refinanciaciones).",
+   "Unos 110.000 M$ de pagos diferidos: 40.000 M$ de prepagos, 45.000 M$ de hardware aportado por clientes y 25.000 M$ de financiación de proveedores.",
+   "Dividendo trimestral de 0,50 $."
+  ]
+ },
  "estimaciones": {
   "foto": {
    "fecha_resultados": "2026-12-14",
@@ -1397,47 +1638,10 @@
   "bpa_real": 2.04,
   "ingresos_reales": 22089000000
  },
- "_cifras_nota": {
-  "ingresos": {
-   "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-   "fecha_presentacion": "2026-12-14",
-   "periodo": "2T27",
-   "provisional": true,
-   "valor": 22089000000.0,
-   "etiqueta": "Nota de resultados: fila «Total revenues»"
-  },
-  "beneficio_operativo": {
-   "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-   "fecha_presentacion": "2026-12-14",
-   "periodo": "2T27",
-   "provisional": true,
-   "valor": 7430000000.0,
-   "etiqueta": "Nota de resultados: fila «OPERATING INCOME»"
-  },
-  "beneficio_neto": {
-   "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-   "fecha_presentacion": "2026-12-14",
-   "periodo": "2T27",
-   "provisional": true,
-   "valor": 4958000000.0,
-   "etiqueta": "Nota de resultados: fila «NET INCOME»"
-  },
-  "bpa_diluido": {
-   "fuente": "SEC EDGAR · 8-K, Exhibit 99.1 (provisional)",
-   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-   "fecha_presentacion": "2026-12-14",
-   "periodo": "2T27",
-   "provisional": true,
-   "valor": 1.58,
-   "etiqueta": "Nota de resultados: fila «Diluted»"
-  }
- },
+ "_cifras_nota": null,
  "traduccion": {
-  "pendientes": 4,
-  "completa": false,
+  "pendientes": 0,
+  "completa": true,
   "fuente": "Glosario automático y i18n/notas_es.json (revisión tras resultados)"
  }
 }
