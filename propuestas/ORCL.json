@@ -1,0 +1,88 @@
+{
+ "ticker": "ORCL",
+ "creada": "2026-12-16",
+ "motivo": "Resultados del 2T FY27 (8-K del 14-dic-2026) y repaso semanal a fondo (software y publicidad)",
+ "informe_accn": "0001193125-26-495937",
+ "resumen": "Oracle presentó el 14-dic el 2T FY27: ingresos de 22.089 M$ (+38%), infraestructura de IA +146% (10.000 M$), 42.000 M$ de contratos nuevos con Google, Meta y otros y Abilene terminado antes de plazo; la acción subió un 10,6% el 15-dic. En contra: caja libre de −24.418 M$ por el capex adelantado, deuda de 134.851 M$, cartera de 638.000 M$ (664.000 M$ en el 1T) y, según el 10-Q presentado el 15-dic (aún no recogido por el robot), 13.300 M$ de prepagos de clientes a devolver por normas de EE. UU. de noviembre. Se ponen al día datos clave, catalizadores, guía, motor de OCI, tipos de cliente (Google y Meta, casos oficiales de dic-2026), llamada (transcripción pendiente), riesgos (nuevo: normas de exportación), textos del veredicto y ajustes posteriores (deuda +9.514 M$, caja −2.339 M$, acciones +115,7 M). Para tu criterio: el consenso baja a 225,93 $ (MarketBeat, 45 analistas) y la guía del FY27 no cambia; la caja libre del trimestre y la devolución de prepagos no contradicen la recomendación «Mantener», pero sí refuerzan el riesgo de financiación de tus supuestos de capex (v.capex 78% de las ventas).",
+ "fuentes": [
+  {
+   "t": "Nota de resultados 2T FY27 (8-K, Ex. 99.1)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+  },
+  {
+   "t": "10-Q 2T FY27 (trimestre al 30-nov-2026)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+  },
+  {
+   "t": "Casos de clientes de Oracle",
+   "u": "https://www.oracle.com/customers/earnings/"
+  },
+  {
+   "t": "Llamada de resultados 1T FY27 (Longbridge)",
+   "u": "https://longbridge.com/en/news/298651335"
+  },
+  {
+   "t": "FT, myFT Daily Digest del 16-dic-2026: Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+   "u": "https://www.ft.com/"
+  }
+ ],
+ "cambios": [
+  {
+   "campo": "business.customerTypes",
+   "valor": [
+    {
+     "n": "OpenAI",
+     "d": "Su mayor cliente de infraestructura de IA. Oracle dice tener ya toda la financiación necesaria para cumplir el contrato y que el campus de Abilene está casi terminado.",
+     "u": "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/",
+     "f": "nov-2026",
+     "fu": "oracle.com · Comunicado 20-nov"
+    },
+    {
+     "n": "Hiperescaladores y grandes tecnológicas",
+     "d": "En el 2T FY27 firmó 42.000 M$ de contratos nuevos de infraestructura en la nube con Google, Meta y otros clientes.",
+     "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+     "f": "dic-2026",
+     "fu": "8-K 14-dic-2026 · Nota 2T FY27"
+    },
+    {
+     "n": "Laboratorios y empresas de IA",
+     "d": "Applied Intuition, Baseten, Helm.ai, Absci o Unconventional AI alquilan capacidad de GPU en OCI para entrenar e inferir modelos.",
+     "u": "https://www.oracle.com/customers/earnings/",
+     "f": "sep-2026",
+     "fu": "oracle.com · Clientes 1T FY27"
+    },
+    {
+     "n": "Grandes empresas",
+     "d": "Base de datos (Exadata, Autonomous AI Database), Oracle Database dentro de otras nubes y aplicaciones Fusion: Equifax y Kobalt Music (AI Database@AWS), Worldline (AI Database@Google Cloud), Conduent y SEFE (Database@Azure), Liberty Energy (Fusion Agentic Apps), Renesas (Exadata en OCI), Wendy's y Hormel (Oracle Cloud).",
+     "u": "https://www.oracle.com/customers/earnings/",
+     "f": "dic-2026",
+     "fu": "oracle.com · Casos de clientes"
+    },
+    {
+     "n": "Pymes",
+     "d": "Unas 44.000 compañías usan NetSuite."
+    },
+    {
+     "n": "Sanidad y sector público",
+     "d": "Oracle Health (antigua Cerner) y administraciones: AtlantiCare y Eastern Health en sanidad; contrato del Departamento de Guerra de EE. UU. (3.310 M$ de base, hasta 6.990 M$ en 10 años) y Fusion HCM para la Oficina de Personal (OPM, ~2 M de empleados).",
+     "u": "https://www.oracle.com/customers/earnings/",
+     "f": "sep-2026",
+     "fu": "oracle.com · Clientes 1T FY27"
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Nuevo tipo de cliente con nombre (Google y Meta, contratos del 2T) y clientes de la página oficial de casos actualizada en dic-2026.",
+   "fuente": {
+    "t": "Nota de resultados 2T FY27 (8-K, Ex. 99.1)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+    "d": "14-dic-2026"
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "La página oficial de casos (oracle.com/customers/earnings, copia del 15-dic) respalda Google/Meta (nota) y Equifax, Kobalt, Worldline, Conduent, SEFE, Liberty Energy, Renesas, Wendy's, Hormel, AtlantiCare y Eastern Health, pero ya no menciona Applied Intuition, Baseten, Helm.ai, Absci ni Unconventional AI, ni el contrato del Departamento de Guerra (3.310/6.990 M$) ni la OPM: los «u» de «Laboratorios y empresas de IA» y «Sanidad y sector público» no respaldan su texto."
+   },
+   "fallo_verificacion": "La página oficial de casos (oracle.com/customers/earnings, copia del 15-dic) respalda Google/Meta (nota) y Equifax, Kobalt, Worldline, Conduent, SEFE, Liberty Energy, Renesas, Wendy's, Hormel, AtlantiCare y Eastern Health, pero ya no menciona Applied Intuition, Baseten, Helm.ai, Absci ni Unconventional AI, ni el contrato del Departamento de Guerra (3.310/6.990 M$) ni la OPM: los «u» de «Laboratorios y empresas de IA» y «Sanidad y sector público» no respaldan su texto.",
+   "procesado": "2026-12-16"
+  }
+ ]
+}
