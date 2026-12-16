@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-16
+
+_Lo más útil fue la SEC: la nota del 2T FY27 de Oracle y su 10-Q del 15-dic, que el robot aún no había recogido y se leyó por WebSearch y WebFetch (prepagos a devolver por 13.300 M$). Aportaron también las webs oficiales (casos de cliente de oracle.com, la página de agencias de AppLovin, la nota de S3NS de UiPath), gov.uk (CMA sobre WhatsApp), la alerta myFT y MarketBeat para el consenso. Fueron ruido gurufocus, ChartMill, los artículos «¿es buena compra?» de Finnhub y Yahoo y los boletines generales de Morningstar y MarketWatch. No se pudieron leer: la transcripción de la llamada de Oracle (Seeking Alpha, de pago), la de AMD en Barclays (GuruFocus, de pago; se retira de pendientes), la página de redditinc.com sobre adolescentes (no aparece en búsquedas) y un artículo de financefeeds sobre AppLovin._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 1, MarketWatch 0, Morningstar 0, CNBC 0, Reuters 0, FT 1, Investing 1, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 112, Google News 20, Seeking Alpha 3, Yahoo Finance 3, Marketaux 11, Medios (prensa, sector y agencias) 10.
+- **Fuentes con fallo** (nº de compañías): Sala de prensa 1.
+- **Compañías con señal para la revisión de internet:** PEP (3 publicación(es) en la sala de prensa de la compañía); ORCL (resultados presentados el 2026-12-14); MRNA (1 publicación(es) en la sala de prensa de la compañía); BE (1 nota(s) de prensa o noticia(s) sectorial(es)).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 8 | 7 | 0 | 0 | 0 | 1 | 0 | 36 % alc. | — | 1 |
+| GOOGL | 24 | 16 | 1 | 1 | 0 | 1 | 2 | 33 % alc. | — | 0 |
+| RDDT | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 25 % alc. | — | 0 |
+| AMZN | 23 | 14 | 5 | 1 | 0 | 0 | 2 | 88 % alc. | — | 0 |
+| VST | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| AVGO | 14 | 11 | 1 | 0 | 0 | 0 | 2 | 95 % alc. | — | 0 |
+| PEP | 6 | 5 | 0 | 0 | 1 | 0 | 0 | 50 % alc. | — | 0 |
+| PATH | 3 | 1 | 1 | 0 | 1 | 0 | 0 | 100 % alc. | — | 1 |
+| ORCL | 28 | 12 | 7 | 0 | 0 | 7 | 1 | 93 % alc. | — | 1 |
+| MRNA | 5 | 1 | 1 | 1 | 0 | 1 | 0 | 67 % alc. | — | 0 |
+| MRVL | 9 | 8 | 1 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| AGX | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| MLM | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 80 % alc. | — | 0 |
+| AMD | 12 | 9 | 2 | 0 | 0 | 1 | 0 | 79 % alc. | — | 0 |
+| BE | 8 | 7 | 0 | 0 | 1 | 0 | 0 | 93 % alc. | — | 0 |
+| META | 19 | 14 | 1 | 0 | 0 | 0 | 3 | 89 % alc. | — | 1 |
+
 ## 2026-12-15
 
 _Lo útil salió de la SEC (8-K de Argan del 10-dic y formulario 4 de Reddit), de las webs oficiales (blogs de Google y Google Cloud, aboutamazon.com con Amazon Leo, nota de prensa de Marvell sobre cables AEC), de la transcripción de Broadcom en The Motley Fool y de MarketBeat/TipRanks para el consenso. Gmail solo trajo boletines sin hechos (myFT sin texto, lista de Investing); ruido en GuruFocus y Seeking Alpha. Fallaron redditinc.com (búsqueda rechazada por el proxy), la transcripción de AMD en GuruFocus (de pago) y CNBC; el robot de datos no se ha ejecutado desde el 12-dic, así que los resultados de Oracle del 14-dic aún no están en data/._
