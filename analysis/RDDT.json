@@ -14,9 +14,9 @@
   "hq": "San Francisco, California",
   "founded": "2005",
   "employees": "2.555 (dic-25)",
-  "asOf": "10-dic-2026",
+  "asOf": "17-dic-2026",
   "fav": false,
-  "repasoFondo": "10-dic-2026"
+  "repasoFondo": "17-dic-2026"
  },
  "overview": {
   "thesis": "Sigue creciendo al 40–50% con márgenes de software, 3.030 M$ de caja y sin deuda, pero el riesgo principal ya se está cumpliendo: Google le envía cada vez menos visitas y sus usuarios diarios pueden caer en el 4T26. Su respuesta es sacar más de quien ya entra: la experiencia con sesión iniciada (más del 80% de los ingresos), los anuncios en su propio buscador y Reddit Reviews.",
@@ -262,7 +262,10 @@
    {
     "n": "Escala eficiente",
     "s": 2,
-    "note": "Nichos abiertos a otros foros y plataformas"
+    "note": "Nichos abiertos a otros foros y plataformas",
+    "u": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+    "f": "oct-2026",
+    "fu": "10-Q 3T26 · Item 1A (competencia)"
    }
   ],
   "comps": [
@@ -552,6 +555,13 @@
    "p": 2,
    "i": 2,
    "note": "Huffman y Advance deciden las votaciones"
+  },
+  {
+   "n": "Demanda colectiva de accionistas",
+   "cat": "Legal",
+   "p": 2,
+   "i": 2,
+   "note": "Demanda colectiva (jun-25) por declaraciones sobre el efecto de Google y AI Overviews en el negocio: el tribunal la desestimó el 13-ago-26 con opción de corregirla y los demandantes presentaron una segunda versión el 23-oct-26. Hay además demandas derivadas con alegaciones similares (10-Q 3T26)."
   }
  ],
  "v": {
@@ -703,6 +713,16 @@
   ],
   "news": [
    {
+    "t": "Jefferies mantiene comprar en Reddit y baja el precio objetivo a 125 $",
+    "src": "Benzinga",
+    "u": "https://www.benzinga.com/news/26/12/64139918/jefferies-maintains-buy-reddit-lowers-price-target-125"
+   },
+   {
+    "t": "J.P. Morgan mantiene neutral en Reddit y baja el precio objetivo a 110 $",
+    "src": "Benzinga",
+    "u": "https://www.benzinga.com/news/26/12/64094104/jp-morgan-maintains-neutral-reddit-lowers-price-target-110"
+   },
+   {
     "t": "Reddit restringe a los adolescentes el chat, el contenido para adultos y más funciones",
     "src": "TechCrunch",
     "u": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"
@@ -731,16 +751,6 @@
     "t": "Marcas y minoristas usan Reddit en todo el embudo en el Black Friday",
     "src": "Digiday",
     "u": "https://digiday.com/media/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/"
-   },
-   {
-    "t": "Reddit prueba anuncios en los resultados de su buscador",
-    "src": "TechCrunch",
-    "u": "https://techcrunch.com/2026/11/03/reddit-tests-ads-in-search-results-as-traffic-declines-and-growth-concerns-mount/"
-   },
-   {
-    "t": "Reddit Reviews: reseñas con IA de ~10.000 productos, sin anuncios",
-    "src": "Android Authority",
-    "u": "https://androidauthority.com/reddit-reviews-ai-powered-product-reviews-3733511"
    }
   ]
  },
@@ -2955,6 +2965,360 @@
    "verificacion": "data/RDDT.json directivos: Gale vendió 5.000 acciones a 98 $ (490.000 $) el 9-dic, presentado el 11-dic, sin plan 10b5-1; ventas de nov. coinciden (10.000 acciones, 96–100 $)",
    "motivo": "Formulario 4 del 11-dic-2026: venta de la consejera Porter Gale fuera de plan",
    "visto": "2026-12-15"
+  },
+  {
+   "fecha": "2026-12-17",
+   "campo": "risks",
+   "antes": [
+    {
+     "n": "Menos tráfico desde Google",
+     "cat": "Competencia",
+     "p": 5,
+     "i": 5,
+     "note": "Ya ocurre: las visitas desde Google caen más de 1 M por semana en octubre por AI Overviews y AI Mode; Similarweb estima −13% de visitas globales (la acción cayó un 6% el 12-nov)"
+    },
+    {
+     "n": "Caída de usuarios diarios",
+     "cat": "Operativo",
+     "p": 4,
+     "i": 4,
+     "note": "130,3 M en 3T26 (+12%, se esperaban 134 M); podrían bajar un porcentaje de dos dígitos en el 4T26"
+    },
+    {
+     "n": "Desaceleración del crecimiento",
+     "cat": "Operativo",
+     "p": 4,
+     "i": 3,
+     "note": "+61% (2T26) → +53% (3T26) → +38–42% guiado para el 4T26"
+    },
+    {
+     "n": "Renovación de licencias de IA",
+     "cat": "Comercial",
+     "p": 3,
+     "i": 3,
+     "note": "Informaciones de que podría cortar el acceso de Google a sus datos"
+    },
+    {
+     "n": "Dilución por pago en acciones",
+     "cat": "Financiero",
+     "p": 3,
+     "i": 2,
+     "note": "~340 M$ al año de pago en acciones"
+    },
+    {
+     "n": "Dependencia de moderadores voluntarios",
+     "cat": "Operativo",
+     "p": 2,
+     "i": 3,
+     "note": "Las protestas de 2023 mostraron el riesgo"
+    },
+    {
+     "n": "Regulación de menores y de grandes plataformas",
+     "cat": "Regulatorio",
+     "p": 3,
+     "i": 3,
+     "note": "Designada plataforma de muy gran tamaño (VLOP) en la UE en ago-26, con obligaciones adicionales desde ene-27; leyes de edad mínima (Australia, Reino Unido, Francia y otras en estudio) que obligan a verificar la edad y pueden dejar fuera a usuarios; multa del regulador británico de datos (ICO), recurrida. El 7-dic Reddit amplió sus protecciones para adolescentes."
+    },
+    {
+     "n": "Litigios con empresas de IA",
+     "cat": "Legal",
+     "p": 2,
+     "i": 2,
+     "note": "Ganó una decisión clave contra Anthropic en septiembre"
+    },
+    {
+     "n": "Control del voto",
+     "cat": "Gobierno",
+     "p": 2,
+     "i": 2,
+     "note": "Huffman y Advance deciden las votaciones"
+    }
+   ],
+   "despues": [
+    {
+     "n": "Menos tráfico desde Google",
+     "cat": "Competencia",
+     "p": 5,
+     "i": 5,
+     "note": "Ya ocurre: las visitas desde Google caen más de 1 M por semana en octubre por AI Overviews y AI Mode; Similarweb estima −13% de visitas globales (la acción cayó un 6% el 12-nov)"
+    },
+    {
+     "n": "Caída de usuarios diarios",
+     "cat": "Operativo",
+     "p": 4,
+     "i": 4,
+     "note": "130,3 M en 3T26 (+12%, se esperaban 134 M); podrían bajar un porcentaje de dos dígitos en el 4T26"
+    },
+    {
+     "n": "Desaceleración del crecimiento",
+     "cat": "Operativo",
+     "p": 4,
+     "i": 3,
+     "note": "+61% (2T26) → +53% (3T26) → +38–42% guiado para el 4T26"
+    },
+    {
+     "n": "Renovación de licencias de IA",
+     "cat": "Comercial",
+     "p": 3,
+     "i": 3,
+     "note": "Informaciones de que podría cortar el acceso de Google a sus datos"
+    },
+    {
+     "n": "Dilución por pago en acciones",
+     "cat": "Financiero",
+     "p": 3,
+     "i": 2,
+     "note": "~340 M$ al año de pago en acciones"
+    },
+    {
+     "n": "Dependencia de moderadores voluntarios",
+     "cat": "Operativo",
+     "p": 2,
+     "i": 3,
+     "note": "Las protestas de 2023 mostraron el riesgo"
+    },
+    {
+     "n": "Regulación de menores y de grandes plataformas",
+     "cat": "Regulatorio",
+     "p": 3,
+     "i": 3,
+     "note": "Designada plataforma de muy gran tamaño (VLOP) en la UE en ago-26, con obligaciones adicionales desde ene-27; leyes de edad mínima (Australia, Reino Unido, Francia y otras en estudio) que obligan a verificar la edad y pueden dejar fuera a usuarios; multa del regulador británico de datos (ICO), recurrida. El 7-dic Reddit amplió sus protecciones para adolescentes."
+    },
+    {
+     "n": "Litigios con empresas de IA",
+     "cat": "Legal",
+     "p": 2,
+     "i": 2,
+     "note": "Ganó una decisión clave contra Anthropic en septiembre"
+    },
+    {
+     "n": "Control del voto",
+     "cat": "Gobierno",
+     "p": 2,
+     "i": 2,
+     "note": "Huffman y Advance deciden las votaciones"
+    },
+    {
+     "n": "Demanda colectiva de accionistas",
+     "cat": "Legal",
+     "p": 2,
+     "i": 2,
+     "note": "Demanda colectiva (jun-25) por declaraciones sobre el efecto de Google y AI Overviews en el negocio: el tribunal la desestimó el 13-ago-26 con opción de corregirla y los demandantes presentaron una segunda versión el 23-oct-26. Hay además demandas derivadas con alegaciones similares (10-Q 3T26)."
+    }
+   ],
+   "porque": "La auditoría oficial con el 10-Q del 3T26 encuentra una demanda colectiva de accionistas y demandas derivadas que no figuraban en Riesgos; el resto de riesgos se conserva sin cambios.",
+   "fuente": {
+    "t": "10-Q 3T26 (presentado el 30-oct-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+    "d": "30-oct-2026"
+   },
+   "verificacion": "10-Q 3T26: demanda colectiva de jun-2025 sobre Google y AI Overviews, desestimada con opción de corregir el 13-ago-26, segunda versión el 23-oct-26 y demandas derivadas similares; resto de riesgos igual.",
+   "motivo": "Repaso semanal a fondo (consumo, salud y pilas de combustible)"
+  },
+  {
+   "fecha": "2026-12-17",
+   "campo": "moat.sources",
+   "antes": [
+    {
+     "n": "Efecto red",
+     "s": 4,
+     "note": "Más usuarios → más conversaciones → más valor para cada comunidad",
+     "u": "https://investor.redditinc.com",
+     "f": "nov-2026",
+     "fu": "investor.redditinc.com · Reddit en cifras"
+    },
+    {
+     "n": "Costes de cambio",
+     "s": 2,
+     "note": "Historial y reputación del usuario; bajo para el lector anónimo"
+    },
+    {
+     "n": "Activos intangibles",
+     "s": 4,
+     "note": "Archivo de conversaciones y marca; licenciado a Google y OpenAI"
+    },
+    {
+     "n": "Ventaja de costes",
+     "s": 4,
+     "note": "Contenido y moderación gratuitos: margen bruto del 91%",
+     "u": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/earningspressreleaseq326.htm",
+     "f": "oct-2026",
+     "fu": "Nota de resultados 3T26 · margen bruto 91,5%"
+    },
+    {
+     "n": "Escala eficiente",
+     "s": 2,
+     "note": "Nichos abiertos a otros foros y plataformas"
+    }
+   ],
+   "despues": [
+    {
+     "n": "Efecto red",
+     "s": 4,
+     "note": "Más usuarios → más conversaciones → más valor para cada comunidad",
+     "u": "https://investor.redditinc.com",
+     "f": "nov-2026",
+     "fu": "investor.redditinc.com · Reddit en cifras"
+    },
+    {
+     "n": "Costes de cambio",
+     "s": 2,
+     "note": "Historial y reputación del usuario; bajo para el lector anónimo"
+    },
+    {
+     "n": "Activos intangibles",
+     "s": 4,
+     "note": "Archivo de conversaciones y marca; licenciado a Google y OpenAI"
+    },
+    {
+     "n": "Ventaja de costes",
+     "s": 4,
+     "note": "Contenido y moderación gratuitos: margen bruto del 91%",
+     "u": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/earningspressreleaseq326.htm",
+     "f": "oct-2026",
+     "fu": "Nota de resultados 3T26 · margen bruto 91,5%"
+    },
+    {
+     "n": "Escala eficiente",
+     "s": 2,
+     "note": "Nichos abiertos a otros foros y plataformas",
+     "u": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+     "f": "oct-2026",
+     "fu": "10-Q 3T26 · Item 1A (competencia)"
+    }
+   ],
+   "porque": "Enlace por elemento: «Escala eficiente» se apoya en la lista de competidores del Item 1A del 10-Q (Google, Meta, Wikipedia, Snap, X, Pinterest, TikTok…); textos y puntuaciones sin cambios.",
+   "fuente": {
+    "t": "10-Q 3T26 (presentado el 30-oct-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+    "d": "30-oct-2026"
+   },
+   "verificacion": "10-Q 3T26 Item 1A cita como competidores a Google, Meta, Wikipedia, Snap, X, Pinterest, TikTok…; respalda «Escala eficiente». Textos y puntuaciones sin cambios.",
+   "motivo": "Repaso semanal a fondo (consumo, salud y pilas de combustible)"
+  },
+  {
+   "fecha": "2026-12-17",
+   "campo": "sources.news",
+   "antes": [
+    {
+     "t": "Reddit restringe a los adolescentes el chat, el contenido para adultos y más funciones",
+     "src": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"
+    },
+    {
+     "t": "Reddit en la 10.ª TMT Summit de Wells Fargo (transcripción)",
+     "src": "Seeking Alpha",
+     "u": "https://seekingalpha.com/article/4975624-reddit-inc-rddt-presents-at-10th-annual-wells-fargo-tmt-summit-transcript"
+    },
+    {
+     "t": "El CEO quiere «el mayor ARPU de todos salvo Meta»; la acción cae un 58% en 2026",
+     "src": "TIKR",
+     "u": "https://www.tikr.com/blog/reddit-ceo-wants-the-highest-arpu-of-anybody-not-named-meta-the-stock-is-down-58-in-2026?ref=yahoofinance&tlnk=yf-261208-x3369wm5&.tsrc=rss"
+    },
+    {
+     "t": "Reddit quiere agentes de IA en su plataforma: cómo piensa controlarlos Huffman",
+     "src": "Stocktwits",
+     "u": "https://stocktwits.com/news-articles/markets/equity/reddit-wants-ai-agents-on-its-platform-here-s-how-ceo-huffman-plans-to-keep-them-in-check/cN50LaZR9uM"
+    },
+    {
+     "t": "Bancos de EE. UU. comparten números de la Seguridad Social con Reddit y X para publicidad",
+     "src": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+    },
+    {
+     "t": "Marcas y minoristas usan Reddit en todo el embudo en el Black Friday",
+     "src": "Digiday",
+     "u": "https://digiday.com/media/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/"
+    },
+    {
+     "t": "Reddit prueba anuncios en los resultados de su buscador",
+     "src": "TechCrunch",
+     "u": "https://techcrunch.com/2026/11/03/reddit-tests-ads-in-search-results-as-traffic-declines-and-growth-concerns-mount/"
+    },
+    {
+     "t": "Reddit Reviews: reseñas con IA de ~10.000 productos, sin anuncios",
+     "src": "Android Authority",
+     "u": "https://androidauthority.com/reddit-reviews-ai-powered-product-reviews-3733511"
+    }
+   ],
+   "despues": [
+    {
+     "t": "Jefferies mantiene comprar en Reddit y baja el precio objetivo a 125 $",
+     "src": "Benzinga",
+     "u": "https://www.benzinga.com/news/26/12/64139918/jefferies-maintains-buy-reddit-lowers-price-target-125"
+    },
+    {
+     "t": "J.P. Morgan mantiene neutral en Reddit y baja el precio objetivo a 110 $",
+     "src": "Benzinga",
+     "u": "https://www.benzinga.com/news/26/12/64094104/jp-morgan-maintains-neutral-reddit-lowers-price-target-110"
+    },
+    {
+     "t": "Reddit restringe a los adolescentes el chat, el contenido para adultos y más funciones",
+     "src": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"
+    },
+    {
+     "t": "Reddit en la 10.ª TMT Summit de Wells Fargo (transcripción)",
+     "src": "Seeking Alpha",
+     "u": "https://seekingalpha.com/article/4975624-reddit-inc-rddt-presents-at-10th-annual-wells-fargo-tmt-summit-transcript"
+    },
+    {
+     "t": "El CEO quiere «el mayor ARPU de todos salvo Meta»; la acción cae un 58% en 2026",
+     "src": "TIKR",
+     "u": "https://www.tikr.com/blog/reddit-ceo-wants-the-highest-arpu-of-anybody-not-named-meta-the-stock-is-down-58-in-2026?ref=yahoofinance&tlnk=yf-261208-x3369wm5&.tsrc=rss"
+    },
+    {
+     "t": "Reddit quiere agentes de IA en su plataforma: cómo piensa controlarlos Huffman",
+     "src": "Stocktwits",
+     "u": "https://stocktwits.com/news-articles/markets/equity/reddit-wants-ai-agents-on-its-platform-here-s-how-ceo-huffman-plans-to-keep-them-in-check/cN50LaZR9uM"
+    },
+    {
+     "t": "Bancos de EE. UU. comparten números de la Seguridad Social con Reddit y X para publicidad",
+     "src": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+    },
+    {
+     "t": "Marcas y minoristas usan Reddit en todo el embudo en el Black Friday",
+     "src": "Digiday",
+     "u": "https://digiday.com/media/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/"
+    }
+   ],
+   "porque": "Noticias de la semana: dos rebajas de precio objetivo (Jefferies y J.P. Morgan); salen las dos más antiguas de noviembre.",
+   "fuente": {
+    "t": "Benzinga, 11 y 14-dic-2026",
+    "u": "https://www.benzinga.com/news/26/12/64139918/jefferies-maintains-buy-reddit-lowers-price-target-125",
+    "d": "14-dic-2026"
+   },
+   "verificacion": "data/RDDT.json: Jefferies comprar 155→125 $ (14-dic) y JP Morgan neutral 150→110 $ (11-dic) en Benzinga; salen dos noticias de noviembre.",
+   "motivo": "Repaso semanal a fondo (consumo, salud y pilas de combustible)"
+  },
+  {
+   "fecha": "2026-12-17",
+   "campo": "meta.asOf",
+   "antes": "10-dic-2026",
+   "despues": "17-dic-2026",
+   "porque": "Repaso semanal a fondo con la lista de comprobación completa.",
+   "fuente": {
+    "t": "10-Q 3T26 (presentado el 30-oct-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+    "d": "30-oct-2026"
+   },
+   "verificacion": "Fecha del repaso de hoy.",
+   "motivo": "Repaso semanal a fondo (consumo, salud y pilas de combustible)"
+  },
+  {
+   "fecha": "2026-12-17",
+   "campo": "meta.repasoFondo",
+   "antes": "10-dic-2026",
+   "despues": "17-dic-2026",
+   "porque": "Repaso semanal a fondo de hoy.",
+   "fuente": {
+    "t": "10-Q 3T26 (presentado el 30-oct-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm",
+    "d": "30-oct-2026"
+   },
+   "verificacion": "Fecha del repaso de hoy.",
+   "motivo": "Repaso semanal a fondo (consumo, salud y pilas de combustible)"
   }
  ]
 }

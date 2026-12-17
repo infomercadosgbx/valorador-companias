@@ -5,8 +5,8 @@
   "sector": "Semiconductores y software de infraestructura",
   "hq": "Palo Alto, California",
   "founded": "1961 (como división de HP; Broadcom actual desde 2016)",
-  "employees": "33.000",
-  "asOf": "15-dic-2026",
+  "employees": "31.000",
+  "asOf": "17-dic-2026",
   "nextEarnings": "2-mar-2027 (estimada)",
   "fav": false,
   "repasoFondo": "15-dic-2026"
@@ -48,8 +48,12 @@
     "v": "13.344 M$ (38% de las ventas); FY26: 45.281 M$ (+68%)"
    },
    {
+    "k": "Obligaciones pendientes (RPO), 1-nov-26",
+    "v": "~186.000 M$ en contratos firmes; ~35% se reconocerá en 12 meses"
+   },
+   {
     "k": "Caja / deuda (1-nov-26)",
-    "v": "28.624 / 57.223 M$"
+    "v": "28.624 / 57.223 M$ (deuda nominal 58.827 M$; 10-K)"
    },
    {
     "k": "Analistas",
@@ -168,12 +172,17 @@
   "phase": 1,
   "phaseNote": "Una compañía grande y madura que ha entrado en hipercrecimiento por la IA: ~+66% en FY26 y objetivo de duplicar los ingresos de IA cada año hasta FY28.",
   "clients": {
-   "nota": "Muy concentrada: su mayor cliente pesa en torno a un tercio de los ingresos (la compañía no lo nombra) y los chips de IA a medida dependen de un puñado de gigantes. En software (VMware) vende a miles de grandes empresas.",
+   "nota": "Muy concentrada: en FY26 las ventas directas a un distribuidor fueron el 49% de los ingresos (32% en FY25) y sus cinco mayores clientes finales suman cerca del 50% (40% en FY25), según el 10-K, que no los nombra. Los chips de IA a medida dependen de un puñado de gigantes. En software (VMware) vende a miles de grandes empresas.",
    "kpis": [
     {
-     "k": "Mayor cliente",
-     "v": "~32%",
-     "d": "ejercicio 2025, sin nombre en el 10-K"
+     "k": "Mayor cliente directo",
+     "v": "49%",
+     "d": "un distribuidor, FY26 (32% en FY25); el 10-K no lo nombra"
+    },
+    {
+     "k": "5 mayores clientes finales",
+     "v": "~50%",
+     "d": "de los ingresos de FY26 (~40% en FY25), por todos los canales"
     },
     {
      "k": "Clientes de chips de IA a medida",
@@ -491,14 +500,14 @@
    "cat": "Comercial",
    "p": 3,
    "i": 5,
-   "note": "Seis clientes de XPU; Anthropic y OpenAI serán los dos mayores en 2027. El 20-nov la acción cayó un 12,2% por un informe de Ming-Chi Kuo (sin confirmar por Google ni Broadcom) según el cual Google recorta ~20% la TPU 8i de 2027 y da más cuota a MediaTek"
+   "note": "Seis clientes de XPU; Anthropic y OpenAI serán los dos mayores en 2027. Según el 10-K de FY26, los cinco mayores clientes finales suman ~50% de los ingresos (40% en FY25). El 20-nov la acción cayó un 12,2% por un informe de Ming-Chi Kuo (sin confirmar por Google ni Broadcom) según el cual Google recorta ~20% la TPU 8i de 2027 y da más cuota a MediaTek"
   },
   {
    "n": "Freno del gasto en IA",
    "cat": "Mercado",
    "p": 3,
    "i": 5,
-   "note": "Si hiperescaladores y laboratorios recortan inversión, la IA cae rápido; el 5-nov el ETF de semiconductores cayó ~11%, su peor día desde marzo de 2020"
+   "note": "Si hiperescaladores y laboratorios recortan inversión, la IA cae rápido; el 5-nov el ETF de semiconductores cayó ~11%, su peor día desde marzo de 2020; además tiene compromisos de compra no cancelables por 130.471 M$ (96.499 M$ en FY28) según el 10-K"
   },
   {
    "n": "Regulación de la IA y de los centros de datos",
@@ -512,7 +521,7 @@
    "cat": "Financiero",
    "p": 3,
    "i": 4,
-   "note": "8-K del 27-oct: garantía de valor residual sobre racks de IA arrendados a Anthropic (vehículo de 63.000 M$); pasivo potencial máximo de ~43.000 M$ si el cliente impaga y los racks valen menos del 72,5% de lo pendiente. En la llamada del 9-dic: garantías con 2 clientes, exposición de 1.500 M$ a 1-nov-2026 y ~50.000 M$ previstos al cierre de FY27"
+   "note": "10-K de FY26 (nota 14): garantías de valor residual sobre racks de IA arrendados a través de un vehículo (SPE) con tope de 43.000 M$ y máximo previsto de 40.000 M$ en el 2T FY28, más una línea de préstamo de hasta 1.500 M$ y garantías sobre sus swaps (exposición máxima 5.500 M$); otra garantía con una arrendadora existente con tope de 29.000 M$ (máximo de 28.000 M$ hacia el 3T FY27; 1.500 M$ a 1-nov-2026); y un préstamo comprometido de hasta 15.700 M$ a un cliente para comprar racks (sin disponer a 1-nov-2026). La compañía cree baja la probabilidad de que se activen"
   },
   {
    "n": "Geopolítica y Taiwán",
@@ -540,7 +549,7 @@
    "cat": "Financiero",
    "p": 2,
    "i": 2,
-   "note": "57.223 M$ a 1-nov-26, sin deuda a corto plazo (59.419 M$ en ago-26); devolvió 12.780 M$ en FY26"
+   "note": "57.223 M$ en balance a 1-nov-26 (58.827 M$ nominales), sin deuda a corto plazo (59.419 M$ en ago-26); en FY26 emitió 4.500 M$ y devolvió o recompró 12.793 M$ de bonos (10-K)"
   },
   {
    "n": "Cuellos de botella de suministro",
@@ -632,6 +641,12 @@
   "web": "https://www.broadcom.com",
   "ir": "https://investors.broadcom.com",
   "docs": [
+   {
+    "cat": "Formularios SEC",
+    "t": "10-K del ejercicio 2026",
+    "d": "16-dic-2026",
+    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+   },
    {
     "cat": "Resultados trimestrales",
     "t": "Resultados del 4T y del ejercicio 2026 (8-K, Ex. 99.1)",
@@ -4722,32 +4737,470 @@
    },
    "verificacion": "Fecha del repaso de hoy",
    "motivo": "Repaso semanal a fondo (nube, semis e IA)"
-  }
- ],
- "ajustes_posteriores": [
-  {
-   "k": "cash",
-   "delta": 4649,
-   "base_accn": "0001730168-26-000080",
-   "porque": "Balance del 1-nov-2026 en la nota de resultados: caja de 28.624 M$ frente a 23.975 M$ del 10-Q a 2-ago-2026. Caduca con el 10-K.",
-   "fuente": {
-    "t": "Nota de resultados 4T FY26 (8-K, Ex. 99.1)",
-    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-    "d": "9-dic-2026"
-   },
-   "fecha": "2026-12-10"
   },
   {
-   "k": "debt",
-   "delta": -2196,
-   "base_accn": "0001730168-26-000080",
-   "porque": "Balance del 1-nov-2026 en la nota: deuda a largo plazo de 57.223 M$ y sin deuda a corto, frente a 59.419 M$ del 10-Q a 2-ago-2026 (pagó 2.252 M$ de deuda en el 4T). Caduca con el 10-K.",
+   "fecha": "2026-12-17",
+   "campo": "ajustes_posteriores",
+   "antes": [
+    {
+     "k": "cash",
+     "delta": 4649,
+     "base_accn": "0001730168-26-000080",
+     "porque": "Balance del 1-nov-2026 en la nota de resultados: caja de 28.624 M$ frente a 23.975 M$ del 10-Q a 2-ago-2026. Caduca con el 10-K.",
+     "fuente": {
+      "t": "Nota de resultados 4T FY26 (8-K, Ex. 99.1)",
+      "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "d": "9-dic-2026"
+     },
+     "fecha": "2026-12-10"
+    },
+    {
+     "k": "debt",
+     "delta": -2196,
+     "base_accn": "0001730168-26-000080",
+     "porque": "Balance del 1-nov-2026 en la nota: deuda a largo plazo de 57.223 M$ y sin deuda a corto, frente a 59.419 M$ del 10-Q a 2-ago-2026 (pagó 2.252 M$ de deuda en el 4T). Caduca con el 10-K.",
+     "fuente": {
+      "t": "Nota de resultados 4T FY26 (8-K, Ex. 99.1)",
+      "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "d": "9-dic-2026"
+     },
+     "fecha": "2026-12-10"
+    }
+   ],
+   "despues": [],
+   "porque": "El nuevo informe de la SEC ya recoge esos hechos: el modelo vuelve al dato de la SEC.",
    "fuente": {
-    "t": "Nota de resultados 4T FY26 (8-K, Ex. 99.1)",
-    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-    "d": "9-dic-2026"
+    "t": "10-K",
+    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+    "d": "2026-12-16"
    },
-   "fecha": "2026-12-10"
+   "verificacion": "Caducidad automática por informe nuevo",
+   "motivo": "Informe nuevo de la SEC"
+  },
+  {
+   "fecha": "2026-12-17",
+   "campo": "overview.keyFacts",
+   "antes": [
+    {
+     "k": "Ingresos 4T FY26",
+     "v": "35.442 M$ (+97%)"
+    },
+    {
+     "k": "Ingresos de IA 4T FY26",
+     "v": "22.300 M$ (+245%), 63% del total"
+    },
+    {
+     "k": "Semiconductores / software 4T FY26",
+     "v": "26.534 M$ (+140%) / 8.908 M$ (+28%)"
+    },
+    {
+     "k": "Ingresos FY26",
+     "v": "106.531 M$ (+67%); BPA ajustado 11,72 $ (+72%)"
+    },
+    {
+     "k": "Guía 1T FY27",
+     "v": "38.700 M$ (+100%); IA 26.000 M$; margen operativo ajustado ~66%"
+    },
+    {
+     "k": "Objetivo de IA",
+     "v": "125.000 M$ FY27 (antes ~115.000) · FY28: «en línea» con lo dado en sep-26 (~230.000 M$), sin cifra nueva"
+    },
+    {
+     "k": "BPA ajustado FY28 (objetivo)",
+     "v": "más de 30 $"
+    },
+    {
+     "k": "FCF 4T FY26",
+     "v": "13.344 M$ (38% de las ventas); FY26: 45.281 M$ (+68%)"
+    },
+    {
+     "k": "Caja / deuda (1-nov-26)",
+     "v": "28.624 / 57.223 M$"
+    },
+    {
+     "k": "Analistas",
+     "v": "53 de 57 recomiendan comprar (Finnhub, dic-26); objetivo medio 502,76 $ (TipRanks, 10-dic)"
+    },
+    {
+     "k": "Dividendo",
+     "v": "0,72 $ por trimestre (+11%), 2,88 $ al año; recompras de hasta 20.000 M$ hasta dic-2027"
+    }
+   ],
+   "despues": [
+    {
+     "k": "Ingresos 4T FY26",
+     "v": "35.442 M$ (+97%)"
+    },
+    {
+     "k": "Ingresos de IA 4T FY26",
+     "v": "22.300 M$ (+245%), 63% del total"
+    },
+    {
+     "k": "Semiconductores / software 4T FY26",
+     "v": "26.534 M$ (+140%) / 8.908 M$ (+28%)"
+    },
+    {
+     "k": "Ingresos FY26",
+     "v": "106.531 M$ (+67%); BPA ajustado 11,72 $ (+72%)"
+    },
+    {
+     "k": "Guía 1T FY27",
+     "v": "38.700 M$ (+100%); IA 26.000 M$; margen operativo ajustado ~66%"
+    },
+    {
+     "k": "Objetivo de IA",
+     "v": "125.000 M$ FY27 (antes ~115.000) · FY28: «en línea» con lo dado en sep-26 (~230.000 M$), sin cifra nueva"
+    },
+    {
+     "k": "BPA ajustado FY28 (objetivo)",
+     "v": "más de 30 $"
+    },
+    {
+     "k": "FCF 4T FY26",
+     "v": "13.344 M$ (38% de las ventas); FY26: 45.281 M$ (+68%)"
+    },
+    {
+     "k": "Obligaciones pendientes (RPO), 1-nov-26",
+     "v": "~186.000 M$ en contratos firmes; ~35% se reconocerá en 12 meses"
+    },
+    {
+     "k": "Caja / deuda (1-nov-26)",
+     "v": "28.624 / 57.223 M$ (deuda nominal 58.827 M$; 10-K)"
+    },
+    {
+     "k": "Analistas",
+     "v": "53 de 57 recomiendan comprar (Finnhub, dic-26); objetivo medio 502,76 $ (TipRanks, 10-dic)"
+    },
+    {
+     "k": "Dividendo",
+     "v": "0,72 $ por trimestre (+11%), 2,88 $ al año; recompras de hasta 20.000 M$ hasta dic-2027"
+    }
+   ],
+   "porque": "El 10-K añade las obligaciones pendientes (~186.000 M$) y la deuda nominal (58.827 M$).",
+   "fuente": {
+    "t": "10-K FY26 · nota 2 (RPO) y Liquidez (MD&A)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+    "d": "16-dic-2026"
+   },
+   "verificacion": "10-K FY26: RPO ~186.000 M$ con ~35% en 12 meses; caja 28.624 M$, deuda 57.223 M$ y principal 58.827 M$; coincide con data/AVGO.json.",
+   "motivo": "10-K del FY26 (presentado el 16-dic-2026)"
+  },
+  {
+   "fecha": "2026-12-17",
+   "campo": "meta.employees",
+   "antes": "33.000",
+   "despues": "31.000",
+   "porque": "El 10-K da unos 31.000 empleados a 1-nov-2026 (58% en I+D).",
+   "fuente": {
+    "t": "10-K FY26 · Item 1, Employees",
+    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+    "d": "16-dic-2026"
+   },
+   "verificacion": "10-K FY26: ~31.000 empleados a 1-nov-2026 (58% en I+D).",
+   "motivo": "10-K del FY26 (presentado el 16-dic-2026)"
+  },
+  {
+   "fecha": "2026-12-17",
+   "campo": "business.clients.nota",
+   "antes": "Muy concentrada: su mayor cliente pesa en torno a un tercio de los ingresos (la compañía no lo nombra) y los chips de IA a medida dependen de un puñado de gigantes. En software (VMware) vende a miles de grandes empresas.",
+   "despues": "Muy concentrada: en FY26 las ventas directas a un distribuidor fueron el 49% de los ingresos (32% en FY25) y sus cinco mayores clientes finales suman cerca del 50% (40% en FY25), según el 10-K, que no los nombra. Los chips de IA a medida dependen de un puñado de gigantes. En software (VMware) vende a miles de grandes empresas.",
+   "porque": "El 10-K de FY26 actualiza la concentración: distribuidor del 49% y cinco clientes finales con ~50%.",
+   "fuente": {
+    "t": "10-K FY26 · MD&A, concentración de clientes",
+    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+    "d": "16-dic-2026"
+   },
+   "verificacion": "10-K FY26: ventas directas a un distribuidor 49% (32% en FY25); cinco mayores clientes finales ~50% (40% en FY25), sin nombre.",
+   "motivo": "10-K del FY26 (presentado el 16-dic-2026)"
+  },
+  {
+   "fecha": "2026-12-17",
+   "campo": "business.clients.kpis",
+   "antes": [
+    {
+     "k": "Mayor cliente",
+     "v": "~32%",
+     "d": "ejercicio 2025, sin nombre en el 10-K"
+    },
+    {
+     "k": "Clientes de chips de IA a medida",
+     "v": "6",
+     "d": "los XPU son el 73% de la IA"
+    },
+    {
+     "k": "Ventas por cada GW",
+     "v": "20.000–30.000 M$",
+     "d": "lo que ingresa Broadcom por gigavatio desplegado"
+    }
+   ],
+   "despues": [
+    {
+     "k": "Mayor cliente directo",
+     "v": "49%",
+     "d": "un distribuidor, FY26 (32% en FY25); el 10-K no lo nombra"
+    },
+    {
+     "k": "5 mayores clientes finales",
+     "v": "~50%",
+     "d": "de los ingresos de FY26 (~40% en FY25), por todos los canales"
+    },
+    {
+     "k": "Clientes de chips de IA a medida",
+     "v": "6",
+     "d": "los XPU son el 73% de la IA"
+    },
+    {
+     "k": "Ventas por cada GW",
+     "v": "20.000–30.000 M$",
+     "d": "lo que ingresa Broadcom por gigavatio desplegado"
+    }
+   ],
+   "porque": "Mayor cliente directo pasa del 32% (FY25) al 49% (FY26) y se añade el peso de los cinco mayores clientes finales.",
+   "fuente": {
+    "t": "10-K FY26 · MD&A, concentración de clientes",
+    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+    "d": "16-dic-2026"
+   },
+   "verificacion": "10-K FY26: 49% un distribuidor (32% FY25) y ~50% los cinco mayores clientes finales por todos los canales (40% FY25).",
+   "motivo": "10-K del FY26 (presentado el 16-dic-2026)"
+  },
+  {
+   "fecha": "2026-12-17",
+   "campo": "risks",
+   "antes": [
+    {
+     "n": "Concentración en pocos clientes",
+     "cat": "Comercial",
+     "p": 3,
+     "i": 5,
+     "note": "Seis clientes de XPU; Anthropic y OpenAI serán los dos mayores en 2027. El 20-nov la acción cayó un 12,2% por un informe de Ming-Chi Kuo (sin confirmar por Google ni Broadcom) según el cual Google recorta ~20% la TPU 8i de 2027 y da más cuota a MediaTek"
+    },
+    {
+     "n": "Freno del gasto en IA",
+     "cat": "Mercado",
+     "p": 3,
+     "i": 5,
+     "note": "Si hiperescaladores y laboratorios recortan inversión, la IA cae rápido; el 5-nov el ETF de semiconductores cayó ~11%, su peor día desde marzo de 2020"
+    },
+    {
+     "n": "Regulación de la IA y de los centros de datos",
+     "cat": "Regulatorio",
+     "p": 3,
+     "i": 4,
+     "note": "Los demócratas ganaron ambas cámaras el 3-nov; el mercado teme más control sobre permisos, energía y construcción de centros de datos. Aún no hay ninguna ley concreta"
+    },
+    {
+     "n": "Garantías a la financiación de clientes",
+     "cat": "Financiero",
+     "p": 3,
+     "i": 4,
+     "note": "8-K del 27-oct: garantía de valor residual sobre racks de IA arrendados a Anthropic (vehículo de 63.000 M$); pasivo potencial máximo de ~43.000 M$ si el cliente impaga y los racks valen menos del 72,5% de lo pendiente. En la llamada del 9-dic: garantías con 2 clientes, exposición de 1.500 M$ a 1-nov-2026 y ~50.000 M$ previstos al cierre de FY27"
+    },
+    {
+     "n": "Geopolítica y Taiwán",
+     "cat": "Geopolítico",
+     "p": 2,
+     "i": 5,
+     "note": "Depende de TSMC para fabricar"
+    },
+    {
+     "n": "Márgenes más bajos por la mezcla de IA",
+     "cat": "Operativo",
+     "p": 4,
+     "i": 2,
+     "note": "Los chips de IA tienen menos margen bruto que el software"
+    },
+    {
+     "n": "Clientes de VMware descontentos",
+     "cat": "Comercial",
+     "p": 3,
+     "i": 2,
+     "note": "Subidas de precio que empujan a algunas empresas a migrar"
+    },
+    {
+     "n": "Deuda",
+     "cat": "Financiero",
+     "p": 2,
+     "i": 2,
+     "note": "57.223 M$ a 1-nov-26, sin deuda a corto plazo (59.419 M$ en ago-26); devolvió 12.780 M$ en FY26"
+    },
+    {
+     "n": "Cuellos de botella de suministro",
+     "cat": "Operativo",
+     "p": 3,
+     "i": 3,
+     "note": "Láseres, sustratos, memoria HBM y energía para los centros de datos de sus clientes"
+    }
+   ],
+   "despues": [
+    {
+     "n": "Concentración en pocos clientes",
+     "cat": "Comercial",
+     "p": 3,
+     "i": 5,
+     "note": "Seis clientes de XPU; Anthropic y OpenAI serán los dos mayores en 2027. Según el 10-K de FY26, los cinco mayores clientes finales suman ~50% de los ingresos (40% en FY25). El 20-nov la acción cayó un 12,2% por un informe de Ming-Chi Kuo (sin confirmar por Google ni Broadcom) según el cual Google recorta ~20% la TPU 8i de 2027 y da más cuota a MediaTek"
+    },
+    {
+     "n": "Freno del gasto en IA",
+     "cat": "Mercado",
+     "p": 3,
+     "i": 5,
+     "note": "Si hiperescaladores y laboratorios recortan inversión, la IA cae rápido; el 5-nov el ETF de semiconductores cayó ~11%, su peor día desde marzo de 2020; además tiene compromisos de compra no cancelables por 130.471 M$ (96.499 M$ en FY28) según el 10-K"
+    },
+    {
+     "n": "Regulación de la IA y de los centros de datos",
+     "cat": "Regulatorio",
+     "p": 3,
+     "i": 4,
+     "note": "Los demócratas ganaron ambas cámaras el 3-nov; el mercado teme más control sobre permisos, energía y construcción de centros de datos. Aún no hay ninguna ley concreta"
+    },
+    {
+     "n": "Garantías a la financiación de clientes",
+     "cat": "Financiero",
+     "p": 3,
+     "i": 4,
+     "note": "10-K de FY26 (nota 14): garantías de valor residual sobre racks de IA arrendados a través de un vehículo (SPE) con tope de 43.000 M$ y máximo previsto de 40.000 M$ en el 2T FY28, más una línea de préstamo de hasta 1.500 M$ y garantías sobre sus swaps (exposición máxima 5.500 M$); otra garantía con una arrendadora existente con tope de 29.000 M$ (máximo de 28.000 M$ hacia el 3T FY27; 1.500 M$ a 1-nov-2026); y un préstamo comprometido de hasta 15.700 M$ a un cliente para comprar racks (sin disponer a 1-nov-2026). La compañía cree baja la probabilidad de que se activen"
+    },
+    {
+     "n": "Geopolítica y Taiwán",
+     "cat": "Geopolítico",
+     "p": 2,
+     "i": 5,
+     "note": "Depende de TSMC para fabricar"
+    },
+    {
+     "n": "Márgenes más bajos por la mezcla de IA",
+     "cat": "Operativo",
+     "p": 4,
+     "i": 2,
+     "note": "Los chips de IA tienen menos margen bruto que el software"
+    },
+    {
+     "n": "Clientes de VMware descontentos",
+     "cat": "Comercial",
+     "p": 3,
+     "i": 2,
+     "note": "Subidas de precio que empujan a algunas empresas a migrar"
+    },
+    {
+     "n": "Deuda",
+     "cat": "Financiero",
+     "p": 2,
+     "i": 2,
+     "note": "57.223 M$ en balance a 1-nov-26 (58.827 M$ nominales), sin deuda a corto plazo (59.419 M$ en ago-26); en FY26 emitió 4.500 M$ y devolvió o recompró 12.793 M$ de bonos (10-K)"
+    },
+    {
+     "n": "Cuellos de botella de suministro",
+     "cat": "Operativo",
+     "p": 3,
+     "i": 3,
+     "note": "Láseres, sustratos, memoria HBM y energía para los centros de datos de sus clientes"
+    }
+   ],
+   "porque": "El 10-K detalla las garantías y préstamos a clientes de IA, la concentración de FY26, los compromisos de compra y la deuda nominal; las puntuaciones no cambian.",
+   "fuente": {
+    "t": "10-K FY26 · nota 14 Commitments and Contingencies, Item 1A y MD&A",
+    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+    "d": "16-dic-2026"
+   },
+   "verificacion": "10-K nota 14: topes RVG 43.000 M$ (máx. 40.000 M$ en 2T FY28) y 29.000 M$ (28.000 M$ hacia 3T FY27; 1.500 M$ a 1-nov), línea 1.500 M$, swaps 5.500 M$, préstamo 15.700 M$ sin disponer, compras 130.471 M$ (96.499 M$ FY28), bonos +4.500/−12.793 M$. Obs.: se pierde la mención a Anthropic del 8-K del 27-oct.",
+   "motivo": "10-K del FY26 (presentado el 16-dic-2026)"
+  },
+  {
+   "fecha": "2026-12-17",
+   "campo": "sources.docs",
+   "antes": [
+    {
+     "cat": "Resultados trimestrales",
+     "t": "Resultados del 4T y del ejercicio 2026 (8-K, Ex. 99.1)",
+     "d": "09-dic-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    },
+    {
+     "cat": "Resultados trimestrales",
+     "t": "Resultados del 3T del ejercicio 2026",
+     "d": "02-sep-2026",
+     "u": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial"
+    },
+    {
+     "cat": "Formularios SEC",
+     "t": "10-Q primer trimestre FY26",
+     "d": "mar-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000016/avgo-20260201.htm"
+    },
+    {
+     "cat": "Transcripciones",
+     "t": "Llamada de resultados 3T FY26 (Motley Fool)",
+     "d": "02-sep-2026",
+     "u": "https://www.fool.com/earnings/call-transcripts/2026/09/09/broadcom-avgo-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "cat": "Transcripciones",
+     "t": "Llamada de resultados 3T FY26 (Investing.com)",
+     "d": "02-sep-2026",
+     "u": "https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q3-2026-estimates-as-ai-sales-surge-93CH-4886849"
+    }
+   ],
+   "despues": [
+    {
+     "cat": "Formularios SEC",
+     "t": "10-K del ejercicio 2026",
+     "d": "16-dic-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+    },
+    {
+     "cat": "Resultados trimestrales",
+     "t": "Resultados del 4T y del ejercicio 2026 (8-K, Ex. 99.1)",
+     "d": "09-dic-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    },
+    {
+     "cat": "Resultados trimestrales",
+     "t": "Resultados del 3T del ejercicio 2026",
+     "d": "02-sep-2026",
+     "u": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial"
+    },
+    {
+     "cat": "Formularios SEC",
+     "t": "10-Q primer trimestre FY26",
+     "d": "mar-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000016/avgo-20260201.htm"
+    },
+    {
+     "cat": "Transcripciones",
+     "t": "Llamada de resultados 3T FY26 (Motley Fool)",
+     "d": "02-sep-2026",
+     "u": "https://www.fool.com/earnings/call-transcripts/2026/09/09/broadcom-avgo-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "cat": "Transcripciones",
+     "t": "Llamada de resultados 3T FY26 (Investing.com)",
+     "d": "02-sep-2026",
+     "u": "https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q3-2026-estimates-as-ai-sales-surge-93CH-4886849"
+    }
+   ],
+   "porque": "Nuevo 10-K del FY26.",
+   "fuente": {
+    "t": "10-K del FY26 (presentado el 16-dic-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+    "d": "16-dic-2026"
+   },
+   "verificacion": "10-K FY26 presentado el 16-dic-2026 en esa dirección (lecturas/AVGO).",
+   "motivo": "10-K del FY26 (presentado el 16-dic-2026)"
+  },
+  {
+   "fecha": "2026-12-17",
+   "campo": "meta.asOf",
+   "antes": "15-dic-2026",
+   "despues": "17-dic-2026",
+   "porque": "Revisión del 10-K del FY26.",
+   "fuente": {
+    "t": "10-K del FY26 (presentado el 16-dic-2026)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+    "d": "16-dic-2026"
+   },
+   "verificacion": "Fecha de revisión de hoy tras el 10-K FY26.",
+   "motivo": "10-K del FY26 (presentado el 16-dic-2026)"
   }
  ]
 }

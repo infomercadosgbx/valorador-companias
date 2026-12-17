@@ -136,29 +136,13 @@
     "t": "Transcripción de la llamada del 2T FY27 (Benzinga)",
     "u": "https://www.benzinga.com/content/64147535/oracle-q2-2027-earnings-call-transcript",
     "d": "14-dic-2026"
-   }
-  },
-  {
-   "campo": "growth.guidance",
-   "valor": "3T FY27: ingresos +36–40% en dólares (+38–42% a tipo constante), nube +75–81% en dólares y BPA ajustado 2,03–2,11 $ (con unos 3.150 M de acciones diluidas). FY27 (sin cambios): ingresos por encima de 90.000 M$ y BPA ajustado por encima de 8,10 $; capex de 90.000–95.000 M$ y unos 70.000 M$ netos; caja libre del 2S FY27 de unos −5.000 M$. Medio plazo (reafirmado el 14-dic): caja libre positiva en el 2S FY28 y más de 30.000 M$ en FY29; ingresos de 225.000 M$ o más en FY30 (más de +35% anual desde FY26). Del día del inversor (28-oct-26): BPA ajustado ≥21 $ y margen operativo ajustado ≥40% en FY30, y deuda neta < 3,5 veces el EBITDA ajustado en FY29. En la llamada del 14-dic: márgenes operativos algo más bajos en el 3T y el 4T por la puesta en marcha de Shackelford, y capex más ligero en esos dos trimestres.",
-   "tipo": "hecho",
-   "porque": "La llamada añade la previsión de márgenes y de capex para el 3T y el 4T",
-   "fuente": {
-    "t": "Transcripción de la llamada del 2T FY27 (Benzinga)",
-    "u": "https://www.benzinga.com/content/64147535/oracle-q2-2027-earnings-call-transcript",
-    "d": "14-dic-2026"
-   }
-  },
-  {
-   "campo": "mgmt.note",
-   "valor": "Larry Ellison, fundador, presidente y director de tecnología, controla cerca del 40% de las acciones, así que sus intereses están alineados con el accionista pero el consejo depende de él. Desde septiembre de 2025 hay dos consejeros delegados: Clay Magouyrk (infraestructura) y Mike Sicilia (aplicaciones). La apuesta por la IA se financia con deuda, acciones y convertibles. En la junta del 18-nov-2026 la retribución de los directivos se aprobó con solo un 64% de los votos emitidos (1.499 M a favor y 851 M en contra); Bruce Chizen (473 M de votos retenidos) y Jeffrey Berg (388 M) fueron los consejeros con más rechazo, y se rechazó la propuesta de accionistas sobre el derecho a presentar propuestas. Según el 10-Q del 2T FY27, Larry Ellison firmó el 22-jun-2026 un plan 10b5-1 para vender hasta 50 M de acciones y lo canceló el 12-sep sin vender ninguna; Jeffrey Henley adoptó el 6-nov un plan para ejercer y vender hasta 400.000 opciones.",
-   "tipo": "texto",
-   "porque": "El 10-Q (Item 5) recoge un plan de venta de Ellison de hasta 50 M de acciones, cancelado sin ventas, y el plan de Henley",
-   "fuente": {
-    "t": "10-Q 2T FY27 (trimestre al 30-nov-2026)",
-    "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
-    "d": "15-dic-2026"
-   }
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "Casi todo cuadra con la transcripción (Benzinga) y el 10-Q (77 proyectos, 455.000 GB200, 832 MW, 98%, BD +24%/+208%, >1 billón de tokens +41%, 6.400 M$, 15.700 M$ al 5,5%, 6.300 M$ sin recompras), pero la CFO atribuye los márgenes más bajos del 3T-4T solo a Shackelford; «el coste de infraestructura» lo dijo del margen del 2T."
+   },
+   "fallo_verificacion": "Casi todo cuadra con la transcripción (Benzinga) y el 10-Q (77 proyectos, 455.000 GB200, 832 MW, 98%, BD +24%/+208%, >1 billón de tokens +41%, 6.400 M$, 15.700 M$ al 5,5%, 6.300 M$ sin recompras), pero la CFO atribuye los márgenes más bajos del 3T-4T solo a Shackelford; «el coste de infraestructura» lo dijo del margen del 2T.",
+   "procesado": "2026-12-17"
   },
   {
    "campo": "risks",
@@ -233,45 +217,13 @@
     "t": "10-Q 2T FY27 (trimestre al 30-nov-2026)",
     "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
     "d": "15-dic-2026"
-   }
-  },
-  {
-   "campo": "verdict.watch",
-   "valor": [
-    "Caja operativa, capex y prepagos de cada trimestre",
-    "Devolución de los 13.300 M$ de prepagos y cartera del 3T FY27: la CFO dice que lo retirado por la norma de EE. UU. ya se volvió a contratar",
-    "Caja libre del 2S FY27 frente a la guía (unos −5.000 M$)",
-    "Conversión de la cartera en ingresos y peso de OpenAI",
-    "Margen bruto y operativo de OCI",
-    "Permiso de emisiones de Project Jupiter y electricidad en Wisconsin",
-    "Calificación crediticia y coste de los bonos",
-    "Renovación o reventa de la capacidad de GPU antigua que deja Microsoft",
-    "Apetito de los bancos por la deuda de sus centros de datos (HSBC vendió su tramo del préstamo de Project Jupiter por debajo de la par)",
-    "Que la financiación que Oracle da por cerrada para el contrato con OpenAI (comunicado del 20-nov) no exija más deuda ni acciones nuevas",
-    "Demanda colectiva de accionistas en Delaware sobre la nube de infraestructura (escritos sobre la desestimación hasta el 18-dic-2026)",
-    "Noticias sobre los ingresos de OpenAI: la acción cae con ellas aunque el contrato con Oracle no cambie (−9,4% el 4-dic)",
-    "Arrendamientos de centros de datos por 263.000 M$ aún fuera de balance, que arrancan entre el 3T FY27 y FY29",
-    "Margen operativo del 3T y el 4T (la CFO lo espera algo más bajo por Shackelford)"
-   ],
-   "tipo": "texto",
-   "porque": "Se añaden los arrendamientos fuera de balance y el margen del 2S, y se actualiza el punto de la cartera con la llamada",
-   "fuente": {
-    "t": "10-Q 2T FY27 (trimestre al 30-nov-2026)",
-    "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
-    "d": "15-dic-2026"
-   }
-  },
-  {
-   "campo": "meta.asOf",
-   "valor": "17-dic-2026",
-   "tipo": "hecho",
-   "porque": "Revisión del 10-Q del 2T FY27 y de la llamada",
-   "fuente": {
-    "t": "10-Q 2T FY27 (trimestre al 30-nov-2026)",
-    "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
-    "d": "15-dic-2026"
-   }
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "10-Q confirma 263.000 M$ fuera de balance (3T FY27–FY29, 15–19 años), 15.700 M$ sin disponer, 90 días de gracia y la demanda; pero la CFO dijo que se volvió a contratar «la mayoría» (a majority) en el trimestre, no «casi todo»."
+   },
+   "fallo_verificacion": "10-Q confirma 263.000 M$ fuera de balance (3T FY27–FY29, 15–19 años), 15.700 M$ sin disponer, 90 días de gracia y la demanda; pero la CFO dijo que se volvió a contratar «la mayoría» (a majority) en el trimestre, no «casi todo».",
+   "procesado": "2026-12-17"
   }
- ],
- "urgente": true
+ ]
 }
