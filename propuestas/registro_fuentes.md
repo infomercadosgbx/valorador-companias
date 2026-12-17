@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-17
+
+_Lo más útil fue la SEC: el 8-K y el DEFA14A de AppLovin con la oferta vinculante por Criteo, el 10-K FY26 de Broadcom y el 10-Q de Oracle, todos ya copiados en lecturas/. Aportaron también las webs oficiales (encuesta de Bloom en bloomenergy.com, carta a accionistas e IR Insights de Moderna), la transcripción de Oracle en Benzinga, la nota del CHMP sobre mFLUSIVA (copia de ACCESS Newswire en Finviz) y TipRanks para el consenso de RDDT y BE. Fueron ruido Chartmill, GuruFocus, los titulares de opinión de Seeking Alpha y la «RTF letter» de la sala de prensa de Moderna, que era un PDF de febrero que Google volvió a indexar. No se pudieron leer la página de redditinc.com sobre adolescentes (se retira de pendientes tras 7 días), TheStreet sobre RDDT, Food Dive sobre PepsiCo y TIKR sobre Bloom: los permisos de WebFetch no se contestaron a tiempo._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 1, MarketWatch 0, Morningstar 1, CNBC 0, Reuters 0, FT 0, Investing 1, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 117, Google News 28, Seeking Alpha 6, Yahoo Finance 9, Marketaux 18, Medios (prensa, sector y agencias) 17.
+- **Fuentes con fallo** (nº de compañías): Sala de prensa 1.
+- **Compañías con señal para la revisión de internet:** GOOGL (7 nota(s) de prensa o noticia(s) sectorial(es)); AMZN (2 titular(es) con sentimiento muy marcado, 2 nota(s) de prensa o noticia(s) sectorial(es), 2 publicación(es) en la sala de prensa de la compañía); AVGO (2 nota(s) de prensa o noticia(s) sectorial(es), 2 publicación(es) en la sala de prensa de la compañía); ORCL (resultados presentados el 2026-12-14); MRVL (cotización +6.7 % el 2026-12-16); AGX (cotización +7.0 % el 2026-12-16); AMD (cotización +9.3 % el 2026-12-16).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 22 | 10 | 4 | 1 | 0 | 3 | 2 | 33 % alc. | — | 0 |
+| GOOGL | 29 | 7 | 7 | 0 | 2 | 0 | 7 | 82 % alc. | — | 0 |
+| RDDT | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 84 % alc. | — | 0 |
+| AMZN | 29 | 12 | 6 | 0 | 3 | 3 | 3 | 69 % alc. | — | 0 |
+| VST | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| AVGO | 23 | 11 | 3 | 1 | 2 | 2 | 2 | 92 % alc. | — | 0 |
+| PEP | 12 | 8 | 1 | 0 | 0 | 2 | 1 | 40 % alc. | — | 0 |
+| PATH | 4 | 2 | 0 | 0 | 0 | 2 | 0 | 83 % alc. | — | 0 |
+| ORCL | 26 | 15 | 4 | 0 | 1 | 3 | 0 | 62 % alc. | — | 0 |
+| MRNA | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 62 % alc. | — | 0 |
+| MRVL | 12 | 8 | 2 | 1 | 0 | 1 | 0 | 100 % alc. | — | 0 |
+| AGX | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 100 % alc. | — | 0 |
+| MLM | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 80 % alc. | — | 0 |
+| AMD | 12 | 10 | 0 | 1 | 0 | 1 | 0 | 93 % alc. | — | 0 |
+| BE | 10 | 9 | 0 | 1 | 0 | 0 | 0 | 88 % alc. | — | 1 |
+| META | 26 | 16 | 1 | 1 | 1 | 0 | 2 | 86 % alc. | — | 0 |
+
 ## 2026-12-16
 
 _Lo más útil fue la SEC: la nota del 2T FY27 de Oracle y su 10-Q del 15-dic, que el robot aún no había recogido y se leyó por WebSearch y WebFetch (prepagos a devolver por 13.300 M$). Aportaron también las webs oficiales (casos de cliente de oracle.com, la página de agencias de AppLovin, la nota de S3NS de UiPath), gov.uk (CMA sobre WhatsApp), la alerta myFT y MarketBeat para el consenso. Fueron ruido gurufocus, ChartMill, los artículos «¿es buena compra?» de Finnhub y Yahoo y los boletines generales de Morningstar y MarketWatch. No se pudieron leer: la transcripción de la llamada de Oracle (Seeking Alpha, de pago), la de AMD en Barclays (GuruFocus, de pago; se retira de pendientes), la página de redditinc.com sobre adolescentes (no aparece en búsquedas) y un artículo de financefeeds sobre AppLovin._
