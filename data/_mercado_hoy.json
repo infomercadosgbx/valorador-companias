@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "generado": "2026-12-17T03:35:33+00:00",
+ "generado": "2026-12-17T14:15:36+00:00",
  "grupos": {
   "bolsa": "Bolsa",
   "volatilidad": "Volatilidad y divisas",
@@ -2003,12 +2003,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1.0681,
+   "valor": 1.069,
    "anterior": 1.0665,
    "fecha": "2026-12-17",
    "url": "https://twelvedata.com/",
-   "var": 0.0016,
-   "var_pct": 0.15
+   "var": 0.0025,
+   "var_pct": 0.23
   },
   {
    "id": "usdjpy",
@@ -2019,12 +2019,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 162.1431,
+   "valor": 161.4389,
    "anterior": 162.2472,
    "fecha": "2026-12-17",
    "url": "https://twelvedata.com/",
-   "var": -0.1041,
-   "var_pct": -0.06
+   "var": -0.8084,
+   "var_pct": -0.5
   },
   {
    "id": "gbpusd",
@@ -2035,12 +2035,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1.2771,
+   "valor": 1.274,
    "anterior": 1.2747,
    "fecha": "2026-12-17",
    "url": "https://twelvedata.com/",
-   "var": 0.0024,
-   "var_pct": 0.19
+   "var": -0.0007,
+   "var_pct": -0.05
   },
   {
    "id": "usdcny",
@@ -2051,12 +2051,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 6.7143,
+   "valor": 6.708,
    "anterior": 6.7131,
    "fecha": "2026-12-17",
    "url": "https://twelvedata.com/",
-   "var": 0.0012,
-   "var_pct": 0.02
+   "var": -0.0052,
+   "var_pct": -0.08
   },
   {
    "id": "us3m",
@@ -4621,12 +4621,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 3676.928,
+   "valor": 3664.2625,
    "anterior": 3645.3913,
    "fecha": "2026-12-17",
    "url": "https://twelvedata.com/",
-   "var": 31.5367,
-   "var_pct": 0.87
+   "var": 18.8711,
+   "var_pct": 0.52
   },
   {
    "id": "plata",
@@ -5544,12 +5544,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 44930.27,
+   "valor": 45407.63,
    "anterior": 44038.03,
    "fecha": "2026-12-17",
    "url": "https://twelvedata.com/",
-   "var": 892.24,
-   "var_pct": 2.03
+   "var": 1369.6,
+   "var_pct": 3.11
   },
   {
    "id": "ethereum",
@@ -5560,12 +5560,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1395.52,
+   "valor": 1447.22,
    "anterior": 1360.46,
    "fecha": "2026-12-17",
    "url": "https://twelvedata.com/",
-   "var": 35.06,
-   "var_pct": 2.58
+   "var": 86.76,
+   "var_pct": 6.38
   }
  ],
  "sentimiento": {
@@ -5959,12 +5959,12 @@
   "fed": {
    "inferior": 4.0,
    "superior": 4.25,
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "fuente": "Reserva Federal vía FRED",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "efectivo": {
     "valor": 4.14,
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-16",
     "url": "https://fred.stlouisfed.org/series/EFFR"
    },
    "ultimo_cambio": {
@@ -6114,17 +6114,13 @@
      "nombre": "Peticiones semanales de paro",
      "fuente": "Dpto. de Trabajo",
      "url": "https://www.dol.gov/ui/data.pdf",
-     "ultimo": "193 mil (semana del 5 dic)",
+     "ultimo": "181 mil (semana del 12 dic)",
      "graficos": [
       {
        "id": "ICSA",
        "nombre": "Peticiones iniciales (miles)",
        "modo": "sem",
        "puntos": [
-        [
-         "2026-06-13",
-         227.0
-        ],
         [
          "2026-06-20",
          216.0
@@ -6223,7 +6219,11 @@
         ],
         [
          "2026-12-05",
-         193.0
+         195.0
+        ],
+        [
+         "2026-12-12",
+         181.0
         ]
        ],
        "url": "https://fred.stlouisfed.org/series/ICSA"
@@ -6240,17 +6240,13 @@
      "nombre": "Viviendas iniciadas",
      "fuente": "Census",
      "url": "https://www.census.gov/construction/nrc/",
-     "ultimo": "1,31 millones anualizadas (oct-26)",
+     "ultimo": "1,19 millones anualizadas (nov-26)",
      "graficos": [
       {
        "id": "HOUST",
        "nombre": "Viviendas iniciadas (miles, anualizado)",
        "modo": "nivel",
        "puntos": [
-        [
-         "2024-11",
-         1300.0
-        ],
         [
          "2024-12",
          1494.0
@@ -6337,11 +6333,15 @@
         ],
         [
          "2026-09",
-         1191.0
+         1197.0
         ],
         [
          "2026-10",
-         1309.0
+         1282.0
+        ],
+        [
+         "2026-11",
+         1191.0
         ]
        ],
        "url": "https://fred.stlouisfed.org/series/HOUST"
