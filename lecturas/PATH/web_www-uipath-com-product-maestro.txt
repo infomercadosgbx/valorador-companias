@@ -1,7 +1,7 @@
 # fuente: Maestro (orquestación)
 # url: https://www.uipath.com/product/maestro
-# copiado: 2026-12-15T16:58Z
-# hash: e634b4ca663d015b
+# copiado: 2026-12-17T03:23Z
+# hash: 36fe495a7ff9015a
 
 UiPath Maestro Orchestrate: End-to-End Process Orchestration Software | UiPath
 
@@ -275,7 +275,7 @@ Get the guide
 
 Try it now
 
-Overview
+Where to start
 
 Features
 
@@ -309,25 +309,19 @@ Evaluations prove a process before it goes live, and guardrails cover any agent 
 
 Choose how you want your process modeled
 
-BPMN for a standard business and IT both sign off on, Case for work that changes as it unfolds, or Flow to build it inline. The canvas is yours to pick, and the engine underneath is the same either way
+BPMN for the standard business and IT both sign off on, Case for work that changes as it unfolds, or Flow for developers who build inline with a coding agent. You pick per process, and the engine underneath is the same for all three.
 
-Maestro BPMN
+BPMN
 
-Model the process to a standard that business and IT both sign off on, then run it exactly the way it is designed.
+Model the process in BPMN 2.0, with DMN business rules, simulate it, and run it as modeled.
 
-Explore Maestro BPMN
+Case
 
-Maestro Case
+For work that doesn’t follow a straight line, such as claims, disputes, and investigations. Stages, rules, and SLAs shape each case, and a case manager decides the next step as facts arrive.
 
-Built for the work that doesn’t follow a straight line: claims, loans, disputes, and referrals, where the next step is decided as the case unfolds.
+Flow
 
-Explore Maestro Case
-
-Maestro Flow
-
-Build the agents, APIs, documents, and human steps inline on one canvas, in your own development environment, with a coding agent.
-
-Explore Maestro Flow
+Build agents, APIs, documents, human steps, and robots as nodes in one model, in your own toolchain, with a coding agent. A flow built in Maestro Automate moves here on the same canvas when it needs to run longer.
 
 Which process should you run on Maestro Orchestrate first?
 
@@ -377,33 +371,33 @@ How a Maestro Orchestrate process is built and run
 
 The same build surface, runtime, and controls apply however the process is modeled.
 
-Everything built inline, on one canvas
+Every step in one model
 
-The agent, the API call, the robot, the document step, and the human step are nodes in the same model. Nothing to stitch together.
+The agent, the API call, the robot, the document step, and the human step are nodes in the same model. Build each step inline, or call it where it already lives.
 
 Logic, connectors and raw HTTP, Data Fabric entities, documents, and every UiPath artifact available as nodes.
 
-Co-develop with coding agents in VS Code, Studio Web, or Studio Desktop.
+Co-develop with Claude Code, Codex, Cursor, Copilot, or UiPath Autopilot in VS Code, Studio Web, or Studio Desktop.
 
 Durable execution with no caps
 
-An instance survives failures, restarts, and redeployments, then resumes exactly where it stopped. No cap on execution duration or concurrency.
+An instance survives failures, restarts, and redeployments, then resumes exactly where it stopped.
 
 State held for hours, days, or weeks while a process waits on a person, a system, or an event.
 
 Runs at the scale the business needs, including a month-end close or a seasonal peak.
 
-Everything built inline, on one canvas
+Every step in one model
 
-The agent, the API call, the robot, the document step, and the human step are nodes in the same model. Nothing to stitch together.
+The agent, the API call, the robot, the document step, and the human step are nodes in the same model. Build each step inline, or call it where it already lives.
 
 Logic, connectors and raw HTTP, Data Fabric entities, documents, and every UiPath artifact available as nodes.
 
-Co-develop with coding agents in VS Code, Studio Web, or Studio Desktop.
+Co-develop with Claude Code, Codex, Cursor, Copilot, or UiPath Autopilot in VS Code, Studio Web, or Studio Desktop.
 
 Durable execution with no caps
 
-An instance survives failures, restarts, and redeployments, then resumes exactly where it stopped. No cap on execution duration or concurrency.
+An instance survives failures, restarts, and redeployments, then resumes exactly where it stopped.
 
 State held for hours, days, or weeks while a process waits on a person, a system, or an event.
 
@@ -415,13 +409,13 @@ Retry, cancel, pause, resume, migrate, or go-to on any live instance, one at a t
 
 Filter on data variables or steps, then drill into a slow or faulted step.
 
-Change a running instance without redoing work that already completed.
+Correct an instance’s data and resume it, or pause a case to stop its SLA timers.
 
 A complete record of every instance
 
-Every step and variable, durations, completion rates, and SLA compliance, with dashboards, alerts, and a tamper-evident audit trail for the life of the process.
+Every step and variable, durations, completion rates, and SLA compliance, with dashboards and alerts. History is kept for the life of the process, and audit events are captured platform-wide.
 
-Evaluations prove a process behaves before it goes live, whole-flow or single-node.
+Evaluations prove a process behaves before it goes live, whole-process or single-node, with mocks, simulation, and LLM-as-judge.
 
 Instance data available through the Maestro API for compliance reporting.
 
@@ -431,29 +425,29 @@ Retry, cancel, pause, resume, migrate, or go-to on any live instance, one at a t
 
 Filter on data variables or steps, then drill into a slow or faulted step.
 
-Change a running instance without redoing work that already completed.
+Correct an instance’s data and resume it, or pause a case to stop its SLA timers.
 
 A complete record of every instance
 
-Every step and variable, durations, completion rates, and SLA compliance, with dashboards, alerts, and a tamper-evident audit trail for the life of the process.
+Every step and variable, durations, completion rates, and SLA compliance, with dashboards and alerts. History is kept for the life of the process, and audit events are captured platform-wide.
 
-Evaluations prove a process behaves before it goes live, whole-flow or single-node.
+Evaluations prove a process behaves before it goes live, whole-process or single-node, with mocks, simulation, and LLM-as-judge.
 
 Instance data available through the Maestro API for compliance reporting.
 
 OUTCOMES
 
-Everything expensive happens between the tasks
+Put agents into processes you can control and prove
 
-Most enterprises have automated tasks. Orchestration is what fills the gaps.
+Agents work in probabilities, and the processes they join carry SLAs and audits. Maestro Orchestrate surrounds every agent step with deterministic rules, approvals, and human review, and records each step on the instance.
 
 Read the guide
 
-ONE MODEL
+BUILT TO SCALE
 
-The model you design is the model that runs
+Give agents more work as they prove they’re right
 
-Design and execution stay in one artifact, so a process change is a change to what actually runs. Every orchestrated process becomes a governed, reusable asset.
+Start with a person reviewing every agent decision, then review only the exceptions as evaluations and run history show the agent is accurate. Each move is a new version of the model, and running cases move to it without starting over. Third-party agents join over A2A and MCP, coding agents generate processes that evaluations prove before go-live, and each new process calls the ones you already have.
 
 Explore business orchestration
 
@@ -470,53 +464,29 @@ See Maestro Orchestrate in action
 
 Real processes orchestrated across agents, robots, and people.
 
-Maestro Orchestrate overview Maestro Case Maestro BPMN
+Maestro Orchestrate overview Case BPMN
 
 MAESTRO ORCHESTRATE OVERVIEW
 
 Orchestrate agents, robots, and people in a real process
 
-Design a business process, then run it across agents, robots, and people, on the systems you already run.
+Design a business process, then run it end to end on the systems you already have.
 
 Watch how
 
-MAESTRO CASE
+CASE
 
 Manage strategic cases end to end
 
-Turn the most complex, judgment-heavy work into structured outcomes: claims, loans, disputes, and investigations.
+Run judgment-heavy work such as claims, loans, disputes, and investigations as structured cases.
 
 Watch how
 
-MAESTRO BPMN
+BPMN
 
-Orchestrate any process with Maestro BPMN
+Orchestrate any process with BPMN
 
-Use standard notation to orchestrate agents, robots, and people across any workflow, with full visibility into every step.
-
-Watch how
-
-MAESTRO ORCHESTRATE OVERVIEW
-
-Orchestrate agents, robots, and people in a real process
-
-Design a business process, then run it across agents, robots, and people, on the systems you already run.
-
-Watch how
-
-MAESTRO CASE
-
-Manage strategic cases end to end
-
-Turn the most complex, judgment-heavy work into structured outcomes: claims, loans, disputes, and investigations.
-
-Watch how
-
-MAESTRO BPMN
-
-Orchestrate any process with Maestro BPMN
-
-Use standard notation to orchestrate agents, robots, and people across any workflow, with full visibility into every step.
+Model a process in standard BPMN 2.0 notation, then run it with visibility into every step.
 
 Watch how
 
@@ -524,27 +494,51 @@ MAESTRO ORCHESTRATE OVERVIEW
 
 Orchestrate agents, robots, and people in a real process
 
-Design a business process, then run it across agents, robots, and people, on the systems you already run.
+Design a business process, then run it end to end on the systems you already have.
 
 Watch how
 
-MAESTRO CASE
+CASE
 
 Manage strategic cases end to end
 
-Turn the most complex, judgment-heavy work into structured outcomes: claims, loans, disputes, and investigations.
+Run judgment-heavy work such as claims, loans, disputes, and investigations as structured cases.
 
 Watch how
 
-MAESTRO BPMN
+BPMN
 
-Orchestrate any process with Maestro BPMN
+Orchestrate any process with BPMN
 
-Use standard notation to orchestrate agents, robots, and people across any workflow, with full visibility into every step.
+Model a process in standard BPMN 2.0 notation, then run it with visibility into every step.
 
 Watch how
 
-CASE STUDY
+MAESTRO ORCHESTRATE OVERVIEW
+
+Orchestrate agents, robots, and people in a real process
+
+Design a business process, then run it end to end on the systems you already have.
+
+Watch how
+
+CASE
+
+Manage strategic cases end to end
+
+Run judgment-heavy work such as claims, loans, disputes, and investigations as structured cases.
+
+Watch how
+
+BPMN
+
+Orchestrate any process with BPMN
+
+Model a process in standard BPMN 2.0 notation, then run it with visibility into every step.
+
+Watch how
+
+CUSTOMER STORY
 
 One NZ transforms customer experience with AI and orchestration
 
@@ -588,7 +582,7 @@ WEBINAR SERIES
 
 Learn about the process transformation series
 
-Expert guidance on practical examples and strategies for agentic AI implementation, from initial adoption to organizational scale.
+Practical examples of how teams adopt agentic AI and scale it across their organization.
 
 Watch the series
 
@@ -610,37 +604,49 @@ How Maestro Orchestrate works with the rest of your UiPath investment, what it n
 
 Request demo
 
-Which canvas should I use: Maestro BPMN, Maestro Case, or Maestro Flow?
+Should I model with BPMN, Case, or Flow?
 
-The engine is the same, so the choice comes down to how your team works. Maestro BPMN suits a process that must be modeled to a standard business and IT both sign off on. Maestro Case suits work where no two cases follow the same path. Maestro Flow suits a team building inline with a coding agent.
+The engine is the same, so the choice comes down to how your team works. BPMN suits a process that must be modeled to a standard business and IT both sign off on. Case suits work where no two cases follow the same path. Flow suits developers building inline with a coding agent. A process stays on the model it was built with, and processes built each way can call one another.
 
 Will Maestro Orchestrate work with the automations and integrations I already have?
 
-Yes. Every workflow, integration, and credential already in your UiPath tenant is callable as a node, and each of those runtimes can call a process in return. Nothing to migrate. Out-of-the-box connectors cover ERP, HRIS, CRM, and ITSM systems.
+Yes. Existing agents, API workflows, Functions, Action Apps, and robots are called as steps without being rebuilt, and each can start a process in return. Nothing to migrate. Third-party systems connect over connectors and HTTP, and third-party agents over A2A and MCP.
 
 What do I need to run Maestro Orchestrate?
 
-An Automation Cloud tenant or Automation Suite 26.10. Orchestrator, Actions, Integration Service, Data Fabric, Document Understanding or IXP, and Insights need to be enabled for every step type and for monitoring to work. Authoring happens in VS Code, Studio Web, or Studio Desktop.
+An Automation Cloud tenant (Community or Paid) or Automation Suite 26.10. Orchestrator, Actions, Integration Service, Data Fabric, Document Understanding or IXP, and Insights need to be enabled for every step type and for monitoring to work. Authoring happens in VS Code (or a fork such as Cursor, Google Antigravity, or Kiro), Studio Web, or Studio Desktop.
 
 Are there limits on how long a process can run or how many can run at once?
 
-No. Maestro Orchestrate has no cap on execution duration or concurrency, and a human step waits as long as the process needs. Short-running workflows of agents and APIs are a separate product, Maestro Automate, where an instance finishes inside 24 hours.
+No. Maestro Orchestrate has no cap on execution duration or concurrency, and a human step waits as long as the process needs. Short-running workflows of agents and APIs that finish in minutes or hours are a separate product, Maestro Automate.
 
 Does Maestro Orchestrate support BPMN 2.0 and DMN?
 
-Yes. Maestro BPMN models follow BPMN 2.0 notation, extended with UiPath tasks for robots, agents, and sub-processes. Decision logic is authored in Decision Model and Notation (DMN) decision tables, versioned alongside the model.
+Yes. BPMN models follow BPMN 2.0 notation, extended with UiPath tasks for robots, agents, and sub-processes. Decision logic is authored in Decision Model and Notation (DMN) decision tables, versioned alongside the model.
 
 How are Maestro Orchestrate processes governed and audited?
 
-Governance policy, model governance, role-based access control, maker-checker publishing approvals, and release governance apply from the first run. Guardrails are available on any agent step. Every instance keeps a tamper-evident audit log for the life of the process.
+Evaluations prove a process behaves before it goes live. Guardrails for PII and prompt injection are available on any agent step, and every DMN or case-stage decision is recorded on the instance. Platform access control, publishing approvals, and model governance apply from the first run. Instance history is kept for the life of the process, and audit events are captured platform-wide.
 
 How is UiPath Maestro Orchestrate priced?
 
-Maestro Orchestrate is included with the UiPath Platform. See plans and pricing for details.
+Building, debugging, and evaluating a process consume nothing. You pay for running instances in Platform Units, at the same rate whether the process is built with BPMN, Case, or Flow. Agents and document processing are billed separately. See plans and pricing for details.
 
 How do I get started?
 
-Create a project under Business Orchestration in VS Code, Studio Web, or Studio Desktop, and pick Maestro BPMN, Maestro Case, or Maestro Flow. There is nothing to install: Maestro Orchestrate is available on the tenant by default.
+Create a Maestro Orchestrate project in VS Code, Studio Web, or Studio Desktop, and pick BPMN, Case, or Flow. There is nothing to install: Maestro Orchestrate is available on the tenant by default.
+
+Where do business users work on a running process?
+
+In Business Apps, available out of the box on every process or coded by your developers. Claims managers, loan officers, and finance leads review information, make decisions, and complete tasks there, or act on tasks directly in Slack, Teams, email, or Action Center.
+
+Why does a process with AI agents need Maestro Orchestrate?
+
+An agent can do a step, but the process around it still waits days on people, survives restarts, and answers to auditors. Maestro Orchestrate holds that state, runs each agent step through rules, approvals, and guardrails, and records what happened on the instance. When a coding agent generates the process, evaluations prove it before it goes live.
+
+What is agentic orchestration?
+
+Agentic orchestration runs AI agents, robots, APIs, documents, and people as one end-to-end process. It decides what happens next, holds the state between steps, applies rules and human review to agent decisions, and records every step. UiPath Maestro Orchestrate is the orchestration engine of the UiPath Platform.
 
 Pick one process. Put AI inside it. Measure the return.
 
@@ -719,12 +725,6 @@ Integration Service
 IXP
 
 Maestro Automate
-
-Maestro BPMN
-
-Maestro Case
-
-Maestro Flow
 
 Maestro Orchestrate
 
@@ -950,9 +950,6 @@ Ask AI about... Ask AI...
 - Contact us — https://www.uipath.com/company/contact-us
 - Sign in — https://cloud.uipath.com
 - Try UiPath free — https://cloud.uipath.com/portal_/register?subscriptionPlan=std-trial
-- Explore Maestro BPMN — https://www.uipath.com/product/maestro/business-process-modeling-notation
-- Explore Maestro Case — https://www.uipath.com/product/maestro/case-management
-- Explore Maestro Flow — https://www.uipath.com/product/maestro/flow
 - Talk to us about your process — https://www.uipath.com/request-demo
 - Read the guide — https://www.uipath.com/resources/automation-whitepapers/definitive-guide-to-agentic-orchestration
 - Read case study — https://www.uipath.com/resources/automation-case-studies/one-nz-transforms-customer-experience-with-ai-and-orchestration
@@ -975,3 +972,6 @@ Ask AI about... Ask AI...
 - Autopilot — https://www.uipath.com/product/autopilot
 - Integration Service — https://www.uipath.com/product/integration-service
 - Orchestrator — https://www.uipath.com/product/orchestrator
+- ScreenPlay — https://www.uipath.com/platform/agentic-automation/rpa-and-api/ui-automation/screenplay
+- Studio — https://www.uipath.com/product/studio
+- Ready to deploy — https://www.uipath.com/solutions/pre-built
