@@ -1,0 +1,213 @@
+{
+ "ticker": "PEP",
+ "creada": "2026-12-17",
+ "alcance": "completa",
+ "motivo": "Repaso semanal a fondo (consumo, salud y pilas de combustible)",
+ "informe_accn": "0000077476-26-000050",
+ "resumen": "Semana sin hechos oficiales nuevos: ni 8-K ni 10-Q; la sala de prensa solo trae el nuevo diseño de poppi para 2027 y dos resúmenes del año. Lo relevante es de prensa: el WSJ (12-dic) informa de que el consejo estudiará candidatos internos para relevar a Ramon Laguarta y de que se habla de refranquiciar parte del embotellado; la acción subió un 3,6% el 14-dic y PepsiCo no lo ha confirmado (va a «Qué vigilar», sin tocar Directiva). Analistas: Piper Sandler baja a neutral con 134 $ y Citigroup sube a 140 $; sin consenso agregado nuevo, la media del manual (139,75 $) se mantiene. Se añaden enlaces oficiales a un tipo de cliente y a una fuente del MOAT; sin respaldo oficial: «Conveniencia y gasolineras», y las fuentes del MOAT «Efecto red», «Costes de cambio», «Activos intangibles» (la cifra de 23 marcas no aparece en la web de inversores, que solo dice «muchas») y «Ventaja de costes». DCF del usuario 164,91 $/acción frente a un precio objetivo medio de 139,75 $ y un precio de compra de 130 $; un relevo del consejero delegado o un refranquiciado no cambian los supuestos hasta que se confirmen.",
+ "fuentes": [
+  {
+   "t": "PepsiCo, informe anual 2025 (10-K)",
+   "u": "https://www.sec.gov/Archives/edgar/data/77476/000130817926000172/pep015012-ars.pdf"
+  },
+  {
+   "t": "10-Q 3T26",
+   "u": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm"
+  },
+  {
+   "t": "ESM Magazine (Reuters) sobre el WSJ, 14-dic-2026",
+   "u": "https://www.esmmagazine.com/a-brands/pepsico-board-to-consider-candidates-to-replace-ceo-laguarta-wsj-reports-328289"
+  },
+  {
+   "t": "Benzinga, Piper Sandler, 16-dic-2026",
+   "u": "https://www.benzinga.com/news/26/12/64194809/piper-sandler-downgrades-pepsico-neutral-lowers-price-target-134"
+  },
+  {
+   "t": "GuruFocus, Citigroup, 16-dic-2026",
+   "u": "https://www.gurufocus.com/news/9260168/pep-price-target-raised-to-140-at-citigroup-neutral-rating-kept"
+  }
+ ],
+ "cambios": [
+  {
+   "campo": "business.customerTypes",
+   "valor": [
+    {
+     "n": "Grandes superficies",
+     "d": "Walmart y cadenas de supermercados: volumen alto, negociación dura de precios y promociones.",
+     "u": "https://www.sec.gov/Archives/edgar/data/77476/000130817926000172/pep015012-ars.pdf",
+     "f": "feb-2026",
+     "fu": "Informe anual 2025 (10-K) · Item 1: Walmart ~14%"
+    },
+    {
+     "n": "Conveniencia y gasolineras",
+     "d": "Canal de impulso y bebida fría; donde más pesan Gatorade, energéticas y snacks individuales."
+    },
+    {
+     "n": "Restauración y fuera del hogar",
+     "d": "PepsiCo Away From Home sirve restaurantes, ocio y eventos, comedores escolares (K-12), hospitales y residencias, y vending y micromercados, con alimentos y bebidas de toda su cartera.",
+     "u": "https://www.pepsico.com/en/away-from-home-foodservice",
+     "f": "dic-2026",
+     "fu": "pepsico.com · Away From Home"
+    },
+    {
+     "n": "Embotelladores franquiciados",
+     "d": "Fuera de EE. UU. compran concentrado (franquicia internacional: 1.401 M$ en 3T26 con margen del 40%).",
+     "u": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm",
+     "f": "dic-2026",
+     "fu": "10-Q 3T26 · Nota de segmentos"
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Enlace oficial para «Grandes superficies»: el informe anual 2025 (10-K) dice que Walmart y sus filiales, Sam's Club incluido, fueron ~14% de los ingresos netos de 2025. Texto sin cambios.",
+   "fuente": {
+    "t": "PepsiCo, informe anual 2025 (10-K), Item 1",
+    "u": "https://www.sec.gov/Archives/edgar/data/77476/000130817926000172/pep015012-ars.pdf",
+    "d": "feb-2026"
+   }
+  },
+  {
+   "campo": "moat.sources",
+   "valor": [
+    {
+     "n": "Efecto red",
+     "s": 1,
+     "note": "No aplica: el valor del producto no depende de cuántos lo usan"
+    },
+    {
+     "n": "Costes de cambio",
+     "s": 1,
+     "note": "El consumidor cambia de marca sin coste"
+    },
+    {
+     "n": "Activos intangibles",
+     "s": 5,
+     "note": "23 marcas con más de 1.000 M$ de ventas al año"
+    },
+    {
+     "n": "Ventaja de costes",
+     "s": 4,
+     "note": "Escala en compras, fábricas y publicidad; productividad continua"
+    },
+    {
+     "n": "Escala eficiente",
+     "s": 4,
+     "note": "Red de distribución directa a tienda en EE. UU. que nadie replica en snacks",
+     "u": "https://www.sec.gov/Archives/edgar/data/77476/000130817926000172/pep015012-ars.pdf",
+     "f": "feb-2026",
+     "fu": "Informe anual 2025 (10-K) · Item 1: distribución directa a tienda"
+    }
+   ],
+   "tipo": "texto",
+   "porque": "Enlace oficial para «Escala eficiente»: el informe anual 2025 describe la entrega directa a tienda con sistemas propios, de embotelladores y de distribuidores. Texto y puntuación sin cambios.",
+   "fuente": {
+    "t": "PepsiCo, informe anual 2025 (10-K), Item 1",
+    "u": "https://www.sec.gov/Archives/edgar/data/77476/000130817926000172/pep015012-ars.pdf",
+    "d": "feb-2026"
+   }
+  },
+  {
+   "campo": "verdict.summary",
+   "valor": "Negocio de calidad con marcas difíciles de replicar, en su peor momento en años: Norteamérica no crece, la inflación de costes obligó a recortar la guía de BPA core y Coca-Cola le quita contratos de restauración (KFC en EE. UU. y Regal desde ene-27). Para acumular poco a poco cobrando el dividendo (5,92 $ por acción al año, 54 años subiendo). La tesis necesita ver en 2027 volumen positivo en EE. UU. y la mejora de margen prometida; la primera prueba es la guía de 2027 del 10-feb-2027. Los analistas siguen escépticos: Bernstein bajó a infraponderar (17-nov) por menos volumen en Frito-Lay y bebidas en Norteamérica, y Piper Sandler a neutral (16-dic).",
+   "tipo": "texto",
+   "porque": "Piper Sandler rebaja a neutral (de sobreponderar) y recorta el objetivo de 140 $ a 134 $ el 16-dic.",
+   "fuente": {
+    "t": "Benzinga: Piper Sandler Downgrades PepsiCo to Neutral",
+    "u": "https://www.benzinga.com/news/26/12/64194809/piper-sandler-downgrades-pepsico-neutral-lowers-price-target-134",
+    "d": "16-dic-2026"
+   }
+  },
+  {
+   "campo": "verdict.watch",
+   "valor": [
+    "Guía 2027 y margen de Norteamérica (10-feb-2027)",
+    "Volumen orgánico de PFNA y PBNA trimestre a trimestre",
+    "Conclusiones de «One North America» y del refranchising (finales de 2026)",
+    "Crecimiento internacional por encima del 6%",
+    "Renovaciones o pérdidas de contratos de fuente (restauración, cines, hoteles) frente a Coca-Cola",
+    "Sucesión en la dirección: según el WSJ (12-dic), el consejo estudia candidatos internos para relevar al consejero delegado; PepsiCo no lo ha confirmado (vigilar un 8-K, Item 5.02)"
+   ],
+   "tipo": "texto",
+   "porque": "Informe del WSJ del 12/14-dic (vía Reuters): el consejo estudiará candidatos internos para sustituir a Laguarta; PepsiCo solo dice que el consejo revisa estrategia y sucesión varias veces al año. Sin hecho oficial: va a «Qué vigilar», no a las pestañas.",
+   "fuente": {
+    "t": "ESM Magazine (Reuters): PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
+    "u": "https://www.esmmagazine.com/a-brands/pepsico-board-to-consider-candidates-to-replace-ceo-laguarta-wsj-reports-328289",
+    "d": "14-dic-2026"
+   }
+  },
+  {
+   "campo": "sources.news",
+   "valor": [
+    {
+     "t": "El consejo de PepsiCo estudiará candidatos para relevar al consejero delegado Ramon Laguarta y otros cambios estratégicos, como refranquiciar parte del embotellado (WSJ, vía Reuters); PepsiCo no lo confirma",
+     "src": "ESM Magazine (Reuters) · 14-dic-2026",
+     "u": "https://www.esmmagazine.com/a-brands/pepsico-board-to-consider-candidates-to-replace-ceo-laguarta-wsj-reports-328289"
+    },
+    {
+     "t": "Piper Sandler baja PepsiCo a neutral y recorta el objetivo de 140 $ a 134 $",
+     "src": "Benzinga · 16-dic-2026",
+     "u": "https://www.benzinga.com/news/26/12/64194809/piper-sandler-downgrades-pepsico-neutral-lowers-price-target-134"
+    },
+    {
+     "t": "Citigroup sube el objetivo de PepsiCo de 135 $ a 140 $ y mantiene neutral",
+     "src": "GuruFocus · 16-dic-2026",
+     "u": "https://www.gurufocus.com/news/9260168/pep-price-target-raised-to-140-at-citigroup-neutral-rating-kept"
+    },
+    {
+     "t": "Coca-Cola se queda con las bebidas de Regal, Cineworld y Cinema City (más de 7.600 pantallas en 9 países) desde ene-27: otro revés para PepsiCo tras KFC",
+     "src": "The Coca-Cola Company (nota de prensa) · 2-dic-2026",
+     "u": "https://www.coca-colacompany.com/media-center/regal-coca-cola-global-beverage-partnership"
+    },
+    {
+     "t": "Doritos Protein suma el sabor Spicy Sweet Chili: Walmart en enero y otras cadenas desde febrero de 2027",
+     "src": "PepsiCo (nota de prensa) · 8-dic-2026",
+     "u": "https://www.pepsico.com/newsroom/press-releases/2026/doritos-welcomes-fan-favorite-spicy-sweet-chili-to-protein-lineup"
+    },
+    {
+     "t": "Bernstein baja a infraponderar (objetivo de 131 $ a 128 $): prevé caída de volúmenes en Frito-Lay y bebidas en Norteamérica",
+     "src": "Stocktwits · 17-nov-2026",
+     "u": "https://stocktwits.com/news-articles/markets/equity/pep-stock-downgraded-by-bernstein-as-analyst-sees-earnings-misses-warns-of-multiple-compression/cNbatoiR9W0"
+    },
+    {
+     "t": "Hyatt renueva con PepsiCo por 10 años: bebidas y snacks en más de 700 hoteles de EE. UU.",
+     "src": "PepsiCo (nota de prensa) · 19-nov-2026",
+     "u": "https://www.pepsico.com/newsroom/press-releases/2026/hyatt-pepsico-ten-year-collaboration-guest-experience-growth-across-seven-hundred-plus-properties"
+    },
+    {
+     "t": "PepsiCo eliminará unos 1.000 puestos en Norteamérica para simplificar su estructura",
+     "src": "Transport Topics (Bloomberg) · 9-nov-2026",
+     "u": "https://www.ttnews.com/articles/pepsi-cuts-1000-north-america"
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Noticias de impacto de la semana (posible relevo del consejero delegado; cambios de Piper Sandler y Citigroup); se quitan las tres más antiguas.",
+   "fuente": {
+    "t": "data/PEP.json → noticias",
+    "u": "https://www.esmmagazine.com/a-brands/pepsico-board-to-consider-candidates-to-replace-ceo-laguarta-wsj-reports-328289",
+    "d": "14/16-dic-2026"
+   }
+  },
+  {
+   "campo": "meta.asOf",
+   "valor": "17-dic-2026",
+   "tipo": "hecho",
+   "porque": "Repaso semanal a fondo del 17-dic-2026: lista de comprobación oficial y de mercado recorrida.",
+   "fuente": {
+    "t": "10-Q del 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm",
+    "d": "8-oct-2026"
+   }
+  },
+  {
+   "campo": "meta.repasoFondo",
+   "valor": "17-dic-2026",
+   "tipo": "hecho",
+   "porque": "Fecha del repaso semanal a fondo (consumo, salud y pilas de combustible).",
+   "fuente": {
+    "t": "10-Q del 3T26",
+    "u": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm",
+    "d": "8-oct-2026"
+   }
+  }
+ ],
+ "avisos_resueltos": []
+}
