@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-18
+
+_Útiles: salas de prensa oficiales (Reddit: periodo final de 120 días del acuerdo de datos con Google; Moderna/Merck: INTerpath-005), 8-K de Argan, webs oficiales de AMD/Argan/Vistra y ERCOT; el titular de Bloomberg en Gmail confirmó la causa de la subida de Moderna. Ruido: boletines de Morningstar e Investing, titulares de GuruFocus y Google News sin contenido. Fallaron: redditinc.com/news (sin permiso de lectura), chevron.com, Investing y Benzinga (límite o permiso), y en el robot las tres páginas de ir.martinmarietta.com (tiempo de espera; se les añaden alternativas)._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 1, MarketWatch 0, Morningstar 1, CNBC 0, Reuters 0, FT 0, Investing 1, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 146, Google News 30, Seeking Alpha 3, Yahoo Finance 0, Marketaux 17, Medios (prensa, sector y agencias) 14.
+- **Fuentes con fallo** (nº de compañías): Sala de prensa 1.
+- **Compañías con señal para la revisión de internet:** APP (1 nota(s) de prensa o noticia(s) sectorial(es)); GOOGL (4 nota(s) de prensa o noticia(s) sectorial(es)); AMZN (3 titular(es) con sentimiento muy marcado, 2 nota(s) de prensa o noticia(s) sectorial(es)); AVGO (cotización +7.9 % el 2026-12-17, 3 nota(s) de prensa o noticia(s) sectorial(es)); ORCL (cotización +6.8 % el 2026-12-17, 2 nota(s) de prensa o noticia(s) sectorial(es), 2 publicación(es) en la sala de prensa de la compañía); MRVL (cotización +6.7 % el 2026-12-16, cotización +11.0 % el 2026-12-17, 2 titular(es) con sentimiento muy marcado).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 14 | 9 | 1 | 0 | 0 | 3 | 1 | 18 % alc. | — | 0 |
+| GOOGL | 28 | 13 | 3 | 1 | 0 | 1 | 4 | 75 % alc. | — | 0 |
+| RDDT | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 83 % alc. | — | 0 |
+| AMZN | 29 | 13 | 7 | 0 | 0 | 3 | 2 | 78 % alc. | — | 0 |
+| VST | 4 | 3 | 0 | 0 | 0 | 1 | 0 | 100 % alc. | — | 0 |
+| AVGO | 25 | 17 | 3 | 0 | 0 | 1 | 2 | 62 % alc. | — | 0 |
+| PEP | 10 | 7 | 1 | 1 | 0 | 0 | 1 | 75 % alc. | — | 0 |
+| PATH | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 83 % alc. | — | 0 |
+| ORCL | 22 | 15 | 1 | 0 | 0 | 1 | 3 | 67 % alc. | — | 0 |
+| MRNA | 30 | 18 | 9 | 0 | 0 | 0 | 1 | 60 % alc. | — | 1 |
+| MRVL | 14 | 9 | 2 | 0 | 0 | 3 | 0 | 58 % alc. | — | 0 |
+| AGX | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| MLM | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 80 % alc. | — | 0 |
+| AMD | 20 | 16 | 1 | 1 | 0 | 2 | 0 | 71 % alc. | — | 1 |
+| BE | 10 | 10 | 0 | 0 | 0 | 0 | 0 | 50 % alc. | — | 0 |
+| META | 16 | 14 | 0 | 0 | 0 | 2 | 0 | 83 % alc. | — | 0 |
+
 ## 2026-12-17
 
 _Lo más útil fue la SEC: el 8-K y el DEFA14A de AppLovin con la oferta vinculante por Criteo, el 10-K FY26 de Broadcom y el 10-Q de Oracle, todos ya copiados en lecturas/. Aportaron también las webs oficiales (encuesta de Bloom en bloomenergy.com, carta a accionistas e IR Insights de Moderna), la transcripción de Oracle en Benzinga, la nota del CHMP sobre mFLUSIVA (copia de ACCESS Newswire en Finviz) y TipRanks para el consenso de RDDT y BE. Fueron ruido Chartmill, GuruFocus, los titulares de opinión de Seeking Alpha y la «RTF letter» de la sala de prensa de Moderna, que era un PDF de febrero que Google volvió a indexar. No se pudieron leer la página de redditinc.com sobre adolescentes (se retira de pendientes tras 7 días), TheStreet sobre RDDT, Food Dive sobre PepsiCo y TIKR sobre Bloom: los permisos de WebFetch no se contestaron a tiempo._
