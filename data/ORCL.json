@@ -12114,7 +12114,7 @@
    "compradores": [
     "RUSCKOWSKI STEPHEN H"
    ],
-   "desde": "2026-06-17"
+   "desde": "2026-06-18"
   },
   "operaciones": [
    {
@@ -14245,11 +14245,11 @@
  "precio": {
   "minimo_52s": 92.27,
   "maximo_52s": 250.25,
-  "beta": 1.8086802,
-  "valor": 112.42,
-  "cierre_anterior": 108.32,
+  "beta": 1.8071834,
+  "valor": 120.01,
+  "cierre_anterior": 112.42,
   "moneda": "USD",
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
@@ -14362,63 +14362,225 @@
    "url_indice": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526445846/0001193125-26-445846-index.htm",
    "url_documento": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526445846/d181336dexfilingfees.htm",
    "fuente": "SEC EDGAR · 424B2"
-  },
-  {
-   "formulario": "424B5",
-   "descripcion": "folleto de una emisión (424B)",
-   "fecha_presentacion": "2026-11-02",
-   "accn": "0001193125-26-442729",
-   "url_indice": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526442729/0001193125-26-442729-index.htm",
-   "url_documento": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526442729/d181425d424b5.htm",
-   "fuente": "SEC EDGAR · 424B5"
-  },
-  {
-   "formulario": "424B2",
-   "descripcion": "folleto de una emisión (424B)",
-   "fecha_presentacion": "2026-11-02",
-   "accn": "0001193125-26-442722",
-   "url_indice": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526442722/0001193125-26-442722-index.htm",
-   "url_documento": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526442722/d181336d424b2.htm",
-   "fuente": "SEC EDGAR · 424B2"
-  },
-  {
-   "formulario": "S-3ASR",
-   "descripcion": "registro automático de emisión (S-3ASR)",
-   "fecha_presentacion": "2026-11-02",
-   "accn": "0001193125-26-442669",
-   "url_indice": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526442669/0001193125-26-442669-index.htm",
-   "url_documento": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526442669/d181173dexfilingfees.htm",
-   "fuente": "SEC EDGAR · S-3ASR"
   }
  ],
  "noticias": [
   {
-   "titular": "Oracle Sits on an AI Knife-Edge",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5adUZVdTZ6MzNzMW94T21WSXYwR0dZZGtMb2FiUURvcVgzUGluZUdZb3BDbG9MUVFpUlgySkYxMGdpWFNrbm0zZWhUa3ZydHFmLWdncVk0MFQ5YnVnbUdQYmxtRXpuemROeGFudnpOZVRiVzJXZUJF?oc=5",
+   "titular": "How a Top CNBC Anchor Wound Up in Warren Buffett’s Will",
+   "url": "https://www.wsj.com/business/media/how-a-top-cnbc-anchor-wound-up-in-warren-buffetts-will-702e0c44?mod=pls_whats_news_us_business_f",
+   "fecha": "2026-12-18",
+   "resumen": "The friendship between Becky Quick and the Oracle of Omaha yielded the network major benefits.",
+   "medio": "The Wall Street Journal",
+   "tipo": "prensa",
+   "via": "RSS del medio"
+  },
+  {
+   "titular": "Oracle’s AI Expansion Could Be a Big Win for Credo",
+   "medio": "Yahoo Finance",
+   "url": "https://247wallst.com/investing/2026/12/17/oracles-ai-expansion-could-be-a-big-win-for-credo/",
+   "fecha": "2026-12-18",
+   "resumen": "A single flaky optical link can stall a cluster full of expensive processors, and Oracle has quietly teamed up with a chip supplier to fix it. Why that partnership matters more than any capital spending headline.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=05faa853c651b77b1c2f3b39c2e7959edd07cd32970577d6ef002f3ac9ba5951"
+  },
+  {
+   "titular": "One Mistaken Assumption Could Signal an Opportunity in Oracle Stock",
+   "medio": "Yahoo Finance",
+   "url": "https://www.fool.com/investing/2026/12/17/one-mistaken-assumption-could-signal-an-opportunity-in-oracle-stock/",
+   "fecha": "2026-12-18",
+   "resumen": "The OpenAI deal is a significant part of Oracle's cloud AI strategy, but how important is it really?",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=216f4af40c3aaf8a0abad63e4d9117d8899e64aec2f22a1a03d852d0bfebc4d0"
+  },
+  {
+   "titular": "Prediction: Even After Rally, Oracle Stock Has the Potential to Double by the End of 2027",
+   "medio": "Yahoo Finance",
+   "url": "https://www.fool.com/investing/2026/12/17/prediction-even-after-rally-oracle-stock-has-the-potential-to-double-by-the-end-of-2027/",
+   "fecha": "2026-12-18",
+   "resumen": "Oracle stock still has big upside potential ahead.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=650e32dcc0bd1f5d8b7958712f8e780883e865296daa45373f3306a5f68240ee"
+  },
+  {
+   "titular": "Oracle Statement - Oracle",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRZ0lYa2lad2RNRXhhTkNmX2RNUHBuZXV6cEdMNjB3MFdqNlNMOVhGd0NwU0ppNjExSHBfWkpOMVU3YVhQLUU2bEJ0OG9OMUVBZEJCZzZwTzlMRzB1Nmxic3VselJsZkJwbEdwZ21pWjkxUFdndjNJMA?oc=5",
+   "fecha": "2026-12-17",
+   "resumen": "Oracle Statement Oracle",
+   "medio": "Oracle (sala de prensa)",
+   "tipo": "nota_prensa",
+   "via": "Sala de prensa de la compañía"
+  },
+  {
+   "titular": "Cambridge Memorial Hospital Advances Connected Care with Oracle Health - Oracle",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeVdIZ2IwdXVyeVdER0pzQVFwamJkdlZxWUlxYkN5RjUzQURzUk5Dc24wTTZVdGdseVZiblBqdHRyRF9ZcmJETGVrOEh1OGxvZl9Pd0JWYS1xbVJyOUtyS1ZXaVlGSm9kdlpWWlN0WjJaV0hWcUNJRy1wbGlBOWh6VDFJRVRtbm9vcWxRUjB6b01kZkFNc3ZuRHA5YTZRTmdlY2c1bkdXell0dzY3dkZ3LVlNOEVqYTg?oc=5",
+   "fecha": "2026-12-17",
+   "resumen": "Cambridge Memorial Hospital Advances Connected Care with Oracle Health Oracle",
+   "medio": "Oracle (sala de prensa)",
+   "tipo": "nota_prensa",
+   "via": "Sala de prensa de la compañía"
+  },
+  {
+   "titular": "Oracle Cloud Revenues Finally On Track To Surpass Cloud Capex",
+   "url": "https://www.nextplatform.com/cloud/2026/12/17/oracle-cloud-revenues-finally-on-track-to-surpass-cloud-capex/5317465",
    "fecha": "2026-12-17",
    "resumen": "",
-   "medio": "WSJ",
+   "medio": "The Next Platform",
+   "tipo": "sectorial",
+   "via": "RSS del medio"
+  },
+  {
+   "titular": "Oracle squashes critical database bug that's been lurking since 2002",
+   "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+   "fecha": "2026-12-17",
+   "resumen": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
+   "medio": "The Register",
+   "tipo": "sectorial",
+   "via": "RSS del medio"
+  },
+  {
+   "titular": "Oracle: From Boring Software Company To Dangerous Neocloud",
+   "url": "https://seekingalpha.com/article/4978673-oracle-from-boring-software-company-to-dangerous-neocloud",
+   "fecha": "2026-12-17",
+   "resumen": "Oracle's (ORCL) cloud revenue grew 79.7% in Q2; management guides FY2027 revenue to at least $90 billion, against debt and OpenAI concentration risk.",
+   "medio": "Seeking Alpha",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": -0.151,
+    "etiqueta": "Algo bajista"
+   }
+  },
+  {
+   "titular": "Most Active S&P 500 Stocks Today: NVDA, SNDK and INTC Lead Volume",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/F/Chartmill-59995-Most-Active-SP-500-Stocks-Today-NVDA-SNDK-and-INTC-Lead-Volume",
+   "fecha": "2026-12-17",
+   "resumen": "Today's most active S&P 500 stocks include NVDA, SNDK and INTC by volume, while Moderna rose 18.49% and most traded below their 50-day average volume.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=3a380b1f85ebb9d91f386921580c3b595bb7627d2d53e8179b0990ef8ffceac9"
+  },
+  {
+   "titular": "First AI Campus Completes 2026: Compute, Capital, And Copper",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4978768-first-ai-campus-completes-2026-compute-capital-and-copper",
+   "fecha": "2026-12-17",
+   "resumen": "AI infrastructure's 2026 milestones include Abilene Stargate; 2027 is largely on track, with delays and at least $1 trillion in investment expected.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=6f89c7db51fde08be369c3100a2d2dfa504d880ce580e400f1888d8b61d3005c"
+  },
+  {
+   "titular": "DPG: Mixed Utility And Midstream Portfolio Could Be Good In Current Conditions",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4978644-dpg-mixed-utility-midstream-portfolio-could-be-good-in-current-conditions",
+   "fecha": "2026-12-17",
+   "resumen": "Duff & Phelps Utility & Infrastructure Fund's 6.80% yield and 13.13% NAV discount contrast with its 2023 distribution cut and data-center demand risks.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=4a4f3101c7886cff4a4ddd4ac814026a66b485e650a3a38a7e171a1ece81dbba"
+  },
+  {
+   "titular": "Forget Nvidia: A Better Way To Aggressively Ride A Tech Rebound",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4978415-forget-nvidia-better-way-to-aggressively-ride-tech-rebound",
+   "fecha": "2026-12-17",
+   "resumen": "TECL, down 73% from its peak, offers an aggressive way to participate in a potential tech sector recovery.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=f02175aaf7b21d6960d7226fdd5b1ff67778aef6e303de24e4fbe011e4ce8bce"
+  },
+  {
+   "titular": "The Tide Is Turning For A Santa Claus Rally",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4978629-tide-is-turning-for-santa-claus-rally",
+   "fecha": "2026-12-17",
+   "resumen": "The bull case for a Santa Claus rally: AI investment and Fed fears may be priced in, while retail spending holds up and tech valuations have fallen.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=79063f101eed7a7cb74505e0ffe91480ac1d789411fcae87fca21692f192aeee"
+  },
+  {
+   "titular": "Nvidia Will ‘Rise to the Occasion’ With or Without Jensen Huang, Says Ed Yardeni, as Stock Trades 49% Below Peak",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64239945/nvidia-will-rise-to-the-occasion-with-or-without-jensen-huang-says-ed-yardeni-as-stock-trades-49-below-peak",
+   "fecha": "2026-12-17",
+   "resumen": "Ed Yardeni says Nvidia can overcome challenges with or without Jensen Huang as shares trade 49% below their peak and chip valuations fall.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=8d1b15f6987ae6ffe29d2b6184bf2e2a007536f8667b582ea1f290399e1ea5ce"
+  },
+  {
+   "titular": "Oracle Vs. Meta: The Funding Question Just Changed Hands - Oracle Is The One To Own",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4978571-oracle-vs-meta-the-funding-question-just-changed-hands-oracle-is-the-one-to-own",
+   "fecha": "2026-12-17",
+   "resumen": "The bull case for Oracle: its completed $20 billion raise narrows funding risks; 8.5x forward EBITDA and cloud growth support earnings.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=063030e6d20d051040464f0ee0c82694ca57ab329a10ea71e6657b8ab6a443fe"
+  },
+  {
+   "titular": "Micron (MU) Stock Trending Higher Overnight Ahead of Q1 Earnings",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64236064/micron-technology-shares-overnight-trading-q1-earnings",
+   "fecha": "2026-12-17",
+   "resumen": "Micron Technology shares edged higher in overnight trading as investors awaited quarterly earnings amid strong AI demand and memory deals.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=cd4640c00d784549116b5a7d21dd1261445bece3b986f471014c5dfc46fc5f97"
+  },
+  {
+   "titular": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+   "fecha": "2026-12-17",
+   "resumen": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=1f7ccaf55dab41094599187a11c366410494653b3697b763e697230c0fcae9f5"
+  },
+  {
+   "titular": "Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTRpZnFXQkRKdFRpWTRleGV3MGRFUWdRU1dqbWp5UXNUTkdtUkNIX0NfWG1qN0RUQS1QTmZibkJJV2pPTXRrVGFnM1F6RFNJOEs5bXIydXYwSi1QLVRXQ0I5NEVveElZQ21XeHBnUUpWZE8xT2VXVjB5MEVkbE9HTG5ZdWZ4S0JDYkJ0ck1jelVlLUozRjhoQnpqY2kxbXlSX1NF?oc=5",
+   "fecha": "2026-12-17",
+   "resumen": "",
+   "medio": "CNBC",
    "tipo": "prensa",
    "via": "Google News"
   },
   {
-   "titular": "Review & Preview: Miracle on Wall Street?",
+   "titular": "OpenAI “Owes About $750 Billion” in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line",
    "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/m/d1455aa5-652b-350a-8717-376b20ef0075/review-%26-preview%3A-miracle-on.html",
+   "url": "https://www.tikr.com/blog/openai-owes-about-750-billion-in-computing-contracts-per-kara-swisher-oracle-holders-are-first-in-line?ref=yahoofinance&tlnk=yf-261217-p8p63g3m&.tsrc=rss",
    "fecha": "2026-12-17",
-   "resumen": "Tech enthusiasm boosted indexes after a rough start to the week.",
+   "resumen": "Key TakeawaysOpenAI missed nearly all of its November revenue targets, and Kara Swisher said it owes about $750 billion in computing contracts. Oracle’s reported $300 billion OpenAI deal is a little under half of its $638 billion backlog.",
    "tipo": "prensa",
    "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=da5589404386a67be55d12fdb95f8d0d186adacd75708fc3b1de9dcbaa3ca40a"
+   "url_finnhub": "https://finnhub.io/api/news?id=60f807d3881ba4bbc6fbc75dc9ff171929e6a95ccb9677450888fccbe335d636"
   },
   {
-   "titular": "Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test",
-   "url": "https://stocktwits.com/news-articles/markets/equity/dan-niles-santa-claus-rally-micron-earnings-orcl-jabil-ai-spending-2027-outlook/cNdcGBFRacJ?.tsrc=rss",
-   "fecha": "2026-12-17",
-   "resumen": "In a post on X, Dan Niles, Founder of Niles Investment Management, expressed hopes for a Santa Claus rally amid strong earnings results from Oracle and others.",
+   "titular": "Cerebras Systems (CBRS) Stock Fair Value Edges Lower As AI Multiple Resets Hit Targets",
    "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-cbrs-stock-fair-231725926.html",
+   "fecha": "2026-12-17",
+   "resumen": "The Fair Value estimate for Cerebras Systems has shifted from US$210.18 to US$200.92, signaling a modest reset in how analysts are framing upside for the stock. Recent research blends confidence in Q3 delivery, new contracts and capacity plans with caution about sector wide multi",
    "tipo": "prensa",
-   "via": "RSS de Yahoo Finance"
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=f9806fd522c5a1017b705a37f508e79badcd8eef8899c51b070a45025beaa593"
+  },
+  {
+   "titular": "At 74, He Watches His $900,000 Roth 401(k) Lose Half Its Value in One Stock’s Worst Year Since 2001. No Required Withdrawal Forces Him to Sell at the Bottom",
+   "medio": "Yahoo Finance",
+   "url": "https://247wallst.com/personal-finance/2026/12/17/at-74-he-watches-his-900000-roth-401k-lose-half-its-value-in-one-stocks-worst-year-since-2001-no-required-withdrawal-forces-him-to-sell-at-the-bottom/",
+   "fecha": "2026-12-17",
+   "resumen": "A retiree with $900,000 in one tech stock watches it crater, yet one quirk in the tax code lets him sit tight while a traditional account would force a sale. Which rule gives him that power, and what does it still not fix?",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=03e395fa1ac0e3d49650254091eea3aa164e5efc1b2262581920bee5db7648b2"
   },
   {
    "titular": "Oracle Advances Financial Transparency and Efficiency for City of Bettendorf - Oracle",
@@ -14448,19 +14610,6 @@
    "via": "Sala de prensa de la compañía"
   },
   {
-   "titular": "Oracle: Great Quarter, Wrong Time To Buy",
-   "url": "https://seekingalpha.com/article/4978392-oracle-great-quarter-wrong-time-to-buy",
-   "fecha": "2026-12-16",
-   "resumen": "Oracle is rated a Hold, as it faces $13.3 billion in customer refunds, keeping the analyst on the sidelines despite stronger-than-expected cloud demand.",
-   "medio": "Seeking Alpha",
-   "tipo": "prensa",
-   "via": "Marketaux",
-   "sentimiento": {
-    "puntuacion": 0.125,
-    "etiqueta": "Neutral"
-   }
-  },
-  {
    "titular": "Oracle (ORCL) Price Target Cut to $190 on Rising Costs and Interest Expenses",
    "url": "https://www.gurufocus.com/news/9258870/oracle-orcl-price-target-cut-to-190-on-rising-costs-and-interest-expenses",
    "fecha": "2026-12-16",
@@ -14487,106 +14636,6 @@
    }
   },
   {
-   "titular": "Most-Active S&P 500 Stocks on Dec. 16, 2026: NVIDIA, SanDisk and Intel Lead",
-   "medio": "ChartMill",
-   "url": "https://www.chartmill.com/news/F/Chartmill-59945-Most-Active-SP-500-Stocks-on-Dec-16-2026-NVIDIA-SanDisk-and-Intel-Lead",
-   "fecha": "2026-12-16",
-   "resumen": "Most-active S&P 500 stocks on Dec. 16, 2026: NVIDIA led volume with 184.41 million shares, while SanDisk and Micron posted the largest price gains.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=b2fa39ff6382a3eab3b3d07e44ec5d133292d1e09d5f3440865387c88a23d30a"
-  },
-  {
-   "titular": "Oracle: 146% Cloud Growth Can't Mask A $24.4 Billion Free Cash Flow Hole",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4978448-oracle-146-percent-cloud-growth-cant-mask-a-24-4-billion-free-cash-flow-hole",
-   "fecha": "2026-12-16",
-   "resumen": "Oracle Corporation is a Hold, as it has $128.04 billion in net debt and $35.45 billion in trailing EBITDA, putting net debt to EBITDA at 3.61x.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=3bc6f70faaf8eddcb29957e76266e1b265bbe3359a0c892dfb9315aed2dfa3c4"
-  },
-  {
-   "titular": "Oracle: Still A 'Hold' As The Balancing Act Continues",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4978399-oracle-still-a-hold-as-the-balancing-act-continues",
-   "fecha": "2026-12-16",
-   "resumen": "",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=d7cdf9b62ece03feb277ca0b28a99622e78090971df2e1e1dd26f5b247341f90"
-  },
-  {
-   "titular": "Oracle: We're Finally Changing Our Opinion (Rating Upgrade)",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4978391-oracle-were-finally-changing-our-opinion",
-   "fecha": "2026-12-16",
-   "resumen": "Oracle's database relationships, multi-cloud footprint, custom networking silicon, and expanding data center capacity underpin a differentiated AI infrastructure position.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=5749a39d14b7b1a8e955f4ffbc6b2f755417b286dae10e476478797b2bb47b54"
-  },
-  {
-   "titular": "The Dow Wipes Out Its 2026 Gain as Hot Core Inflation Overshadows Oracle's Comeback",
-   "medio": "ChartMill",
-   "url": "https://www.chartmill.com/news/PFE/Chartmill-59928-dow-erases-2026-gain-core-ppi-oracle-nvidia-low",
-   "fecha": "2026-12-16",
-   "resumen": "The Dow fell 1.6% and is now negative for 2026 after core producer prices rose twice as fast as expected. Oracle jumped almost 10% on cloud growth, Cloudflare surged on an $8.6 billion AI deal, Nvidia hit a new yearly low and Pfizer guided lower for 2027.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=5da25fd701bd7c58cc2e679046e83c995ca717047a869ed13247eae5eaeee286"
-  },
-  {
-   "titular": "Options Action: Neocloud options volumes spike",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/video/2026/12/16/options-action-neocloud-options-volumes-spike.html",
-   "fecha": "2026-12-16",
-   "resumen": "CNBC's Oliver Renick joins 'Squawk on the Street' with the latest Options Action.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=1ae1cdbab2957d468a57c3eba4df84fa50162932f001d723c80d47099304dace"
-  },
-  {
-   "titular": "The Credit Markets Speak The Truth",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4978303-credit-markets-speak-truth",
-   "fecha": "2026-12-16",
-   "resumen": "Credit markets signal stress: private credit defaults exceed 6%, and $750 billion in multifamily loans require refinancing through 2028.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=6df360aa0c7bffa43b5204883bc765832c4adc0093ec6dad1b7ee023b9ce6fb2"
-  },
-  {
-   "titular": "General Motors To Rally Around 30%? Here Are 10 Top Analyst Forecasts For Wednesday",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64200275/general-motors-to-rally-around-30-here-are-10-top-analyst-forecasts-for-wednesday",
-   "fecha": "2026-12-16",
-   "resumen": "Analysts cut targets for Pfizer, SanDisk, Navitas and Trane; raised targets for UPS, P&amp;G and GM, upgrading P&amp;G and GM.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=764b16655633846d9cafd07fdd80f1b412487de7bf7b088476128974f5cd3f4e"
-  },
-  {
-   "titular": "QUICK SPARK: Oracle Doesn’t Just Sell Hotel Software. It Gets a Cut When Room Upgrades Sell",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/markets/tech/26/12/64199774/oracle-hotel-room-upgrades",
-   "fecha": "2026-12-16",
-   "resumen": "Oracle earns a share of successful hotel room upgrades through its hospitality software, expanding its outcome-based pricing model.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=5fe2b3775570579cabad87a7d24d8130c10703bef0eca30c1c194790f4ababef"
-  },
-  {
-   "titular": "The AI Bottom Is In, The Market Doesn't Know It Yet",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4978277-the-ai-bottom-is-in-the-market-doesnt-know-it-yet",
-   "fecha": "2026-12-16",
-   "resumen": "The bull case for tech: It trades just above 14x forward earnings near its 2018 low, and consensus 2027 EPS estimates are up 3.4%.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=8bb577d5db1a691550578d0f1a15ef07ccfff52a5afa9f8665e40d4b67e31d3d"
-  },
-  {
    "titular": "Oracle jumps but US stocks close down as energy shares weigh",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
    "fecha": "2026-12-16",
@@ -14594,82 +14643,6 @@
    "medio": "Reuters",
    "tipo": "prensa",
    "via": "Google News"
-  },
-  {
-   "titular": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQTVpVWpZQURjazFaNWp1V2FsSlBUQTRmM0xYaENmOHdOeGJvR3dsOUt2amk3bWF1U1JmV0VJTmJVWVlsRTFUVkVENlVsRnp1Rm1yWGI1cjBsc1FodWVUelZhSzl4eUpOcTlaVVdjQlpYX2Y5NzZ5c2dJallJWmwwVWhjbW0?oc=5",
-   "fecha": "2026-12-16",
-   "resumen": "",
-   "medio": "Financial Times",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Larry Ellison apura su ‘annus horribilis’ con Oracle y Skydance castigadas en Bolsa por la deuda",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMTQ5MmhNcURNLW95OUk3SmdMdm9LTkxvaUxFSHVtWUN3aHhCcUpOc1BMQUNURGdVN0FmX01IRlJiS0VDRGRFbEhjNllRMVlWRDZ4Vml1M182TjMzUDBYTDEwRU1reDE0ajZ4cGRfS0dhaUl6NVhkSU1SYW10YlNvdFNkWUgwT2taX2R1TWxsMUFOUmtzd2w5NVlJWUtPSTZYbzRiaFhSSDI1R1UyRkpsdUdPM1pPenEtZjVFUXVXbUhPd2hNSHFGSV9Ya3ZwN2F3VTdyazN5eGJneG1tTC1fSmt5MNIB9wFBVV95cUxOUTNadEJJaTRTcHluZmFmall1Zzk1V0U2bW5KVGEwMmNfb05ZNlE2SldyYmljeWNUeEM4RkhEZHF6eUVybjI1ajJCenZBcXRQd1dKT3pyN2JMSGV2OEExRl9xR05fV1NLX1o4Q3ozNFIxczdxRnhKNF80bmJEaUJXMnhzUWUyNWMxMmxScEVjOGZRZUZJQWdZNVpTMjlnUVBQWkdKQlBwdFAyZTBNYmFIbktpUDlYUnRNQ1ZQNE1YRGd2clRtcEc2RHNaS0daNXE2bWItWWNTQXlIRVFsRks3OGEzOWNXTnlmTFMzNVNwcEMyY0h3eEdZ?oc=5",
-   "fecha": "2026-12-16",
-   "resumen": "",
-   "medio": "Cinco Días",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Oracle wants to help pay power bills near its new data center",
-   "medio": "Yahoo Finance",
-   "url": "https://www.thestreet.com/technology/oracle-wants-to-help-pay-power-bills",
-   "fecha": "2026-12-16",
-   "resumen": "Oracle offered bill credits to families in one corner of New Mexico. What it wants in return is the bigger story.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=500c5ac75e93479cea92b85ce26edbd7f87f2b350e9ef4a9d26a5606b1bc22f2"
-  },
-  {
-   "titular": "Stock Market Today, Dec. 16: Oracle Stock Jumps Nearly 4%, Extending Its Rally as AI Cloud Demand Accelerates",
-   "medio": "Yahoo Finance",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-oracle-stock-jumps-nearly-4-extending-its-rally-as-ai-cloud-demand-accelerates/",
-   "fecha": "2026-12-16",
-   "resumen": "Strong earnings and an improving growth outlook have helped restore investor confidence, but Oracle still faces a critical test in turning its massive infrastructure investments into sustainable profits.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=e411fcd814522b202ab6178bbeb0df3cb6b5c1c1762ec430ecf8e205de7123c5"
-  },
-  {
-   "titular": "Oracle’s (ORCL) “AI Gamble” No Longer Needs a Home Run as Q2 Eases Funding Fears",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-ai-gamble-no-223012844.html",
-   "fecha": "2026-12-16",
-   "resumen": "Oracle’s (ORCL) AI gamble no longer needs a home run to pay off, as its Q2 FY2027 results eased some of the biggest funding concerns. Perhaps that was the biggest lesson from its Q2 earnings report for skeptics like me. The stock is down nearly 45% this year, according to TipRank",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=a712743181f6735ab808d8381ac8c64ffb6e9195b2fc3c99f07f93bde801c1ae"
-  },
-  {
-   "titular": "The SEC Loosened the Rules for Data Center Bonds. More Debt Is Coming for Oracle and CoreWeave",
-   "medio": "Yahoo Finance",
-   "url": "https://www.tikr.com/blog/the-sec-loosened-the-rules-for-data-center-bonds-more-debt-is-coming-for-oracle-and-coreweave?ref=yahoofinance&tlnk=yf-261216-v2vwp8px&.tsrc=rss",
-   "fecha": "2026-12-16",
-   "resumen": "Key TakeawaysIn a July 29 letter, the SEC’s staff agreed that bonds from data center securitizations fall outside the legal definition of asset-backed securities, which frees them from rules such as risk retention. The change came up on the RiskReversal Pod on Dec.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=d93358f5af392d06c0841537da5a37d1f963d46e4e4f93962e86e0624b5ff576"
-  },
-  {
-   "titular": "Oracle Introduces Oracle Cloud Universal Credits to Help Customers Accelerate AI Adoption - Oracle",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYWM1M2xLTUhYZEFOVmo0TWFPRzZrSnNINmtXTEdNNjFrbTBfUUp5bmVPWHZxb2JiQTVYV19NX29aZi1RbkI4ekJfTmxMV1FvdUtrNmFsVTVpUm1heks0emVGQ2VTUDJDWHpnNEdFMXhFaDJyMkppbUx3OVlKeV8yTFJDYk13YTdpazBzb29CRmRHaEtPak9CbEZJdFN0cVdWWE5VNlprV2RrRE9EVTBZb0tBaF9RYzduNHR5N0gwVnZha050YS1oaWlqbVVnWjVRZTd1RXFwWFFMZw?oc=5",
-   "fecha": "2026-12-15",
-   "resumen": "Oracle Introduces Oracle Cloud Universal Credits to Help Customers Accelerate AI Adoption Oracle",
-   "medio": "Oracle (sala de prensa)",
-   "tipo": "nota_prensa",
-   "via": "Sala de prensa de la compañía"
-  },
-  {
-   "titular": "Meet the Veterans Helping Build and Operate The Barn Data Center - Oracle",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSEhRREtMaHAwOEttdnpHQ29acHVpZGFXQUNNM29DakNnSS1qektMN3cyckl0eTBWMVAxdVpQcGtTcFN6c1gxTk9LTWlGanFiM2E5SWFRZlhXUWpKUWQ0YThWU1ZRS0I1UTZwOUYyT0hVUDVDeFBFb2RaUjZrNUR4TnhUTkJILTlTOWxFc1F6Y09RdkZxeHJ3a2V5dVN1NnRBWGNEblplSF8tT09vMlVJ?oc=5",
-   "fecha": "2026-12-15",
-   "resumen": "Meet the Veterans Helping Build and Operate The Barn Data Center Oracle",
-   "medio": "Oracle (sala de prensa)",
-   "tipo": "nota_prensa",
-   "via": "Sala de prensa de la compañía"
   },
   {
    "titular": "8-K a la SEC: Resultados; otros hechos relevantes",
@@ -14691,8 +14664,8 @@
   }
  ],
  "noticias_sentimiento": {
-  "puntuacion": 0.166,
-  "etiqueta": "Algo alcista",
+  "puntuacion": 0.074,
+  "etiqueta": "Neutral",
   "noticias": 3,
   "fuente": "Alpha Vantage / Marketaux (puntuación media de las noticias del último mes)"
  },
@@ -14702,12 +14675,12 @@
    "url": "https://stocktwits.com/symbol/ORCL",
    "mensajes": 30,
    "alcistas": 8,
-   "bajistas": 5,
-   "pct_alcista": 62,
-   "seguidores": 75742,
+   "bajistas": 4,
+   "pct_alcista": 67,
+   "seguidores": 75769,
    "desde": "2026-12-17",
-   "hasta": "2026-12-17",
-   "fecha": "2026-12-17"
+   "hasta": "2026-12-18",
+   "fecha": "2026-12-18"
   }
  },
  "noticias_fuentes": {
@@ -14728,7 +14701,7 @@
    },
    "Google News": {
     "ok": true,
-    "titulares": 48
+    "titulares": 52
    },
    "Seeking Alpha": {
     "ok": true,
@@ -14736,7 +14709,7 @@
    },
    "Yahoo Finance": {
     "ok": true,
-    "titulares": 10
+    "titulares": 12
    },
    "Marketaux": {
     "ok": true,
@@ -14744,11 +14717,11 @@
    },
    "RSS de medios": {
     "ok": true,
-    "titulares": 10
+    "titulares": 9
    },
    "Sala de prensa": {
     "ok": true,
-    "titulares": 12
+    "titulares": 14
    },
    "StockTwits": {
     "ok": true,
@@ -14758,10 +14731,6 @@
  },
  "historico_precio": {
   "serie": [
-   [
-    "2021-09-15",
-    87.73
-   ],
    [
     "2021-09-16",
     87.25
@@ -20037,18 +20006,22 @@
    [
     "2026-12-16",
     112.42
+   ],
+   [
+    "2026-12-17",
+    120.01
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "ajuste": "splits"
  },
- "generado": "2026-12-17T03:19:31+00:00",
+ "generado": "2026-12-18T02:23:06+00:00",
  "peers": {
   "fuente_lista": "manual",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "propia": {
    "ingresos": 77807000000,
    "crecimiento": 27.52,
@@ -20066,13 +20039,13 @@
    "informe": "10-Q",
    "informe_fecha": "2026-12-15",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/0001193125-26-497485-index.htm",
-   "precio": 112.42,
-   "capitalizacion": 352936631740.0,
-   "ev": 453049631740.0,
-   "per": 19.89,
-   "precio_ventas": 4.54,
-   "ev_ebitda": 11.64,
-   "rentabilidad_fcf": -12.23,
+   "precio": 120.01,
+   "capitalizacion": 376765034470.0,
+   "ev": 476878034470.0,
+   "per": 21.23,
+   "precio_ventas": 4.84,
+   "ev_ebitda": 12.26,
+   "rentabilidad_fcf": -11.46,
    "deuda_neta_ebitda": 2.57,
    "ticker": "ORCL",
    "nombre": "Oracle",
@@ -20106,13 +20079,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-28",
     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
-    "precio": 422.29,
-    "capitalizacion": 3136007697364.08,
-    "ev": 3106979697364.08,
-    "per": 21.99,
-    "precio_ventas": 9.05,
-    "ev_ebitda": 15.11,
-    "rentabilidad_fcf": 1.91,
+    "precio": 439.2,
+    "capitalizacion": 3261584647238.4,
+    "ev": 3232556647238.4,
+    "per": 22.87,
+    "precio_ventas": 9.41,
+    "ev_ebitda": 15.72,
+    "rentabilidad_fcf": 1.84,
     "deuda_neta_ebitda": -0.14
    },
    {
@@ -20142,13 +20115,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-30",
     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
-    "precio": 250.29,
-    "capitalizacion": 2706420386608.7397,
-    "ev": 2772526386608.7397,
-    "per": 20.08,
-    "precio_ventas": 3.39,
-    "ev_ebitda": 15.09,
-    "rentabilidad_fcf": -1.73,
+    "precio": 259.43,
+    "capitalizacion": 2805252470725.58,
+    "ev": 2871358470725.58,
+    "per": 20.81,
+    "precio_ventas": 3.52,
+    "ev_ebitda": 15.63,
+    "rentabilidad_fcf": -1.67,
     "deuda_neta_ebitda": 0.36
    },
    {
@@ -20178,13 +20151,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-29",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
-    "precio": 266,
-    "capitalizacion": 3270204000000,
-    "ev": 3131224000000,
-    "per": 13.87,
-    "precio_ventas": 6.94,
-    "ev_ebitda": 16.93,
-    "rentabilidad_fcf": 0.6,
+    "precio": 279.92,
+    "capitalizacion": 3441336480000.0,
+    "ev": 3302356480000.0,
+    "per": 14.6,
+    "precio_ventas": 7.3,
+    "ev_ebitda": 17.85,
+    "rentabilidad_fcf": 0.57,
     "deuda_neta_ebitda": -0.75
    },
    {
@@ -20227,13 +20200,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-12-03",
     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.htm",
-    "precio": 156.77,
-    "capitalizacion": 124788920000.00002,
-    "ev": 156757920000.0,
-    "per": 12.99,
-    "precio_ventas": 2.75,
-    "ev_ebitda": 11.88,
-    "rentabilidad_fcf": 11.57,
+    "precio": 159.24,
+    "capitalizacion": 126755040000.0,
+    "ev": 158724040000.0,
+    "per": 13.19,
+    "precio_ventas": 2.8,
+    "ev_ebitda": 12.02,
+    "rentabilidad_fcf": 11.39,
     "deuda_neta_ebitda": 2.42
    },
    {
@@ -20263,13 +20236,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-22",
     "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/0000051143-26-000095-index.htm",
-    "precio": 267.77,
-    "capitalizacion": 253074997954.84998,
-    "ev": 307658997954.85,
-    "per": 22.65,
-    "precio_ventas": 3.62,
-    "ev_ebitda": 17.35,
-    "rentabilidad_fcf": 5.79,
+    "precio": 270.82,
+    "capitalizacion": 255957616410.1,
+    "ev": 310541616410.1,
+    "per": 22.91,
+    "precio_ventas": 3.66,
+    "ev_ebitda": 17.51,
+    "rentabilidad_fcf": 5.73,
     "deuda_neta_ebitda": 3.08
    }
   ]
