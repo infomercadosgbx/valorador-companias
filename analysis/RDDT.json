@@ -14,7 +14,7 @@
   "hq": "San Francisco, California",
   "founded": "2005",
   "employees": "2.555 (dic-25)",
-  "asOf": "17-dic-2026",
+  "asOf": "18-dic-2026",
   "fav": false,
   "repasoFondo": "17-dic-2026"
  },
@@ -81,8 +81,8 @@
     "t": "Cierre del acceso público a su API de datos: más poder para negociar licencias."
    },
    {
-    "d": "En curso",
-    "t": "Renovación de las licencias de datos con Google (~60 M$ al año) y OpenAI; sin acuerdo garantizado."
+    "d": "1S27",
+    "t": "Licencias de datos: Reddit entra en un periodo final de 120 días del acuerdo actual con Google (anunciado el 17-dic-2026; los términos siguen vigentes durante ese plazo). Renovación con Google (~60 M$ al año) y OpenAI sin acuerdo garantizado."
    }
   ]
  },
@@ -519,7 +519,7 @@
    "cat": "Comercial",
    "p": 3,
    "i": 3,
-   "note": "Informaciones de que podría cortar el acceso de Google a sus datos"
+   "note": "Reddit anunció el 17-dic-2026 que entra en un periodo final de 120 días del acuerdo actual con Google, cuyos términos siguen vigentes durante ese plazo; antes hubo informaciones de que podría cortar el acceso de Google a sus datos"
   },
   {
    "n": "Dilución por pago en acciones",
@@ -633,7 +633,7 @@
   "watch": [
    "Usuarios diarios del 4T26 y de los que inician sesión (feb-27)",
    "Resultado de la prueba de acceso solo con sesión fuera de EE. UU.",
-   "Renovación de las licencias de datos",
+   "Renovación de las licencias de datos (Google: periodo final de 120 días del acuerdo actual, anunciado el 17-dic-2026)",
    "Crecimiento del ARPU por encima del 30%",
    "Anuncios en el buscador y Reddit Reviews: si la prueba se amplía y empieza a generar ingresos",
    "Cumplimiento como VLOP en la UE (ene-27) y leyes de edad mínima para redes sociales"
@@ -3324,6 +3324,276 @@
    "verificacion": "Fecha del repaso de hoy.",
    "motivo": "Repaso semanal a fondo (consumo, salud y pilas de combustible)",
    "visto": "2026-12-17"
+  },
+  {
+   "fecha": "2026-12-18",
+   "campo": "overview.catalysts",
+   "antes": [
+    {
+     "d": "Ene-27",
+     "t": "Obligaciones adicionales como plataforma en línea de muy gran tamaño (VLOP) en la UE, tras su designación por la Comisión Europea en agosto de 2026."
+    },
+    {
+     "d": "4T26",
+     "t": "Prueba de acceso solo con sesión iniciada en algunos países fuera de EE. UU.: menos alcance a cambio de más usuarios que monetizan."
+    },
+    {
+     "d": "4T26",
+     "t": "Prueba de anuncios en el buscador interno de Reddit (desde el 3-nov, con un grupo reducido de anunciantes): primer inventario publicitario nuevo tras la caída del tráfico de Google."
+    },
+    {
+     "d": "Nov-26 a 2027",
+     "t": "Reddit Reviews: reseñas de ~10.000 productos resumidas con IA a partir de las conversaciones, en EE. UU. en las próximas semanas y fuera de EE. UU. a lo largo de 2027. Por ahora sin anuncios ni comisión."
+    },
+    {
+     "d": "3-feb-27",
+     "t": "Resultados del 4T26: ¿cuánto caen los usuarios diarios? La previsión de la dirección es una caída de dos dígitos si sigue la tendencia."
+    },
+    {
+     "d": "Mar-27",
+     "t": "Cierre del acceso público a su API de datos: más poder para negociar licencias."
+    },
+    {
+     "d": "En curso",
+     "t": "Renovación de las licencias de datos con Google (~60 M$ al año) y OpenAI; sin acuerdo garantizado."
+    }
+   ],
+   "despues": [
+    {
+     "d": "Ene-27",
+     "t": "Obligaciones adicionales como plataforma en línea de muy gran tamaño (VLOP) en la UE, tras su designación por la Comisión Europea en agosto de 2026."
+    },
+    {
+     "d": "4T26",
+     "t": "Prueba de acceso solo con sesión iniciada en algunos países fuera de EE. UU.: menos alcance a cambio de más usuarios que monetizan."
+    },
+    {
+     "d": "4T26",
+     "t": "Prueba de anuncios en el buscador interno de Reddit (desde el 3-nov, con un grupo reducido de anunciantes): primer inventario publicitario nuevo tras la caída del tráfico de Google."
+    },
+    {
+     "d": "Nov-26 a 2027",
+     "t": "Reddit Reviews: reseñas de ~10.000 productos resumidas con IA a partir de las conversaciones, en EE. UU. en las próximas semanas y fuera de EE. UU. a lo largo de 2027. Por ahora sin anuncios ni comisión."
+    },
+    {
+     "d": "3-feb-27",
+     "t": "Resultados del 4T26: ¿cuánto caen los usuarios diarios? La previsión de la dirección es una caída de dos dígitos si sigue la tendencia."
+    },
+    {
+     "d": "Mar-27",
+     "t": "Cierre del acceso público a su API de datos: más poder para negociar licencias."
+    },
+    {
+     "d": "1S27",
+     "t": "Licencias de datos: Reddit entra en un periodo final de 120 días del acuerdo actual con Google (anunciado el 17-dic-2026; los términos siguen vigentes durante ese plazo). Renovación con Google (~60 M$ al año) y OpenAI sin acuerdo garantizado."
+    }
+   ],
+   "porque": "El acuerdo con Google entra en su periodo final de 120 días",
+   "fuente": {
+    "t": "Reddit · «Data Licensing Update» (sala de prensa, 17-dic-2026)",
+    "u": "https://redditinc.com/news/data-licensing-update",
+    "d": "17-dic-2026"
+   },
+   "verificacion": "data/RDDT.json → noticias (extracto oficial) y blog 17-dic-2026: periodo final de 120 días del acuerdo con Google, términos vigentes durante ese plazo; «1S27» es inferencia razonable del plazo.",
+   "motivo": "Nota de prensa del 17-dic-2026: «Data Licensing Update» (acuerdo de datos con Google)"
+  },
+  {
+   "fecha": "2026-12-18",
+   "campo": "risks",
+   "antes": [
+    {
+     "n": "Menos tráfico desde Google",
+     "cat": "Competencia",
+     "p": 5,
+     "i": 5,
+     "note": "Ya ocurre: las visitas desde Google caen más de 1 M por semana en octubre por AI Overviews y AI Mode; Similarweb estima −13% de visitas globales (la acción cayó un 6% el 12-nov)"
+    },
+    {
+     "n": "Caída de usuarios diarios",
+     "cat": "Operativo",
+     "p": 4,
+     "i": 4,
+     "note": "130,3 M en 3T26 (+12%, se esperaban 134 M); podrían bajar un porcentaje de dos dígitos en el 4T26"
+    },
+    {
+     "n": "Desaceleración del crecimiento",
+     "cat": "Operativo",
+     "p": 4,
+     "i": 3,
+     "note": "+61% (2T26) → +53% (3T26) → +38–42% guiado para el 4T26"
+    },
+    {
+     "n": "Renovación de licencias de IA",
+     "cat": "Comercial",
+     "p": 3,
+     "i": 3,
+     "note": "Informaciones de que podría cortar el acceso de Google a sus datos"
+    },
+    {
+     "n": "Dilución por pago en acciones",
+     "cat": "Financiero",
+     "p": 3,
+     "i": 2,
+     "note": "~340 M$ al año de pago en acciones"
+    },
+    {
+     "n": "Dependencia de moderadores voluntarios",
+     "cat": "Operativo",
+     "p": 2,
+     "i": 3,
+     "note": "Las protestas de 2023 mostraron el riesgo"
+    },
+    {
+     "n": "Regulación de menores y de grandes plataformas",
+     "cat": "Regulatorio",
+     "p": 3,
+     "i": 3,
+     "note": "Designada plataforma de muy gran tamaño (VLOP) en la UE en ago-26, con obligaciones adicionales desde ene-27; leyes de edad mínima (Australia, Reino Unido, Francia y otras en estudio) que obligan a verificar la edad y pueden dejar fuera a usuarios; multa del regulador británico de datos (ICO), recurrida. El 7-dic Reddit amplió sus protecciones para adolescentes."
+    },
+    {
+     "n": "Litigios con empresas de IA",
+     "cat": "Legal",
+     "p": 2,
+     "i": 2,
+     "note": "Ganó una decisión clave contra Anthropic en septiembre"
+    },
+    {
+     "n": "Control del voto",
+     "cat": "Gobierno",
+     "p": 2,
+     "i": 2,
+     "note": "Huffman y Advance deciden las votaciones"
+    },
+    {
+     "n": "Demanda colectiva de accionistas",
+     "cat": "Legal",
+     "p": 2,
+     "i": 2,
+     "note": "Demanda colectiva (jun-25) por declaraciones sobre el efecto de Google y AI Overviews en el negocio: el tribunal la desestimó el 13-ago-26 con opción de corregirla y los demandantes presentaron una segunda versión el 23-oct-26. Hay además demandas derivadas con alegaciones similares (10-Q 3T26)."
+    }
+   ],
+   "despues": [
+    {
+     "n": "Menos tráfico desde Google",
+     "cat": "Competencia",
+     "p": 5,
+     "i": 5,
+     "note": "Ya ocurre: las visitas desde Google caen más de 1 M por semana en octubre por AI Overviews y AI Mode; Similarweb estima −13% de visitas globales (la acción cayó un 6% el 12-nov)"
+    },
+    {
+     "n": "Caída de usuarios diarios",
+     "cat": "Operativo",
+     "p": 4,
+     "i": 4,
+     "note": "130,3 M en 3T26 (+12%, se esperaban 134 M); podrían bajar un porcentaje de dos dígitos en el 4T26"
+    },
+    {
+     "n": "Desaceleración del crecimiento",
+     "cat": "Operativo",
+     "p": 4,
+     "i": 3,
+     "note": "+61% (2T26) → +53% (3T26) → +38–42% guiado para el 4T26"
+    },
+    {
+     "n": "Renovación de licencias de IA",
+     "cat": "Comercial",
+     "p": 3,
+     "i": 3,
+     "note": "Reddit anunció el 17-dic-2026 que entra en un periodo final de 120 días del acuerdo actual con Google, cuyos términos siguen vigentes durante ese plazo; antes hubo informaciones de que podría cortar el acceso de Google a sus datos"
+    },
+    {
+     "n": "Dilución por pago en acciones",
+     "cat": "Financiero",
+     "p": 3,
+     "i": 2,
+     "note": "~340 M$ al año de pago en acciones"
+    },
+    {
+     "n": "Dependencia de moderadores voluntarios",
+     "cat": "Operativo",
+     "p": 2,
+     "i": 3,
+     "note": "Las protestas de 2023 mostraron el riesgo"
+    },
+    {
+     "n": "Regulación de menores y de grandes plataformas",
+     "cat": "Regulatorio",
+     "p": 3,
+     "i": 3,
+     "note": "Designada plataforma de muy gran tamaño (VLOP) en la UE en ago-26, con obligaciones adicionales desde ene-27; leyes de edad mínima (Australia, Reino Unido, Francia y otras en estudio) que obligan a verificar la edad y pueden dejar fuera a usuarios; multa del regulador británico de datos (ICO), recurrida. El 7-dic Reddit amplió sus protecciones para adolescentes."
+    },
+    {
+     "n": "Litigios con empresas de IA",
+     "cat": "Legal",
+     "p": 2,
+     "i": 2,
+     "note": "Ganó una decisión clave contra Anthropic en septiembre"
+    },
+    {
+     "n": "Control del voto",
+     "cat": "Gobierno",
+     "p": 2,
+     "i": 2,
+     "note": "Huffman y Advance deciden las votaciones"
+    },
+    {
+     "n": "Demanda colectiva de accionistas",
+     "cat": "Legal",
+     "p": 2,
+     "i": 2,
+     "note": "Demanda colectiva (jun-25) por declaraciones sobre el efecto de Google y AI Overviews en el negocio: el tribunal la desestimó el 13-ago-26 con opción de corregirla y los demandantes presentaron una segunda versión el 23-oct-26. Hay además demandas derivadas con alegaciones similares (10-Q 3T26)."
+    }
+   ],
+   "porque": "Nota del riesgo de licencias al día con el comunicado oficial; probabilidad e impacto sin cambios",
+   "fuente": {
+    "t": "Reddit · «Data Licensing Update» (sala de prensa, 17-dic-2026)",
+    "u": "https://redditinc.com/news/data-licensing-update",
+    "d": "17-dic-2026"
+   },
+   "verificacion": "Extracto oficial del 17-dic-2026 (120 días, términos vigentes); p/i sin cambios.",
+   "motivo": "Nota de prensa del 17-dic-2026: «Data Licensing Update» (acuerdo de datos con Google)"
+  },
+  {
+   "fecha": "2026-12-18",
+   "campo": "verdict.watch",
+   "antes": [
+    "Usuarios diarios del 4T26 y de los que inician sesión (feb-27)",
+    "Resultado de la prueba de acceso solo con sesión fuera de EE. UU.",
+    "Renovación de las licencias de datos",
+    "Crecimiento del ARPU por encima del 30%",
+    "Anuncios en el buscador y Reddit Reviews: si la prueba se amplía y empieza a generar ingresos",
+    "Cumplimiento como VLOP en la UE (ene-27) y leyes de edad mínima para redes sociales"
+   ],
+   "despues": [
+    "Usuarios diarios del 4T26 y de los que inician sesión (feb-27)",
+    "Resultado de la prueba de acceso solo con sesión fuera de EE. UU.",
+    "Renovación de las licencias de datos (Google: periodo final de 120 días del acuerdo actual, anunciado el 17-dic-2026)",
+    "Crecimiento del ARPU por encima del 30%",
+    "Anuncios en el buscador y Reddit Reviews: si la prueba se amplía y empieza a generar ingresos",
+    "Cumplimiento como VLOP en la UE (ene-27) y leyes de edad mínima para redes sociales"
+   ],
+   "porque": "Se concreta el punto de las licencias con el plazo de 120 días",
+   "fuente": {
+    "t": "Reddit · «Data Licensing Update» (sala de prensa, 17-dic-2026)",
+    "u": "https://redditinc.com/news/data-licensing-update",
+    "d": "17-dic-2026"
+   },
+   "verificacion": "Extracto oficial del 17-dic-2026.",
+   "motivo": "Nota de prensa del 17-dic-2026: «Data Licensing Update» (acuerdo de datos con Google)"
+  },
+  {
+   "fecha": "2026-12-18",
+   "campo": "meta.asOf",
+   "antes": "17-dic-2026",
+   "despues": "18-dic-2026",
+   "porque": "Lista de comprobación oficial recorrida con una nota de prensa nueva",
+   "fuente": {
+    "t": "Reddit · «Data Licensing Update» (sala de prensa, 17-dic-2026)",
+    "u": "https://redditinc.com/news/data-licensing-update",
+    "d": "17-dic-2026"
+   },
+   "verificacion": "Fecha del repaso de hoy.",
+   "motivo": "Nota de prensa del 17-dic-2026: «Data Licensing Update» (acuerdo de datos con Google)"
   }
  ]
 }
