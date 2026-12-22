@@ -6471,14 +6471,46 @@
   "fuente": "SEC EDGAR · formularios 4",
   "resumen": {
    "compras_mercado": 0,
-   "ventas_mercado": 77410661.89,
+   "ventas_mercado": 79141461.89,
    "n_compras": 0,
-   "n_ventas": 121,
-   "ventas_con_plan": 75128592.13,
+   "n_ventas": 122,
+   "ventas_con_plan": 76859392.13,
    "compradores": [],
-   "desde": "2026-06-19"
+   "desde": "2026-06-22"
   },
   "operaciones": [
+   {
+    "fecha": "2026-12-17",
+    "codigo": "M",
+    "tipo": "Ejercicio de opciones",
+    "acciones": 17308.0,
+    "precio": 25.29,
+    "importe": 437719.32,
+    "sentido": "compra",
+    "tras_operacion": 316359.0,
+    "clase": "Class A Common Stock",
+    "persona": "Huffman Steve Ladd",
+    "cargo": "Consejero, CEO & President, Accionista >10%",
+    "plan_10b5_1": true,
+    "fecha_presentacion": "2026-12-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1713445/000182701126000047/0001827011-26-000047-index.htm"
+   },
+   {
+    "fecha": "2026-12-17",
+    "codigo": "S",
+    "tipo": "Venta en mercado",
+    "acciones": 17308.0,
+    "precio": 100.0,
+    "importe": 1730800.0,
+    "sentido": "venta",
+    "tras_operacion": 299051.0,
+    "clase": "Class A Common Stock",
+    "persona": "Huffman Steve Ladd",
+    "cargo": "Consejero, CEO & President, Accionista >10%",
+    "plan_10b5_1": true,
+    "fecha_presentacion": "2026-12-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1713445/000182701126000047/0001827011-26-000047-index.htm"
+   },
    {
     "fecha": "2026-12-16",
     "codigo": "M",
@@ -9106,6 +9138,42 @@
   ],
   "operaciones_por_filing": [
    {
+    "accn": "0001827011-26-000047",
+    "fecha_presentacion": "2026-12-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1713445/000182701126000047/0001827011-26-000047-index.htm",
+    "personas": [
+     {
+      "nombre": "Huffman Steve Ladd",
+      "cargo": "Consejero, CEO & President, Accionista >10%"
+     }
+    ],
+    "plan_10b5_1": true,
+    "operaciones": [
+     {
+      "fecha": "2026-12-17",
+      "codigo": "M",
+      "tipo": "Ejercicio de opciones",
+      "acciones": 17308.0,
+      "precio": 25.29,
+      "importe": 437719.32,
+      "sentido": "compra",
+      "tras_operacion": 316359.0,
+      "clase": "Class A Common Stock"
+     },
+     {
+      "fecha": "2026-12-17",
+      "codigo": "S",
+      "tipo": "Venta en mercado",
+      "acciones": 17308.0,
+      "precio": 100.0,
+      "importe": 1730800.0,
+      "sentido": "venta",
+      "tras_operacion": 299051.0,
+      "clase": "Class A Common Stock"
+     }
+    ]
+   },
+   {
     "accn": "0001663651-26-000028",
     "fecha_presentacion": "2026-12-18",
     "url": "https://www.sec.gov/Archives/edgar/data/1713445/000166365126000028/0001663651-26-000028-index.htm",
@@ -11526,7 +11594,7 @@
     ]
    }
   ],
-  "n_formularios": 44
+  "n_formularios": 45
  },
  "riesgos_10k": {
   "version": 4,
@@ -11567,11 +11635,11 @@
  "precio": {
   "minimo_52s": 84.595,
   "maximo_52s": 263.4999,
-  "beta": 2.1327434,
-  "valor": 107.84,
-  "cierre_anterior": 100.53,
+  "beta": 2.1275063,
+  "valor": 113.44,
+  "cierre_anterior": 107.84,
   "moneda": "USD",
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-21",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
@@ -11629,7 +11697,7 @@
    "trimestre": 4,
    "anio": 2026,
    "bpa_estimado": 1.8691,
-   "ingresos_estimados": 1045712200
+   "ingresos_estimados": 1044734122
   },
   "sorpresas": [
    {
@@ -11679,8 +11747,97 @@
  ],
  "noticias": [
   {
-   "titular": "Reddit, Robinhood Stock, and More Tax-Loss Selling Victims to Buy Now",
+   "titular": "Reddit Trades at a Premium Valuation: Buy, Sell or Hold the Stock?",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/reddit-trades-premium-valuation-buy-163900581.html",
+   "fecha": "2026-12-21",
+   "resumen": "RDDT stock still trades at a premium after a 53.7% year-to-date slide, as ad revenue surges and weaker Google referrals weigh on traffic.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=388938d375652fdc70b8be90ad371916f14187bc8e4bba7512db33bc37474513"
+  },
+  {
+   "titular": "Is Reddit Stock Paying You Enough For The Swings?",
+   "medio": "Yahoo Finance",
+   "url": "https://www.trefis.com/stock/rddt/articles/637067/is-reddit-stock-paying-you-enough-for-the-swings/2026-12-21",
+   "fecha": "2026-12-21",
+   "resumen": "If you own Reddit shares or are about to buy some, they probably sit beside money that already follows the stock market. Reddit makes most of its money selling ads on its online communities, and a stock that moves with the market, only harder, adds to the risk you already carry. ",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=7d42815edfce82b89bc3c29a7114f5804956f2b4404fcd3ad487d3aca7280a21"
+  },
+  {
+   "titular": "Robinhood, Reddit, And DoorDash Are 'Tax Loss Titans' — Here's Why January Could Be Their Revenge",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/asset-sales/26/12/64327141/robinhood-reddit-and-doordash-are-tax-loss-titans-heres-why-january-could-be-their-revenge",
+   "fecha": "2026-12-20",
+   "resumen": "Robinhood, Reddit and DoorDash could rebound in January as tax-loss selling fades, but Reddit may have the strongest setup.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=6e2f5f2e7234f217a37777c86659b975f2b27ead99413751a96fb350bf038a13"
+  },
+  {
+   "titular": "Mark Kelly Says Phone-Free Schools Could Improve Attendance, Classroom Focus and Teacher Retention",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/news/politics/26/12/64326680/mark-kelly-phone-free-schools-improve-student-learning-phone-restrictions",
+   "fecha": "2026-12-20",
+   "resumen": "Kelly says phone-free schools can boost attendance, focus and teacher retention while reducing behavior problems and helping students learn.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=0ff98b8ad142546742479ee01ee99b038a42646af3acc00cbbeb6883da028ffe"
+  },
+  {
+   "titular": "Two of Their Rentals Are Worth 5 Times What They Paid. So Why Can't These Landlords Bring Themselves to Sell?",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/real-estate/articles/two-rentals-worth-5-times-133005274.html",
+   "fecha": "2026-12-20",
+   "resumen": "Quick Read Real estate investors who accumulated 20 rental units over two decades are struggling to shift from building wealth to preparing for retirement. Two of their properties are worth about five times their original purchase price, and it would...",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=4a5dc171b698877b63e9c4beac4fc33c927ce3203f4f9916c037e05583372f3c"
+  },
+  {
+   "titular": "Reddit Soars 14% in a Week as Its Update “Puts to Rest” Google Deal Speculation, per B. Riley",
+   "medio": "Yahoo Finance",
+   "url": "https://www.tikr.com/blog/reddit-soars-14-in-a-week-as-its-update-puts-to-rest-google-deal-speculation-per-b-riley?ref=yahoofinance&tlnk=yf-261220-r6x47mjf&.tsrc=rss",
+   "fecha": "2026-12-20",
+   "resumen": "Key TakeawaysReddit stock rose 14% in the past week after Citi and B. Riley backed its update that Google data-deal talks are ongoing.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=14db7c57fba7032fc3978fcc7b40049b97ffd7adcaab5802b573f57e580f6d82"
+  },
+  {
+   "titular": "S&P 500 Top Movers in Today's US Session: Gainers and Losers",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/APP/Chartmill-60043-SP-500-Top-Movers-in-Todays-US-Session-Gainers-and-Losers",
+   "fecha": "2026-12-18",
+   "resumen": "The biggest S&P 500 gainers and losers in today's US session, with AppLovin, Reddit and Carnival leading the upside and SanDisk, Micron and Nike leading the downside.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=11bc45e4fd5a918ffacecd9ecb83d3021a726d086e278f936a6e45f76e2dfbe5"
+  },
+  {
+   "titular": "Why Is Reddit Stock Rallying Despite Uncertainty over Google Deal?",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64299287/why-is-reddit-stock-rallying-despite-uncertainty-over-google-deal",
+   "fecha": "2026-12-18",
+   "resumen": "Reddit stock surges over 5% as its $60M Google AI data deal enters its final 120 days. See analyst price targets, traffic fears and key technical levels.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=ee1e661f5e7d766b6486ce47c2e1c0969f865741608287acd956150d3eaa83b6"
+  },
+  {
+   "titular": "Reddit and 5 More Tax-Loss Selling Victims to Buy Now",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWtDYm1BXzRVV0xOeDFDZmpNQUl1ZXZlNllNVWg0bWxiYS1CYmg0QnZfMVc5N1ZQeDJ0OGxFcHpyeVhCRnpQWmFrNENWMEdtQWZzNFYtUHdaSDhreWVSWnIyeDBSc3ZXaHpOcHl2YXNXTzNRVjZPVmlvT3dvbVNrb0xoX3pSbjY1ZG5OMEJjVkd1MV9FZUpQSzBn?oc=5",
+   "fecha": "2026-12-18",
+   "resumen": "",
+   "medio": "Barron's",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "Reddit’s Expiring Google Deal Could Pave the Way for a Bigger AI Business",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLS04cEZQX1Q2bnpVX183dEo1a1gtRjRsR0czOGVFcjlXQXdFRnZfRXppa1Y0VW0zNDFBM3F0bjJlaHJlMlhDdnRDd0VUcWJ3Z1Ztb201MTBtV2poYzIxNlcwUDA4dVFhMDlYY3VyNzBnSTlqQ04zdDB3Z3NNTEo4TXI2aw?oc=5",
    "fecha": "2026-12-18",
    "resumen": "",
    "medio": "Barron's",
@@ -11715,46 +11872,6 @@
    "tipo": "prensa",
    "via": "Finnhub",
    "url_finnhub": "https://finnhub.io/api/news?id=cc1b70e43d308403f1c881176350ac62f409b9380a8cb77a31bf43f78cd57230"
-  },
-  {
-   "titular": "Reddit Says Google Data Deal Has Entered Final Stretch",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/media-advertising/articles/reddit-says-google-data-deal-150226572.html",
-   "fecha": "2026-12-18",
-   "resumen": "Reddit Says Google Partnership Talks Are Ongoing While Offering No Details On Renewal",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=3dc01434c77b032b6220c095f515b4b49a31fd6f4a7bfca3ebfb2da26ee44c60"
-  },
-  {
-   "titular": "Reddit’s Expiring Google Deal Could Pave the Way for a Bigger AI Business",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/m/9c247097-bc73-3386-a0f9-51b61a1fca78/reddit%E2%80%99s-expiring-google-deal.html",
-   "fecha": "2026-12-18",
-   "resumen": "Reddit’s expiring $60 million licensing agreement could set a precedent for how it monetizes its content.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=3d908bb324981378b1f136efd2bad0ad4741c4fba9c206aa7e0b7aa8cf933176"
-  },
-  {
-   "titular": "85% Upside for Reddit? Citi Thinks So, and Here’s How",
-   "medio": "Yahoo Finance",
-   "url": "https://www.tikr.com/blog/85-upside-for-reddit-citi-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261218-gvh8p8rq&.tsrc=rss",
-   "fecha": "2026-12-18",
-   "resumen": "Key TakeawaysCiti kept its Buy rating and $186 price target on Reddit on Dec. 18, 85% above the stock’s last close.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=9316f3ee5f7cb237d703f66e0e98edb99bed81a0476eb72efc0fa74fbb215b2d"
-  },
-  {
-   "titular": "Reddit’s Google Deal Extension Opens Door To New AI Revenue Opportunities, Says Citi — Sees 85% Upside For RDDT Stock",
-   "medio": "Yahoo Finance",
-   "url": "https://stocktwits.com/news-articles/markets/equity/reddit-s-google-deal-extension-opens-door-to-new-ai-revenue-opportunities-says-citi-sees-85-upside-for-rddt-stock/cNddZXhRa5G",
-   "fecha": "2026-12-18",
-   "resumen": "Citi expects Reddit to sign a longer-term agreement with Google in the first half of 2027, estimating that the existing partnership brings in about $60 million in annual revenue.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=6fc8b9aac35e413372548ec98b35100d2225f6fb57f915930551a17f4f59bb20"
   },
   {
    "titular": "Data Licensing Update",
@@ -11816,26 +11933,6 @@
    "url_finnhub": "https://finnhub.io/api/news?id=e87d36293df97dc8291b2b23c506d3119940ce4a5eb4c3c3b3933fd1b6bb4b55"
   },
   {
-   "titular": "5 Stocks In The Spotlight From Wall Street's Most Accurate Analysts Last Week",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64109000/5-stocks-in-the-spotlight-from-wall-streets-most-accurate-analysts-last-week-12",
-   "fecha": "2026-12-14",
-   "resumen": "U.S. stocks ended mixed as tech rallied, but major indexes fell weekly. Top analysts favored CRWD and IBM, while cutting targets for RDDT and RH.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=1f834125746ec547ea1db1bea0ae6548f4635b68b26dcb77d203798455452bd9"
-  },
-  {
-   "titular": "JP Morgan Maintains Neutral on Reddit, Lowers Price Target to $110",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/12/64094104/jp-morgan-maintains-neutral-reddit-lowers-price-target-110",
-   "fecha": "2026-12-11",
-   "resumen": "JP Morgan  analyst Doug Anmuth   maintains Reddit (NYSE:RDDT) with a Neutral and lowers the price target from $150 to $110.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=789413b6e5e427d327e9560798010c4c5c5d619a5c4cee69c7d9a00b9f2fb432"
-  },
-  {
    "titular": "Reddit: This Is The Buying Opportunity I've Been Waiting For, 'Buy' The AI Fears (Upgrade)",
    "medio": "Seeking Alpha",
    "url": "https://seekingalpha.com/article/4977161-reddit-this-is-the-buying-opportunity-ive-been-waiting-for-buy-the-ai-fears-upgrade",
@@ -11844,16 +11941,6 @@
    "tipo": "prensa",
    "via": "Finnhub",
    "url_finnhub": "https://finnhub.io/api/news?id=2717c07a5deab69a2165c0e4d623fb1cf761ab813fba2da6dbba40c4027d7e68"
-  },
-  {
-   "titular": "Stifel Initiates Coverage On Reddit with Hold Rating, Announces Price Target of $100",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/12/63954323/stifel-initiates-coverage-reddit-hold-rating-announces-price-target-100",
-   "fecha": "2026-12-08",
-   "resumen": "Stifel  analyst Cory Carpenter   initiates coverage on Reddit (NYSE:RDDT) with a Hold rating and announces Price Target of $100.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=8dc827835555e1256595f7dff736260e04360ed735eec976146101130d6ffc6a"
   },
   {
    "titular": "Expanding Safeguards for Teens on Reddit",
@@ -11946,26 +12033,6 @@
    "medio": "Bloomberg",
    "tipo": "prensa",
    "via": "Google News"
-  },
-  {
-   "titular": "The S&P 500's 2025 Thanksgiving Leftovers One Year Later",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4972498-sp-500-2025-thanksgiving-leftovers-one-year-later",
-   "fecha": "2026-11-27",
-   "resumen": "The market cap-weighted version of our Thanksgiving Leftover stock index performed more poorly than the equal-weighted version.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=7581fc9f80237733f03bf24d0d278bd3cc9b750ce58d9a521c23359ec71f61a9"
-  },
-  {
-   "titular": "Reddit (NYSE:RDDT): Affordable Growth at a Reasonable Valuation",
-   "medio": "ChartMill",
-   "url": "https://www.chartmill.com/news/RDDT/Chartmill-59154-Reddit-NYSERDDT-Affordable-Growth-at-a-Reasonable-Valuation",
-   "fecha": "2026-11-25",
-   "resumen": "Reddit fits the Affordable Growth screen with strong revenue and EPS growth, reasonable valuation, and an exceptionally clean balance sheet.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=d87b7d8d560917287d6176fef9dde3872fd9f0ad389644daf5b7c37668464884"
   }
  ],
  "noticias_sentimiento": null,
@@ -11974,13 +12041,13 @@
    "fuente": "StockTwits (API pública)",
    "url": "https://stocktwits.com/symbol/RDDT",
    "mensajes": 30,
-   "alcistas": 9,
-   "bajistas": 5,
-   "pct_alcista": 64,
-   "seguidores": 37853,
-   "desde": "2026-12-18",
-   "hasta": "2026-12-18",
-   "fecha": "2026-12-19"
+   "alcistas": 12,
+   "bajistas": 4,
+   "pct_alcista": 75,
+   "seguidores": 37863,
+   "desde": "2026-12-21",
+   "hasta": "2026-12-22",
+   "fecha": "2026-12-22"
   }
  },
  "noticias_fuentes": {
@@ -11997,7 +12064,7 @@
    },
    "Google News": {
     "ok": true,
-    "titulares": 66
+    "titulares": 71
    },
    "Seeking Alpha": {
     "ok": true,
@@ -12005,7 +12072,7 @@
    },
    "Yahoo Finance": {
     "ok": true,
-    "titulares": 18
+    "titulares": 15
    },
    "Marketaux": {
     "ok": true,
@@ -14782,18 +14849,22 @@
    [
     "2026-12-18",
     107.84
+   ],
+   [
+    "2026-12-21",
+    113.44
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-21",
   "ajuste": "splits"
  },
- "generado": "2026-12-19T02:10:32+00:00",
+ "generado": "2026-12-22T03:57:48+00:00",
  "peers": {
   "fuente_lista": "manual",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-22",
   "propia": {
    "ingresos": 3088880000,
    "crecimiento": 62.18,
@@ -14811,13 +14882,13 @@
    "informe": "10-Q",
    "informe_fecha": "2026-10-30",
    "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/0001713445-26-000116-index.htm",
-   "precio": 107.84,
-   "capitalizacion": 21768608820.8,
-   "ev": 18735176820.8,
-   "per": 21.95,
-   "precio_ventas": 7.05,
-   "ev_ebitda": 20.26,
-   "rentabilidad_fcf": 5.5,
+   "precio": 113.44,
+   "capitalizacion": 22899026192.8,
+   "ev": 19865594192.8,
+   "per": 23.09,
+   "precio_ventas": 7.41,
+   "ev_ebitda": 21.48,
+   "rentabilidad_fcf": 5.23,
    "deuda_neta_ebitda": -3.28,
    "ticker": "RDDT",
    "nombre": "Reddit",
@@ -14828,7 +14899,7 @@
     "ticker": "META",
     "nombre": "Meta Platforms",
     "cik": "0001326801",
-    "calculado": "2026-12-15",
+    "calculado": "2026-12-22",
     "soportada": true,
     "version": 3,
     "logo": "logos/META.png",
@@ -14851,25 +14922,25 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-22",
     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
-    "precio": 712.46,
-    "capitalizacion": 1833159580000.0,
-    "ev": 1834379580000.0,
-    "per": 24.36,
-    "precio_ventas": 7.59,
-    "ev_ebitda": 17.59,
-    "rentabilidad_fcf": 1.56,
+    "precio": 722.49,
+    "capitalizacion": 1858966770000.0,
+    "ev": 1860186770000.0,
+    "per": 24.7,
+    "precio_ventas": 7.69,
+    "ev_ebitda": 17.83,
+    "rentabilidad_fcf": 1.54,
     "deuda_neta_ebitda": 0.01
    },
    {
     "ticker": "PINS",
     "nombre": "Pinterest",
     "cik": "0001506293",
-    "calculado": "2026-12-15",
+    "calculado": "2026-12-22",
     "soportada": true,
     "version": 3,
     "logo": "logos/PINS.png",
     "industria": "Media",
-    "web": "https://investor.pinterestinc.com/",
+    "web": "https://investor.pinterestinc.com",
     "pais": "US",
     "ingresos": 4680444000,
     "crecimiento": 15.38,
@@ -14887,20 +14958,20 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-29",
     "url": "https://www.sec.gov/Archives/edgar/data/1506293/000150629326000153/0001506293-26-000153-index.htm",
-    "precio": 19.77,
-    "capitalizacion": 11519030040.0,
-    "ev": 10049009040.0,
-    "per": 64.59,
-    "precio_ventas": 2.46,
-    "ev_ebitda": 43.58,
-    "rentabilidad_fcf": 10.96,
+    "precio": 20.46,
+    "capitalizacion": 11921059920.0,
+    "ev": 10451038920.0,
+    "per": 66.85,
+    "precio_ventas": 2.55,
+    "ev_ebitda": 45.32,
+    "rentabilidad_fcf": 10.59,
     "deuda_neta_ebitda": -6.37
    },
    {
     "ticker": "SNAP",
     "nombre": "Snap",
     "cik": "0001564408",
-    "calculado": "2026-12-15",
+    "calculado": "2026-12-22",
     "soportada": true,
     "version": 3,
     "logo": "logos/SNAP.png",
@@ -14923,25 +14994,25 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-05",
     "url": "https://www.sec.gov/Archives/edgar/data/1564408/000156440826000067/0001564408-26-000067-index.htm",
-    "precio": 5.56,
-    "capitalizacion": 9786923280.0,
-    "ev": 10502694280.0,
+    "precio": 5.81,
+    "capitalizacion": 10226982780.0,
+    "ev": 10942753780.0,
     "per": null,
-    "precio_ventas": 1.49,
-    "ev_ebitda": 172.43,
-    "rentabilidad_fcf": 7.93,
+    "precio_ventas": 1.56,
+    "ev_ebitda": 179.65,
+    "rentabilidad_fcf": 7.59,
     "deuda_neta_ebitda": 11.75
    },
    {
     "ticker": "GOOGL",
     "nombre": "Alphabet",
     "cik": "0001652044",
-    "calculado": "2026-12-15",
+    "calculado": "2026-12-22",
     "soportada": true,
     "version": 3,
     "logo": "logos/GOOGL.png",
     "industria": "Media",
-    "web": "https://abc.xyz/",
+    "web": "https://abc.xyz/investor",
     "pais": "US",
     "ingresos": 471097000000,
     "crecimiento": 22.21,
@@ -14959,20 +15030,20 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-29",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
-    "precio": 282.49,
-    "capitalizacion": 3472932060000.0,
-    "ev": 3333952060000.0,
-    "per": 14.73,
-    "precio_ventas": 7.37,
-    "ev_ebitda": 18.02,
-    "rentabilidad_fcf": 0.57,
+    "precio": 290.16,
+    "capitalizacion": 3567227040000.0005,
+    "ev": 3428247040000.0005,
+    "per": 15.13,
+    "precio_ventas": 7.57,
+    "ev_ebitda": 18.53,
+    "rentabilidad_fcf": 0.55,
     "deuda_neta_ebitda": -0.75
    },
    {
     "ticker": "TTD",
     "nombre": "Trade Desk",
     "cik": "0001671933",
-    "calculado": "2026-12-15",
+    "calculado": "2026-12-22",
     "soportada": true,
     "version": 3,
     "logo": "logos/TTD.png",
@@ -14995,13 +15066,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-09",
     "url": "https://www.sec.gov/Archives/edgar/data/1671933/000167193326000116/0001671933-26-000116-index.htm",
-    "precio": 15.5,
-    "capitalizacion": 7288053500.0,
-    "ev": 5638385500.0,
-    "per": 22.13,
-    "precio_ventas": 2.44,
-    "ev_ebitda": 8.75,
-    "rentabilidad_fcf": 11.83,
+    "precio": 15.29,
+    "capitalizacion": 7189312130.0,
+    "ev": 5539644130.0,
+    "per": 21.83,
+    "precio_ventas": 2.41,
+    "ev_ebitda": 8.6,
+    "rentabilidad_fcf": 11.99,
     "deuda_neta_ebitda": -2.56
    }
   ]
