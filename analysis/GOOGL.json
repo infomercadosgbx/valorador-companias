@@ -7,8 +7,8 @@
   "hq": "Mountain View, California",
   "founded": "1998",
   "employees": "204.757",
-  "asOf": "15-dic-2026",
-  "repasoFondo": "15-dic-2026"
+  "asOf": "22-dic-2026",
+  "repasoFondo": "22-dic-2026"
  },
  "overview": {
   "thesis": "Gran negocio en plena fase de inversión: Cloud se duplica (+103%), pero el capex se come el flujo de caja (51.355 M$ de capex frente a 42.290 M$ de caja operativa en el 3T26) y la Búsqueda crece menos (+12%). La clave es que la IA rentabilice esa inversión sin canibalizar los anuncios.",
@@ -347,7 +347,7 @@
     "h": "2027+",
     "st": "temprano",
     "k": "Búsqueda +12% en 3T26 (63.300 M$)",
-    "d": "Las consultas de búsqueda crecen al mayor ritmo en cinco años y las de AI Mode son unas tres veces más largas que una búsqueda clásica. En nov-26 AI Mode puede usar Drive y Wallet del usuario para personalizar respuestas, y llegan nuevos modelos Gemini 4 (Argon en Google Cloud; Hydrogen y Neon, pensados para rapidez y tareas completas de principio a fin). En empresas, desde el 9-dic-26 el Gemini agent (un agente de trabajo dentro de Workspace, con «minis» o agentes compañeros en pruebas y modelos de Anthropic y, en pruebas, de OpenAI a elección del administrador) se abre a organizaciones de todo el mundo; según Pichai, Google ha vendido más de 100 M de puestos de sus servicios de IA para el trabajo y casi el 90% del Fortune 100 usa Gemini. El reto es cobrar lo mismo o más por cada consulta con respuestas de IA.",
+    "d": "Las consultas de búsqueda crecen al mayor ritmo en cinco años y las de AI Mode son unas tres veces más largas que una búsqueda clásica. En nov-26 AI Mode puede usar Drive y Wallet del usuario para personalizar respuestas, y llegan nuevos modelos Gemini 4 (Argon en Google Cloud; Hydrogen y Neon, pensados para rapidez y tareas completas de principio a fin). En empresas, desde el 9-dic-26 el Gemini agent (un agente de trabajo dentro de Workspace, con «minis» o agentes compañeros en pruebas y modelos de Anthropic y, en pruebas, de OpenAI a elección del administrador) se abre a organizaciones de todo el mundo; según Pichai, Google ha vendido más de 100 M de puestos de sus servicios de IA para el trabajo y casi el 90% del Fortune 100 usa Gemini. El 18-dic-26 llegó Gemini Helium, un modelo rápido para grandes volúmenes (1,50 $ por millón de tokens de entrada y 7,50 $ de salida), disponible en la API, en Gemini Enterprise, en la app de Gemini y en AI Mode para suscriptores de Google AI Pro y Ultra. El reto es cobrar lo mismo o más por cada consulta con respuestas de IA.",
     "ev": "Ingresos de búsqueda y número de clics pagados; anuncios dentro de AI Mode; adopción de pago del Gemini agent en Workspace y Cloud.",
     "r": "Canibalización de la búsqueda clásica por chatbots.",
     "peso": "Gemini: 1.000 M de usuarios",
@@ -694,6 +694,11 @@
    }
   ],
   "news": [
+   {
+    "t": "Google lanza Gemini Helium: modelo rápido y barato para grandes volúmenes (1,50 $/7,50 $ por millón de tokens), en la API, Gemini Enterprise, la app y AI Mode",
+    "src": "Blog de Google · 18-dic-2026",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   },
    {
     "t": "Google abre el Gemini agent a empresas de todo el mundo: más de 100 M de puestos de IA vendidos y casi el 90% del Fortune 100 usa Gemini",
     "src": "Blog de Google (Sundar Pichai) · 9-dic-2026",
@@ -2665,6 +2670,287 @@
    "verificacion": "Fecha del repaso de hoy",
    "motivo": "Repaso semanal a fondo (nube, semis e IA)",
    "visto": "2026-12-15"
+  },
+  {
+   "fecha": "2026-12-22",
+   "campo": "growth.drivers",
+   "antes": [
+    {
+     "n": "Google Cloud e IA",
+     "impact": 5,
+     "h": "2026–2028",
+     "st": "en marcha",
+     "k": "+103% en 3T26 · margen 36,2%",
+     "peso": "cartera de 560.800 M$ (sep-26)",
+     "d": "La nube es hoy el motor más rápido de Alphabet: 30.700 M$ en el 3T26 y 11.100 M$ de beneficio operativo. Laboratorios de IA (Anthropic, Meta, Apple) y empresas alquilan su cómputo y sus modelos Gemini; algo más del 55% de la cartera se reconoce en 24 meses.",
+     "ev": "Crecimiento y margen de Cloud cada trimestre; evolución de la cartera.",
+     "r": "Capex de ~200.000 M$ en 2026: si la demanda de IA se frena, la amortización hundiría el margen.",
+     "u": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "n": "Venta de TPU a terceros",
+     "impact": 4,
+     "h": "2026–2027",
+     "st": "temprano",
+     "k": "Anthropic: ≥111.100 M$ comprometidos",
+     "peso": "incluido en la cartera de Cloud",
+     "d": "Google vende y alquila sus chips propios (TPU) fuera de casa, compitiendo con Nvidia. Tiene pocos contratos de suministro de sistemas TPU para centros del cliente: empezó a reconocer ingresos en el 2T26 y la mayor parte llegará en 2027. En nov-26 amplió la familia con TPU 8tx y TPU 8i Max (cuatro sistemas TPU nuevos en un año). Algunos contratos le obligan a recomprar el hardware (máximo de 6.600 M$ a sep-26). Meta negocia alquilarlos y comprarlos desde 2027.",
+     "ev": "Nuevos clientes de TPU y comentarios sobre su peso en Cloud.",
+     "r": "Dependencia de pocos clientes muy grandes: Anthropic pierde dinero (más de 8.000 M$ de pérdida operativa en 2025) y depende de seguir financiándose.",
+     "u": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+    },
+    {
+     "n": "Monetización de AI Mode y Gemini",
+     "impact": 3,
+     "h": "2027+",
+     "st": "temprano",
+     "k": "Búsqueda +12% en 3T26 (63.300 M$)",
+     "d": "Las consultas de búsqueda crecen al mayor ritmo en cinco años y las de AI Mode son unas tres veces más largas que una búsqueda clásica. En nov-26 AI Mode puede usar Drive y Wallet del usuario para personalizar respuestas, y llegan nuevos modelos Gemini 4 (Argon en Google Cloud; Hydrogen y Neon, pensados para rapidez y tareas completas de principio a fin). En empresas, desde el 9-dic-26 el Gemini agent (un agente de trabajo dentro de Workspace, con «minis» o agentes compañeros en pruebas y modelos de Anthropic y, en pruebas, de OpenAI a elección del administrador) se abre a organizaciones de todo el mundo; según Pichai, Google ha vendido más de 100 M de puestos de sus servicios de IA para el trabajo y casi el 90% del Fortune 100 usa Gemini. El reto es cobrar lo mismo o más por cada consulta con respuestas de IA.",
+     "ev": "Ingresos de búsqueda y número de clics pagados; anuncios dentro de AI Mode; adopción de pago del Gemini agent en Workspace y Cloud.",
+     "r": "Canibalización de la búsqueda clásica por chatbots.",
+     "peso": "Gemini: 1.000 M de usuarios",
+     "u": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "n": "YouTube y suscripciones",
+     "impact": 2,
+     "h": "Continuo",
+     "st": "maduro",
+     "k": "Anuncios de YouTube +9% (11.200 M$)",
+     "peso": "suscripciones y dispositivos +11% (14.300 M$)",
+     "d": "YouTube crece con la televisión conectada, que ya es más de un tercio de sus ingresos publicitarios, y con Shorts; las suscripciones (YouTube Premium, Google One) dan ingresos recurrentes.",
+     "ev": "Crecimiento de anuncios de YouTube y de suscripciones.",
+     "r": "Competencia de TikTok y del streaming."
+    },
+    {
+     "n": "Waymo y Other Bets",
+     "impact": 2,
+     "h": "2028+",
+     "st": "temprano",
+     "k": "300 M de millas autónomas",
+     "peso": "opcionalidad",
+     "d": "Coches autónomos (Waymo) y otros proyectos: pierden dinero, pero Waymo ya ha recorrido más de 300 millones de millas sin conductor y acaba de llegar a San Antonio, San Diego y Tampa.",
+     "ev": "Ciudades y viajes de pago de Waymo; pérdidas de Other Bets.",
+     "r": "Accidentes, regulación y años de pérdidas."
+    }
+   ],
+   "despues": [
+    {
+     "n": "Google Cloud e IA",
+     "impact": 5,
+     "h": "2026–2028",
+     "st": "en marcha",
+     "k": "+103% en 3T26 · margen 36,2%",
+     "peso": "cartera de 560.800 M$ (sep-26)",
+     "d": "La nube es hoy el motor más rápido de Alphabet: 30.700 M$ en el 3T26 y 11.100 M$ de beneficio operativo. Laboratorios de IA (Anthropic, Meta, Apple) y empresas alquilan su cómputo y sus modelos Gemini; algo más del 55% de la cartera se reconoce en 24 meses.",
+     "ev": "Crecimiento y margen de Cloud cada trimestre; evolución de la cartera.",
+     "r": "Capex de ~200.000 M$ en 2026: si la demanda de IA se frena, la amortización hundiría el margen.",
+     "u": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "n": "Venta de TPU a terceros",
+     "impact": 4,
+     "h": "2026–2027",
+     "st": "temprano",
+     "k": "Anthropic: ≥111.100 M$ comprometidos",
+     "peso": "incluido en la cartera de Cloud",
+     "d": "Google vende y alquila sus chips propios (TPU) fuera de casa, compitiendo con Nvidia. Tiene pocos contratos de suministro de sistemas TPU para centros del cliente: empezó a reconocer ingresos en el 2T26 y la mayor parte llegará en 2027. En nov-26 amplió la familia con TPU 8tx y TPU 8i Max (cuatro sistemas TPU nuevos en un año). Algunos contratos le obligan a recomprar el hardware (máximo de 6.600 M$ a sep-26). Meta negocia alquilarlos y comprarlos desde 2027.",
+     "ev": "Nuevos clientes de TPU y comentarios sobre su peso en Cloud.",
+     "r": "Dependencia de pocos clientes muy grandes: Anthropic pierde dinero (más de 8.000 M$ de pérdida operativa en 2025) y depende de seguir financiándose.",
+     "u": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+    },
+    {
+     "n": "Monetización de AI Mode y Gemini",
+     "impact": 3,
+     "h": "2027+",
+     "st": "temprano",
+     "k": "Búsqueda +12% en 3T26 (63.300 M$)",
+     "d": "Las consultas de búsqueda crecen al mayor ritmo en cinco años y las de AI Mode son unas tres veces más largas que una búsqueda clásica. En nov-26 AI Mode puede usar Drive y Wallet del usuario para personalizar respuestas, y llegan nuevos modelos Gemini 4 (Argon en Google Cloud; Hydrogen y Neon, pensados para rapidez y tareas completas de principio a fin). En empresas, desde el 9-dic-26 el Gemini agent (un agente de trabajo dentro de Workspace, con «minis» o agentes compañeros en pruebas y modelos de Anthropic y, en pruebas, de OpenAI a elección del administrador) se abre a organizaciones de todo el mundo; según Pichai, Google ha vendido más de 100 M de puestos de sus servicios de IA para el trabajo y casi el 90% del Fortune 100 usa Gemini. El 18-dic-26 llegó Gemini Helium, un modelo rápido para grandes volúmenes (1,50 $ por millón de tokens de entrada y 7,50 $ de salida), disponible en la API, en Gemini Enterprise, en la app de Gemini y en AI Mode para suscriptores de Google AI Pro y Ultra. El reto es cobrar lo mismo o más por cada consulta con respuestas de IA.",
+     "ev": "Ingresos de búsqueda y número de clics pagados; anuncios dentro de AI Mode; adopción de pago del Gemini agent en Workspace y Cloud.",
+     "r": "Canibalización de la búsqueda clásica por chatbots.",
+     "peso": "Gemini: 1.000 M de usuarios",
+     "u": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/"
+    },
+    {
+     "n": "YouTube y suscripciones",
+     "impact": 2,
+     "h": "Continuo",
+     "st": "maduro",
+     "k": "Anuncios de YouTube +9% (11.200 M$)",
+     "peso": "suscripciones y dispositivos +11% (14.300 M$)",
+     "d": "YouTube crece con la televisión conectada, que ya es más de un tercio de sus ingresos publicitarios, y con Shorts; las suscripciones (YouTube Premium, Google One) dan ingresos recurrentes.",
+     "ev": "Crecimiento de anuncios de YouTube y de suscripciones.",
+     "r": "Competencia de TikTok y del streaming."
+    },
+    {
+     "n": "Waymo y Other Bets",
+     "impact": 2,
+     "h": "2028+",
+     "st": "temprano",
+     "k": "300 M de millas autónomas",
+     "peso": "opcionalidad",
+     "d": "Coches autónomos (Waymo) y otros proyectos: pierden dinero, pero Waymo ya ha recorrido más de 300 millones de millas sin conductor y acaba de llegar a San Antonio, San Diego y Tampa.",
+     "ev": "Ciudades y viajes de pago de Waymo; pérdidas de Other Bets.",
+     "r": "Accidentes, regulación y años de pérdidas."
+    }
+   ],
+   "porque": "Nuevo modelo Gemini Helium (18-dic) en la API, la app, Gemini Enterprise y AI Mode.",
+   "fuente": {
+    "t": "Blog de Google (Google DeepMind): Introducing Gemini Helium",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "d": "18-dic-2026"
+   },
+   "verificacion": "Blog de Google, 18-dic-2026 (Kavukcuoglu): 1,50 $/7,50 $ por millón de tokens de entrada/salida, en la API, Gemini for business (enlace a Gemini Enterprise), la app y AI Mode para Google AI Pro y Ultra. Resto del motor sin cambios.",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
+  },
+  {
+   "fecha": "2026-12-22",
+   "campo": "sources.news",
+   "antes": [
+    {
+     "t": "Google abre el Gemini agent a empresas de todo el mundo: más de 100 M de puestos de IA vendidos y casi el 90% del Fortune 100 usa Gemini",
+     "src": "Blog de Google (Sundar Pichai) · 9-dic-2026",
+     "u": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+    },
+    {
+     "t": "Nano Banana 3, el nuevo modelo de imagen de Gemini, también para empresas en Google Cloud",
+     "src": "Blog de Google · dic-2026",
+     "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "t": "Alphabet cae un 6% en la semana al 11-dic tras una encuesta de Piper Sandler a compradores de publicidad",
+     "src": "FinanceFeeds · 12-dic-2026",
+     "u": "https://financefeeds.com/alphabet-goog-stock-265-saturday-week-ahead-after-6-percent-weekly-drop-bull-280-bear-259/"
+    },
+    {
+     "t": "Alphabet sube más de un 7% el 30-nov y lidera el rebote de las tecnológicas de IA tras la venta reciente",
+     "src": "Reuters (MarketScreener) · 30-nov-2026",
+     "u": "https://www.marketscreener.com/news/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks-ce7851ded08aff24"
+    },
+    {
+     "t": "Anthropic sale a bolsa a 83 $ por acción y empieza a cotizar el 19-nov (ANT); capta 107.300 M$ entre la oferta y la colocación privada",
+     "src": "Bloomberg · 19-nov-2026",
+     "u": "https://www.bloomberg.com/news/articles/2026-11-19/anthropic-poised-to-surge-after-107-3-billion-ipo-tops-spacex"
+    },
+    {
+     "t": "Broadcom cae un 12% tras un informe de un analista que dice que Google recorta pedidos de TPU para 2027 (sin confirmación oficial)",
+     "src": "24/7 Wall St. · 20-nov-2026",
+     "u": "https://247wallst.com/investing/2026/11/20/broadcom-stock-plunges-12-and-loses-191-billion-after-a-report-that-google-cut-its-plans-for-broadcom-ai-chips/"
+    },
+    {
+     "t": "AI Mode de la Búsqueda puede usar Drive y Wallet para respuestas personalizadas",
+     "src": "TechCrunch · 23-nov-2026",
+     "u": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/"
+    },
+    {
+     "t": "Alphabet sube un 6% en un rebote general del mercado tras la vuelta de Jensen Huang a Nvidia",
+     "src": "Seeking Alpha · 23-nov-2026",
+     "u": "https://seekingalpha.com/news/4675930-alphabet-rises-6-percent-as-broad-market-rally-lifts-shares"
+    },
+    {
+     "t": "Google presenta TPU 8tx y TPU 8i Max: cuatro sistemas TPU en un año y casi 100 clientes de TPU",
+     "src": "PPC Land · 9-nov-2026",
+     "u": "https://ppc.land/googles-ai-chip-business-nears-100-customers-as-it-adds-tpu-8tx-and-8i-max/"
+    },
+    {
+     "t": "Google invertirá 17.000 M$ en su primer centro de datos en Wyoming, con 702 MW de pilas de combustible de Bloom y captura de carbono, y pagará el 100% de su electricidad",
+     "src": "Blog de Google",
+     "u": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/"
+    }
+   ],
+   "despues": [
+    {
+     "t": "Google lanza Gemini Helium: modelo rápido y barato para grandes volúmenes (1,50 $/7,50 $ por millón de tokens), en la API, Gemini Enterprise, la app y AI Mode",
+     "src": "Blog de Google · 18-dic-2026",
+     "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "t": "Google abre el Gemini agent a empresas de todo el mundo: más de 100 M de puestos de IA vendidos y casi el 90% del Fortune 100 usa Gemini",
+     "src": "Blog de Google (Sundar Pichai) · 9-dic-2026",
+     "u": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+    },
+    {
+     "t": "Nano Banana 3, el nuevo modelo de imagen de Gemini, también para empresas en Google Cloud",
+     "src": "Blog de Google · dic-2026",
+     "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "t": "Alphabet cae un 6% en la semana al 11-dic tras una encuesta de Piper Sandler a compradores de publicidad",
+     "src": "FinanceFeeds · 12-dic-2026",
+     "u": "https://financefeeds.com/alphabet-goog-stock-265-saturday-week-ahead-after-6-percent-weekly-drop-bull-280-bear-259/"
+    },
+    {
+     "t": "Alphabet sube más de un 7% el 30-nov y lidera el rebote de las tecnológicas de IA tras la venta reciente",
+     "src": "Reuters (MarketScreener) · 30-nov-2026",
+     "u": "https://www.marketscreener.com/news/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks-ce7851ded08aff24"
+    },
+    {
+     "t": "Anthropic sale a bolsa a 83 $ por acción y empieza a cotizar el 19-nov (ANT); capta 107.300 M$ entre la oferta y la colocación privada",
+     "src": "Bloomberg · 19-nov-2026",
+     "u": "https://www.bloomberg.com/news/articles/2026-11-19/anthropic-poised-to-surge-after-107-3-billion-ipo-tops-spacex"
+    },
+    {
+     "t": "Broadcom cae un 12% tras un informe de un analista que dice que Google recorta pedidos de TPU para 2027 (sin confirmación oficial)",
+     "src": "24/7 Wall St. · 20-nov-2026",
+     "u": "https://247wallst.com/investing/2026/11/20/broadcom-stock-plunges-12-and-loses-191-billion-after-a-report-that-google-cut-its-plans-for-broadcom-ai-chips/"
+    },
+    {
+     "t": "AI Mode de la Búsqueda puede usar Drive y Wallet para respuestas personalizadas",
+     "src": "TechCrunch · 23-nov-2026",
+     "u": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/"
+    },
+    {
+     "t": "Alphabet sube un 6% en un rebote general del mercado tras la vuelta de Jensen Huang a Nvidia",
+     "src": "Seeking Alpha · 23-nov-2026",
+     "u": "https://seekingalpha.com/news/4675930-alphabet-rises-6-percent-as-broad-market-rally-lifts-shares"
+    },
+    {
+     "t": "Google presenta TPU 8tx y TPU 8i Max: cuatro sistemas TPU en un año y casi 100 clientes de TPU",
+     "src": "PPC Land · 9-nov-2026",
+     "u": "https://ppc.land/googles-ai-chip-business-nears-100-customers-as-it-adds-tpu-8tx-and-8i-max/"
+    },
+    {
+     "t": "Google invertirá 17.000 M$ en su primer centro de datos en Wyoming, con 702 MW de pilas de combustible de Bloom y captura de carbono, y pagará el 100% de su electricidad",
+     "src": "Blog de Google",
+     "u": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/"
+    }
+   ],
+   "porque": "Noticia de impacto de la semana (lanzamiento oficial).",
+   "fuente": {
+    "t": "Blog de Google (Google DeepMind): Introducing Gemini Helium",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "d": "18-dic-2026"
+   },
+   "verificacion": "Blog de Google, 18-dic-2026: modelo rápido para grandes volúmenes, 1,50 $/7,50 $ por millón de tokens, en la API, la empresa (Gemini for business/Enterprise), la app y AI Mode.",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
+  },
+  {
+   "fecha": "2026-12-22",
+   "campo": "meta.asOf",
+   "antes": "15-dic-2026",
+   "despues": "22-dic-2026",
+   "porque": "Repaso semanal a fondo.",
+   "fuente": {
+    "t": "10-Q 3T26 de Alphabet (SEC)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+    "d": "29-oct-2026"
+   },
+   "verificacion": "Fecha de hoy (repaso a fondo).",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
+  },
+  {
+   "fecha": "2026-12-22",
+   "campo": "meta.repasoFondo",
+   "antes": "15-dic-2026",
+   "despues": "22-dic-2026",
+   "porque": "Repaso semanal a fondo.",
+   "fuente": {
+    "t": "10-Q 3T26 de Alphabet (SEC)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+    "d": "29-oct-2026"
+   },
+   "verificacion": "Fecha de hoy (repaso a fondo).",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
   }
  ]
 }
