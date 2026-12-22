@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-22
+
+_Lo útil vino de la SEC (8-K de Vistra con el contrato de 20 años con Amazon en Beaver Valley y 8-K de AppLovin con el traslado a Nevada) y de las webs oficiales (blog de Google con Gemini Helium, Amazon News con Instinct y Amazon Leo); MarketBeat dio el consenso de AVGO. Gmail y Google News trajeron sobre todo ruido de mercado (alerta del FT sobre controles a la exportación de chips, sin fuente oficial). No se pudieron leer chevron.com (Project Kilby), la nota «Data Licensing Update» de redditinc.com ni Investing.com (límite de visitas); lecturas/_estado.json sin fallos._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 0, MarketWatch 0, Morningstar 1, CNBC 0, Reuters 0, FT 2, Investing 0, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 111, Google News 21, Seeking Alpha 4, Yahoo Finance 1, Marketaux 19, Medios (prensa, sector y agencias) 11.
+- **Fuentes con fallo** (nº de compañías): Sala de prensa 2.
+- **Compañías con señal para la revisión de internet:** APP (cotización +9.2 % el 2026-12-18, 2 titular(es) con sentimiento muy marcado, 1 nota(s) de prensa o noticia(s) sectorial(es)); RDDT (cotización +7.3 % el 2026-12-18); VST (cotización +6.5 % el 2026-12-21, 1 nota(s) de prensa o noticia(s) sectorial(es)); ORCL (cotización +6.8 % el 2026-12-17, 4 nota(s) de prensa o noticia(s) sectorial(es)); MRNA (3 publicación(es) en la sala de prensa de la compañía); AGX (cotización +6.3 % el 2026-12-21); META (2 publicación(es) en la sala de prensa de la compañía).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 8 | 5 | 0 | 0 | 0 | 3 | 0 | 92 % alc. | — | 0 |
+| GOOGL | 27 | 14 | 1 | 1 | 0 | 1 | 8 | 92 % alc. | — | 0 |
+| RDDT | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 75 % alc. | — | 0 |
+| AMZN | 29 | 7 | 14 | 1 | 0 | 2 | 1 | 89 % alc. | — | 0 |
+| VST | 17 | 9 | 2 | 1 | 0 | 3 | 1 | 100 % alc. | — | 0 |
+| AVGO | 10 | 7 | 0 | 1 | 1 | 1 | 0 | 100 % alc. | — | 2 |
+| PEP | 9 | 8 | 0 | 0 | 0 | 1 | 0 | 91 % alc. | — | 0 |
+| PATH | 2 | 1 | 1 | 0 | 0 | 0 | 0 | 90 % alc. | — | 0 |
+| ORCL | 18 | 12 | 0 | 0 | 0 | 3 | 1 | 67 % alc. | — | 0 |
+| MRNA | 8 | 6 | 0 | 0 | 0 | 1 | 0 | 82 % alc. | — | 0 |
+| MRVL | 7 | 5 | 1 | 0 | 0 | 1 | 0 | 100 % alc. | — | 1 |
+| AGX | 3 | 1 | 0 | 0 | 0 | 2 | 0 | 100 % alc. | — | 0 |
+| MLM | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 80 % alc. | — | 0 |
+| AMD | 10 | 9 | 1 | 0 | 0 | 0 | 0 | 77 % alc. | — | 0 |
+| BE | 8 | 8 | 0 | 0 | 0 | 0 | 0 | 95 % alc. | — | 0 |
+| META | 19 | 17 | 0 | 0 | 0 | 1 | 0 | 89 % alc. | — | 0 |
+
 ## 2026-12-18
 
 _Útiles: salas de prensa oficiales (Reddit: periodo final de 120 días del acuerdo de datos con Google; Moderna/Merck: INTerpath-005), 8-K de Argan, webs oficiales de AMD/Argan/Vistra y ERCOT; el titular de Bloomberg en Gmail confirmó la causa de la subida de Moderna. Ruido: boletines de Morningstar e Investing, titulares de GuruFocus y Google News sin contenido. Fallaron: redditinc.com/news (sin permiso de lectura), chevron.com, Investing y Benzinga (límite o permiso), y en el robot las tres páginas de ir.martinmarietta.com (tiempo de espera; se les añaden alternativas)._
