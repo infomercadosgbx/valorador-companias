@@ -1,0 +1,90 @@
+{
+ "ticker": "APP",
+ "creada": "2026-12-23",
+ "motivo": "Repaso semanal a fondo (software y publicidad)",
+ "informe_accn": "0001751008-26-000068",
+ "resumen": "Repaso semanal a fondo (software y publicidad). Sin novedad oficial material desde el repaso del 22-dic (Criteo y Nevada ya recogidos). La subida del 9,2% del 18-dic no tuvo noticia propia (rebote del sector de IA y publicidad, TIKR). Analistas: Evercore ISI a 600 $ y Needham a 550 $; consenso de TipRanks 510,45 $ (22 analistas, de 488,10 $), actualizado en manual/APP.json. Mejoras: enlace oficial para «Estudios de juegos móviles» (applovin.com · Estudios de juegos) y margen operativo de «Ventaja de costes» al 78% del 3T26 con la nota de resultados; «Activos intangibles» y «Escala eficiente» del MOAT siguen sin respaldo oficial (el ~50% de cuota de gaming es de Wells Fargo). Con el consenso en 510 $, el precio de compra del usuario (300 $) queda lejos del mercado; no se propone cambio.",
+ "fuentes": [
+  {
+   "t": "Nota de resultados 3T26 (8-K, Ex. 99.1)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000068/exhibit991-3q26earningspre.htm"
+  },
+  {
+   "t": "applovin.com · Estudios de juegos",
+   "u": "https://www.applovin.com/en/gaming-apps"
+  },
+  {
+   "t": "TipRanks · AppLovin",
+   "u": "https://www.tipranks.com/stocks/app/forecast"
+  }
+ ],
+ "cambios": [
+  {
+   "campo": "business.customerTypes",
+   "valor": [
+    {
+     "n": "Estudios de juegos móviles",
+     "d": "El núcleo. AppLovin capta ~50% del gasto en captación de usuarios del sector (Wells Fargo).",
+     "u": "https://www.applovin.com/en/gaming-apps",
+     "f": "dic-2026",
+     "fu": "applovin.com · Estudios de juegos"
+    },
+    {
+     "n": "Marcas de e-commerce",
+     "d": "Se anuncian en autoservicio con un presupuesto desde 10 $ al día e instalan el píxel desde la tienda de apps de Shopify o con Google Tag Manager. Venden productos físicos, digitales, suscripciones y servicios, con objetivos de ROAS, compras o leads; los anuncios salen en juegos como Subway Surfers o Candy Crush.",
+     "u": "https://www.applovin.com/en/consumer-brands",
+     "f": "dic-2026",
+     "fu": "applovin.com · Marcas de consumo"
+    },
+    {
+     "n": "Agencias de publicidad",
+     "d": "Gestionan campañas de AppLovin Ads para sus clientes de consumo y cobran un 3% del gasto que cumple las condiciones. La web cita a la agencia Tierra (más de 1 M$ de ingresos nuevos en un año) y casos de Kitsch, Wuffes, HexClad, Shapermint, The Woobles y MaryRuth's.",
+     "u": "https://www.applovin.com/en/agencies",
+     "f": "dic-2026",
+     "fu": "applovin.com · Agencias"
+    },
+    {
+     "n": "Publishers (MAX)",
+     "d": "Las apps integran MAX para subastar su inventario publicitario. Son la fuente de datos del modelo.",
+     "u": "https://www.applovin.com/en/monetization",
+     "f": "nov-2026",
+     "fu": "applovin.com · Max"
+    },
+    {
+     "n": "Anunciantes que miden con Adjust",
+     "d": "Usan Adjust para medir, atribuir campañas y prevenir el fraude; pagan una suscripción anual.",
+     "u": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm",
+     "f": "nov-2026",
+     "fu": "10-Q 3T26 · MD&A"
+    },
+    {
+     "n": "Apps no gaming y CTV",
+     "d": "Fintech, salud y televisión conectada. Fase inicial.",
+     "u": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm",
+     "f": "nov-2026",
+     "fu": "10-Q 3T26 · MD&A y Item 1A"
+    },
+    {
+     "n": "Distribuidores de streaming (Wurl)",
+     "d": "Compañías de contenido y plataformas de streaming que distribuyen y monetizan vídeo en TV conectada con Wurl; cobra por uso o CPM. La compañía dice que es un mercado todavía incipiente.",
+     "u": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm",
+     "f": "nov-2026",
+     "fu": "10-Q 3T26 · MD&A y Item 1A"
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Añade el enlace oficial a «Estudios de juegos móviles» (la web para estudios: más de 1.000 M de usuarios diarios en más de 10.000 apps y más de 11.000 M$ de gasto anual en AppLovin Ads); el resto, igual",
+   "fuente": {
+    "t": "applovin.com · Estudios de juegos",
+    "u": "https://www.applovin.com/en/gaming-apps",
+    "d": "11-dic-2026"
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "La nueva u (applovin.com/en/gaming-apps) solo respalda 1.000 M+ usuarios diarios en 10.000+ apps y 11.000 M$+ de gasto anual; no dice nada del texto del elemento («~50% del gasto en captación… (Wells Fargo)»), así que la u no respalda el texto"
+   },
+   "fallo_verificacion": "La nueva u (applovin.com/en/gaming-apps) solo respalda 1.000 M+ usuarios diarios en 10.000+ apps y 11.000 M$+ de gasto anual; no dice nada del texto del elemento («~50% del gasto en captación… (Wells Fargo)»), así que la u no respalda el texto",
+   "procesado": "2026-12-23"
+  }
+ ]
+}

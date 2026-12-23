@@ -6,11 +6,11 @@
   "hq": "Austin, Texas",
   "founded": "1977",
   "employees": "~160.000",
-  "asOf": "17-dic-2026",
+  "asOf": "23-dic-2026",
   "fav": false,
   "autogenerado": "2026-11-02",
   "nextEarnings": "8-mar-2027 (Finnhub)",
-  "repasoFondo": "16-dic-2026"
+  "repasoFondo": "23-dic-2026"
  },
  "overview": {
   "thesis": "Oracle se ha convertido en uno de los grandes constructores de nube para IA: cartera de 638.000 M$ y nube de infraestructura creciendo +146%. Se declara financiada hasta FY30, pero la caja libre seguirá negativa hasta el 2S FY28, la deuda ronda los 135.000 M$ y depende mucho de OpenAI. Gana si cumple el plan de 2030; pierde si la IA se enfría o la obra se retrasa.",
@@ -4181,6 +4181,34 @@
    "verificacion": "Fecha de revisión de hoy tras el 10-Q y la llamada del 2T FY27.",
    "motivo": "10-Q del 2T FY27 (presentado el 15-dic-2026) y llamada del 2T FY27; antes: Resultados del 2T FY27 (8-K del 14-dic-2026) y repaso semanal a fondo (software y publicidad)",
    "visto": "2026-12-18"
+  },
+  {
+   "fecha": "2026-12-23",
+   "campo": "meta.asOf",
+   "antes": "17-dic-2026",
+   "despues": "23-dic-2026",
+   "porque": "Lista de comprobación oficial y de mercado recorrida hoy",
+   "fuente": {
+    "t": "10-Q 2T FY27",
+    "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+    "d": "15-dic-2026"
+   },
+   "verificacion": "meta.asOf = «23-dic-2026» (fecha de hoy); fuente 10-Q 2T FY27",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-23",
+   "campo": "meta.repasoFondo",
+   "antes": "16-dic-2026",
+   "despues": "23-dic-2026",
+   "porque": "Repaso semanal a fondo de hoy",
+   "fuente": {
+    "t": "10-Q 2T FY27",
+    "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+    "d": "15-dic-2026"
+   },
+   "verificacion": "meta.repasoFondo = «23-dic-2026» (fecha de hoy)",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
   }
  ]
 }

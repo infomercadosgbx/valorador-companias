@@ -1,0 +1,93 @@
+{
+ "ticker": "ORCL",
+ "creada": "2026-12-23",
+ "motivo": "Repaso semanal a fondo (software y publicidad)",
+ "informe_accn": "0001193125-26-495937",
+ "resumen": "Repaso semanal a fondo (software y publicidad). Sin novedad oficial desde el 10-Q del 15-dic (ya recogido). La subida del 6,8% del 17-dic fue del sector (rebote de Nvidia y la IA; TIKR y The Motley Fool), sin noticia propia. Fuera de la compañía: la FERC aprobó el gasoducto de Energy Transfer para Project Jupiter (Nuevo México), y la prensa (financefeeds) habla de un retraso del gasoducto de OpenAI a mayo de 2027, sin fuente oficial: no entra en las pestañas. Sala de prensa: solo notas menores (becas en Abilene, SI Workforce Hub). Consenso de analistas sin cambios nuevos (MarketBeat 225,93 $, 16-dic). «Pymes» (44.000 clientes de NetSuite) y «Activos intangibles» siguen sin respaldo oficial.",
+ "fuentes": [
+  {
+   "t": "10-Q 2T FY27",
+   "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+   "d": "15-dic-2026"
+  },
+  {
+   "t": "Data Center Dynamics, 21-dic-2026",
+   "u": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/"
+  }
+ ],
+ "cambios": [
+  {
+   "campo": "sources.news",
+   "valor": [
+    {
+     "t": "La FERC aprueba el gasoducto de Energy Transfer que dará gas al campus Project Jupiter de Oracle para OpenAI en Nuevo México (2,5 GW)",
+     "src": "Data Center Dynamics (21-dic-2026)",
+     "u": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/"
+    },
+    {
+     "t": "Oracle sube un 7% el 17-dic sin noticias propias, con el rebote de Nvidia y de los valores de IA",
+     "src": "TIKR (17-dic-2026)",
+     "u": "https://www.tikr.com/blog/oracle-soars-7-as-chip-export-relief-revives-ai-trade-and-stargate-pipeline-wins-approval"
+    },
+    {
+     "t": "Oracle dice que está financiada; necesita que OpenAI también lo esté",
+     "src": "The Wall Street Journal (22-dic-2026)",
+     "u": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4"
+    },
+    {
+     "t": "Oracle devolverá 13.300 M$ de prepagos de clientes tras endurecer EE. UU. las normas de exportación de chips de IA",
+     "src": "GuruFocus",
+     "u": "https://www.gurufocus.com/news/9258453/oracle-orcl-refunds-133b-in-prepayments-amid-china-ai-chip-curbs"
+    },
+    {
+     "t": "Oracle termina antes de plazo el campus Stargate de OpenAI en Abilene (Texas)",
+     "src": "Data Center Dynamics",
+     "u": "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/"
+    },
+    {
+     "t": "Tras los resultados, UBS baja su precio objetivo de 250 a 215 $ y Stifel de 200 a 160 $; consenso «Moderate Buy» de 45 analistas",
+     "src": "MarketBeat",
+     "u": "https://www.marketbeat.com/instant-alerts/analyst-oracle-nyse-orcl-stock-gets-price-target-reduction-from-ubs-group-2026-12-15/"
+    },
+    {
+     "t": "Oracle lanza los Oracle Cloud Universal Credits",
+     "src": "Oracle (sala de prensa)",
+     "u": "https://www.oracle.com/news/announcement/oracle-introduces-oracle-cloud-universal-credits-to-help-customers-accelerate-ai-adoption-2026-12-15/"
+    },
+    {
+     "t": "Oracle cae un 9,4% el 4-dic tras publicar el WSJ que los ingresos de OpenAI se estancaron en noviembre; el contrato con Oracle no cambia",
+     "src": "The Motley Fool",
+     "u": "https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/"
+    },
+    {
+     "t": "Kern Medical (222 camas, Bakersfield) amplía su relación con Oracle Health: agentes de IA, gestión de camas y portal del paciente",
+     "src": "Oracle (sala de prensa)",
+     "u": "https://www.oracle.com/news/announcement/kern-medical-expands-relationship-with-oracle-health-2026-12-03/"
+    },
+    {
+     "t": "Oracle y Google: las TPU de Google llegarán a OCI en 2027",
+     "src": "Oracle (sala de prensa)",
+     "u": "https://www.oracle.com/news/announcement/ai-world-oracle-brings-google-tpus-to-oracle-cloud-infrastructure-2026-10-27/"
+    },
+    {
+     "t": "Citigroup baja su precio objetivo de 330 a 270 $ (compra) y RBC de 165 a 100 $ (sector perform); consenso «Moderate Buy» de 44 analistas",
+     "src": "MarketBeat",
+     "u": "https://www.marketbeat.com/instant-alerts/analyst-oracle-nyse-orcl-given-new-27000-price-target-at-citigroup-2026-12-08/"
+    }
+   ],
+   "tipo": "hecho",
+   "porque": "Noticias de la semana: gasoducto de Project Jupiter, causa del +6,8% del 17-dic y financiación",
+   "fuente": {
+    "t": "Data Center Dynamics",
+    "u": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/",
+    "d": "21-dic-2026"
+   },
+   "verificacion": {
+    "ok": false,
+    "nota": "TIKR (17-dic): el titular atribuye el +7% también a la aprobación del gasoducto de Stargate y el texto lo llama «one break of its own»; «sin noticias propias, con el rebote de Nvidia» omite esa causa y cambia el sentido. FERC/DCD (21-dic) y WSJ (22-dic) sí cuadran con data/ORCL.json"
+   },
+   "fallo_verificacion": "TIKR (17-dic): el titular atribuye el +7% también a la aprobación del gasoducto de Stargate y el texto lo llama «one break of its own»; «sin noticias propias, con el rebote de Nvidia» omite esa causa y cambia el sentido. FERC/DCD (21-dic) y WSJ (22-dic) sí cuadran con data/ORCL.json",
+   "procesado": "2026-12-23"
+  }
+ ]
+}

@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-23
+
+_Lo útil vino de la SEC (8-K de Vistra con la subasta de capacidad PJM 2029/30 y 424B3 de Marvell con las juntas del 9-feb-2027) y de las webs oficiales (Meta: Muse en India y Muse Network; UiPath: The Fragrance Shop); TIKR explicó las subidas de AppLovin y Oracle y TipRanks dio el consenso de AppLovin. Gmail solo trajo boletines generales y la alerta del FT del 16-dic sobre los 13.300 M$ de Oracle, ya recogida; ruido de GuruFocus, Benzinga y Google News. Siguen sin poder leerse chevron.com (error del sitio), la nota «Data Licensing Update» de redditinc.com (no sale en búsquedas) e Investing.com (límite de visitas del servicio); lecturas/_estado.json sin fallos._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 0, MarketWatch 0, Morningstar 0, CNBC 0, Reuters 0, FT 1, Investing 0, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 136, Google News 29, Seeking Alpha 6, Yahoo Finance 3, Marketaux 20, Medios (prensa, sector y agencias) 13.
+- **Fuentes con fallo** (nº de compañías): ninguna.
+- **Compañías con señal para la revisión de internet:** GOOGL (1 publicación(es) en la sala de prensa de la compañía); RDDT (cotización +7.3 % el 2026-12-18); VST (cotización +6.5 % el 2026-12-21, 2 titular(es) con sentimiento muy marcado, 2 nota(s) de prensa o noticia(s) sectorial(es)); AGX (cotización +6.3 % el 2026-12-21).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 4 | 2 | 0 | 0 | 0 | 1 | 1 | 80 % alc. | — | 0 |
+| GOOGL | 29 | 15 | 4 | 0 | 0 | 2 | 4 | 91 % alc. | — | 0 |
+| RDDT | 4 | 3 | 0 | 0 | 1 | 0 | 0 | 47 % alc. | — | 0 |
+| AMZN | 27 | 11 | 7 | 2 | 1 | 2 | 4 | 38 % alc. | — | 0 |
+| VST | 18 | 11 | 2 | 0 | 0 | 3 | 1 | 91 % alc. | — | 0 |
+| AVGO | 19 | 17 | 1 | 0 | 0 | 1 | 0 | 88 % alc. | — | 0 |
+| PEP | 10 | 6 | 0 | 0 | 1 | 2 | 1 | 92 % alc. | — | 0 |
+| PATH | 3 | 0 | 3 | 0 | 0 | 0 | 0 | 57 % alc. | — | 0 |
+| ORCL | 18 | 13 | 0 | 0 | 0 | 3 | 1 | 73 % alc. | — | 1 |
+| MRNA | 13 | 7 | 3 | 1 | 0 | 1 | 0 | 82 % alc. | — | 0 |
+| MRVL | 16 | 11 | 1 | 1 | 0 | 2 | 0 | 69 % alc. | — | 0 |
+| AGX | 3 | 1 | 2 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| MLM | 2 | 1 | 1 | 0 | 0 | 0 | 0 | 80 % alc. | — | 0 |
+| AMD | 21 | 14 | 4 | 1 | 0 | 2 | 0 | 67 % alc. | — | 0 |
+| BE | 7 | 6 | 1 | 0 | 0 | 0 | 0 | 69 % alc. | — | 0 |
+| META | 21 | 18 | 0 | 1 | 0 | 1 | 1 | 80 % alc. | — | 0 |
+
 ## 2026-12-22
 
 _Lo útil vino de la SEC (8-K de Vistra con el contrato de 20 años con Amazon en Beaver Valley y 8-K de AppLovin con el traslado a Nevada) y de las webs oficiales (blog de Google con Gemini Helium, Amazon News con Instinct y Amazon Leo); MarketBeat dio el consenso de AVGO. Gmail y Google News trajeron sobre todo ruido de mercado (alerta del FT sobre controles a la exportación de chips, sin fuente oficial). No se pudieron leer chevron.com (Project Kilby), la nota «Data Licensing Update» de redditinc.com ni Investing.com (límite de visitas); lecturas/_estado.json sin fallos._
