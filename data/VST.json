@@ -11932,16 +11932,32 @@
   "fuente": "SEC EDGAR · formularios 4",
   "resumen": {
    "compras_mercado": 1173069.25,
-   "ventas_mercado": 20244575.83,
+   "ventas_mercado": 20274576.83,
    "n_compras": 3,
-   "n_ventas": 9,
-   "ventas_con_plan": 20244575.83,
+   "n_ventas": 10,
+   "ventas_con_plan": 20274576.83,
    "compradores": [
     "BURKE JAMES A"
    ],
-   "desde": "2026-06-22"
+   "desde": "2026-06-23"
   },
   "operaciones": [
+   {
+    "fecha": "2026-12-21",
+    "codigo": "S",
+    "tipo": "Venta en mercado",
+    "acciones": 200.0,
+    "precio": 150.005,
+    "importe": 30001.0,
+    "sentido": "venta",
+    "tras_operacion": 114209.0,
+    "clase": "Common Stock",
+    "persona": "Moore Stephanie Zapata",
+    "cargo": "EVP and General Counsel",
+    "plan_10b5_1": true,
+    "fecha_presentacion": "2026-12-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000170363426000010/0001703634-26-000010-index.htm"
+   },
    {
     "fecha": "2026-11-24",
     "codigo": "F",
@@ -12184,6 +12200,31 @@
    }
   ],
   "operaciones_por_filing": [
+   {
+    "accn": "0001703634-26-000010",
+    "fecha_presentacion": "2026-12-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000170363426000010/0001703634-26-000010-index.htm",
+    "personas": [
+     {
+      "nombre": "Moore Stephanie Zapata",
+      "cargo": "EVP and General Counsel"
+     }
+    ],
+    "plan_10b5_1": true,
+    "operaciones": [
+     {
+      "fecha": "2026-12-21",
+      "codigo": "S",
+      "tipo": "Venta en mercado",
+      "acciones": 200.0,
+      "precio": 150.005,
+      "importe": 30001.0,
+      "sentido": "venta",
+      "tras_operacion": 114209.0,
+      "clase": "Common Stock"
+     }
+    ]
+   },
    {
     "accn": "0001268406-26-000011",
     "fecha_presentacion": "2026-11-27",
@@ -12504,7 +12545,7 @@
     ]
    }
   ],
-  "n_formularios": 11
+  "n_formularios": 12
  },
  "riesgos_10k": {
   "version": 4,
@@ -12549,11 +12590,11 @@
  "precio": {
   "minimo_52s": 110.89,
   "maximo_52s": 182.56,
-  "beta": 1.3806651,
-  "valor": 148.9,
-  "cierre_anterior": 139.86,
+  "beta": 1.3785923,
+  "valor": 148.22,
+  "cierre_anterior": 148.9,
   "moneda": "USD",
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
@@ -12661,14 +12702,189 @@
  ],
  "noticias": [
   {
-   "titular": "3 Nuclear Energy Stocks for AI Data Center Power",
+   "titular": "Vistra (VST) EVP Stephanie Moore Sells 200 Shares",
+   "url": "https://www.gurufocus.com/news/9268451/vistra-vst-evp-stephanie-moore-sells-200-shares",
+   "fecha": "2026-12-23",
+   "resumen": "Stephanie Moore, Executive Vice President and General Counsel of Vistra Corp (VST), sold 200 shares of the company on 2026-12-21, according to a SEC…",
+   "medio": "gurufocus.com",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.413,
+    "etiqueta": "Alcista"
+   }
+  },
+  {
+   "titular": "5 Non-Tech Stocks That Beat Nvidia Over the Last 5 Years",
    "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/energy/articles/3-nuclear-energy-stocks-ai-001440348.html",
-   "fecha": "2026-12-22",
-   "resumen": "Amazon’s plan to back small modular reactors for data center power has pushed nuclear energy from niche to front-page finance story. That move hints at long-lived cash flows, big capital projects, and shifting expectations around clean, firm electricity. If you care about where t",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-non-tech-stocks-beat-001718928.html",
+   "fecha": "2026-12-23",
+   "resumen": "A $10,000 investment in the AI chipmaker grew to $46,891 over the five years ended November 30, 2026, with dividends reinvested. A maker of jet engine parts turned the same $10,000 into $79,814 and still finished second. Did November’s selloff make the difference? The chipmaker l",
    "tipo": "prensa",
    "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=6a478e8ec2534ac2520762229195e0bf11bc3a0e92614c3129e7fccd41f1e165"
+   "url_finnhub": "https://finnhub.io/api/news?id=7fa603b91dd61acbe579da1b09a24c81ba15bfad53dc46e73b245fd48925b02d"
+  },
+  {
+   "titular": "8-K a la SEC: Otros hechos relevantes",
+   "medio": "SEC · 8-K (oficial)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm",
+   "fecha": "2026-12-22",
+   "resumen": "Comunicación oficial de la compañía. Items: 8.01.",
+   "oficial": true,
+   "tipo": "prensa"
+  },
+  {
+   "titular": "Texas approves Amazon-Vistra nuclear co-location deal",
+   "url": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+   "fecha": "2026-12-22",
+   "resumen": "Conditions on the deal require the data center to reduce load and Vistra to make its plant available to the Electric Reliability Council of Texas system during emergencies.",
+   "medio": "Utility Dive",
+   "tipo": "sectorial",
+   "via": "RSS del medio"
+  },
+  {
+   "titular": "BofA Raises Vistra Stock Target Twice in Two Days to $215",
+   "url": "https://www.gurufocus.com/news/9267377/bofa-raises-vistra-stock-target-twice-in-two-days-to-215",
+   "fecha": "2026-12-22",
+   "resumen": "BofA Securities raised its price target on Vistra Corp. (VST) to $215 from $206 on Tuesday, its second increase in two days, after the power producer…",
+   "medio": "gurufocus.com",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.45,
+    "etiqueta": "Alcista"
+   }
+  },
+  {
+   "titular": "X-Energy (NASDAQ: XE) Rallied 9% on Amazon's Reactor Plan, but Vistra Got the Signed Power Contract",
+   "url": "https://www.investorideas.com/news/2026/energy/12221-x-energy-nasdaq-xe-rallied-9-on-amazons-reactor-plan-but.asp",
+   "fecha": "2026-12-22",
+   "resumen": "X-Energy (NASDAQ: XE) rallied 9% on Amazon's reactor plan, but Vistra (NYSE: VST) got the signed 20 year Beaver Valley power contract.",
+   "medio": "investorideas.com",
+   "tipo": "prensa",
+   "via": "Marketaux",
+   "sentimiento": {
+    "puntuacion": 0.572,
+    "etiqueta": "Alcista"
+   }
+  },
+  {
+   "titular": "Meta To $880? Here Are 10 Top Analyst Forecasts For Tuesday",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64370944/meta-to-880-here-are-10-top-analyst-forecasts-for-tuesday",
+   "fecha": "2026-12-22",
+   "resumen": "Analysts raised targets for DUK, XNCR, VST and WING, while cutting CB, BTGO, META and ATO; CB was downgraded.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=32e485bf773853b50ff65badcfb4e924d70c5a32ff41689a8a589487d4a8cbd7"
+  },
+  {
+   "titular": "Stock Market Today: Congress Clears the AI Chip Export Bill 331-0, and Wall Street Rallies for a Fourth Day Anyway",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/F/Chartmill-60108-congress-ai-chip-export-bill-wall-street-fourth-day-rally",
+   "fecha": "2026-12-22",
+   "resumen": "US stocks rose for a fourth straight session as Alphabet and GM jumped, chip equipment makers sold off ahead of the House export vote, Capital One bought Cars.com and the 10-year yield moved back above 5%.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=7adb30b43b05551eb5788cadf1c104714b52d1a10a38dac0dace45320fc705ad"
+  },
+  {
+   "titular": "What's Going On With X-Energy Stock Tuesday?",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64368318/whats-going-on-with-x-energy-stock-tuesday",
+   "fecha": "2026-12-22",
+   "resumen": "X-Energy (XE) stock slips premarket after Monday&#39;s 9% rally on an Amazon-backed nuclear project in Pennsylvania.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=94e29919ead8f1340a2c84f1a8ea1a0daa62f6c69fb4aeb2bb29c3e21c620eee"
+  },
+  {
+   "titular": "B of A Securities Maintains Buy on Vistra, Raises Price Target to $215",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/news/26/12/64367544/b-securities-maintains-buy-vistra-raises-price-target-215",
+   "fecha": "2026-12-22",
+   "resumen": "B of A Securities  analyst Julien Dumoulin-Smith   maintains Vistra (NYSE:VST) with a Buy and raises the price target from $206 to $215.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=da5dce59784c23c76172a7b7f2fc99e46b35dea2249644cf810c091b25c50d9b"
+  },
+  {
+   "titular": "What's Going On With Vistra Stock Tuesday?",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/large-cap/26/12/64366600/whats-going-on-with-vistra-stock-tuesday",
+   "fecha": "2026-12-22",
+   "resumen": "Vistra (NYSE: VST) stock slips in Tuesday premarket after a 6.3% Monday rally on an Amazon-backed nuclear power deal.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=c6ee409360339ec681568f5764ec69445672002a63e1f65dcbb57d05c3e410e4"
+  },
+  {
+   "titular": "VST Stock Price | Vistra Corp. Stock Quote (U.S.: NYSE)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHOHZXRFBqWmUtdzBHeVZpQ3NUX0YtcTZrZDFmeHpHYlZUYVhqSWsxcG9laFE4Q2J1NFFsbkk4b2FDNWx0OWRjZVRpS1g5XzhqckI4VGlJNTk0eDA?oc=5",
+   "fecha": "2026-12-22",
+   "resumen": "",
+   "medio": "MarketWatch",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "X-Energy CEO J. Clay Sell: Amazon and Vistra deal advances nuclear expansion",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdW00NjdtdmZwVTc5T0dtb2NUU0Z1SFlVTFZXVVYyNV9pRE4wM3BBS1E0Wk1aMVFpNjE5VXpHbHdxQ01JazhqaUItb1V0YllwVFVtdW1zb2ZRWk00YUJVcld5aGx5SGxCeDctdWZ0cmdUWU4zeDREQ2dKNTJ4ZHF5WUQ1bWVjbkJrMFJ0OXdCdGhUQ3dlb2hrSDV2eFl1dmdncnh5Y0ZxbjR5X3RzTjhRcm1DcFZnUUJC?oc=5",
+   "fecha": "2026-12-22",
+   "resumen": "",
+   "medio": "CNBC",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "X Energy (XE) Plans 960 MW Small Modular Reactor Project At Beaver Valley",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/energy/articles/x-energy-xe-plans-960-231453387.html",
+   "fecha": "2026-12-22",
+   "resumen": "X-Energy (NasdaqGS:XE), Amazon and Vistra plan a 960 MW small modular reactor project at Beaver Valley using up to 12 Xe-100 units. The planned facility is intended to use existing Beaver Valley nuclear infrastructure and support Amazon through a long-term power arrangement. The ",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=c41abcac1b8a7f3e15e8c7379421cea4a8be2cb3c26477aac544f04e9ad947c2"
+  },
+  {
+   "titular": "Amazon.com (AMZN), Why Is It Getting Fresh Attention Today?",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-why-getting-221017841.html",
+   "fecha": "2026-12-22",
+   "resumen": "Amazon.com (AMZN) just agreed to help fund a proposed small modular reactor project at Vistra’s Beaver Valley nuclear site in Pennsylvania, with a plan to lock in long term carbon free power. Investors have rewarded this flurry of energy, AI and logistics announcements with a fir",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=b44b69d10a3871d9aceb86c378d77ad8a2da98b60a5239977a2ecbed9b774d7c"
+  },
+  {
+   "titular": "Is Vistra (VST) Undervalued Following Its PHLX Utility Sector Index Inclusion?",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-undervalued-following-phlx-211232085.html",
+   "fecha": "2026-12-22",
+   "resumen": "Vistra (VST) just joined the PHLX Utility Sector Index, a move that can shift how large funds treat the stock and influence trading volumes over time. Vistra’s recent index inclusion lands on top of a sharp short term swing, with a 1-day share price return of 6.46% and a 30-day s",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=585a8bed3c805644d274d700fc68cfe5cd53d160f0f368c87866ac36e3ae665b"
+  },
+  {
+   "titular": "Amazon (AMZN) Backs 12 Pennsylvania SMRs In Long Term Nuclear Power Deal",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/energy/articles/amazon-amzn-backs-12-pennsylvania-211147797.html",
+   "fecha": "2026-12-22",
+   "resumen": "Amazon.com (NasdaqGS: AMZN) has agreed to help fund and purchase power from 12 Xe-100 small modular reactors planned in Pennsylvania. The reactors are part of a project involving Vistra and X-Energy that supports Amazon’s target of 5 GW of new nuclear capacity by 2039. Amazon has",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=772d04e272a7142286c3821887bce016b6324f13388d83427eaede14a02e074e"
+  },
+  {
+   "titular": "What Will Decide Vistra Stock Over The Next Six Months?",
+   "medio": "Yahoo Finance",
+   "url": "https://www.trefis.com/stock/vst/articles/637589/what-will-decide-vistra-stock-over-the-next-six-months/2026-12-22",
+   "fecha": "2026-12-22",
+   "resumen": "Vistra stock closed at about $149 on Monday, about 20% higher than a month earlier but still about 10% lower than a year ago, counting dividends. The power producer has already put a range on what it expects to earn in 2027, and on Monday it announced a long-term deal with Amazon",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=da58de28de5398743749cc18ba99d9b58659ccc1173d8c227170ba09868cb09b"
   },
   {
    "titular": "8-K a la SEC: Comunicación al mercado (Reg FD)",
@@ -12728,6 +12944,36 @@
    }
   },
   {
+   "titular": "SpaceX, Vistra, AST SpaceMobile, Viking Therapeutics and Roblox: Why These 5 Stocks Are on Investors' Radar Today",
+   "medio": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64363914/spacex-vistra-ast-spacemobile-viking-therapeutics-and-roblox-why-these-5-stocks-are-on-investors-radar-today",
+   "fecha": "2026-12-21",
+   "resumen": "The Dow Jones Industrial Average rose 0.45% to 49,799.83, while the S&amp;P 500 gained 0.66% to 7,349.16.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=835c26459f1be2e93e9254734ccfeaf8f78d2fe60146b9b27bef55b2af19245d"
+  },
+  {
+   "titular": "S&P 500 Top Movers in Today's US Session: VST, GM, CSGP Lead Gainers; HAS, KLAC, AMAT Lead Losers",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/MOS/Chartmill-60106-SP-500-Top-Movers-in-Todays-US-Session-VST-GM-CSGP-Lead-Gainers-HAS-KLAC-AMAT-Lead-Losers",
+   "fecha": "2026-12-21",
+   "resumen": "S&P 500 top movers in today's US session: VST, GM and CSGP lead percentage gainers, while HAS, KLAC and AMAT lead percentage losers.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=5985a3e72e90ba56e2f1e03f4b52846d14e1c0fb44962a18083c4d3665d4814b"
+  },
+  {
+   "titular": "S&P 500 Top Movers Today: Vistra Leads Gainers, KLA Leads Losers",
+   "medio": "ChartMill",
+   "url": "https://www.chartmill.com/news/ALB/Chartmill-60101-SP-500-Top-Movers-Today-Vistra-Leads-Gainers-KLA-Leads-Losers",
+   "fecha": "2026-12-21",
+   "resumen": "S&P 500 top movers for today's session: Vistra rose 6.5% to lead gainers, while KLA fell 5.84% to lead decliners among index stocks.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=fbb8cbbe052ff16096c499b373a948154116a7cea4295c44c744c81e2aa2c39e"
+  },
+  {
    "titular": "S&P 500 Premarket Gainers on December 21, 2026: Vistra, Oracle and Alphabet",
    "medio": "ChartMill",
    "url": "https://www.chartmill.com/news/ILMN/Chartmill-60095-SP-500-Premarket-Gainers-on-December-21-2026-Vistra-Oracle-and-Alphabet",
@@ -12738,24 +12984,24 @@
    "url_finnhub": "https://finnhub.io/api/news?id=a56b091e86d5752be955945e2285883aa73507abf922a135f97716647ab08c70"
   },
   {
-   "titular": "Amazon, Vistra, X-Energy Join Forces on Nearly 1-Gigawatt Nuclear Project",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64333169/why-are-x-energy-vistra-stocks-soaring-monday",
+   "titular": "Options Action: Energy goes nuclear",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/video/2026/12/21/options-action-energy-goes-nuclear.html",
    "fecha": "2026-12-21",
-   "resumen": "X-Energy and Vistra shares rise as Amazon backs 12 Xe-100 small modular reactors at Pennsylvania&#39;s Beaver Valley nuclear plant.",
+   "resumen": "CNBC’s Oliver Renick joins ‘Halftime Report’ to discuss the latest Options Action on nuclear names.",
    "tipo": "prensa",
    "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=b56ac5f1b024824b5276263c8a3c5aad9361625228ae464df9cdb70879194ab1"
+   "url_finnhub": "https://finnhub.io/api/news?id=0322e11e2b31f3081aeea6aa1b8477a9fe93208e24547650311f87fedc0ffd00"
   },
   {
-   "titular": "Vistra Amazon, And X-Energy Begin Feasibility Work For Potential 12-Unit Xe-100 SMR Plant That Would Add 960 MW To The PJM Grid",
+   "titular": "X-Energy Stock Jumps on Amazon’s Latest Nuclear Deal. The Bigger Catalyst Is Still Ahead",
    "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/12/64329559/vistra-amazon-and-x-energy-begin-feasibility-work-potential-12-unit-xe-100-smr-plant-would-add-960-m",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64348930/x-energy-stock-amazon-nuclear-deal",
    "fecha": "2026-12-21",
-   "resumen": "Commercial agreements to begin the feasibility determination for the development of new advanced nuclear energy at Vistra&#39;s Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania. The companies are",
+   "resumen": "X-energy stock jumped after Amazon backed another 960-MW nuclear project—the bigger catalyst is turning its reactor pipeline into reality.",
    "tipo": "prensa",
    "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=1883453060e6849c054028db0f9474128be6f01d23efe287cdc8b5a4dde48a23"
+   "url_finnhub": "https://finnhub.io/api/news?id=36b41345e89a547ef12192f19f18eab6678216474dc4991a4bb29f1dc7ae953c"
   },
   {
    "titular": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
@@ -12765,214 +13011,10 @@
    "medio": "Reuters",
    "tipo": "prensa",
    "via": "Google News"
-  },
-  {
-   "titular": "Anthropic, Microsoft, CoreWeave, AST SpaceMobile, Vistra, X-Energy, and More Stocks That Explain Today’s Market",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45WFJJSUl0aGpOVFNPRDlIZkY1ZVNMSGtRWHRwU3ZfZ3gxT3hqUkdsekxybTllN0NWRzBTajBYRldJampaQjN3UkxsbF9oTG9hQXhNckpBRWstYThuVkN4RnBRekg?oc=5",
-   "fecha": "2026-12-21",
-   "resumen": "",
-   "medio": "Barron's",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "X-energy, Amazon, Vistra team up on 960 MW nuclear project in Pennsylvania",
-   "url": "https://seekingalpha.com/symbol/VST/news?source=feed_symbol_VST",
-   "fecha": "2026-12-21",
-   "resumen": "",
-   "medio": "Seeking Alpha",
-   "tipo": "prensa",
-   "via": "RSS de Seeking Alpha"
-  },
-  {
-   "titular": "Update: Wall Street Stretches Rally as Holiday-Shortened Week Begins",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-stretches-rally-holiday-214512633.html",
-   "fecha": "2026-12-21",
-   "resumen": "(Updates with market moves at the end of the day, and other changes, if any.) Wall Street's main",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=a70bc85380f6344a3ff143107285598d7c910b369c70100c605a93cae72bb2aa"
-  },
-  {
-   "titular": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html",
-   "fecha": "2026-12-21",
-   "resumen": "Amazon bankrolls early work on 12 small reactors in Pennsylvania.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=01353c49ca74eab0ac78ccd481c4eac961b8aa11444e98fc1c7f6cc8c50841a8"
-  },
-  {
-   "titular": "Sector Update: Energy Stocks Gain Monday",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-monday-210335088.html",
-   "fecha": "2026-12-21",
-   "resumen": "Energy stocks rose Monday with the NYSE Energy Sector Index advancing 1.6% and the State Street Ener",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=3185ca2de8400c495d91ddeb282897fd57a768d2168b7d46af0492b25f1da32a"
-  },
-  {
-   "titular": "Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5%",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/energy/articles/amazon-signs-20-1-872-192634558.html",
-   "fecha": "2026-12-21",
-   "resumen": "Vistra shares rose 5.24% after the Beaver Valley agreement, which fills more than half of the nuclear capacity Vistra said it could still sell.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=0539d6c3ba90353c46eadb0d3d385605ba7496f81151e1780589bb7dab16b585"
-  },
-  {
-   "titular": "Amazon Stock Rises as It Locks In 1,872 MW of Nuclear Power",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-rises-locks-1-192554434.html",
-   "fecha": "2026-12-21",
-   "resumen": "Amazon shares rose 1.44% after a 20-year nuclear deal with Vistra and a plan to study a 960 MW small-reactor plant.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=bf22954737d45e9f9ef038c5fa40eb95a6d6626414fead4d75fa87f3f105cf11"
-  },
-  {
-   "titular": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON1M1SXYwQkx3RmlhY3gwYXMzY2g0ZXR2TjRhbWxxVkpnSlZpUW5LTlhBSjc3UmRwSEZCc1VtQVRZeFQxSGh0VC11Z05rNmNtRjM5b05fTzFRZHBCM0ZCY3o1RG1iTkZjS2JDdUtsSG96cl9FNnZUal9VT1dZcXZxck1zd0JGcGhBc3E3UW5GZ0o1emRoNGR6QmI5bWtnQWR4LXFUaDkwa2hnM2Y4UXpB?oc=5",
-   "fecha": "2026-12-19",
-   "resumen": "",
-   "medio": "Bloomberg",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 20",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4979122-dividend-champion-contender-and-challenger-highlights-week-of-december-20",
-   "fecha": "2026-12-18",
-   "resumen": "Weekly coverage of Dividend Champions, Contenders, and Challengers lists dividend changes, upcoming ex-dividend dates, and pay dates for Dec.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=5ea8e8d9452e9c199e9eb94e824d977095c88e1018b42141fd13607854487613"
-  },
-  {
-   "titular": "Vistra (VST) Up 4.0% and Still Undervalued",
-   "url": "https://www.gurufocus.com/news/9262807/vistra-vst-up-40-and-still-undervalued",
-   "fecha": "2026-12-17",
-   "resumen": "Vistra Corp (VST) shares rose 4.0% to $135.50, extending a 1-week gain of 3.0% and a 1-month gain of 6.6%. The stock remains down 15.6%…",
-   "medio": "gurufocus.com",
-   "tipo": "prensa",
-   "via": "Marketaux",
-   "sentimiento": {
-    "puntuacion": 0.512,
-    "etiqueta": "Alcista"
-   }
-  },
-  {
-   "titular": "Vistra Corp (NYSE:VST) Looks Undervalued on a Decent Value Screen",
-   "medio": "ChartMill",
-   "url": "https://www.chartmill.com/news/VST/Chartmill-59826-Vistra-Corp-NYSEVST-Looks-Undervalued-on-a-Decent-Value-Screen",
-   "fecha": "2026-12-14",
-   "resumen": "Vistra Corp offers a decent value case—cheap valuation, solid profitability and growth—but high leverage and cyclical risk demand caution.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=a4b108e158fa5a2fdd4e5f5c416e6ad9cf9c13adb2b39f7fb4eb583e211f9520"
-  },
-  {
-   "titular": "Vistra Corp (VST) Shares Fall 4.7% -- What GF Score of 89 Tells Investors",
-   "url": "https://www.gurufocus.com/news/9253484/vistra-corp-vst-shares-fall-47-what-gf-score-of-89-tells-investors",
-   "fecha": "2026-12-11",
-   "resumen": "Vistra Corp (VST) shares fell 4.7% to $125.45, extending a weak stretch that included a 2.8% decline over the past week, a 6.0% drop over",
-   "medio": "gurufocus.com",
-   "tipo": "prensa",
-   "via": "Marketaux",
-   "sentimiento": {
-    "puntuacion": 0.188,
-    "etiqueta": "Algo alcista"
-   }
-  },
-  {
-   "titular": "Trade Tracker: Rob Sechan Biys More Monolithic Power and Vistra",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/video/2026/12/11/trade-tracker-rob-sechan-biys-more-monolithic-power-and-vistra.html",
-   "fecha": "2026-12-11",
-   "resumen": "Rob Sechan, Founder and Managing Partner of NewEdge Capital Group, joins CNBC's \"Halftime Report\" to detail his latest portfolio moves.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=01a64476b136bfac9aa394cf558ac800f53699c247b0120b296fdea3e88a7961"
-  },
-  {
-   "titular": "2 Closed-End Funds Look Like Long-Term Opportunities",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4976768-2-closed-end-funds-look-like-long-term-opportunities",
-   "fecha": "2026-12-10",
-   "resumen": "The tech and AI sell-off has started to produce more attractive opportunities for investors looking to enter into that space.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=f618d49d5e905abf517ed2abbaa354e56f673169dd1259d92105a3da93d45c11"
-  },
-  {
-   "titular": "Vistra Corp (VST) Shares Surge 4.6% -- What GF Score of 89 Tells Investors",
-   "url": "https://www.gurufocus.com/news/9248740/vistra-corp-vst-shares-surge-46-what-gf-score-of-89-tells-investors",
-   "fecha": "2026-12-09",
-   "resumen": "Vistra Corp (VST) shares rose 4.6% to $137.04, extending a 2.2% gain over the past week. The stock remains well below its 52-week high of",
-   "medio": "gurufocus.com",
-   "tipo": "prensa",
-   "via": "Marketaux",
-   "sentimiento": {
-    "puntuacion": 0.588,
-    "etiqueta": "Alcista"
-   }
-  },
-  {
-   "titular": "ERH: Data Center Worries And Rising Rates Could Weigh On Fund",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4976418-erh-data-center-worries-and-rising-rates-could-weigh-on-fund",
-   "fecha": "2026-12-09",
-   "resumen": "",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=d4fefe9d54b92ba16cde687aac89f5bce138efd7f64245bbe965f145fc0df2f2"
-  },
-  {
-   "titular": "IPPs: Vistra Moves Into Pole Position Vs. Talen (Rating Upgrade)",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4976261-ipps-vistra-moves-into-pole-position-vs-talen-rating-upgrade",
-   "fecha": "2026-12-09",
-   "resumen": "",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=08bc561d7604f6bc86fcf1070c5b41095e5ac0e27e594288b54f8db0c9c086d2"
-  },
-  {
-   "titular": "Don't Miss The Santa Claus Rally, It's Coming",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4976216-dont-miss-the-santa-claus-rally-its-coming",
-   "fecha": "2026-12-09",
-   "resumen": "The bull case for the S&P 500: after a 12% correction, holding 7,200â7,100 support is critical as markets weigh a Fed pivot.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=271fb8ff648d3ee58577ae33eb8e80fe5d719d3b3826097d5f0e5692fe7f6395"
-  },
-  {
-   "titular": "Vistra Corp. stock outperforms competitors on strong trading day",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcVAxc3dEUE1VRTBBMzY2aDEtWUxsc1VOUWdlUlNmVmRrT25MNlowUjNuWmpfbXlnLXpCaVRfV3l1NWtuWExOdHJNLUZhd2hEaFdKX05ZekoxcGFBTGhvazN0TDY5ZTE5T3R5a19NSVg0bEcwcnl4QXRRTFR3Nkg5T0RsazhXODNDMTdZZ0VoZkFyNHdJRjFJdm9yU2FrR0lOb05rT3hhMy1EbERMMXktQnJmMW9ud1FYS0J5dlR1TU8?oc=5",
-   "fecha": "2026-12-09",
-   "resumen": "",
-   "medio": "MarketWatch",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
-   "titular": "TXU Energy Expands Free EV Miles Plan to More Texas Drivers",
-   "url": "https://vistracorp.com/txu-energy-expands-free-ev-miles-plan-to-more-texas-drivers/",
-   "fecha": "2026-12-08",
-   "resumen": "TXU Energy Expands Free EV Miles Plan to More Texas Drivers As more Texans make the switch to electric vehicles The post TXU Energy Expands Free EV Miles Plan to More Texas Drivers appeared first on Vistra Corp. .",
-   "medio": "Vistra (sala de prensa)",
-   "tipo": "nota_prensa",
-   "via": "Sala de prensa de la compañía"
   }
  ],
  "noticias_sentimiento": {
-  "puntuacion": 0.451,
+  "puntuacion": 0.476,
   "etiqueta": "Alcista",
   "noticias": 6,
   "fuente": "Alpha Vantage / Marketaux (puntuación media de las noticias del último mes)"
@@ -12982,13 +13024,13 @@
    "fuente": "StockTwits (API pública)",
    "url": "https://stocktwits.com/symbol/VST",
    "mensajes": 30,
-   "alcistas": 14,
-   "bajistas": 0,
-   "pct_alcista": 100,
-   "seguidores": 18979,
+   "alcistas": 10,
+   "bajistas": 1,
+   "pct_alcista": 91,
+   "seguidores": 18988,
    "desde": "2026-12-21",
    "hasta": "2026-12-22",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-23"
   }
  },
  "noticias_fuentes": {
@@ -13007,7 +13049,7 @@
    },
    "Google News": {
     "ok": true,
-    "titulares": 76
+    "titulares": 74
    },
    "Seeking Alpha": {
     "ok": true,
@@ -13015,7 +13057,7 @@
    },
    "Yahoo Finance": {
     "ok": true,
-    "titulares": 10
+    "titulares": 12
    },
    "Marketaux": {
     "ok": true,
@@ -13023,12 +13065,11 @@
    },
    "RSS de medios": {
     "ok": true,
-    "titulares": 1
+    "titulares": 2
    },
    "Sala de prensa": {
-    "ok": false,
-    "titulares": 0,
-    "error": "https://vistracorp.com/feed/: URLError: <urlopen error [Errno 111] Connection refused>"
+    "ok": true,
+    "titulares": 9
    },
    "StockTwits": {
     "ok": true,
@@ -13038,10 +13079,6 @@
  },
  "historico_precio": {
   "serie": [
-   [
-    "2021-09-20",
-    17.35
-   ],
    [
     "2021-09-21",
     17.39
@@ -18317,18 +18354,22 @@
    [
     "2026-12-21",
     148.9
+   ],
+   [
+    "2026-12-22",
+    148.22
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "ajuste": "splits"
  },
- "generado": "2026-12-22T03:58:42+00:00",
+ "generado": "2026-12-23T03:21:52+00:00",
  "peers": {
   "fuente_lista": "manual",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "propia": {
    "ingresos": 20588000000,
    "crecimiento": 19.76,
@@ -18346,13 +18387,13 @@
    "informe": "10-Q",
    "informe_fecha": "2026-11-09",
    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/0001692819-26-000025-index.htm",
-   "precio": 148.9,
-   "capitalizacion": 50535868298.700005,
-   "ev": 68938868298.70001,
-   "per": 18.67,
-   "precio_ventas": 2.45,
-   "ev_ebitda": 10.88,
-   "rentabilidad_fcf": 5.16,
+   "precio": 148.22,
+   "capitalizacion": 50305079914.26,
+   "ev": 68708079914.26001,
+   "per": 18.58,
+   "precio_ventas": 2.44,
+   "ev_ebitda": 10.85,
+   "rentabilidad_fcf": 5.18,
    "deuda_neta_ebitda": 2.9,
    "ticker": "VST",
    "nombre": "Vistra",
@@ -18386,12 +18427,12 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-09",
     "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/0001868275-26-000119-index.htm",
-    "precio": 280.73,
-    "capitalizacion": 99464710506.67001,
-    "ev": 123467710506.67001,
-    "per": 28.71,
-    "precio_ventas": 4.01,
-    "ev_ebitda": 14.94,
+    "precio": 279.81,
+    "capitalizacion": 99138747717.99,
+    "ev": 123141747717.99,
+    "per": 28.61,
+    "precio_ventas": 4.0,
+    "ev_ebitda": 14.9,
     "rentabilidad_fcf": 0.31,
     "deuda_neta_ebitda": 2.9
    },
@@ -18422,13 +18463,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-09",
     "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/0001013871-26-000025-index.htm",
-    "precio": 109.08,
-    "capitalizacion": 22909121222.4,
-    "ev": 45813121222.4,
-    "per": 18.21,
+    "precio": 107.82,
+    "capitalizacion": 22644494409.6,
+    "ev": 45548494409.6,
+    "per": 18.0,
     "precio_ventas": 0.66,
-    "ev_ebitda": 10.19,
-    "rentabilidad_fcf": 3.01,
+    "ev_ebitda": 10.13,
+    "rentabilidad_fcf": 3.04,
     "deuda_neta_ebitda": 5.09
    },
    {
@@ -18458,9 +18499,9 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-03",
     "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/0001622536-26-000086-index.htm",
-    "precio": 422.12,
-    "capitalizacion": 18364462301.44,
-    "ev": 27598462301.44,
+    "precio": 421.49,
+    "capitalizacion": 18337053954.88,
+    "ev": 27571053954.88,
     "per": null,
     "precio_ventas": null,
     "ev_ebitda": null,
@@ -18494,12 +18535,12 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-21",
     "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000081/0000753308-26-000081-index.htm",
-    "precio": 82.23,
-    "capitalizacion": 171477627926.88,
-    "ev": 272624627926.88,
-    "per": 20.95,
-    "precio_ventas": 6.62,
-    "ev_ebitda": 18.07,
+    "precio": 83.04,
+    "capitalizacion": 173166754506.24002,
+    "ev": 274313754506.24,
+    "per": 21.16,
+    "precio_ventas": 6.69,
+    "ev_ebitda": 18.18,
     "rentabilidad_fcf": null,
     "deuda_neta_ebitda": 6.7
    }
@@ -18536,10 +18577,11 @@
     "0001140361-26-042795",
     "0001140361-26-044139",
     "0001140361-26-048913",
+    "0001140361-26-049274",
     "0001692819-26-000023",
     "0001692819-26-000025"
    ],
-   "revisado": "2026-12-22"
+   "revisado": "2026-12-23"
   }
  ],
  "perfil": {

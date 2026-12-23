@@ -5,9 +5,9 @@
    "medio": "The Next Platform",
    "url": "https://www.nextplatform.com/feed/",
    "tipo": "sectorial",
-   "ok": true,
-   "titulares": 85,
-   "error": null
+   "ok": false,
+   "titulares": 0,
+   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
   },
   "dcd": {
    "medio": "Data Center Dynamics",
@@ -38,7 +38,7 @@
    "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFtRWQ==",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 9,
+   "titulares": 18,
    "error": null
   },
   "prnewswire": {
@@ -77,9 +77,9 @@
    "medio": "The Register",
    "url": "https://www.theregister.com/headlines.atom",
    "tipo": "sectorial",
-   "ok": true,
-   "titulares": 50,
-   "error": null
+   "ok": false,
+   "titulares": 0,
+   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
   },
   "digiday": {
    "medio": "Digiday",
@@ -197,9 +197,9 @@
    "medio": "Sala de prensa de Vistra",
    "url": "https://vistracorp.com/feed/",
    "tipo": "nota_prensa",
-   "ok": false,
-   "titulares": 0,
-   "error": "https://vistracorp.com/feed/: URLError: <urlopen error [Errno 111] Connection refused>"
+   "ok": true,
+   "titulares": 10,
+   "error": null
   },
   "sala:AVGO": {
    "medio": "Sala de prensa de Broadcom",
@@ -214,7 +214,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Apepsico.com%2Fnewsroom+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 9,
+   "titulares": 7,
    "error": null
   },
   "sala:PATH": {
@@ -238,7 +238,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Amodernatx.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 14,
+   "titulares": 19,
    "error": null
   },
   "cnbc_mercados": {
@@ -334,7 +334,7 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada",
    "tipo": "prensa",
    "ok": true,
-   "titulares": 89,
+   "titulares": 81,
    "error": null
   },
   "constructiondive": {
@@ -389,16 +389,16 @@
    "medio": "Sala de prensa de Martin Marietta Materials",
    "url": "https://ir.martinmarietta.com/rss/news-releases.xml",
    "tipo": "nota_prensa",
-   "ok": false,
-   "titulares": 0,
-   "error": "https://ir.martinmarietta.com/rss/news-releases.xml: HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "titulares": 10,
+   "error": null
   },
   "sala:AMD": {
    "medio": "Sala de prensa de Advanced Micro Devices",
    "url": "https://news.google.com/rss/search?q=site%3Anewsroom.amd.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 4,
+   "titulares": 2,
    "error": null
   },
   "sala:BE": {
@@ -425,5 +425,5 @@
   "Marketaux"
  ],
  "puente_google": null,
- "generado": "2026-12-22T04:05:51+00:00"
+ "generado": "2026-12-23T03:27:35+00:00"
 }
