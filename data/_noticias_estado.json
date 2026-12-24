@@ -5,9 +5,9 @@
    "medio": "The Next Platform",
    "url": "https://www.nextplatform.com/feed/",
    "tipo": "sectorial",
-   "ok": false,
-   "titulares": 0,
-   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
+   "ok": true,
+   "titulares": 87,
+   "error": null
   },
   "dcd": {
    "medio": "Data Center Dynamics",
@@ -38,7 +38,7 @@
    "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFtRWQ==",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 18,
+   "titulares": 32,
    "error": null
   },
   "prnewswire": {
@@ -62,7 +62,7 @@
    "url": "https://www.world-nuclear-news.org/rss",
    "tipo": "sectorial",
    "ok": true,
-   "titulares": 51,
+   "titulares": 52,
    "error": null
   },
   "ciodive": {
@@ -77,9 +77,9 @@
    "medio": "The Register",
    "url": "https://www.theregister.com/headlines.atom",
    "tipo": "sectorial",
-   "ok": false,
-   "titulares": 0,
-   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
+   "ok": true,
+   "titulares": 50,
+   "error": null
   },
   "digiday": {
    "medio": "Digiday",
@@ -206,7 +206,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Abroadcom.com%2Fcompany%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 7,
+   "titulares": 6,
    "error": null
   },
   "sala:PEP": {
@@ -238,7 +238,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Amodernatx.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 19,
+   "titulares": 12,
    "error": null
   },
   "cnbc_mercados": {
@@ -334,7 +334,7 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada",
    "tipo": "prensa",
    "ok": true,
-   "titulares": 81,
+   "titulares": 85,
    "error": null
   },
   "constructiondive": {
@@ -389,9 +389,9 @@
    "medio": "Sala de prensa de Martin Marietta Materials",
    "url": "https://ir.martinmarietta.com/rss/news-releases.xml",
    "tipo": "nota_prensa",
-   "ok": true,
-   "titulares": 10,
-   "error": null
+   "ok": false,
+   "titulares": 0,
+   "error": "https://ir.martinmarietta.com/rss/news-releases.xml: HTTPError: HTTP Error 403: Forbidden"
   },
   "sala:AMD": {
    "medio": "Sala de prensa de Advanced Micro Devices",
@@ -425,5 +425,5 @@
   "Marketaux"
  ],
  "puente_google": null,
- "generado": "2026-12-23T03:27:35+00:00"
+ "generado": "2026-12-24T03:22:51+00:00"
 }
