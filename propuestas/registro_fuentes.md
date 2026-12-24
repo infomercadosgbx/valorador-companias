@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-24
+
+_Lo útil vino de la compañía: la nota conjunta de Merck y Moderna en merck.com con la revisión prioritaria de la FDA para intismeran (fecha objetivo 28-jun-2027), y de la SEC (formularios 4 de Broadcom con ventas fuera de plan); TipRanks dio el consenso de RDDT y MRNA. Gmail, Finnhub y Google News trajeron sobre todo ruido de mercado (balances de fin de año, ventas por pérdidas fiscales) y prensa sin confirmación oficial (Elliott y PepsiCo en el WSJ, SpaceX en Arizona en TIKR). Siguen sin poder leerse la nota «Data Licensing Update» de redditinc.com (búsqueda rechazada), chevron.com (Project Kilby) y el artículo de Investing.com sobre Argan; lecturas/_estado.json sin fallos._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 19, MarketWatch 5, Morningstar 15, CNBC 0, Reuters 0, FT 10, Investing 1, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 141, Google News 12, Seeking Alpha 1, Yahoo Finance 2, Marketaux 15, Medios (prensa, sector y agencias) 9.
+- **Fuentes con fallo** (nº de compañías): Sala de prensa 1.
+- **Compañías con señal para la revisión de internet:** GOOGL (2 titular(es) con sentimiento muy marcado, 1 nota(s) de prensa o noticia(s) sectorial(es), 1 publicación(es) en la sala de prensa de la compañía); AMZN (1 publicación(es) en la sala de prensa de la compañía); VST (cotización +6.5 % el 2026-12-21, 2 titular(es) con sentimiento muy marcado, 2 nota(s) de prensa o noticia(s) sectorial(es)); AVGO (1 publicación(es) en la sala de prensa de la compañía); AGX (cotización +6.3 % el 2026-12-21, 2 titular(es) con sentimiento muy marcado).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 3 | 2 | 0 | 0 | 0 | 1 | 0 | 56 % alc. | — | 0 |
+| GOOGL | 28 | 17 | 4 | 0 | 0 | 3 | 3 | 92 % alc. | — | 0 |
+| RDDT | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 75 % alc. | — | 0 |
+| AMZN | 24 | 15 | 2 | 0 | 1 | 2 | 3 | 67 % alc. | — | 0 |
+| VST | 11 | 10 | 0 | 0 | 0 | 1 | 0 | 100 % alc. | — | 0 |
+| AVGO | 19 | 15 | 2 | 0 | 0 | 1 | 0 | 100 % alc. | — | 0 |
+| PEP | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 85 % alc. | — | 0 |
+| PATH | 3 | 2 | 0 | 0 | 0 | 0 | 1 | 82 % alc. | — | 0 |
+| ORCL | 13 | 10 | 1 | 0 | 0 | 1 | 0 | 87 % alc. | — | 0 |
+| MRNA | 13 | 6 | 1 | 1 | 0 | 2 | 2 | 70 % alc. | — | 1 |
+| MRVL | 10 | 9 | 1 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| AGX | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 100 % alc. | — | 0 |
+| MLM | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 80 % alc. | — | 0 |
+| AMD | 19 | 18 | 0 | 0 | 0 | 1 | 0 | 75 % alc. | — | 0 |
+| BE | 7 | 6 | 0 | 0 | 1 | 0 | 0 | 94 % alc. | — | 0 |
+| META | 21 | 19 | 0 | 0 | 0 | 2 | 0 | 83 % alc. | — | 0 |
+
 ## 2026-12-23
 
 _Lo útil vino de la SEC (8-K de Vistra con la subasta de capacidad PJM 2029/30 y 424B3 de Marvell con las juntas del 9-feb-2027) y de las webs oficiales (Meta: Muse en India y Muse Network; UiPath: The Fragrance Shop); TIKR explicó las subidas de AppLovin y Oracle y TipRanks dio el consenso de AppLovin. Gmail solo trajo boletines generales y la alerta del FT del 16-dic sobre los 13.300 M$ de Oracle, ya recogida; ruido de GuruFocus, Benzinga y Google News. Siguen sin poder leerse chevron.com (error del sitio), la nota «Data Licensing Update» de redditinc.com (no sale en búsquedas) e Investing.com (límite de visitas del servicio); lecturas/_estado.json sin fallos._

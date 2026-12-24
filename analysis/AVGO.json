@@ -375,7 +375,7 @@
   ]
  },
  "mgmt": {
-  "note": "Una acción, un voto. Hock Tan tiene un plan de incentivos atado a objetivos de ingresos de IA hasta 2030. La dirección es conocida por comprar empresas (CA, Symantec, VMware), recortar costes con dureza y devolver caja. Nueva directora financiera desde junio de 2026, procedente de Alphabet.",
+  "note": "Una acción, un voto. Hock Tan tiene un plan de incentivos atado a objetivos de ingresos de IA hasta 2030. La dirección es conocida por comprar empresas (CA, Symantec, VMware), recortar costes con dureza y devolver caja. Nueva directora financiera desde junio de 2026, procedente de Alphabet. Tras los resultados vendieron fuera de plan 10b5-1 (formularios 4 del 23-dic-2026): Hock Tan 43.836 acciones (unos 17,2 M$, 21 y 23-dic), Mark Brazeal 12.657 (unos 5,0 M$) y Charlie Kawwas 9.190 (unos 3,6 M$). Desde junio de 2026, el 93% del importe vendido por directivos fue con plan.",
   "people": [
    {
     "n": "Hock Tan",
@@ -5245,6 +5245,20 @@
    },
    "verificacion": "Fecha de hoy (repaso a fondo).",
    "motivo": "Repaso semanal a fondo (nube, semis e IA)"
+  },
+  {
+   "fecha": "2026-12-24",
+   "campo": "mgmt.note",
+   "antes": "Una acción, un voto. Hock Tan tiene un plan de incentivos atado a objetivos de ingresos de IA hasta 2030. La dirección es conocida por comprar empresas (CA, Symantec, VMware), recortar costes con dureza y devolver caja. Nueva directora financiera desde junio de 2026, procedente de Alphabet.",
+   "despues": "Una acción, un voto. Hock Tan tiene un plan de incentivos atado a objetivos de ingresos de IA hasta 2030. La dirección es conocida por comprar empresas (CA, Symantec, VMware), recortar costes con dureza y devolver caja. Nueva directora financiera desde junio de 2026, procedente de Alphabet. Tras los resultados vendieron fuera de plan 10b5-1 (formularios 4 del 23-dic-2026): Hock Tan 43.836 acciones (unos 17,2 M$, 21 y 23-dic), Mark Brazeal 12.657 (unos 5,0 M$) y Charlie Kawwas 9.190 (unos 3,6 M$). Desde junio de 2026, el 93% del importe vendido por directivos fue con plan.",
+   "porque": "Ventas de directivos fuera de plan 10b5-1 tras los resultados (formularios 4); el resto de la nota, igual",
+   "fuente": {
+    "t": "Formulario 4 de Hock Tan (SEC)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/0001730168-26-000102-index.htm",
+    "d": "23-dic-2026"
+   },
+   "verificacion": "data/AVGO.json: Tan 25.000 (23-dic) + 18.836 (21-dic) = 43.836 acc., 17,21 M$; Brazeal 12.657, 5,05 M$; Kawwas 9.190, 3,64 M$; todas plan_10b5_1 false, presentadas 23-dic; con plan 750,3/806,7 M$ = 93% desde 24-jun-2026; resto de la nota igual",
+   "motivo": "Formularios 4 del 23-dic-2026: ventas de directivos fuera de plan 10b5-1"
   }
  ]
 }
