@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-25
+
+_Útiles: la sala de prensa de Moderna (vía GlobeNewswire) con los datos pivotales de mRNA-3927, las copias de lecturas/ (8-K de Vistra, 10-Q) y MarketBeat/TipRanks para el consenso. Ruido: titulares de GuruFocus y agregadores de Google News sin contenido; Gmail solo aportó el resumen semanal de Investing (Vistra +11,5%) y un boletín de MarketWatch sobre Moderna. Fallos: ir.martinmarietta.com con tiempo de espera esta noche; chevron.com, redditinc.com (búsqueda rechazada) y la página de Investing sobre Argan siguen sin abrir; la página de GuruFocus de Argan no se pudo abrir en la verificación._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 0, MarketWatch 1, Morningstar 0, CNBC 0, Reuters 0, FT 0, Investing 1, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 122, Google News 15, Seeking Alpha 3, Yahoo Finance 1, Marketaux 14, Medios (prensa, sector y agencias) 4.
+- **Fuentes con fallo** (nº de compañías): Sala de prensa 2.
+- **Compañías con señal para la revisión de internet:** GOOGL (2 titular(es) con sentimiento muy marcado, 2 nota(s) de prensa o noticia(s) sectorial(es), 1 publicación(es) en la sala de prensa de la compañía); AMZN (1 publicación(es) en la sala de prensa de la compañía); AVGO (1 nota(s) de prensa o noticia(s) sectorial(es), 1 publicación(es) en la sala de prensa de la compañía); ORCL (1 nota(s) de prensa o noticia(s) sectorial(es)).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 7 | 5 | 0 | 0 | 1 | 1 | 0 | 67 % alc. | — | 0 |
+| GOOGL | 24 | 18 | 2 | 1 | 0 | 2 | 1 | 90 % alc. | — | 0 |
+| RDDT | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 75 % alc. | — | 0 |
+| AMZN | 26 | 16 | 5 | 0 | 0 | 4 | 1 | 86 % alc. | — | 0 |
+| VST | 4 | 4 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 1 |
+| AVGO | 16 | 12 | 1 | 1 | 0 | 1 | 1 | 50 % alc. | — | 0 |
+| PEP | 8 | 7 | 0 | 0 | 0 | 1 | 0 | 78 % alc. | — | 0 |
+| PATH | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 80 % alc. | — | 0 |
+| ORCL | 13 | 12 | 0 | 0 | 0 | 0 | 1 | 100 % alc. | — | 0 |
+| MRNA | 12 | 7 | 3 | 1 | 0 | 0 | 0 | 33 % alc. | — | 1 |
+| MRVL | 10 | 7 | 2 | 0 | 0 | 1 | 0 | 89 % alc. | — | 0 |
+| AGX | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| MLM | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 80 % alc. | — | 0 |
+| AMD | 9 | 7 | 0 | 0 | 0 | 2 | 0 | 83 % alc. | — | 0 |
+| BE | 8 | 7 | 1 | 0 | 0 | 0 | 0 | 93 % alc. | — | 0 |
+| META | 19 | 16 | 1 | 0 | 0 | 2 | 0 | 64 % alc. | — | 0 |
+
 ## 2026-12-24
 
 _Lo útil vino de la compañía: la nota conjunta de Merck y Moderna en merck.com con la revisión prioritaria de la FDA para intismeran (fecha objetivo 28-jun-2027), y de la SEC (formularios 4 de Broadcom con ventas fuera de plan); TipRanks dio el consenso de RDDT y MRNA. Gmail, Finnhub y Google News trajeron sobre todo ruido de mercado (balances de fin de año, ventas por pérdidas fiscales) y prensa sin confirmación oficial (Elliott y PepsiCo en el WSJ, SpaceX en Arizona en TIKR). Siguen sin poder leerse la nota «Data Licensing Update» de redditinc.com (búsqueda rechazada), chevron.com (Project Kilby) y el artículo de Investing.com sobre Argan; lecturas/_estado.json sin fallos._
