@@ -10792,7 +10792,7 @@
    "n_ventas": 1,
    "ventas_con_plan": 0,
    "compradores": [],
-   "desde": "2026-06-24"
+   "desde": "2026-06-25"
   },
   "operaciones": [
    {
@@ -11339,11 +11339,11 @@
  "precio": {
   "minimo_52s": 252.875,
   "maximo_52s": 805.75,
-  "beta": 0.6624714,
-  "valor": 380.43,
-  "cierre_anterior": 365.93,
+  "beta": 0.683,
+  "valor": 380.18,
+  "cierre_anterior": 380.43,
   "moneda": "USD",
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-24",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
@@ -11454,6 +11454,15 @@
    }
   },
   {
+   "titular": "Argan Inc. (AGX) Financials - The Wall Street Journal",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NaGJ0Wk9WYzQwb1d3dHM4NE9sWm0xYXJFaHpsaVoxSXI0emdzMzdqQ0VHeUlDYTFyeFBFLVFiNF9BczJsem5JS24zemI1MExYTWRFQTdIeThWRFdGS2I4M1F5ZzI5OVJ5TGZEZUs4SHprODNxWDk1eTBFdzFFZw?oc=5",
+   "fecha": "2026-12-23",
+   "resumen": "",
+   "medio": "WSJ",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
    "titular": "Argan, Inc. (AGX.Z) | Stock Price & Latest News",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWW5xOGJGNUppNVlJY0Nzdi1hUV9tV19ySjJHT0hWTXpIMFMyWDZWOWpfaEMxN2tmbXpOZjVxQ2IydTFuWGc2emMwYlBXa25BZzVsaXd5VXlNbFREYmFkTWw5VTVFMzMtZ3c?oc=5",
    "fecha": "2026-12-22",
@@ -11526,15 +11535,6 @@
    "tipo": "prensa",
    "via": "Finnhub",
    "url_finnhub": "https://finnhub.io/api/news?id=4d010f53ec95a5e30b44305a7fe08e7fc5ae9738002516448a5c7592b13684b3"
-  },
-  {
-   "titular": "Argan Inc. (AGX) Financials - The Wall Street Journal",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XQWg1WGhnWEZobFd4ZGFXZmd6ZU9CMHRtZldNMTE2N2QtX3hacnRzR0gyd0FUMWtiYTZHYmw5ZmVocUtxQTVxTGV5M3JwODd2Q3BpS0EyS3VzcVNlVGZKc0JTWXZFMUpxcmxEU183S01WOUJwcFE?oc=5",
-   "fecha": "2026-12-19",
-   "resumen": "",
-   "medio": "WSJ",
-   "tipo": "prensa",
-   "via": "Google News"
   },
   {
    "titular": "Argan: A Strong Buy For 2027 Despite The Market's Verdict",
@@ -11769,7 +11769,7 @@
    "seguidores": 1984,
    "desde": "2026-12-03",
    "hasta": "2026-12-23",
-   "fecha": "2026-12-24"
+   "fecha": "2026-12-25"
   }
  },
  "noticias_fuentes": {
@@ -11785,11 +11785,11 @@
   "proveedores": {
    "Finnhub": {
     "ok": true,
-    "titulares": 44
+    "titulares": 40
    },
    "Google News": {
     "ok": true,
-    "titulares": 30
+    "titulares": 33
    },
    "Seeking Alpha": {
     "ok": true,
@@ -11808,8 +11808,9 @@
     "titulares": 0
    },
    "Sala de prensa": {
-    "ok": true,
-    "titulares": 1
+    "ok": false,
+    "titulares": 0,
+    "error": "https://news.google.com/rss/search?q=site%3Aarganinc.com%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen: feed vacío"
    },
    "StockTwits": {
     "ok": true,
@@ -11819,10 +11820,6 @@
  },
  "historico_precio": {
   "serie": [
-   [
-    "2021-09-22",
-    43.58
-   ],
    [
     "2021-09-23",
     43.96
@@ -17098,18 +17095,22 @@
    [
     "2026-12-23",
     380.43
+   ],
+   [
+    "2026-12-24",
+    380.18
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-24",
   "ajuste": "splits"
  },
- "generado": "2026-12-24T03:20:18+00:00",
+ "generado": "2026-12-25T03:10:55+00:00",
  "peers": {
   "fuente_lista": "Finnhub (misma industria)",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "propia": {
    "ingresos": 1349860000,
    "crecimiento": 47.52,
@@ -17127,12 +17128,12 @@
    "informe": "10-Q",
    "informe_fecha": "2026-12-03",
    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/0001104659-26-134334-index.htm",
-   "precio": 380.43,
-   "capitalizacion": 5261621570.46,
-   "ev": 4607713570.46,
-   "per": 25.06,
+   "precio": 380.18,
+   "capitalizacion": 5258163889.96,
+   "ev": 4604255889.96,
+   "per": 25.04,
    "precio_ventas": 3.9,
-   "ev_ebitda": 21.21,
+   "ev_ebitda": 21.19,
    "rentabilidad_fcf": 10.94,
    "deuda_neta_ebitda": -3.01,
    "ticker": "AGX",
@@ -17167,12 +17168,12 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-06",
     "url": "https://www.sec.gov/Archives/edgar/data/1124198/000112419826000078/0001124198-26-000078-index.htm",
-    "precio": 51.78,
-    "capitalizacion": 6637380982.8,
-    "ev": 4616380982.8,
+    "precio": 51.79,
+    "capitalizacion": 6638662825.4,
+    "ev": 4617662825.4,
     "per": null,
     "precio_ventas": 0.42,
-    "ev_ebitda": 8.11,
+    "ev_ebitda": 8.12,
     "rentabilidad_fcf": -6.4,
     "deuda_neta_ebitda": -3.55
    },
@@ -17203,13 +17204,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-29",
     "url": "https://www.sec.gov/Archives/edgar/data/861459/000086145926000042/0000861459-26-000042-index.htm",
-    "precio": 135.41,
-    "capitalizacion": 5975682975.13,
-    "ev": 7019334975.13,
+    "precio": 135.69,
+    "capitalizacion": 5988039457.17,
+    "ev": 7031691457.17,
     "per": null,
     "precio_ventas": 1.13,
-    "ev_ebitda": 12.05,
-    "rentabilidad_fcf": 7.42,
+    "ev_ebitda": 12.07,
+    "rentabilidad_fcf": 7.4,
     "deuda_neta_ebitda": 1.79
    },
    {
@@ -17239,9 +17240,9 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-12",
     "url": "https://www.sec.gov/Archives/edgar/data/2065636/000206563626000005/0002065636-26-000005-index.htm",
-    "precio": 29.32,
-    "capitalizacion": 3874920410.2400002,
-    "ev": 3452788410.2400002,
+    "precio": 29.45,
+    "capitalizacion": 3892101162.4,
+    "ev": 3469969162.4,
     "per": null,
     "precio_ventas": null,
     "ev_ebitda": null,
@@ -17275,20 +17276,20 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-04",
     "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000220/0000077543-26-000220-index.htm",
-    "precio": 102.02,
-    "capitalizacion": 5363101316.34,
-    "ev": 4655693316.34,
-    "per": 38.04,
+    "precio": 102.36,
+    "capitalizacion": 5380974816.12,
+    "ev": 4673566816.12,
+    "per": 38.17,
     "precio_ventas": 0.86,
-    "ev_ebitda": 11.74,
-    "rentabilidad_fcf": 12.54,
+    "ev_ebitda": 11.78,
+    "rentabilidad_fcf": 12.5,
     "deuda_neta_ebitda": -1.78
    },
    {
     "ticker": "DY",
     "nombre": "Dycom Industries",
     "cik": "0000067215",
-    "calculado": "2026-12-18",
+    "calculado": "2026-12-25",
     "soportada": true,
     "version": 3,
     "logo": "logos/DY.png",
@@ -17311,12 +17312,12 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-24",
     "url": "https://www.sec.gov/Archives/edgar/data/67215/000006721526000050/0000067215-26-000050-index.htm",
-    "precio": 179.83,
-    "capitalizacion": 5362767975.6,
-    "ev": 7978782975.6,
-    "per": 16.79,
+    "precio": 179.63,
+    "capitalizacion": 5356803711.599999,
+    "ev": 7972818711.599999,
+    "per": 16.77,
     "precio_ventas": 0.72,
-    "ev_ebitda": 9.52,
+    "ev_ebitda": 9.51,
     "rentabilidad_fcf": 4.97,
     "deuda_neta_ebitda": 3.12
    },
@@ -17347,13 +17348,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-28",
     "url": "https://www.sec.gov/Archives/edgar/data/700923/000070092326000052/0000700923-26-000052-index.htm",
-    "precio": 317.41,
-    "capitalizacion": 4942076239.280001,
-    "ev": 5131836239.280001,
-    "per": 25.58,
-    "precio_ventas": 1.15,
-    "ev_ebitda": 15.02,
-    "rentabilidad_fcf": 2.77,
+    "precio": 321.28,
+    "capitalizacion": 5002332170.24,
+    "ev": 5192092170.24,
+    "per": 25.89,
+    "precio_ventas": 1.16,
+    "ev_ebitda": 15.2,
+    "rentabilidad_fcf": 2.74,
     "deuda_neta_ebitda": 0.56
    }
   ]

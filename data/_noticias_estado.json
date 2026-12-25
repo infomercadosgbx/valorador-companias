@@ -62,7 +62,7 @@
    "url": "https://www.world-nuclear-news.org/rss",
    "tipo": "sectorial",
    "ok": true,
-   "titulares": 52,
+   "titulares": 46,
    "error": null
   },
   "ciodive": {
@@ -214,7 +214,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Apepsico.com%2Fnewsroom+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 7,
+   "titulares": 5,
    "error": null
   },
   "sala:PATH": {
@@ -230,7 +230,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Aoracle.com%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 13,
+   "titulares": 11,
    "error": null
   },
   "sala:MRNA": {
@@ -278,7 +278,7 @@
    "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
    "tipo": "prensa",
    "ok": true,
-   "titulares": 61,
+   "titulares": 60,
    "error": null
   },
   "wsj_tecnologia": {
@@ -334,7 +334,7 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada",
    "tipo": "prensa",
    "ok": true,
-   "titulares": 85,
+   "titulares": 78,
    "error": null
   },
   "constructiondive": {
@@ -371,11 +371,11 @@
   },
   "sala:AGX": {
    "medio": "Sala de prensa de Argan",
-   "url": "https://news.google.com/rss/search?q=site%3Aarganinc.com%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
+   "url": "gnews:site:arganinc.com/news",
    "tipo": "nota_prensa",
-   "ok": true,
-   "titulares": 1,
-   "error": null
+   "ok": false,
+   "titulares": 0,
+   "error": "https://news.google.com/rss/search?q=site%3Aarganinc.com%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen: feed vacío"
   },
   "sala:MRVL": {
    "medio": "Sala de prensa de Marvell Technology",
@@ -425,5 +425,5 @@
   "Marketaux"
  ],
  "puente_google": null,
- "generado": "2026-12-24T03:22:51+00:00"
+ "generado": "2026-12-25T03:13:14+00:00"
 }
