@@ -1,6 +1,6 @@
 {
  "esquema": 2,
- "generado": "2026-12-29T01:47:56+00:00",
+ "generado": "2026-12-29T05:01:32+00:00",
  "grupos": {
   "bolsa": "Bolsa",
   "volatilidad": "Volatilidad y divisas",
@@ -330,17 +330,13 @@
    "unidad": "pts",
    "fuente": "Cboe",
    "corto": "Cboe · S&P 500 a 30 días",
-   "valor": 14.82,
-   "anterior": 15.68,
-   "fecha": "2026-12-24",
+   "valor": 15.43,
+   "anterior": 14.82,
+   "fecha": "2026-12-28",
    "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-   "var": -0.86,
-   "var_pct": -5.48,
+   "var": 0.61,
+   "var_pct": 4.12,
    "serie": [
-    [
-     "2026-09-25",
-     14.87
-    ],
     [
      "2026-09-28",
      16.07
@@ -596,6 +592,10 @@
     [
      "2026-12-24",
      14.82
+    ],
+    [
+     "2026-12-28",
+     15.43
     ]
    ]
   },
@@ -2003,12 +2003,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1.0677,
+   "valor": 1.0667,
    "anterior": 1.0673,
    "fecha": "2026-12-29",
    "url": "https://twelvedata.com/",
-   "var": 0.0004,
-   "var_pct": 0.04
+   "var": -0.0006,
+   "var_pct": -0.06
   },
   {
    "id": "usdjpy",
@@ -2019,12 +2019,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 162.6331,
+   "valor": 162.649,
    "anterior": 162.6242,
    "fecha": "2026-12-29",
    "url": "https://twelvedata.com/",
-   "var": 0.0089,
-   "var_pct": 0.01
+   "var": 0.0248,
+   "var_pct": 0.02
   },
   {
    "id": "gbpusd",
@@ -2035,12 +2035,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1.2782,
+   "valor": 1.2784,
    "anterior": 1.2777,
    "fecha": "2026-12-29",
    "url": "https://twelvedata.com/",
-   "var": 0.0006,
-   "var_pct": 0.05
+   "var": 0.0007,
+   "var_pct": 0.06
   },
   {
    "id": "usdcny",
@@ -2051,12 +2051,12 @@
    "unidad": "",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 6.676,
+   "valor": 6.6745,
    "anterior": 6.6868,
    "fecha": "2026-12-29",
    "url": "https://twelvedata.com/",
-   "var": -0.0108,
-   "var_pct": -0.16
+   "var": -0.0122,
+   "var_pct": -0.18
   },
   {
    "id": "us3m",
@@ -4621,12 +4621,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 3608.7524,
+   "valor": 3606.4356,
    "anterior": 3590.8749,
    "fecha": "2026-12-29",
    "url": "https://twelvedata.com/",
-   "var": 17.8775,
-   "var_pct": 0.5
+   "var": 15.5607,
+   "var_pct": 0.43
   },
   {
    "id": "plata",
@@ -5544,12 +5544,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 49058.24,
+   "valor": 49215.9,
    "anterior": 49024.35,
    "fecha": "2026-12-29",
    "url": "https://twelvedata.com/",
-   "var": 33.89,
-   "var_pct": 0.07
+   "var": 191.55,
+   "var_pct": 0.39
   },
   {
    "id": "ethereum",
@@ -5560,12 +5560,12 @@
    "unidad": "$",
    "fuente": "Twelve Data",
    "corto": "Twelve Data",
-   "valor": 1575.91,
+   "valor": 1582.04,
    "anterior": 1574.69,
    "fecha": "2026-12-29",
    "url": "https://twelvedata.com/",
-   "var": 1.22,
-   "var_pct": 0.08
+   "var": 7.35,
+   "var_pct": 0.47
   }
  ],
  "sentimiento": {
@@ -5579,7 +5579,7 @@
    "url": "https://www.financialresearch.gov/financial-stress-index/"
   },
   "miedo_codicia": {
-   "valor": 57.9,
+   "valor": 56.8,
    "etiqueta": "Codicia",
    "fecha": "2026-12-28",
    "n_componentes": 5,
@@ -5610,9 +5610,9 @@
      "id": "volatilidad",
      "nombre": "Volatilidad",
      "descripcion": "VIX frente a su media de 50 sesiones. Si sube por encima, miedo.",
-     "puntuacion": 98.6,
+     "puntuacion": 97.0,
      "etiqueta": "Codicia extrema",
-     "bruto": -0.306,
+     "bruto": -0.2743,
      "fuente": "VIX · Cboe",
      "url": "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
     },
@@ -5640,9 +5640,9 @@
      "id": "put_call",
      "nombre": "Ratio put/call",
      "descripcion": "Media de 5 sesiones del ratio put/call total del Cboe. Muchas puts, miedo.",
-     "puntuacion": 100.0,
+     "puntuacion": 96.0,
      "etiqueta": "Codicia extrema",
-     "bruto": 0.744,
+     "bruto": 0.766,
      "fuente": "Cboe · estadísticas diarias",
      "url": "https://www.cboe.com/us/options/market_statistics/daily/"
     }
@@ -5886,7 +5886,7 @@
     ],
     [
      "2026-12-28",
-     57.9
+     56.8
     ]
    ],
    "metodo": "Media de los componentes disponibles, cada uno puntuado de 0 a 100 según su percentil frente a los dos últimos años de sesiones (el put/call, por tramos fijos). Misma receta que el índice de CNN, sin los dos componentes de amplitud de la NYSE, que no tienen fuente gratuita."
@@ -7700,6 +7700,10 @@
    [
     "2026-12-24",
     0.61
+   ],
+   [
+    "2026-12-28",
+    0.85
    ]
   ]
  }
