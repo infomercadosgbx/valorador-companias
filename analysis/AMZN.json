@@ -7,8 +7,8 @@
   "hq": "Seattle, Washington",
   "founded": "1994",
   "employees": "1.638.000 (sep-26)",
-  "asOf": "22-dic-2026",
-  "repasoFondo": "22-dic-2026"
+  "asOf": "29-dic-2026",
+  "repasoFondo": "29-dic-2026"
  },
  "overview": {
   "thesis": "AWS se acelera (+39%) con una cartera de 578.000 M$, pero Amazon está en el pico de su ciclo de inversión: el capex de 12 meses (215.192 M$) supera a la caja operativa (168.300 M$). La clave es que la IA devuelva esa inversión mientras la publicidad sostiene los márgenes.",
@@ -4388,6 +4388,34 @@
     "d": "30-oct-2026"
    },
    "verificacion": "Fecha de hoy (repaso a fondo).",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
+  },
+  {
+   "fecha": "2026-12-29",
+   "campo": "meta.asOf",
+   "antes": "22-dic-2026",
+   "despues": "29-dic-2026",
+   "porque": "Repaso semanal a fondo hecho hoy con la lista de comprobación completa.",
+   "fuente": {
+    "t": "10-Q (último informe revisado)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+    "d": "2026-10-30"
+   },
+   "verificacion": "Fecha de hoy (29-dic-2026); fuente = último 10-Q de data/AMZN.json (0001018724-26-000040, 30-oct-2026).",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
+  },
+  {
+   "fecha": "2026-12-29",
+   "campo": "meta.repasoFondo",
+   "antes": "22-dic-2026",
+   "despues": "29-dic-2026",
+   "porque": "Fecha del repaso semanal a fondo.",
+   "fuente": {
+    "t": "10-Q (último informe revisado)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+    "d": "2026-10-30"
+   },
+   "verificacion": "Fecha de hoy (29-dic-2026); fuente = último 10-Q de data/AMZN.json (0001018724-26-000040, 30-oct-2026).",
    "motivo": "Repaso semanal a fondo (nube, semis e IA)"
   }
  ],

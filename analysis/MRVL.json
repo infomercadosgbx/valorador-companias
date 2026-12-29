@@ -6,11 +6,11 @@
   "hq": "Santa Clara, California",
   "founded": "1995 (Sehat Sutardja, Weili Dai y Pantas Sutardja)",
   "employees": "7.480 (31-ene-2026)",
-  "asOf": "23-dic-2026",
+  "asOf": "29-dic-2026",
   "fav": false,
   "autogenerado": "2026-12-01",
   "nextEarnings": "4-mar-2027 (estimada, tras el cierre)",
-  "repasoFondo": "22-dic-2026"
+  "repasoFondo": "29-dic-2026"
  },
  "overview": {
   "thesis": "Marvell diseña los chips que conectan los centros de datos de IA (DSP ópticos, switches Ethernet) y aceleradores a medida para los grandes de la nube, y prevé crecer más de un 80% en FY28. La compra en acciones de Lumentum (láseres y óptica) puede convertirla en el proveedor más completo de conexiones ópticas para IA, a cambio de diluir un tercio al accionista, integrar fábricas propias y superar la aprobación de los reguladores; el riesgo de fondo es la concentración en cuatro hiperescaladores y en su gasto en IA.",
@@ -570,7 +570,7 @@
    "cat": "Regulatorio",
    "p": 3,
    "i": 3,
-   "note": "El 86% de las ventas del 3T27 se envió a Asia. China puede revisar o frenar compras de empresas con negocio allí (caso Manus, abr-2026)."
+   "note": "El 86% de las ventas del 3T27 se envió a Asia. China puede revisar o frenar compras de empresas con negocio allí (caso Manus, abr-2026). El Congreso aprobó el 21-dic un paquete de controles a la exportación de chips de IA a China (prohíbe licencias de los chips más avanzados a compañías chinas y exige funciones de seguridad en los chips enviados fuera), pendiente de la firma del presidente; Marvell cayó un 7,6% el 22-dic."
   },
   {
    "n": "Warrant de Google y pagos contingentes",
@@ -761,6 +761,16 @@
    }
   ],
   "news": [
+   {
+    "t": "El Congreso aprueba el paquete de controles a la exportación de chips de IA a China (331-0 en la Cámara el 21-dic) y lo envía al presidente",
+    "src": "Cámara de Representantes (Rep. Goodlander) · 21-dic-2026",
+    "u": "https://goodlander.house.gov/media/press-releases/goodlander-backed-bills-to-crack-down-on-chinas-access-to-american-ai-chips-clears-congress-heads-to-presidents-desk/"
+   },
+   {
+    "t": "El módulo de seguridad de hardware LiquidSecurity 2 de Marvell obtiene la certificación del NIST para algoritmos de criptografía poscuántica",
+    "src": "Marvell (sala de prensa) · 22-dic-2026",
+    "u": "https://investor.marvell.com/news-events/press-releases/detail/1048/marvell-liquidsecurity-2-hardware-security-module-receives-nist-certification-for-post-quantum-cryptography-algorithms"
+   },
    {
     "t": "Marvell lanza su línea de cables eléctricos activos (AEC) de 800G y 1,6T, con Amphenol, Infraeo y Molex; disponibilidad general en el 1T 2027",
     "src": "Marvell (sala de prensa) · 8-dic-2026",
@@ -2917,6 +2927,306 @@
    },
    "verificacion": "meta.asOf = «23-dic-2026» (fecha de hoy); fuente 424B3 22-dic",
    "motivo": "Presentación a la SEC del 22-dic-2026: folleto definitivo de la fusión con Lumentum (424B3)"
+  },
+  {
+   "fecha": "2026-12-29",
+   "campo": "risks",
+   "antes": [
+    {
+     "n": "Concentración en pocos clientes",
+     "cat": "Comercial",
+     "p": 3,
+     "i": 5,
+     "note": "Distribuidor A 46% y Cliente A 22% de los ingresos del 3T27; diez clientes sumaron el 82% del FY26. Perder un programa o un ciclo de pedidos pesa mucho."
+    },
+    {
+     "n": "Freno del gasto en IA de los hiperescaladores",
+     "cat": "Mercado",
+     "p": 3,
+     "i": 5,
+     "note": "El 84% de las ventas va a centros de datos; la propia dirección dice que el riesgo a la baja para 2028 vendría de un capex más lento. La acción cayó un 11,7% el 20-nov y un 9,1% el 24-nov con el resto del sector."
+    },
+    {
+     "n": "La fusión con Lumentum no se completa",
+     "cat": "Regulatorio",
+     "p": 3,
+     "i": 4,
+     "note": "Necesita las juntas de ambas compañías y las aprobaciones de competencia (HSR, China y otras). Si un regulador la bloquea, Marvell paga 3.200 M$; en otros supuestos, 5.800 M$. Fecha límite 1-nov-2027, ampliable a 1-ago-2028."
+    },
+    {
+     "n": "Dilución e integración de Lumentum",
+     "cat": "Financiero",
+     "p": 3,
+     "i": 4,
+     "note": "Unas 408 M de acciones nuevas (~33% del grupo) con una ecuación fija de 4,5; Lumentum tiene fábricas propias, un modelo distinto al de Marvell, y su deuda puede quedarse en el grupo. Posibles preferentes serie B para NVIDIA."
+    },
+    {
+     "n": "Clientes que diseñan sus propios chips",
+     "cat": "Competencia",
+     "p": 3,
+     "i": 4,
+     "note": "Riesgo nuevo del 10-K: la IA puede abaratar el diseño de chips y animar a los hiperescaladores a hacerlo en casa o con diseñadores asiáticos."
+    },
+    {
+     "n": "Remuneración en acciones y dilución",
+     "cat": "Financiero",
+     "p": 4,
+     "i": 3,
+     "note": "976 M$ en 12 meses (9,3% de las ventas); acciones diluidas de 864 M (3T26) a 922 M (3T27) por Celestial, XConn y las preferentes de NVIDIA. El warrant de Google (hasta 59 M de acciones) añade más."
+    },
+    {
+     "n": "Cuellos de botella de suministro",
+     "cat": "Operativo",
+     "p": 3,
+     "i": 3,
+     "note": "Capacidad «muy ajustada» de obleas, sustratos y pruebas, sin alivio; pagos anticipados de ~1.000 M$ a proveedores e inventario de 1.641 M$ (+21% trimestral)."
+    },
+    {
+     "n": "China, aranceles y controles de exportación",
+     "cat": "Regulatorio",
+     "p": 3,
+     "i": 3,
+     "note": "El 86% de las ventas del 3T27 se envió a Asia. China puede revisar o frenar compras de empresas con negocio allí (caso Manus, abr-2026)."
+    },
+    {
+     "n": "Warrant de Google y pagos contingentes",
+     "cat": "Financiero",
+     "p": 3,
+     "i": 2,
+     "note": "El warrant (8.100 M$ de valor) se resta de los ingresos a medida que se consolida; el pago variable de Celestial cambia de valor cada trimestre (cargo de 386 M$ en nueve meses)."
+    },
+    {
+     "n": "Debilidad en comunicaciones y otros",
+     "cat": "Mercado",
+     "p": 3,
+     "i": 2,
+     "note": "505 M$ en el 3T27 (−9%) y plano en el 4T27, por debilidad temporal y cambios de producto."
+    }
+   ],
+   "despues": [
+    {
+     "n": "Concentración en pocos clientes",
+     "cat": "Comercial",
+     "p": 3,
+     "i": 5,
+     "note": "Distribuidor A 46% y Cliente A 22% de los ingresos del 3T27; diez clientes sumaron el 82% del FY26. Perder un programa o un ciclo de pedidos pesa mucho."
+    },
+    {
+     "n": "Freno del gasto en IA de los hiperescaladores",
+     "cat": "Mercado",
+     "p": 3,
+     "i": 5,
+     "note": "El 84% de las ventas va a centros de datos; la propia dirección dice que el riesgo a la baja para 2028 vendría de un capex más lento. La acción cayó un 11,7% el 20-nov y un 9,1% el 24-nov con el resto del sector."
+    },
+    {
+     "n": "La fusión con Lumentum no se completa",
+     "cat": "Regulatorio",
+     "p": 3,
+     "i": 4,
+     "note": "Necesita las juntas de ambas compañías y las aprobaciones de competencia (HSR, China y otras). Si un regulador la bloquea, Marvell paga 3.200 M$; en otros supuestos, 5.800 M$. Fecha límite 1-nov-2027, ampliable a 1-ago-2028."
+    },
+    {
+     "n": "Dilución e integración de Lumentum",
+     "cat": "Financiero",
+     "p": 3,
+     "i": 4,
+     "note": "Unas 408 M de acciones nuevas (~33% del grupo) con una ecuación fija de 4,5; Lumentum tiene fábricas propias, un modelo distinto al de Marvell, y su deuda puede quedarse en el grupo. Posibles preferentes serie B para NVIDIA."
+    },
+    {
+     "n": "Clientes que diseñan sus propios chips",
+     "cat": "Competencia",
+     "p": 3,
+     "i": 4,
+     "note": "Riesgo nuevo del 10-K: la IA puede abaratar el diseño de chips y animar a los hiperescaladores a hacerlo en casa o con diseñadores asiáticos."
+    },
+    {
+     "n": "Remuneración en acciones y dilución",
+     "cat": "Financiero",
+     "p": 4,
+     "i": 3,
+     "note": "976 M$ en 12 meses (9,3% de las ventas); acciones diluidas de 864 M (3T26) a 922 M (3T27) por Celestial, XConn y las preferentes de NVIDIA. El warrant de Google (hasta 59 M de acciones) añade más."
+    },
+    {
+     "n": "Cuellos de botella de suministro",
+     "cat": "Operativo",
+     "p": 3,
+     "i": 3,
+     "note": "Capacidad «muy ajustada» de obleas, sustratos y pruebas, sin alivio; pagos anticipados de ~1.000 M$ a proveedores e inventario de 1.641 M$ (+21% trimestral)."
+    },
+    {
+     "n": "China, aranceles y controles de exportación",
+     "cat": "Regulatorio",
+     "p": 3,
+     "i": 3,
+     "note": "El 86% de las ventas del 3T27 se envió a Asia. China puede revisar o frenar compras de empresas con negocio allí (caso Manus, abr-2026). El Congreso aprobó el 21-dic un paquete de controles a la exportación de chips de IA a China (prohíbe licencias de los chips más avanzados a compañías chinas y exige funciones de seguridad en los chips enviados fuera), pendiente de la firma del presidente; Marvell cayó un 7,6% el 22-dic."
+    },
+    {
+     "n": "Warrant de Google y pagos contingentes",
+     "cat": "Financiero",
+     "p": 3,
+     "i": 2,
+     "note": "El warrant (8.100 M$ de valor) se resta de los ingresos a medida que se consolida; el pago variable de Celestial cambia de valor cada trimestre (cargo de 386 M$ en nueve meses)."
+    },
+    {
+     "n": "Debilidad en comunicaciones y otros",
+     "cat": "Mercado",
+     "p": 3,
+     "i": 2,
+     "note": "505 M$ en el 3T27 (−9%) y plano en el 4T27, por debilidad temporal y cambios de producto."
+    }
+   ],
+   "porque": "Solo cambia la nota del riesgo de China y exportaciones con la ley aprobada por el Congreso el 21-dic y la caída del 22-dic (data/MRVL.json → historico_precio); misma probabilidad e impacto; el resto de riesgos se conserva.",
+   "fuente": {
+    "t": "Nota de prensa de la Cámara (Rep. Goodlander): el paquete supera el Congreso y va al presidente",
+    "u": "https://goodlander.house.gov/media/press-releases/goodlander-backed-bills-to-crack-down-on-chinas-access-to-american-ai-chips-clears-congress-heads-to-presidents-desk/",
+    "d": "21-dic-2026"
+   },
+   "verificacion": "Solo cambia la nota de China: ley aprobada por el Congreso el 21-dic (Goodlander: prohíbe licencias a China y exige seguridad en chips enviados fuera, va al presidente) y caída del 22-dic de 174,90 a 161,53 $ (−7,6%) en data/MRVL.json; p/i sin cambios; resto de riesgos intacto.",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
+  },
+  {
+   "fecha": "2026-12-29",
+   "campo": "sources.news",
+   "antes": [
+    {
+     "t": "Marvell lanza su línea de cables eléctricos activos (AEC) de 800G y 1,6T, con Amphenol, Infraeo y Molex; disponibilidad general en el 1T 2027",
+     "src": "Marvell (sala de prensa) · 8-dic-2026",
+     "u": "https://www.marvell.com/company/newsroom/marvell-introduces-industry-leading-active-electrical-cable-product-line.html"
+    },
+    {
+     "t": "Bank of America sube Marvell de neutral a comprar",
+     "src": "MarketBeat · 14-dic-2026",
+     "u": "https://www.marketbeat.com/instant-alerts/analyst-marvell-technology-nasdaq-mrvl-raised-to-buy-at-bank-of-america-2026-12-14/"
+    },
+    {
+     "t": "Marvell declara un dividendo trimestral de 0,06 $ por acción, pagadero el 28-ene-2027",
+     "src": "SEC · 8-K · 10-dic-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm"
+    },
+    {
+     "t": "Matt Murphy defiende la compra de Lumentum en CNBC pese a la caída de la acción",
+     "src": "CNBC · 8-dic-2026",
+     "u": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html"
+    },
+    {
+     "t": "Credo cae casi un 5% tras el lanzamiento de los AEC de Marvell",
+     "src": "Benzinga · 8-dic-2026",
+     "u": "https://www.benzinga.com/trading-ideas/movers/26/12/63971288/whats-going-on-with-credo-technology-stock-tuesday"
+    },
+    {
+     "t": "Marvell baja el 10-dic con la debilidad del sector tecnológico y las dudas sobre la compra de Lumentum",
+     "src": "Benzinga · 10-dic-2026",
+     "u": "https://www.benzinga.com/markets/tech/26/12/64030121/marvell-technology-stock-is-falling-thursday-whats-going-on"
+    },
+    {
+     "t": "Marvell cae el 4-dic con el resto de chips pese a crecer un 75% en centros de datos",
+     "src": "Yahoo Finance · 4-dic-2026",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/marvell-stocks-fall-4-85-182809941.html"
+    },
+    {
+     "t": "Murphy (Marvell) y Hurlston (Lumentum) en la conferencia de UBS: ~33.000 M$ de ingresos combinados en 2027 y 11.000 M$ de sinergias de ingresos",
+     "src": "SEC · 425 · 3-dic-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133996/tm2630233d8_425.htm"
+    },
+    {
+     "t": "BofA avisa del riesgo de dilución de la compra de Lumentum y baja su objetivo",
+     "src": "Yahoo Finance · 2-dic-2026",
+     "u": "https://finance.yahoo.com/technology/articles/marvell-technology-faces-dilution-risk-175819038.html"
+    }
+   ],
+   "despues": [
+    {
+     "t": "El Congreso aprueba el paquete de controles a la exportación de chips de IA a China (331-0 en la Cámara el 21-dic) y lo envía al presidente",
+     "src": "Cámara de Representantes (Rep. Goodlander) · 21-dic-2026",
+     "u": "https://goodlander.house.gov/media/press-releases/goodlander-backed-bills-to-crack-down-on-chinas-access-to-american-ai-chips-clears-congress-heads-to-presidents-desk/"
+    },
+    {
+     "t": "El módulo de seguridad de hardware LiquidSecurity 2 de Marvell obtiene la certificación del NIST para algoritmos de criptografía poscuántica",
+     "src": "Marvell (sala de prensa) · 22-dic-2026",
+     "u": "https://investor.marvell.com/news-events/press-releases/detail/1048/marvell-liquidsecurity-2-hardware-security-module-receives-nist-certification-for-post-quantum-cryptography-algorithms"
+    },
+    {
+     "t": "Marvell lanza su línea de cables eléctricos activos (AEC) de 800G y 1,6T, con Amphenol, Infraeo y Molex; disponibilidad general en el 1T 2027",
+     "src": "Marvell (sala de prensa) · 8-dic-2026",
+     "u": "https://www.marvell.com/company/newsroom/marvell-introduces-industry-leading-active-electrical-cable-product-line.html"
+    },
+    {
+     "t": "Bank of America sube Marvell de neutral a comprar",
+     "src": "MarketBeat · 14-dic-2026",
+     "u": "https://www.marketbeat.com/instant-alerts/analyst-marvell-technology-nasdaq-mrvl-raised-to-buy-at-bank-of-america-2026-12-14/"
+    },
+    {
+     "t": "Marvell declara un dividendo trimestral de 0,06 $ por acción, pagadero el 28-ene-2027",
+     "src": "SEC · 8-K · 10-dic-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/mrvl-20261210.htm"
+    },
+    {
+     "t": "Matt Murphy defiende la compra de Lumentum en CNBC pese a la caída de la acción",
+     "src": "CNBC · 8-dic-2026",
+     "u": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html"
+    },
+    {
+     "t": "Credo cae casi un 5% tras el lanzamiento de los AEC de Marvell",
+     "src": "Benzinga · 8-dic-2026",
+     "u": "https://www.benzinga.com/trading-ideas/movers/26/12/63971288/whats-going-on-with-credo-technology-stock-tuesday"
+    },
+    {
+     "t": "Marvell baja el 10-dic con la debilidad del sector tecnológico y las dudas sobre la compra de Lumentum",
+     "src": "Benzinga · 10-dic-2026",
+     "u": "https://www.benzinga.com/markets/tech/26/12/64030121/marvell-technology-stock-is-falling-thursday-whats-going-on"
+    },
+    {
+     "t": "Marvell cae el 4-dic con el resto de chips pese a crecer un 75% en centros de datos",
+     "src": "Yahoo Finance · 4-dic-2026",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/marvell-stocks-fall-4-85-182809941.html"
+    },
+    {
+     "t": "Murphy (Marvell) y Hurlston (Lumentum) en la conferencia de UBS: ~33.000 M$ de ingresos combinados en 2027 y 11.000 M$ de sinergias de ingresos",
+     "src": "SEC · 425 · 3-dic-2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133996/tm2630233d8_425.htm"
+    },
+    {
+     "t": "BofA avisa del riesgo de dilución de la compra de Lumentum y baja su objetivo",
+     "src": "Yahoo Finance · 2-dic-2026",
+     "u": "https://finance.yahoo.com/technology/articles/marvell-technology-faces-dilution-risk-175819038.html"
+    }
+   ],
+   "porque": "Causa de la caída del 22-dic y nota oficial de la sala de prensa (NIST); se conservan las anteriores.",
+   "fuente": {
+    "t": "Marvell, notas de prensa",
+    "u": "https://investor.marvell.com/news-events/press-releases/detail/1048/marvell-liquidsecurity-2-hardware-security-module-receives-nist-certification-for-post-quantum-cryptography-algorithms",
+    "d": "22-dic-2026"
+   },
+   "verificacion": "Goodlander (21-dic): 331-0 en la Cámara y al presidente; LiquidSecurity 2 con certificación NIST poscuántica (22-dic) en lecturas/MRVL/web_investor-marvell-com-news-events-press-releases.txt; no se borra nada.",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
+  },
+  {
+   "fecha": "2026-12-29",
+   "campo": "meta.asOf",
+   "antes": "23-dic-2026",
+   "despues": "29-dic-2026",
+   "porque": "Repaso semanal a fondo hecho hoy con la lista de comprobación completa.",
+   "fuente": {
+    "t": "10-Q (último informe revisado)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+    "d": "2026-12-01"
+   },
+   "verificacion": "Fecha de hoy (29-dic-2026); fuente = último 10-Q de data/MRVL.json (0001835632-26-000034, 1-dic-2026).",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
+  },
+  {
+   "fecha": "2026-12-29",
+   "campo": "meta.repasoFondo",
+   "antes": "22-dic-2026",
+   "despues": "29-dic-2026",
+   "porque": "Fecha del repaso semanal a fondo.",
+   "fuente": {
+    "t": "10-Q (último informe revisado)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+    "d": "2026-12-01"
+   },
+   "verificacion": "Fecha de hoy (29-dic-2026); fuente = último 10-Q de data/MRVL.json (0001835632-26-000034, 1-dic-2026).",
+   "motivo": "Repaso semanal a fondo (nube, semis e IA)"
   }
  ],
  "avisos_aprobados": []

@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-29
+
+_Útiles: las copias de lecturas/ (salas de prensa de Broadcom y Marvell), el blog oficial de Waymo, la nota de la Cámara (house.gov) sobre la ley de controles a la exportación de chips y MarketBeat para el consenso. Gmail solo dio contexto regulatorio (FT y MarketWatch sobre la ley de chips), sin alertas que nombren a las compañías repasadas; ruido en GuruFocus, Benzinga y los agregadores de Google News. Sin fallos en lecturas/_estado.json; la página de GuruFocus de Argan sigue sin salir en las búsquedas._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 0, MarketWatch 1, Morningstar 0, CNBC 0, Reuters 0, FT 3, Investing 0, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 114, Google News 13, Seeking Alpha 3, Yahoo Finance 1, Marketaux 2, Medios (prensa, sector y agencias) 4.
+- **Fuentes con fallo** (nº de compañías): Sala de prensa 1.
+- **Compañías con señal para la revisión de internet:** ORCL (1 nota(s) de prensa o noticia(s) sectorial(es), 1 publicación(es) en la sala de prensa de la compañía); MRNA (cotización -6.4 % el 2026-12-28); META (2 titular(es) con sentimiento muy marcado).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 71 % alc. | — | 0 |
+| GOOGL | 21 | 15 | 2 | 1 | 0 | 1 | 1 | 82 % alc. | — | 0 |
+| RDDT | 4 | 4 | 0 | 0 | 0 | 0 | 0 | 62 % alc. | — | 0 |
+| AMZN | 21 | 15 | 4 | 1 | 0 | 0 | 1 | 82 % alc. | — | 0 |
+| VST | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 92 % alc. | — | 0 |
+| AVGO | 12 | 11 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| PEP | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 50 % alc. | — | 0 |
+| PATH | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87 % alc. | — | 0 |
+| ORCL | 11 | 10 | 0 | 0 | 0 | 0 | 1 | 55 % alc. | — | 0 |
+| MRNA | 10 | 7 | 2 | 1 | 0 | 0 | 0 | 43 % alc. | — | 0 |
+| MRVL | 8 | 8 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| AGX | 3 | 1 | 2 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| MLM | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| AMD | 11 | 10 | 0 | 0 | 1 | 0 | 0 | 92 % alc. | — | 0 |
+| BE | 10 | 7 | 3 | 0 | 0 | 0 | 0 | 93 % alc. | — | 0 |
+| META | 17 | 15 | 0 | 0 | 0 | 1 | 1 | 88 % alc. | — | 0 |
+
 ## 2026-12-25
 
 _Útiles: la sala de prensa de Moderna (vía GlobeNewswire) con los datos pivotales de mRNA-3927, las copias de lecturas/ (8-K de Vistra, 10-Q) y MarketBeat/TipRanks para el consenso. Ruido: titulares de GuruFocus y agregadores de Google News sin contenido; Gmail solo aportó el resumen semanal de Investing (Vistra +11,5%) y un boletín de MarketWatch sobre Moderna. Fallos: ir.martinmarietta.com con tiempo de espera esta noche; chevron.com, redditinc.com (búsqueda rechazada) y la página de Investing sobre Argan siguen sin abrir; la página de GuruFocus de Argan no se pudo abrir en la verificación._
