@@ -11748,7 +11748,7 @@
    "n_ventas": 0,
    "ventas_con_plan": 0,
    "compradores": [],
-   "desde": "2026-06-29"
+   "desde": "2026-06-30"
   },
   "operaciones": [
    {
@@ -12473,11 +12473,11 @@
  "precio": {
   "minimo_52s": 464.92,
   "maximo_52s": 710.97,
-  "beta": 0.97578245,
-  "valor": 566.5,
-  "cierre_anterior": 566.03,
+  "beta": 0.97512674,
+  "valor": 566.05,
+  "cierre_anterior": 566.5,
   "moneda": "USD",
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
@@ -12574,6 +12574,16 @@
  },
  "presentaciones_sec": [],
  "noticias": [
+  {
+   "titular": "CRH Stock Could Swing From $61 To $128",
+   "medio": "Yahoo Finance",
+   "url": "https://www.trefis.com/stock/crh/articles/639771/crh-stock-could-swing-from-61-to-128/2026-12-29",
+   "fecha": "2026-12-29",
+   "resumen": "If you own CRH, which makes the stone, cement, asphalt and concrete that go into roads and buildings, you may be hoping the big swings of the past year are behind you. The company's own outlook doesn't point that way. On October 29, management cut its 2026 net income forecast to ",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=7ffee8a00ab201010025d556bc2f14d08e395ed88b0d83c1746d647a43e10937"
+  },
   {
    "titular": "MLM.DG",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSS3VFd0x5Vk95cWptR3JjenZlbGdFREZLc0dXUm01SEZZOGpnZklHNzItSUNaWjJpQTdad1RBeWZIN19pZm5XYXUySDllLXotSHlYeEVWR1V1ZDNtaGMxbm5URTFQVGRy?oc=5",
@@ -12863,16 +12873,6 @@
     "puntuacion": 0.212,
     "etiqueta": "Algo alcista"
    }
-  },
-  {
-   "titular": "Can Cemex Sustain Its Margin Gains as Cost Savings Extend Into 2027?",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/cemex-sustain-margin-gains-cost-154800856.html",
-   "fecha": "2026-11-30",
-   "resumen": "CX's 21.6% EBITDA margin and $475 million cost-saving program support its 2027 outlook, but energy inflation and regional pressures could challenge further gains.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=b7afe3497844887de61a6f3403d4782bdd51f6a48b3a9cff70a3bafa7ef9fca6"
   }
  ],
  "noticias_sentimiento": {
@@ -12889,10 +12889,10 @@
    "alcistas": 4,
    "bajistas": 0,
    "pct_alcista": 100,
-   "seguidores": 1553,
+   "seguidores": 1559,
    "desde": "2026-10-15",
-   "hasta": "2026-12-28",
-   "fecha": "2026-12-29"
+   "hasta": "2026-12-29",
+   "fecha": "2026-12-30"
   }
  },
  "noticias_fuentes": {
@@ -12908,7 +12908,7 @@
   "proveedores": {
    "Finnhub": {
     "ok": true,
-    "titulares": 15
+    "titulares": 16
    },
    "Google News": {
     "ok": true,
@@ -12931,8 +12931,9 @@
     "titulares": 0
    },
    "Sala de prensa": {
-    "ok": true,
-    "titulares": 10
+    "ok": false,
+    "titulares": 0,
+    "error": "https://ir.martinmarietta.com/rss/news-releases.xml: HTTPError: HTTP Error 403: Forbidden"
    },
    "StockTwits": {
     "ok": true,
@@ -12942,10 +12943,6 @@
  },
  "historico_precio": {
   "serie": [
-   [
-    "2021-09-24",
-    351.0
-   ],
    [
     "2021-09-27",
     356.22
@@ -18221,18 +18218,22 @@
    [
     "2026-12-28",
     566.5
+   ],
+   [
+    "2026-12-29",
+    566.05
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "ajuste": "splits"
  },
- "generado": "2026-12-29T04:46:29+00:00",
+ "generado": "2026-12-30T03:37:31+00:00",
  "peers": {
   "fuente_lista": "Finnhub (misma industria)",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "propia": {
    "ingresos": 7212000000,
    "crecimiento": 19.62,
@@ -18250,12 +18251,12 @@
    "informe": "10-Q",
    "informe_fecha": "2026-11-04",
    "url": "https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/0001193125-26-447418-index.htm",
-   "precio": 566.5,
-   "capitalizacion": 40288621752.5,
-   "ev": 52971621752.5,
-   "per": 17.52,
-   "precio_ventas": 5.59,
-   "ev_ebitda": 25.39,
+   "precio": 566.05,
+   "capitalizacion": 40256618434.25,
+   "ev": 52939618434.25,
+   "per": 17.51,
+   "precio_ventas": 5.58,
+   "ev_ebitda": 25.38,
    "rentabilidad_fcf": 2.17,
    "deuda_neta_ebitda": 6.08,
    "ticker": "MLM",
@@ -18290,13 +18291,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-29",
     "url": "https://www.sec.gov/Archives/edgar/data/1396009/000162828026068102/0001628280-26-068102-index.htm",
-    "precio": 288.13,
-    "capitalizacion": 36979878310.86,
-    "ev": 41553878310.86,
-    "per": 33.52,
-    "precio_ventas": 4.62,
-    "ev_ebitda": 17.77,
-    "rentabilidad_fcf": 2.11,
+    "precio": 287.69,
+    "capitalizacion": 36923406765.18,
+    "ev": 41497406765.18,
+    "per": 33.47,
+    "precio_ventas": 4.61,
+    "ev_ebitda": 17.74,
+    "rentabilidad_fcf": 2.12,
     "deuda_neta_ebitda": 1.96
    },
    {
@@ -18326,13 +18327,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-29",
     "url": "https://www.sec.gov/Archives/edgar/data/2035989/000203598926000090/0002035989-26-000090-index.htm",
-    "precio": 45.67,
-    "capitalizacion": 24314315055.32,
-    "ev": 29863315055.32,
-    "per": 19.42,
-    "precio_ventas": 1.98,
-    "ev_ebitda": 10.93,
-    "rentabilidad_fcf": 4.43,
+    "precio": 45.36,
+    "capitalizacion": 24149273722.56,
+    "ev": 29698273722.56,
+    "per": 19.29,
+    "precio_ventas": 1.97,
+    "ev_ebitda": 10.87,
+    "rentabilidad_fcf": 4.46,
     "deuda_neta_ebitda": 2.03
    },
    {
@@ -18362,13 +18363,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-04",
     "url": "https://www.sec.gov/Archives/edgar/data/918646/000119312526447386/0001193125-26-447386-index.htm",
-    "precio": 172.26,
-    "capitalizacion": 5236472827.08,
-    "ev": 6749244827.08,
-    "per": 13.9,
-    "precio_ventas": 2.24,
-    "ev_ebitda": 9.67,
-    "rentabilidad_fcf": 2.97,
+    "precio": 170.16,
+    "capitalizacion": 5172635645.28,
+    "ev": 6685407645.28,
+    "per": 13.73,
+    "precio_ventas": 2.21,
+    "ev_ebitda": 9.57,
+    "rentabilidad_fcf": 3.01,
     "deuda_neta_ebitda": 2.17
    },
    {
@@ -18398,12 +18399,12 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-03",
     "url": "https://www.sec.gov/Archives/edgar/data/1955520/000162828026069576/0001628280-26-069576-index.htm",
-    "precio": 53.19,
-    "capitalizacion": 3019246309.7999997,
-    "ev": 4454469309.799999,
-    "per": 22.43,
-    "precio_ventas": 0.89,
-    "ev_ebitda": 9.1,
+    "precio": 52.61,
+    "capitalizacion": 2986323526.2,
+    "ev": 4421546526.2,
+    "per": 22.18,
+    "precio_ventas": 0.88,
+    "ev_ebitda": 9.03,
     "rentabilidad_fcf": -0.32,
     "deuda_neta_ebitda": 2.93
    },
@@ -18434,13 +18435,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-30",
     "url": "https://www.sec.gov/Archives/edgar/data/82020/000110465926120712/0001104659-26-120712-index.htm",
-    "precio": 104.13,
-    "capitalizacion": 2987315490.5099998,
-    "ev": 2548067490.5099998,
-    "per": 22.35,
-    "precio_ventas": 7.84,
-    "ev_ebitda": 13.9,
-    "rentabilidad_fcf": 3.31,
+    "precio": 102.75,
+    "capitalizacion": 2947725599.25,
+    "ev": 2508477599.25,
+    "per": 22.05,
+    "precio_ventas": 7.74,
+    "ev_ebitda": 13.68,
+    "rentabilidad_fcf": 3.35,
     "deuda_neta_ebitda": -2.4
    },
    {
@@ -18470,9 +18471,9 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-16",
     "url": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526462161/0001193125-26-462161-index.htm",
-    "precio": 6.39,
-    "capitalizacion": 464529114.17999995,
-    "ev": 674639114.18,
+    "precio": 6.33,
+    "capitalizacion": 460167338.46,
+    "ev": 670277338.46,
     "per": null,
     "precio_ventas": null,
     "ev_ebitda": null,
