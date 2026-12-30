@@ -6,10 +6,10 @@
   "hq": "Palo Alto, California",
   "founded": "2012",
   "employees": "898 (dic-25)",
-  "asOf": "23-dic-2026",
+  "asOf": "30-dic-2026",
   "nextEarnings": "9-feb-2027 (estimada, tras el cierre)",
   "fav": true,
-  "repasoFondo": "23-dic-2026"
+  "repasoFondo": "30-dic-2026"
  },
  "overview": {
   "thesis": "Plataforma de publicidad con IA (AXON) que vuelve a acelerar: +55% en el 3T26, margen EBITDA del 84% y FCF del 77% del EBITDA, con el e-commerce en autoservicio como segundo motor. La clave es que el modelo siga mejorando y el e-commerce escale; el riesgo, que Unity erosione el dato de MAX y la mejora del modelo se frene.",
@@ -5315,6 +5315,34 @@
     "d": "4-nov-2026"
    },
    "verificacion": "meta.repasoFondo = «23-dic-2026» (fecha de hoy)",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-30",
+   "campo": "meta.asOf",
+   "antes": "23-dic-2026",
+   "despues": "30-dic-2026",
+   "porque": "Repaso semanal a fondo de hoy: lista de comprobación completa (SEC, sala de prensa, webs oficiales, prensa, Gmail y analistas)",
+   "fuente": {
+    "t": "10-Q 3T26 (último informe revisado)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "Fecha de revisión de hoy; cita el 10-Q del 3T26, que es data/APP.json → ultimo_informe.",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-30",
+   "campo": "meta.repasoFondo",
+   "antes": "23-dic-2026",
+   "despues": "30-dic-2026",
+   "porque": "Repaso semanal a fondo de hoy",
+   "fuente": {
+    "t": "10-Q 3T26 (último informe revisado)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm",
+    "d": "4-nov-2026"
+   },
+   "verificacion": "Fecha de revisión de hoy; cita el 10-Q del 3T26, que es data/APP.json → ultimo_informe.",
    "motivo": "Repaso semanal a fondo (software y publicidad)"
   }
  ]

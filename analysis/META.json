@@ -6,11 +6,11 @@
   "hq": "Menlo Park, California",
   "founded": "2004",
   "employees": "66.775 (sep-26)",
-  "asOf": "23-dic-2026",
+  "asOf": "30-dic-2026",
   "fav": false,
   "autogenerado": "2026-12-01",
   "nextEarnings": "26-ene-2027 (estimada)",
-  "repasoFondo": "23-dic-2026"
+  "repasoFondo": "30-dic-2026"
  },
  "overview": {
   "thesis": "La mayor máquina de publicidad del mundo vuelve a acelerar (+26% en el 3T26) porque la IA mejora la segmentación y sube el precio por anuncio. Pero Meta reinvierte casi toda su caja, y ahora también dinero de bonos, preferentes y acciones nuevas, en centros de datos para la superinteligencia y en Muse, su agente personal. La tesis depende de que ese gasto genere ingresos nuevos antes de que pesen la dilución y los litigios por los menores.",
@@ -538,7 +538,7 @@
    "cat": "Regulación",
    "p": 4,
    "i": 3,
-   "note": "Modelo de consentimiento y anuncios menos personalizados en la UE; hallazgos preliminares de la Comisión bajo la DSA (oct-25, abr-26 y jul-26). La autoridad francesa de competencia multó a Meta con 275 M€ (15-dic-2026) por prácticas contra los verificadores de anuncios independientes."
+   "note": "Modelo de consentimiento y anuncios menos personalizados en la UE; hallazgos preliminares de la Comisión bajo la DSA (oct-25, abr-26 y jul-26). La autoridad francesa de competencia multó a Meta con 275 M€ (15-dic-2026) por prácticas contra los verificadores de anuncios independientes. Un tribunal de Ámsterdam prohibió el 24-dic-2026 la venta en los Países Bajos de las gafas con cámara de Meta, con efecto inmediato y multas de 100.000 € al día desde el 18-ene (máximo 10 M€) si no la cumple; Meta recurrirá."
   },
   {
    "n": "Apertura de WhatsApp a agentes de IA rivales",
@@ -678,7 +678,8 @@
    "Pleito de la Clase C (19-abr-2027) y pago del dividendo en acciones",
    "Liquidación de la venta a plazo y uso del programa de venta en mercado",
    "Precio por anuncio y crecimiento de «otros ingresos»",
-   "Medidas de la CMA (Reino Unido) y de la Comisión Europea que obligan a abrir WhatsApp a agentes de IA rivales de Muse"
+   "Medidas de la CMA (Reino Unido) y de la Comisión Europea que obligan a abrir WhatsApp a agentes de IA rivales de Muse",
+   "Recurso de Meta contra la prohibición de venta de sus gafas con cámara en los Países Bajos (multas desde el 18-ene-27)"
   ]
  },
  "notes": "",
@@ -767,6 +768,11 @@
   ],
   "news": [
    {
+    "t": "Un tribunal de Ámsterdam prohíbe vender en los Países Bajos las gafas con cámara de Meta por privacidad; Meta recurrirá",
+    "src": "Anadolu Agency · 24-dic-2026",
+    "u": "https://aa.com.tr/en/science-technology/dutch-court-bans-sales-of-meta-s-camera-equipped-smart-glasses/4170429"
+   },
+   {
     "t": "Meta lanza Muse Network: los agentes Muse de distintas personas se conectan para coordinar tareas",
     "src": "Meta (sala de prensa, 21-dic-2026)",
     "u": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
@@ -810,11 +816,6 @@
     "t": "Meet Muse: Your Personal AI Agent, Now in the EU",
     "src": "About Meta (sala de prensa)",
     "u": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
-   },
-   {
-    "t": "One-year update on Meta’s compliance with Australia’s social media ban",
-    "src": "About Meta (sala de prensa)",
-    "u": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/"
    }
   ]
  },
@@ -3409,6 +3410,365 @@
     "d": "22-oct-2026"
    },
    "verificacion": "meta.repasoFondo = «23-dic-2026» (fecha de hoy)",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-30",
+   "campo": "risks",
+   "antes": [
+    {
+     "n": "Gasto en IA sin retorno suficiente",
+     "cat": "Financiero",
+     "p": 4,
+     "i": 5,
+     "note": "Capex de 135.000–145.000 M$ en 2026, 454.520 M$ de compromisos no cancelables y 355.730 M$ de arrendamientos por empezar; FCF de −2.120 M$ en el 3T26. Además contrata capacidad externa: Oracle firmó en su 2T FY27 (sep–nov-26) contratos de nube de infraestructura por 42.000 M$ con Google, Meta y otros clientes."
+    },
+    {
+     "n": "Litigios por daños a menores",
+     "cat": "Legal",
+     "p": 4,
+     "i": 4,
+     "note": "Acuerdo con 52 fiscales generales de hasta 18.590 M$ (5.300 M$ contingentes sin provisionar); quedan Florida, Nuevo México e Islas Vírgenes, juicios piloto (feb-27), más de 200.000 arbitrajes y hallazgos preliminares de la UE (DSA)."
+    },
+    {
+     "n": "Regulación de datos y publicidad en Europa",
+     "cat": "Regulación",
+     "p": 4,
+     "i": 3,
+     "note": "Modelo de consentimiento y anuncios menos personalizados en la UE; hallazgos preliminares de la Comisión bajo la DSA (oct-25, abr-26 y jul-26). La autoridad francesa de competencia multó a Meta con 275 M€ (15-dic-2026) por prácticas contra los verificadores de anuncios independientes."
+    },
+    {
+     "n": "Apertura de WhatsApp a agentes de IA rivales",
+     "cat": "Regulación",
+     "p": 4,
+     "i": 3,
+     "note": "La CMA británica abrió el 9-dic-2026 una investigación por abuso de posición dominante y el 14-dic impuso medidas cautelares: Meta debe dejar operar en WhatsApp a otros agentes de IA en las mismas condiciones que antes de la investigación. La Comisión Europea ya obligó en jun-2026 a dar acceso gratuito a la API de WhatsApp Business a los asistentes de IA generalistas (Meta recurrirá) y hay investigaciones parecidas en África, Brasil y Turquía. Limita la ventaja de Muse dentro de WhatsApp."
+    },
+    {
+     "n": "Dilución por la nueva financiación",
+     "cat": "Financiero",
+     "p": 4,
+     "i": 3,
+     "note": "Venta a plazo de 46 M de acciones a 625 $, preferentes convertibles de 12.500 M$ (2029) y un programa de venta en mercado con Clase C, que puede cotizar con descuento."
+    },
+    {
+     "n": "Competencia en asistentes de IA",
+     "cat": "Competencia",
+     "p": 3,
+     "i": 4,
+     "note": "OpenAI y Google lanzan agentes personales que compiten con Muse por la atención y las compras."
+    },
+    {
+     "n": "Pérdidas de Reality Labs",
+     "cat": "Operativo",
+     "p": 5,
+     "i": 2,
+     "note": "−12.775 M$ en nueve meses; 18.000–19.000 M$ en 2026 y unos 15.000 M$ previstos en 2027."
+    },
+    {
+     "n": "Deuda y garantías de centros de datos",
+     "cat": "Financiero",
+     "p": 3,
+     "i": 3,
+     "note": "84.000 M$ de bonos a sep-26 más 15.000 M$ y 9.000 M€ en nov-26; garantías de valor residual de hasta 41.493 M$ a las sociedades de Luisiana y Texas."
+    },
+    {
+     "n": "Derechos de autor en el entrenamiento de IA",
+     "cat": "Legal",
+     "p": 3,
+     "i": 3,
+     "note": "Demandas agrupadas en Kadrey; juicio sumario el 25-feb-2027 y juicio de cuatro casos desde el 24-may-2027. Los daños se calculan por obra."
+    },
+    {
+     "n": "Control del fundador y pleito de la Clase C",
+     "cat": "Gobierno",
+     "p": 3,
+     "i": 3,
+     "note": "60,6% del voto en manos de Zuckerberg; juicio en Delaware desde el 19-abr-2027 contra la recapitalización."
+    },
+    {
+     "n": "Dependencia de Apple y Google",
+     "cat": "Competencia",
+     "p": 3,
+     "i": 3,
+     "note": "Sus sistemas operativos y navegadores limitan las señales de datos para segmentar y medir anuncios."
+    },
+    {
+     "n": "Demanda antimonopolio de la FTC",
+     "cat": "Regulación",
+     "p": 2,
+     "i": 4,
+     "note": "Ganó en primera instancia (18-nov-2025); la FTC recurrió el 20-ene-2026. Pide separar Instagram y WhatsApp."
+    }
+   ],
+   "despues": [
+    {
+     "n": "Gasto en IA sin retorno suficiente",
+     "cat": "Financiero",
+     "p": 4,
+     "i": 5,
+     "note": "Capex de 135.000–145.000 M$ en 2026, 454.520 M$ de compromisos no cancelables y 355.730 M$ de arrendamientos por empezar; FCF de −2.120 M$ en el 3T26. Además contrata capacidad externa: Oracle firmó en su 2T FY27 (sep–nov-26) contratos de nube de infraestructura por 42.000 M$ con Google, Meta y otros clientes."
+    },
+    {
+     "n": "Litigios por daños a menores",
+     "cat": "Legal",
+     "p": 4,
+     "i": 4,
+     "note": "Acuerdo con 52 fiscales generales de hasta 18.590 M$ (5.300 M$ contingentes sin provisionar); quedan Florida, Nuevo México e Islas Vírgenes, juicios piloto (feb-27), más de 200.000 arbitrajes y hallazgos preliminares de la UE (DSA)."
+    },
+    {
+     "n": "Regulación de datos y publicidad en Europa",
+     "cat": "Regulación",
+     "p": 4,
+     "i": 3,
+     "note": "Modelo de consentimiento y anuncios menos personalizados en la UE; hallazgos preliminares de la Comisión bajo la DSA (oct-25, abr-26 y jul-26). La autoridad francesa de competencia multó a Meta con 275 M€ (15-dic-2026) por prácticas contra los verificadores de anuncios independientes. Un tribunal de Ámsterdam prohibió el 24-dic-2026 la venta en los Países Bajos de las gafas con cámara de Meta, con efecto inmediato y multas de 100.000 € al día desde el 18-ene (máximo 10 M€) si no la cumple; Meta recurrirá."
+    },
+    {
+     "n": "Apertura de WhatsApp a agentes de IA rivales",
+     "cat": "Regulación",
+     "p": 4,
+     "i": 3,
+     "note": "La CMA británica abrió el 9-dic-2026 una investigación por abuso de posición dominante y el 14-dic impuso medidas cautelares: Meta debe dejar operar en WhatsApp a otros agentes de IA en las mismas condiciones que antes de la investigación. La Comisión Europea ya obligó en jun-2026 a dar acceso gratuito a la API de WhatsApp Business a los asistentes de IA generalistas (Meta recurrirá) y hay investigaciones parecidas en África, Brasil y Turquía. Limita la ventaja de Muse dentro de WhatsApp."
+    },
+    {
+     "n": "Dilución por la nueva financiación",
+     "cat": "Financiero",
+     "p": 4,
+     "i": 3,
+     "note": "Venta a plazo de 46 M de acciones a 625 $, preferentes convertibles de 12.500 M$ (2029) y un programa de venta en mercado con Clase C, que puede cotizar con descuento."
+    },
+    {
+     "n": "Competencia en asistentes de IA",
+     "cat": "Competencia",
+     "p": 3,
+     "i": 4,
+     "note": "OpenAI y Google lanzan agentes personales que compiten con Muse por la atención y las compras."
+    },
+    {
+     "n": "Pérdidas de Reality Labs",
+     "cat": "Operativo",
+     "p": 5,
+     "i": 2,
+     "note": "−12.775 M$ en nueve meses; 18.000–19.000 M$ en 2026 y unos 15.000 M$ previstos en 2027."
+    },
+    {
+     "n": "Deuda y garantías de centros de datos",
+     "cat": "Financiero",
+     "p": 3,
+     "i": 3,
+     "note": "84.000 M$ de bonos a sep-26 más 15.000 M$ y 9.000 M€ en nov-26; garantías de valor residual de hasta 41.493 M$ a las sociedades de Luisiana y Texas."
+    },
+    {
+     "n": "Derechos de autor en el entrenamiento de IA",
+     "cat": "Legal",
+     "p": 3,
+     "i": 3,
+     "note": "Demandas agrupadas en Kadrey; juicio sumario el 25-feb-2027 y juicio de cuatro casos desde el 24-may-2027. Los daños se calculan por obra."
+    },
+    {
+     "n": "Control del fundador y pleito de la Clase C",
+     "cat": "Gobierno",
+     "p": 3,
+     "i": 3,
+     "note": "60,6% del voto en manos de Zuckerberg; juicio en Delaware desde el 19-abr-2027 contra la recapitalización."
+    },
+    {
+     "n": "Dependencia de Apple y Google",
+     "cat": "Competencia",
+     "p": 3,
+     "i": 3,
+     "note": "Sus sistemas operativos y navegadores limitan las señales de datos para segmentar y medir anuncios."
+    },
+    {
+     "n": "Demanda antimonopolio de la FTC",
+     "cat": "Regulación",
+     "p": 2,
+     "i": 4,
+     "note": "Ganó en primera instancia (18-nov-2025); la FTC recurrió el 20-ene-2026. Pide separar Instagram y WhatsApp."
+    }
+   ],
+   "porque": "Decisión judicial en los Países Bajos contra la venta de las gafas; se añade a la nota del riesgo de regulación europea sin cambiar p ni i",
+   "fuente": {
+    "t": "Anadolu Agency, 24-dic-2026: un tribunal neerlandés prohíbe la venta de las gafas con cámara de Meta",
+    "u": "https://aa.com.tr/en/science-technology/dutch-court-bans-sales-of-meta-s-camera-equipped-smart-glasses/4170429",
+    "d": "24-dic-2026"
+   },
+   "verificacion": "Cotejado con Anadolu (24-dic-2026): tribunal de Ámsterdam, venta prohibida en los Países Bajos con efecto inmediato, 100.000 € al día desde el 18-ene, máximo 10 M€, Meta recurrirá; solo se amplía la nota, sin cambios en p ni en i ni en los demás riesgos.",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-30",
+   "campo": "verdict.watch",
+   "antes": [
+    "Guía de capex y gastos de 2027 en los resultados del 4T26 (enero)",
+    "Usuarios e ingresos de Muse; suscripciones y comisiones por compras",
+    "Juicios sobre menores (distritos escolares, feb-27) y decisión final de la UE bajo la DSA",
+    "Pleito de la Clase C (19-abr-2027) y pago del dividendo en acciones",
+    "Liquidación de la venta a plazo y uso del programa de venta en mercado",
+    "Precio por anuncio y crecimiento de «otros ingresos»",
+    "Medidas de la CMA (Reino Unido) y de la Comisión Europea que obligan a abrir WhatsApp a agentes de IA rivales de Muse"
+   ],
+   "despues": [
+    "Guía de capex y gastos de 2027 en los resultados del 4T26 (enero)",
+    "Usuarios e ingresos de Muse; suscripciones y comisiones por compras",
+    "Juicios sobre menores (distritos escolares, feb-27) y decisión final de la UE bajo la DSA",
+    "Pleito de la Clase C (19-abr-2027) y pago del dividendo en acciones",
+    "Liquidación de la venta a plazo y uso del programa de venta en mercado",
+    "Precio por anuncio y crecimiento de «otros ingresos»",
+    "Medidas de la CMA (Reino Unido) y de la Comisión Europea que obligan a abrir WhatsApp a agentes de IA rivales de Muse",
+    "Recurso de Meta contra la prohibición de venta de sus gafas con cámara en los Países Bajos (multas desde el 18-ene-27)"
+   ],
+   "porque": "Seguimiento del recurso contra la prohibición",
+   "fuente": {
+    "t": "Anadolu Agency, 24-dic-2026: un tribunal neerlandés prohíbe la venta de las gafas con cámara de Meta",
+    "u": "https://aa.com.tr/en/science-technology/dutch-court-bans-sales-of-meta-s-camera-equipped-smart-glasses/4170429",
+    "d": "24-dic-2026"
+   },
+   "verificacion": "Se añade un punto (recurso contra la prohibición, multas desde el 18-ene-27) que coincide con Anadolu; el resto de la lista sin cambios.",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-30",
+   "campo": "sources.news",
+   "antes": [
+    {
+     "t": "Meta lanza Muse Network: los agentes Muse de distintas personas se conectan para coordinar tareas",
+     "src": "Meta (sala de prensa, 21-dic-2026)",
+     "u": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    },
+    {
+     "t": "Muse llega a India con cerca de 20 marcas socias (Zomato, Swiggy, MakeMyTrip…)",
+     "src": "Meta (sala de prensa, 15-dic-2026)",
+     "u": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+    },
+    {
+     "t": "Una ONG india pide al regulador de la competencia (CCI) que bloquee Muse en WhatsApp salvo que se permita a los asistentes de IA rivales",
+     "src": "TechCrunch (22-dic-2026)",
+     "u": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    },
+    {
+     "t": "KeyBanc mantiene sobreponderar y baja su objetivo a 880 $",
+     "src": "Benzinga (22-dic-2026)",
+     "u": "https://www.benzinga.com/news/26/12/64370157/keybanc-maintains-overweight-meta-platforms-lowers-price-target-880"
+    },
+    {
+     "t": "La CMA británica ordena a Meta que deje operar en WhatsApp a los agentes de IA rivales mientras investiga (medidas cautelares)",
+     "src": "CMA (gov.uk)",
+     "u": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+    },
+    {
+     "t": "Meta Fined Nearly $300 Million in France Over Online Ad Practices",
+     "src": "The Wall Street Journal",
+     "u": "https://www.wsj.com/tech/meta-fined-nearly-300-million-in-france-over-online-ad-practices-d5095fbe?mod=pls_whats_news_us"
+    },
+    {
+     "t": "Meta sube más de un 5% el 11-dic: JPMorgan la elige entre sus tres valores de internet para 2027 y Muse es la app gratuita nº 1 del iPhone en los 27 países de la UE",
+     "src": "Stocktwits",
+     "u": "https://stocktwits.com/news-articles/markets/equity/meta-stock-jumps-as-jp-morgan-names-it-among-top-internet-picks-for-2027-muse-tops-eu-app-store-charts/cN580FaR9yD"
+    },
+    {
+     "t": "Wells Fargo baja su precio objetivo de 995 a 900 $ y mantiene sobreponderar; consenso «Moderate Buy» con objetivo medio de 829,88 $",
+     "src": "MarketBeat",
+     "u": "https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-stock-falls-41-on-analyst-downgrade-2026-12-14/"
+    },
+    {
+     "t": "Meet Muse: Your Personal AI Agent, Now in the EU",
+     "src": "About Meta (sala de prensa)",
+     "u": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+    },
+    {
+     "t": "One-year update on Meta’s compliance with Australia’s social media ban",
+     "src": "About Meta (sala de prensa)",
+     "u": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/"
+    }
+   ],
+   "despues": [
+    {
+     "t": "Un tribunal de Ámsterdam prohíbe vender en los Países Bajos las gafas con cámara de Meta por privacidad; Meta recurrirá",
+     "src": "Anadolu Agency · 24-dic-2026",
+     "u": "https://aa.com.tr/en/science-technology/dutch-court-bans-sales-of-meta-s-camera-equipped-smart-glasses/4170429"
+    },
+    {
+     "t": "Meta lanza Muse Network: los agentes Muse de distintas personas se conectan para coordinar tareas",
+     "src": "Meta (sala de prensa, 21-dic-2026)",
+     "u": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    },
+    {
+     "t": "Muse llega a India con cerca de 20 marcas socias (Zomato, Swiggy, MakeMyTrip…)",
+     "src": "Meta (sala de prensa, 15-dic-2026)",
+     "u": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+    },
+    {
+     "t": "Una ONG india pide al regulador de la competencia (CCI) que bloquee Muse en WhatsApp salvo que se permita a los asistentes de IA rivales",
+     "src": "TechCrunch (22-dic-2026)",
+     "u": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    },
+    {
+     "t": "KeyBanc mantiene sobreponderar y baja su objetivo a 880 $",
+     "src": "Benzinga (22-dic-2026)",
+     "u": "https://www.benzinga.com/news/26/12/64370157/keybanc-maintains-overweight-meta-platforms-lowers-price-target-880"
+    },
+    {
+     "t": "La CMA británica ordena a Meta que deje operar en WhatsApp a los agentes de IA rivales mientras investiga (medidas cautelares)",
+     "src": "CMA (gov.uk)",
+     "u": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+    },
+    {
+     "t": "Meta Fined Nearly $300 Million in France Over Online Ad Practices",
+     "src": "The Wall Street Journal",
+     "u": "https://www.wsj.com/tech/meta-fined-nearly-300-million-in-france-over-online-ad-practices-d5095fbe?mod=pls_whats_news_us"
+    },
+    {
+     "t": "Meta sube más de un 5% el 11-dic: JPMorgan la elige entre sus tres valores de internet para 2027 y Muse es la app gratuita nº 1 del iPhone en los 27 países de la UE",
+     "src": "Stocktwits",
+     "u": "https://stocktwits.com/news-articles/markets/equity/meta-stock-jumps-as-jp-morgan-names-it-among-top-internet-picks-for-2027-muse-tops-eu-app-store-charts/cN580FaR9yD"
+    },
+    {
+     "t": "Wells Fargo baja su precio objetivo de 995 a 900 $ y mantiene sobreponderar; consenso «Moderate Buy» con objetivo medio de 829,88 $",
+     "src": "MarketBeat",
+     "u": "https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-stock-falls-41-on-analyst-downgrade-2026-12-14/"
+    },
+    {
+     "t": "Meet Muse: Your Personal AI Agent, Now in the EU",
+     "src": "About Meta (sala de prensa)",
+     "u": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+    }
+   ],
+   "porque": "Noticia de impacto de la semana",
+   "fuente": {
+    "t": "Anadolu Agency, 24-dic-2026: un tribunal neerlandés prohíbe la venta de las gafas con cámara de Meta",
+    "u": "https://aa.com.tr/en/science-technology/dutch-court-bans-sales-of-meta-s-camera-equipped-smart-glasses/4170429",
+    "d": "24-dic-2026"
+   },
+   "verificacion": "Titular cotejado con Anadolu (tribunal de Ámsterdam, por privacidad, Meta recurrirá, 24-dic-2026); solo sale la noticia más antigua (Australia), lista de 10.",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-30",
+   "campo": "meta.asOf",
+   "antes": "23-dic-2026",
+   "despues": "30-dic-2026",
+   "porque": "Repaso semanal a fondo de hoy: lista de comprobación completa (SEC, sala de prensa, webs oficiales, prensa, Gmail y analistas)",
+   "fuente": {
+    "t": "10-Q 3T26 (último informe revisado)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+    "d": "22-oct-2026"
+   },
+   "verificacion": "Fecha de revisión de hoy; cita el 10-Q del 3T26, que es data/META.json → ultimo_informe.",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-30",
+   "campo": "meta.repasoFondo",
+   "antes": "23-dic-2026",
+   "despues": "30-dic-2026",
+   "porque": "Repaso semanal a fondo de hoy",
+   "fuente": {
+    "t": "10-Q 3T26 (último informe revisado)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+    "d": "22-oct-2026"
+   },
+   "verificacion": "Fecha de revisión de hoy; cita el 10-Q del 3T26, que es data/META.json → ultimo_informe.",
    "motivo": "Repaso semanal a fondo (software y publicidad)"
   }
  ],

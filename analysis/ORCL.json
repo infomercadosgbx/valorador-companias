@@ -6,11 +6,11 @@
   "hq": "Austin, Texas",
   "founded": "1977",
   "employees": "~160.000",
-  "asOf": "23-dic-2026",
+  "asOf": "30-dic-2026",
   "fav": false,
   "autogenerado": "2026-11-02",
   "nextEarnings": "8-mar-2027 (Finnhub)",
-  "repasoFondo": "23-dic-2026"
+  "repasoFondo": "30-dic-2026"
  },
  "overview": {
   "thesis": "Oracle se ha convertido en uno de los grandes constructores de nube para IA: cartera de 638.000 M$ y nube de infraestructura creciendo +146%. Se declara financiada hasta FY30, pero la caja libre seguirá negativa hasta el 2S FY28, la deuda ronda los 135.000 M$ y depende mucho de OpenAI. Gana si cumple el plan de 2030; pierde si la IA se enfría o la obra se retrasa.",
@@ -4208,6 +4208,34 @@
     "d": "15-dic-2026"
    },
    "verificacion": "meta.repasoFondo = «23-dic-2026» (fecha de hoy)",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-30",
+   "campo": "meta.asOf",
+   "antes": "23-dic-2026",
+   "despues": "30-dic-2026",
+   "porque": "Repaso semanal a fondo de hoy: lista de comprobación completa (SEC, sala de prensa, webs oficiales, prensa, Gmail y analistas)",
+   "fuente": {
+    "t": "10-Q 2T FY27 (último informe revisado)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+    "d": "15-dic-2026"
+   },
+   "verificacion": "Fecha de revisión de hoy; cita el 10-Q del 2T FY27, que es data/ORCL.json → ultimo_informe.",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-30",
+   "campo": "meta.repasoFondo",
+   "antes": "23-dic-2026",
+   "despues": "30-dic-2026",
+   "porque": "Repaso semanal a fondo de hoy",
+   "fuente": {
+    "t": "10-Q 2T FY27 (último informe revisado)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+    "d": "15-dic-2026"
+   },
+   "verificacion": "Fecha de revisión de hoy; cita el 10-Q del 2T FY27, que es data/ORCL.json → ultimo_informe.",
    "motivo": "Repaso semanal a fondo (software y publicidad)"
   }
  ]

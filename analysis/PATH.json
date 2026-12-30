@@ -7,9 +7,9 @@
   "hq": "Nueva York",
   "founded": "2005 (Bucarest)",
   "employees": "~3.800",
-  "asOf": "23-dic-2026",
+  "asOf": "30-dic-2026",
   "nextEarnings": "4T FY27 (trimestre a 31-ene-2027): sin fecha confirmada; la nota del 3-dic no la da",
-  "repasoFondo": "23-dic-2026"
+  "repasoFondo": "30-dic-2026"
  },
  "overview": {
   "thesis": "El líder de la automatización con robots de software intenta convertirse en el «director de orquesta» de los agentes de IA. Rentable, sin deuda y con recompras: gana si la IA agéntica amplía su mercado y la ARR vuelve a acelerar; pierde si los agentes de OpenAI, Microsoft o Salesforce la sustituyen.",
@@ -4470,6 +4470,34 @@
     "d": "8-dic-2026"
    },
    "verificacion": "meta.repasoFondo = «23-dic-2026» (fecha de hoy)",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-30",
+   "campo": "meta.asOf",
+   "antes": "23-dic-2026",
+   "despues": "30-dic-2026",
+   "porque": "Repaso semanal a fondo de hoy: lista de comprobación completa (SEC, sala de prensa, webs oficiales, prensa, Gmail y analistas)",
+   "fuente": {
+    "t": "10-Q 3T FY27 (último informe revisado)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000058/path-20261031.htm",
+    "d": "8-dic-2026"
+   },
+   "verificacion": "Fecha de revisión de hoy; cita el 10-Q del 3T FY27, que es data/PATH.json → ultimo_informe.",
+   "motivo": "Repaso semanal a fondo (software y publicidad)"
+  },
+  {
+   "fecha": "2026-12-30",
+   "campo": "meta.repasoFondo",
+   "antes": "23-dic-2026",
+   "despues": "30-dic-2026",
+   "porque": "Repaso semanal a fondo de hoy",
+   "fuente": {
+    "t": "10-Q 3T FY27 (último informe revisado)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000058/path-20261031.htm",
+    "d": "8-dic-2026"
+   },
+   "verificacion": "Fecha de revisión de hoy; cita el 10-Q del 3T FY27, que es data/PATH.json → ultimo_informe.",
    "motivo": "Repaso semanal a fondo (software y publicidad)"
   }
  ]

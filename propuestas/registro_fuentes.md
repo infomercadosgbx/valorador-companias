@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-30
+
+_Lo útil vino de la SEC (8-K 1.05 de Alphabet sobre el robo de código de Gemini 4, leído en lecturas/) y de la búsqueda web (prohibición de las gafas de Meta en los Países Bajos, Anadolu; consenso de MarketBeat para ORCL y META; GuruFocus resolvió la lectura pendiente de AGX). Ruido: titulares de opinión y comparativas de Finnhub para APP, PATH y ORCL, y anuncios de bufetes sobre UiPath. No se pudieron leer The Information (de pago, financiación de chips de OpenAI para Oracle) ni la nota de Oracle sobre Project Jupiter del 23-dic; ninguna web oficial falló en lecturas/_estado.json._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 0, MarketWatch 1, Morningstar 0, CNBC 0, Reuters 0, FT 2, Investing 0, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 125, Google News 17, Seeking Alpha 3, Yahoo Finance 4, Marketaux 10, Medios (prensa, sector y agencias) 2.
+- **Fuentes con fallo** (nº de compañías): Sala de prensa 2.
+- **Compañías con señal para la revisión de internet:** MRNA (cotización -6.4 % el 2026-12-28, cotización +6.9 % el 2026-12-29).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 25 % alc. | — | 0 |
+| GOOGL | 30 | 11 | 9 | 1 | 0 | 3 | 2 | 45 % alc. | — | 1 |
+| RDDT | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 50 % alc. | — | 0 |
+| AMZN | 21 | 17 | 1 | 0 | 2 | 1 | 0 | 62 % alc. | — | 0 |
+| VST | 7 | 6 | 0 | 0 | 0 | 1 | 0 | 91 % alc. | — | 0 |
+| AVGO | 18 | 15 | 0 | 0 | 1 | 2 | 0 | 100 % alc. | — | 0 |
+| PEP | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 55 % alc. | — | 0 |
+| PATH | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 87 % alc. | — | 0 |
+| ORCL | 9 | 7 | 1 | 0 | 1 | 0 | 0 | 88 % alc. | — | 0 |
+| MRNA | 12 | 6 | 4 | 1 | 0 | 1 | 0 | 50 % alc. | — | 0 |
+| MRVL | 8 | 7 | 1 | 0 | 0 | 0 | 0 | 64 % alc. | — | 0 |
+| AGX | 3 | 2 | 1 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| MLM | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| AMD | 14 | 12 | 0 | 1 | 0 | 1 | 0 | 100 % alc. | — | 0 |
+| BE | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 91 % alc. | — | 0 |
+| META | 20 | 19 | 0 | 0 | 0 | 1 | 0 | 60 % alc. | — | 0 |
+
 ## 2026-12-29
 
 _Útiles: las copias de lecturas/ (salas de prensa de Broadcom y Marvell), el blog oficial de Waymo, la nota de la Cámara (house.gov) sobre la ley de controles a la exportación de chips y MarketBeat para el consenso. Gmail solo dio contexto regulatorio (FT y MarketWatch sobre la ley de chips), sin alertas que nombren a las compañías repasadas; ruido en GuruFocus, Benzinga y los agregadores de Google News. Sin fallos en lecturas/_estado.json; la página de GuruFocus de Argan sigue sin salir en las búsquedas._
