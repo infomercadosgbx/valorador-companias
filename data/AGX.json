@@ -10792,7 +10792,7 @@
    "n_ventas": 1,
    "ventas_con_plan": 0,
    "compradores": [],
-   "desde": "2026-06-30"
+   "desde": "2026-07-01"
   },
   "operaciones": [
    {
@@ -11339,11 +11339,11 @@
  "precio": {
   "minimo_52s": 252.875,
   "maximo_52s": 805.75,
-  "beta": 0.69206965,
-  "valor": 362.41,
-  "cierre_anterior": 361.95,
+  "beta": 0.6879407,
+  "valor": 353.68,
+  "cierre_anterior": 362.41,
   "moneda": "USD",
-  "fecha": "2026-12-29",
+  "fecha": "2026-12-30",
   "fuente": "Finnhub (API oficial, plan gratuito)",
   "url": "https://finnhub.io/"
  },
@@ -11759,14 +11759,14 @@
   "stocktwits": {
    "fuente": "StockTwits (API pública)",
    "url": "https://stocktwits.com/symbol/AGX",
-   "mensajes": 30,
+   "mensajes": 29,
    "alcistas": 4,
    "bajistas": 0,
    "pct_alcista": 100,
-   "seguidores": 1992,
+   "seguidores": 1993,
    "desde": "2026-12-03",
-   "hasta": "2026-12-29",
-   "fecha": "2026-12-30"
+   "hasta": "2026-12-31",
+   "fecha": "2026-12-31"
   }
  },
  "noticias_fuentes": {
@@ -11786,7 +11786,7 @@
    },
    "Google News": {
     "ok": true,
-    "titulares": 45
+    "titulares": 44
    },
    "Seeking Alpha": {
     "ok": true,
@@ -11811,16 +11811,12 @@
    },
    "StockTwits": {
     "ok": true,
-    "mensajes": 30
+    "mensajes": 29
    }
   }
  },
  "historico_precio": {
   "serie": [
-   [
-    "2021-09-27",
-    44.77
-   ],
    [
     "2021-09-28",
     44.13
@@ -17096,18 +17092,22 @@
    [
     "2026-12-29",
     362.41
+   ],
+   [
+    "2026-12-30",
+    353.68
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
   "url": "https://twelvedata.com/",
-  "fecha": "2026-12-29",
+  "fecha": "2026-12-30",
   "ajuste": "splits"
  },
- "generado": "2026-12-30T03:36:56+00:00",
+ "generado": "2026-12-31T03:47:39+00:00",
  "peers": {
   "fuente_lista": "Finnhub (misma industria)",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "propia": {
    "ingresos": 1349860000,
    "crecimiento": 47.52,
@@ -17125,55 +17125,19 @@
    "informe": "10-Q",
    "informe_fecha": "2026-12-03",
    "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134334/0001104659-26-134334-index.htm",
-   "precio": 362.41,
-   "capitalizacion": 5012391960.02,
-   "ev": 4358483960.02,
-   "per": 23.87,
-   "precio_ventas": 3.71,
-   "ev_ebitda": 20.06,
-   "rentabilidad_fcf": 11.48,
+   "precio": 353.68,
+   "capitalizacion": 4891649756.96,
+   "ev": 4237741756.96,
+   "per": 23.29,
+   "precio_ventas": 3.62,
+   "ev_ebitda": 19.5,
+   "rentabilidad_fcf": 11.76,
    "deuda_neta_ebitda": -3.01,
    "ticker": "AGX",
    "nombre": "Argan",
    "propia": true
   },
   "competidores": [
-   {
-    "ticker": "GVA",
-    "nombre": "Granite Construction",
-    "cik": "0000861459",
-    "calculado": "2026-12-29",
-    "soportada": true,
-    "version": 3,
-    "logo": "logos/GVA.png",
-    "industria": "Construction",
-    "web": "https://www.graniteconstruction.com",
-    "pais": "US",
-    "ingresos": 5300038000,
-    "crecimiento": 25.11,
-    "margen_bruto": 16.08,
-    "margen_operativo": 7.45,
-    "margen_neto": -4.99,
-    "margen_fcf": 8.36,
-    "beneficio_neto": -264621000,
-    "ebitda": 582676000,
-    "fcf": 443155000,
-    "caja": 512373000,
-    "deuda": 1556025000,
-    "acciones": 44130293,
-    "periodo_fin": "2026-09-30",
-    "informe": "10-Q",
-    "informe_fecha": "2026-10-29",
-    "url": "https://www.sec.gov/Archives/edgar/data/861459/000086145926000042/0000861459-26-000042-index.htm",
-    "precio": 135.03,
-    "capitalizacion": 5958913463.79,
-    "ev": 7002565463.79,
-    "per": null,
-    "precio_ventas": 1.12,
-    "ev_ebitda": 12.02,
-    "rentabilidad_fcf": 7.44,
-    "deuda_neta_ebitda": 1.79
-   },
    {
     "ticker": "MWH",
     "nombre": "SOLV Energy",
@@ -17201,14 +17165,50 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-12",
     "url": "https://www.sec.gov/Archives/edgar/data/2065636/000206563626000005/0002065636-26-000005-index.htm",
-    "precio": 29.4,
-    "capitalizacion": 3885493180.7999997,
-    "ev": 3463361180.7999997,
+    "precio": 28.95,
+    "capitalizacion": 3826021346.4,
+    "ev": 3403889346.4,
     "per": null,
     "precio_ventas": null,
     "ev_ebitda": null,
     "rentabilidad_fcf": null,
     "deuda_neta_ebitda": null
+   },
+   {
+    "ticker": "GVA",
+    "nombre": "Granite Construction",
+    "cik": "0000861459",
+    "calculado": "2026-12-29",
+    "soportada": true,
+    "version": 3,
+    "logo": "logos/GVA.png",
+    "industria": "Construction",
+    "web": "https://www.graniteconstruction.com",
+    "pais": "US",
+    "ingresos": 5300038000,
+    "crecimiento": 25.11,
+    "margen_bruto": 16.08,
+    "margen_operativo": 7.45,
+    "margen_neto": -4.99,
+    "margen_fcf": 8.36,
+    "beneficio_neto": -264621000,
+    "ebitda": 582676000,
+    "fcf": 443155000,
+    "caja": 512373000,
+    "deuda": 1556025000,
+    "acciones": 44130293,
+    "periodo_fin": "2026-09-30",
+    "informe": "10-Q",
+    "informe_fecha": "2026-10-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/861459/000086145926000042/0000861459-26-000042-index.htm",
+    "precio": 133.76,
+    "capitalizacion": 5902867991.679999,
+    "ev": 6946519991.679999,
+    "per": null,
+    "precio_ventas": 1.11,
+    "ev_ebitda": 11.92,
+    "rentabilidad_fcf": 7.51,
+    "deuda_neta_ebitda": 1.79
    },
    {
     "ticker": "TPC",
@@ -17237,13 +17237,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-04",
     "url": "https://www.sec.gov/Archives/edgar/data/77543/000007754326000220/0000077543-26-000220-index.htm",
-    "precio": 104.04,
-    "capitalizacion": 5469290932.68,
-    "ev": 4761882932.68,
-    "per": 38.8,
-    "precio_ventas": 0.87,
-    "ev_ebitda": 12.01,
-    "rentabilidad_fcf": 12.3,
+    "precio": 102.27,
+    "capitalizacion": 5376243595.59,
+    "ev": 4668835595.59,
+    "per": 38.14,
+    "precio_ventas": 0.86,
+    "ev_ebitda": 11.77,
+    "rentabilidad_fcf": 12.51,
     "deuda_neta_ebitda": -1.78
    },
    {
@@ -17273,13 +17273,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-24",
     "url": "https://www.sec.gov/Archives/edgar/data/67215/000006721526000050/0000067215-26-000050-index.htm",
-    "precio": 176.29,
-    "capitalizacion": 5257200502.8,
-    "ev": 7873215502.8,
-    "per": 16.46,
-    "precio_ventas": 0.7,
-    "ev_ebitda": 9.39,
-    "rentabilidad_fcf": 5.07,
+    "precio": 174.19,
+    "capitalizacion": 5194575730.8,
+    "ev": 7810590730.8,
+    "per": 16.26,
+    "precio_ventas": 0.69,
+    "ev_ebitda": 9.32,
+    "rentabilidad_fcf": 5.13,
     "deuda_neta_ebitda": 3.12
    },
    {
@@ -17309,12 +17309,12 @@
     "informe": "10-Q",
     "informe_fecha": "2026-10-28",
     "url": "https://www.sec.gov/Archives/edgar/data/700923/000070092326000052/0000700923-26-000052-index.htm",
-    "precio": 322.74,
-    "capitalizacion": 5025064381.92,
-    "ev": 5214824381.92,
-    "per": 26.01,
-    "precio_ventas": 1.16,
-    "ev_ebitda": 15.26,
+    "precio": 322.89,
+    "capitalizacion": 5027399883.12,
+    "ev": 5217159883.12,
+    "per": 26.02,
+    "precio_ventas": 1.17,
+    "ev_ebitda": 15.27,
     "rentabilidad_fcf": 2.73,
     "deuda_neta_ebitda": 0.56
    },
@@ -17345,13 +17345,13 @@
     "informe": "10-Q",
     "informe_fecha": "2026-11-06",
     "url": "https://www.sec.gov/Archives/edgar/data/2015845/000201584526000061/0002015845-26-000061-index.htm",
-    "precio": 92.39,
-    "capitalizacion": 4717817742.4,
-    "ev": 5019971742.4,
-    "per": 16.3,
+    "precio": 92.56,
+    "capitalizacion": 4726498649.6,
+    "ev": 5028652649.6,
+    "per": 16.33,
     "precio_ventas": 1.01,
-    "ev_ebitda": 11.86,
-    "rentabilidad_fcf": 5.03,
+    "ev_ebitda": 11.88,
+    "rentabilidad_fcf": 5.02,
     "deuda_neta_ebitda": 0.71
    }
   ]
