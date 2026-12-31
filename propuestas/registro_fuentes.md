@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2026-12-31
+
+_Lo útil hoy vino de la SEC: el 8-K de Arbutus del 29-dic confirmó el fallo del Circuito Federal a favor de Moderna (caso 1498, hasta 1.300 M$). Las webs oficiales y las salas de prensa no traían nada nuevo, y los titulares de Finnhub y Yahoo eran casi todo opinión de fin de año (ruido). Las búsquedas acotadas a redditinc.com fueron rechazadas por el proxy, y siguen sin leerse las dos lecturas pendientes de ORCL._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 0, MarketWatch 0, Morningstar 3, CNBC 0, Reuters 0, FT 0, Investing 0, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 108, Google News 20, Seeking Alpha 6, Yahoo Finance 0, Marketaux 2, Medios (prensa, sector y agencias) 2.
+- **Fuentes con fallo** (nº de compañías): Sala de prensa 1.
+- **Compañías con señal para la revisión de internet:** GOOGL (1 nota(s) de prensa o noticia(s) sectorial(es)).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 50 % alc. | — | 0 |
+| GOOGL | 24 | 10 | 8 | 2 | 0 | 2 | 2 | 86 % alc. | — | 0 |
+| RDDT | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 55 % alc. | — | 0 |
+| AMZN | 20 | 11 | 3 | 2 | 0 | 0 | 0 | 62 % alc. | — | 0 |
+| VST | 6 | 5 | 1 | 0 | 0 | 0 | 0 | 89 % alc. | — | 0 |
+| AVGO | 13 | 11 | 1 | 1 | 0 | 0 | 0 | 70 % alc. | — | 0 |
+| PEP | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 55 % alc. | — | 0 |
+| PATH | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 91 % alc. | — | 0 |
+| ORCL | 14 | 9 | 4 | 1 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| MRNA | 16 | 9 | 1 | 0 | 0 | 0 | 0 | 60 % alc. | — | 3 |
+| MRVL | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 75 % alc. | — | 0 |
+| AGX | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| MLM | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| AMD | 10 | 9 | 1 | 0 | 0 | 0 | 0 | 67 % alc. | — | 0 |
+| BE | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 89 % alc. | — | 0 |
+| META | 13 | 13 | 0 | 0 | 0 | 0 | 0 | 75 % alc. | — | 0 |
+
 ## 2026-12-30
 
 _Lo útil vino de la SEC (8-K 1.05 de Alphabet sobre el robo de código de Gemini 4, leído en lecturas/) y de la búsqueda web (prohibición de las gafas de Meta en los Países Bajos, Anadolu; consenso de MarketBeat para ORCL y META; GuruFocus resolvió la lectura pendiente de AGX). Ruido: titulares de opinión y comparativas de Finnhub para APP, PATH y ORCL, y anuncios de bufetes sobre UiPath. No se pudieron leer The Information (de pago, financiación de chips de OpenAI para Oracle) ni la nota de Oracle sobre Project Jupiter del 23-dic; ninguna web oficial falló en lecturas/_estado.json._
