@@ -2,6 +2,34 @@
 
 Una entrada por día (la más reciente arriba). La escribe la tarea programada de la mañana con `python scripts/registro_fuentes.py`. Sirve para ver qué aporta cada fuente y decidir qué quitar o añadir.
 
+## 2027-01-01
+
+_Lo útil vino de la SEC (el 10-Q de Oracle confirma la línea de crédito de un proveedor de hasta 15.700 M$, lo que cierra la lectura pendiente de The Information), de la web oficial de AMD (keynote en CES 2027 el 5-ene) y de AP vía Broadband Breakfast (la ley de control de exportación de chips entra en vigor sin firma el 1-ene). Semana festiva: Finnhub y Google News trajeron sobre todo ruido (listas de fin de año y cotizaciones de Reuters y Barron's sin contenido) y las alertas de Gmail solo nombraron a AMD de forma indirecta (control de exportación de chips). Fallos: ir.martinmarietta.com sigue sin descargarse (todas sus páginas) y la página de notas de Broadcom tampoco; la declaración de Oracle sobre Project Jupiter del 23-dic sigue sin aparecer en las búsquedas._
+
+- **Alertas en Gmail** (infomercados.gbx@gmail.com, últimas 24 h): Bloomberg 10, MarketWatch 5, Morningstar 13, CNBC 0, Reuters 0, FT 9, Investing 1, Otros 0.
+- **Titulares nuevos en 24 h (todas las compañías):** Finnhub 92, Google News 6, Seeking Alpha 2, Yahoo Finance 2, Marketaux 7, Medios (prensa, sector y agencias) 4.
+- **Fuentes con fallo** (nº de compañías): Sala de prensa 2.
+- **Compañías con señal para la revisión de internet:** APP (1 nota(s) de prensa o noticia(s) sectorial(es)); GOOGL (1 nota(s) de prensa o noticia(s) sectorial(es)).
+
+| Compañía | Titulares 24 h | Finnhub | Google News | Seeking Alpha | Yahoo Finance | Marketaux | Medios (prensa, sector y agencias) | StockTwits | Reddit 7 d | Alertas Gmail |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|
+| APP | 6 | 4 | 1 | 0 | 0 | 0 | 1 | 67 % alc. | — | 0 |
+| GOOGL | 15 | 6 | 3 | 2 | 1 | 2 | 1 | 60 % alc. | — | 0 |
+| RDDT | 4 | 3 | 0 | 0 | 0 | 0 | 1 | 50 % alc. | — | 0 |
+| AMZN | 11 | 10 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| VST | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| AVGO | 9 | 8 | 0 | 0 | 0 | 1 | 0 | 58 % alc. | — | 0 |
+| PEP | 8 | 7 | 0 | 0 | 1 | 0 | 0 | 50 % alc. | — | 0 |
+| PATH | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 92 % alc. | — | 0 |
+| ORCL | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 86 % alc. | — | 0 |
+| MRNA | 11 | 7 | 0 | 0 | 0 | 1 | 0 | 56 % alc. | — | 0 |
+| MRVL | 6 | 6 | 0 | 0 | 0 | 0 | 0 | 56 % alc. | — | 0 |
+| AGX | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 100 % alc. | — | 0 |
+| MLM | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 100 % alc. | — | 0 |
+| AMD | 7 | 6 | 0 | 0 | 0 | 1 | 0 | 82 % alc. | — | 2 |
+| BE | 8 | 7 | 0 | 0 | 0 | 1 | 0 | 86 % alc. | — | 0 |
+| META | 13 | 12 | 0 | 0 | 0 | 0 | 1 | 88 % alc. | — | 0 |
+
 ## 2026-12-31
 
 _Lo útil hoy vino de la SEC: el 8-K de Arbutus del 29-dic confirmó el fallo del Circuito Federal a favor de Moderna (caso 1498, hasta 1.300 M$). Las webs oficiales y las salas de prensa no traían nada nuevo, y los titulares de Finnhub y Yahoo eran casi todo opinión de fin de año (ruido). Las búsquedas acotadas a redditinc.com fueron rechazadas por el proxy, y siguen sin leerse las dos lecturas pendientes de ORCL._
