@@ -38,7 +38,7 @@
    "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFtRWQ==",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 17,
+   "titulares": 11,
    "error": null
   },
   "prnewswire": {
@@ -62,7 +62,7 @@
    "url": "https://www.world-nuclear-news.org/rss",
    "tipo": "sectorial",
    "ok": true,
-   "titulares": 31,
+   "titulares": 27,
    "error": null
   },
   "ciodive": {
@@ -206,7 +206,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Abroadcom.com%2Fcompany%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 4,
+   "titulares": 2,
    "error": null
   },
   "sala:PEP": {
@@ -230,7 +230,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Aoracle.com%2Fnews+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 7,
+   "titulares": 5,
    "error": null
   },
   "sala:MRNA": {
@@ -238,7 +238,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Amodernatx.com+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "tipo": "nota_prensa",
    "ok": true,
-   "titulares": 17,
+   "titulares": 14,
    "error": null
   },
   "cnbc_mercados": {
@@ -278,7 +278,7 @@
    "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
    "tipo": "prensa",
    "ok": true,
-   "titulares": 61,
+   "titulares": 60,
    "error": null
   },
   "wsj_tecnologia": {
@@ -334,7 +334,7 @@
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada",
    "tipo": "prensa",
    "ok": true,
-   "titulares": 80,
+   "titulares": 74,
    "error": null
   },
   "constructiondive": {
@@ -389,9 +389,9 @@
    "medio": "Sala de prensa de Martin Marietta Materials",
    "url": "https://ir.martinmarietta.com/rss/news-releases.xml",
    "tipo": "nota_prensa",
-   "ok": true,
-   "titulares": 10,
-   "error": null
+   "ok": false,
+   "titulares": 0,
+   "error": "https://ir.martinmarietta.com/rss/news-releases.xml: HTTPError: HTTP Error 403: Forbidden"
   },
   "sala:AMD": {
    "medio": "Sala de prensa de Advanced Micro Devices",
@@ -425,5 +425,5 @@
   "Marketaux"
  ],
  "puente_google": null,
- "generado": "2026-12-31T03:49:47+00:00"
+ "generado": "2027-01-01T03:56:18+00:00"
 }
