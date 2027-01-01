@@ -6,11 +6,11 @@
   "hq": "Raleigh, Carolina del Norte",
   "founded": "1993 (salida a bolsa en 1994)",
   "employees": "~9.600 (31-ene-2026, antes de LNA)",
-  "asOf": "25-dic-2026",
+  "asOf": "1-ene-2027",
   "fav": false,
   "autogenerado": "2026-12-01",
   "nextEarnings": "9-feb-2027 (4T26 y guía 2027; fecha estimada, por confirmar)",
-  "repasoFondo": "25-dic-2026"
+  "repasoFondo": "1-ene-2027"
  },
  "overview": {
   "thesis": "Productor de áridos con ~500 canteras y reservas para ~85 años en mercados locales donde el transporte encarece la competencia lejana; con Lhoist North America suma un negocio de cal de márgenes altos. Lo mueve subir precios cada año y bajar la deuda que dejó la compra; el riesgo principal es que la construcción privada y la energía aprieten antes de desapalancarse.",
@@ -61,10 +61,6 @@
    {
     "d": "4T26",
     "t": "Repago de ~500 M$ de deuda anunciado en la llamada del 3T26"
-   },
-   {
-    "d": "31-dic-2026",
-    "t": "Pago del dividendo trimestral de 0,84 $"
    },
    {
     "d": "1-ene-2027",
@@ -2270,6 +2266,102 @@
     "d": "25-dic-2026"
    },
    "verificacion": "La fuente es el 10-Q 0001193125-26-447418, último informe de data/MLM.json.",
+   "motivo": "Repaso semanal a fondo (energía, construcción y chips)"
+  },
+  {
+   "fecha": "2027-01-01",
+   "campo": "overview.catalysts",
+   "antes": [
+    {
+     "d": "4T26",
+     "t": "Repago de ~500 M$ de deuda anunciado en la llamada del 3T26"
+    },
+    {
+     "d": "31-dic-2026",
+     "t": "Pago del dividendo trimestral de 0,84 $"
+    },
+    {
+     "d": "1-ene-2027",
+     "t": "Subidas de precios de áridos para devolver la relación precio-coste a positivo"
+    },
+    {
+     "d": "9-feb-2027",
+     "t": "Resultados del 4T26 y guía de 2027 (fecha estimada)"
+    },
+    {
+     "d": "2T27",
+     "t": "El límite de apalancamiento de los préstamos baja de 4,75x a 4,25x deuda neta/EBITDA"
+    },
+    {
+     "d": "ago-2027",
+     "t": "Cierre de la contabilidad de compra de LNA (periodo de medición de un año)"
+    },
+    {
+     "d": "ago-2028",
+     "t": "Objetivo: deuda neta por debajo de 2,5x el EBITDA a los 24 meses del cierre de LNA"
+    }
+   ],
+   "despues": [
+    {
+     "d": "4T26",
+     "t": "Repago de ~500 M$ de deuda anunciado en la llamada del 3T26"
+    },
+    {
+     "d": "1-ene-2027",
+     "t": "Subidas de precios de áridos para devolver la relación precio-coste a positivo"
+    },
+    {
+     "d": "9-feb-2027",
+     "t": "Resultados del 4T26 y guía de 2027 (fecha estimada)"
+    },
+    {
+     "d": "2T27",
+     "t": "El límite de apalancamiento de los préstamos baja de 4,75x a 4,25x deuda neta/EBITDA"
+    },
+    {
+     "d": "ago-2027",
+     "t": "Cierre de la contabilidad de compra de LNA (periodo de medición de un año)"
+    },
+    {
+     "d": "ago-2028",
+     "t": "Objetivo: deuda neta por debajo de 2,5x el EBITDA a los 24 meses del cierre de LNA"
+    }
+   ],
+   "porque": "Se quita el pago del dividendo trimestral del 31-dic-2026, ya pasado; el resto de catalizadores sigue igual.",
+   "fuente": {
+    "t": "10-Q (último informe revisado, presentado el 2026-11-04)",
+    "u": "https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/mlm-20260930.htm",
+    "d": "1-ene-2027"
+   },
+   "verificacion": "Comparado exactamente con analysis/MLM.json → overview.catalysts: solo falta el elemento «31-dic-2026 · Pago del dividendo trimestral de 0,84 $» (ya pasado); los otros 6 son idénticos y van en el mismo orden.",
+   "motivo": "Repaso semanal a fondo (energía, construcción y chips)"
+  },
+  {
+   "fecha": "2027-01-01",
+   "campo": "meta.asOf",
+   "antes": "25-dic-2026",
+   "despues": "1-ene-2027",
+   "porque": "Repaso semanal a fondo del 1-ene-2027 con la lista de comprobación completa.",
+   "fuente": {
+    "t": "10-Q (último informe revisado, presentado el 2026-11-04)",
+    "u": "https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/mlm-20260930.htm",
+    "d": "1-ene-2027"
+   },
+   "verificacion": "La fuente citada es el último informe de data/MLM.json → ultimo_informe (10-Q 0001193125-26-447418, presentado el 2026-11-04); 1-ene-2027 es la fecha del repaso semanal.",
+   "motivo": "Repaso semanal a fondo (energía, construcción y chips)"
+  },
+  {
+   "fecha": "2027-01-01",
+   "campo": "meta.repasoFondo",
+   "antes": "25-dic-2026",
+   "despues": "1-ene-2027",
+   "porque": "Repaso semanal a fondo del 1-ene-2027.",
+   "fuente": {
+    "t": "10-Q (último informe revisado, presentado el 2026-11-04)",
+    "u": "https://www.sec.gov/Archives/edgar/data/916076/000119312526447418/mlm-20260930.htm",
+    "d": "1-ene-2027"
+   },
+   "verificacion": "La fuente citada es el último informe de data/MLM.json → ultimo_informe (10-Q 0001193125-26-447418, presentado el 2026-11-04); 1-ene-2027 es la fecha del repaso semanal.",
    "motivo": "Repaso semanal a fondo (energía, construcción y chips)"
   }
  ],

@@ -6,9 +6,9 @@
   "hq": "Irving, Texas",
   "founded": "2016 (raíces en TXU, 1882)",
   "employees": "6.390",
-  "asOf": "25-dic-2026",
+  "asOf": "1-ene-2027",
   "nextEarnings": "24-feb-2027 (4T26, tras el cierre; fecha estimada, sin confirmar)",
-  "repasoFondo": "25-dic-2026"
+  "repasoFondo": "1-ene-2027"
  },
  "overview": {
   "thesis": "Productor eléctrico con ~49.000 MW (6.448 MW nucleares), ~5 millones de clientes minoristas y contratos de 20 años con Amazon y Meta. La guía de 2027 (7.700–8.500 M$ de EBITDA ajustado, generación cubierta al ~98%) y las recompras sostienen su objetivo de ~70% más FCF por acción entre 2027 y 2030; los riesgos principales son los precios de la luz en Texas desde 2028 y la deuda tras Cogentrix.",
@@ -5018,6 +5018,34 @@
     "d": "25-dic-2026"
    },
    "verificacion": "La fuente es el 10-Q 0001692819-26-000025, último informe de data/VST.json.",
+   "motivo": "Repaso semanal a fondo (energía, construcción y chips)"
+  },
+  {
+   "fecha": "2027-01-01",
+   "campo": "meta.asOf",
+   "antes": "25-dic-2026",
+   "despues": "1-ene-2027",
+   "porque": "Repaso semanal a fondo del 1-ene-2027 con la lista de comprobación completa.",
+   "fuente": {
+    "t": "10-Q (último informe revisado, presentado el 2026-11-09)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
+    "d": "1-ene-2027"
+   },
+   "verificacion": "La fuente citada es el último informe de data/VST.json → ultimo_informe (10-Q 0001692819-26-000025, presentado el 2026-11-09); 1-ene-2027 es la fecha del repaso semanal.",
+   "motivo": "Repaso semanal a fondo (energía, construcción y chips)"
+  },
+  {
+   "fecha": "2027-01-01",
+   "campo": "meta.repasoFondo",
+   "antes": "25-dic-2026",
+   "despues": "1-ene-2027",
+   "porque": "Repaso semanal a fondo del 1-ene-2027.",
+   "fuente": {
+    "t": "10-Q (último informe revisado, presentado el 2026-11-09)",
+    "u": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
+    "d": "1-ene-2027"
+   },
+   "verificacion": "La fuente citada es el último informe de data/VST.json → ultimo_informe (10-Q 0001692819-26-000025, presentado el 2026-11-09); 1-ene-2027 es la fecha del repaso semanal.",
    "motivo": "Repaso semanal a fondo (energía, construcción y chips)"
   }
  ]
