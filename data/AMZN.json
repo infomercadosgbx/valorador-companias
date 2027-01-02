@@ -12448,12 +12448,12 @@
   "fuente": "SEC EDGAR · formularios 4",
   "resumen": {
    "compras_mercado": 0,
-   "ventas_mercado": 383551935.5,
+   "ventas_mercado": 383312165.5,
    "n_compras": 0,
-   "n_ventas": 82,
-   "ventas_con_plan": 383551935.5,
+   "n_ventas": 81,
+   "ventas_con_plan": 383312165.5,
    "compradores": [],
-   "desde": "2026-07-02"
+   "desde": "2026-07-03"
   },
   "operaciones": [
    {
@@ -14391,22 +14391,6 @@
     "plan_10b5_1": true,
     "fecha_presentacion": "2026-08-05",
     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000028/0001018724-26-000028-index.htm"
-   },
-   {
-    "fecha": "2026-07-01",
-    "codigo": "S",
-    "tipo": "Venta en mercado",
-    "acciones": 1000.0,
-    "precio": 239.77,
-    "importe": 239770.0,
-    "sentido": "venta",
-    "tras_operacion": 484527.0,
-    "clase": "Common Stock, par value $.01  per share",
-    "persona": "Herrington Douglas J",
-    "cargo": "CEO Worldwide Amazon Stores",
-    "plan_10b5_1": true,
-    "fecha_presentacion": "2026-07-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000022/0001018724-26-000022-index.htm"
    }
   ],
   "operaciones_por_filing": [
@@ -16185,34 +16169,9 @@
       "clase": "Common Stock, par value $.01  per share"
      }
     ]
-   },
-   {
-    "accn": "0001018724-26-000022",
-    "fecha_presentacion": "2026-07-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000022/0001018724-26-000022-index.htm",
-    "personas": [
-     {
-      "nombre": "Herrington Douglas J",
-      "cargo": "CEO Worldwide Amazon Stores"
-     }
-    ],
-    "plan_10b5_1": true,
-    "operaciones": [
-     {
-      "fecha": "2026-07-01",
-      "codigo": "S",
-      "tipo": "Venta en mercado",
-      "acciones": 1000.0,
-      "precio": 239.77,
-      "importe": 239770.0,
-      "sentido": "venta",
-      "tras_operacion": 484527.0,
-      "clase": "Common Stock, par value $.01  per share"
-     }
-    ]
    }
   ],
-  "n_formularios": 33
+  "n_formularios": 32
  },
  "riesgos_10k": {
   "version": 4,
@@ -16352,7 +16311,7 @@
  "precio": {
   "minimo_52s": 196,
   "maximo_52s": 287.2,
-  "beta": 1.4872665,
+  "beta": 1.4820883,
   "valor": 270.02,
   "cierre_anterior": 271.84,
   "moneda": "USD",
@@ -16454,23 +16413,157 @@
  "presentaciones_sec": [],
  "noticias": [
   {
-   "titular": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-starts-delivery-001018241.html",
-   "fecha": "2027-01-01",
-   "resumen": "Amazon.com (NasdaqGS:AMZN) is linked to Jeff Bezos' new AI venture, Prometheus, which is targeting much faster engineering cycles. Prometheus is using AI tools that Bezos has publicly endorsed to automate and compress complex hardware and software design work. Amazon is preparing",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=d7e07d4ea7a9df6bfbaefdf33ed2bd274b7e0eb6527f66507e7e4a8f9fd77331"
-  },
-  {
-   "titular": "What’s new on Prime Video in January 2027, including romantic comedy ‘You Deserve Each Other’ and Viking drama ‘Bloodaxe’",
-   "url": "https://www.aboutamazon.com/news/entertainment/new-prime-video-january-films-shows-sports-2027?utm_source=rss",
-   "fecha": "2026-12-31",
-   "resumen": "From Penn Badgley and Meghann Fahy’s new movie ‘You Deserve Each Other’ to Norse saga ‘Bloodaxe,’ here is everything coming to Prime Video in January.",
+   "titular": "5 ways Amazon is investing in Montana",
+   "url": "https://www.aboutamazon.com/news/community/amazon-investment-montana-jobs-infrastructure-small-business?utm_source=rss",
+   "fecha": "2027-01-02",
+   "resumen": "Amazon's investments are boosting Montana’s economy while creating opportunities for those who call Montana home.",
    "medio": "Amazon (sala de prensa)",
    "tipo": "nota_prensa",
    "via": "Sala de prensa de la compañía"
+  },
+  {
+   "titular": "5 Ways Amazon is investing in Utah",
+   "url": "https://www.aboutamazon.com/news/community/amazon-investment-utah-jobs-infrastructure-small-business?utm_source=rss",
+   "fecha": "2027-01-01",
+   "resumen": "Amazon’s investments are boosting the Beehive State’s economy while creating opportunities for those who call Utah home.",
+   "medio": "Amazon (sala de prensa)",
+   "tipo": "nota_prensa",
+   "via": "Sala de prensa de la compañía"
+  },
+  {
+   "titular": "5 ways Amazon is investing in New Mexico",
+   "url": "https://www.aboutamazon.com/news/community/amazon-investment-new-mexico-jobs-infrastructure-small-business?utm_source=rss",
+   "fecha": "2027-01-01",
+   "resumen": "Amazon’s investments are boosting the Land of Enchantment’s economy while creating opportunities for those who call New Mexico home.",
+   "medio": "Amazon (sala de prensa)",
+   "tipo": "nota_prensa",
+   "via": "Sala de prensa de la compañía"
+  },
+  {
+   "titular": "5 ways Amazon is investing in Hawaii",
+   "url": "https://www.aboutamazon.com/news/community/amazon-investment-hawaii-jobs-infrastructure-small-business?utm_source=rss",
+   "fecha": "2027-01-01",
+   "resumen": "Amazon’s investments are boosting the Aloha State’s economy while creating opportunities for those who call Hawaii home.",
+   "medio": "Amazon (sala de prensa)",
+   "tipo": "nota_prensa",
+   "via": "Sala de prensa de la compañía"
+  },
+  {
+   "titular": "5 ways Amazon is investing in Delaware",
+   "url": "https://www.aboutamazon.com/news/community/amazon-investment-delaware-jobs-infrastructure-small-business?utm_source=rss",
+   "fecha": "2027-01-01",
+   "resumen": "Amazon’s investments are boosting the First State’s economy while creating opportunities for those who call Delaware home.",
+   "medio": "Amazon (sala de prensa)",
+   "tipo": "nota_prensa",
+   "via": "Sala de prensa de la compañía"
+  },
+  {
+   "titular": "5 ways Amazon is investing in Minnesota",
+   "url": "https://www.aboutamazon.com/news/community/amazon-investment-minnesota-jobs-infrastructure-small-business?utm_source=rss",
+   "fecha": "2027-01-01",
+   "resumen": "Amazon’s investments are boosting the North Star State’s economy while creating opportunities for those who call Minnesota home.",
+   "medio": "Amazon (sala de prensa)",
+   "tipo": "nota_prensa",
+   "via": "Sala de prensa de la compañía"
+  },
+  {
+   "titular": "Ameren: An Affordable Way To Play The Data Center Boom",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4981451-ameren-an-affordable-way-to-play-the-data-center-boom",
+   "fecha": "2027-01-01",
+   "resumen": "AmerenÂ is a Buy: data center demand supports 8â10% annual EPS growth and a 2.78% dividend yield at a peer-like valuation.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=8755b159b388e2e4e9ae51ec09f620a222d0e5386cee1cf916c23c8e66fe885e"
+  },
+  {
+   "titular": "Estrenos que llegan a Netflix, Movistar Plus+, Amazon Prime Video y más este fin de semana",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMmt0WTlRX1JzbV9PY00wODRyTUJIRm1vSGNKTlZWVk5sNkwwa3IyVXpIaHlma1NTMkVQdWhOYU1WaWZtaENRdHUxanpaM1VyeXRLdGREVGZfNTcwdXUxcnN6QVBqYTl5aEJYYVFQem1DZ25FS1pzQnhrZ0VjZ211dVdZekFMVFZqbVFDNDdYcHVVaTlta3JCYlh3RFN6NlQwY1lfZy0xeDVBY0lCMTRvMHlSam01d3RvZWx4ZmtWV1pHRS1CcHI5U2dwLWp5VGIxZTBPVTVZcUlrVDBiVnJGM1had05tZ9IB-gFBVV95cUxQd0lrZWlLLWpwNGExaEJPUVJQSVNZbW51ZHAwQkFhVFV1RDBsZ1FFRmx0ZHdkaHlZSVhvQXd5dnQxTmRKTXNhMjFpTk42U1NjVmNYc1NFUk5JRjJlX0xTeHNPTlRoT2NSSEx4dzNTczQ5QkJFWnhkZ2xMem5PdlNRTW5Bd1pWZ3Zja3hnWFJJQ2dHUTVPdjhBdTYtSkFlLVNkdmhScW1Xd1NxRDBycUtCazA4eXdGcWVoSFhqWk5PM2cycDE4cmJWR0w3VGtiY0ZVb1kwT3R5VXEyQ3k4Zl9ZN2Q0T3JsNGFWdUJlMENvdmlNWVpxbmt3b2dB?oc=5",
+   "fecha": "2027-01-01",
+   "resumen": "",
+   "medio": "Cinco Días",
+   "tipo": "prensa",
+   "via": "Google News"
+  },
+  {
+   "titular": "1 Reason to Buy Amazon Stock for the New Year",
+   "medio": "Yahoo Finance",
+   "url": "https://www.fool.com/investing/2027/01/01/1-reason-to-buy-amazon-stock-for-the-new-year/",
+   "fecha": "2027-01-01",
+   "resumen": "Shoppers are starting to let AI agents buy for them, and Amazon is positioning itself to benefit.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=387376002d6363dbf94f63cb908434c3080e8e57e674320a0e05733fa2d6df94"
+  },
+  {
+   "titular": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+   "medio": "Yahoo Finance",
+   "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/",
+   "fecha": "2027-01-01",
+   "resumen": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=6e97db5bccdaca91be6dadad9e714448572ad36406df693e873a17709c540333"
+  },
+  {
+   "titular": "Here Comes 2027: Analysts Choose 3 Top Picks for the New Year",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/comes-2027-analysts-choose-3-190000724.html",
+   "fecha": "2027-01-01",
+   "resumen": "Another year has wound its way to an end, and 2027 is getting started. The only question left to consider is, what will happen on Monday, January 4, when the markets reopen? That’s what investors want to know, and that’s really the only question worth asking. Wall Street’s analys",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=46ce6580d90d61a74790d6efda88ed9d835ee568b7b1dedbf0787a33edf55ad2"
+  },
+  {
+   "titular": "How Much Risk is AI Market Concentration Posing?",
+   "medio": "Yahoo Finance",
+   "url": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing",
+   "fecha": "2027-01-01",
+   "resumen": "In this excerpt from his new book, \"Investing Through the Storm,\" Martin Pelletier discusses market concentration and emerging valuation risk.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=43d1332dd7fad304709fc140df610eba07588d993a3004f4153b213e0a966562"
+  },
+  {
+   "titular": "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
+   "medio": "Yahoo Finance",
+   "url": "https://247wallst.com/personal-finance/2027/01/01/delaware-decided-his-amazon-stock-was-abandoned-and-took-over-the-account-by-2015-the-shares-would-have-been-worth-about-100000-what-was-left-for-him-to-claim-was-about-8000/",
+   "fecha": "2027-01-01",
+   "resumen": "Walter Schramm bought Amazon in the late 1990s and never logged in again, as any devoted buy-and-hold investor would. When he finally checked, his account was empty, and the culprit was a rule most long-term holders have never heard of.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=2875dd2a2e3539e08e379e93d442ec7fe1c29f202e47b1f592875ef8cfa37f7d"
+  },
+  {
+   "titular": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
+   "medio": "Yahoo Finance",
+   "url": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/",
+   "fecha": "2027-01-01",
+   "resumen": "The upside potential from Alphabet’s AI investments could far outpace market share declines from Google Search.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=3184208f298d654207fcc6a35bc5899ab12e9f245ebee37c7d4dfbfe7a7b2b30"
+  },
+  {
+   "titular": "ETY: Very Attractive Price, But Substantial Tech Exposure Poses Risks In 2027",
+   "medio": "Seeking Alpha",
+   "url": "https://seekingalpha.com/article/4981405-ety-very-attractive-price-but-substantial-tech-exposure-poses-risks-in-2027",
+   "fecha": "2026-12-31",
+   "resumen": "Eaton Vance Tax-Managed Diversified Equity Income Fund's heavy technology exposure could pressure returns as rising rates and AI capital-spending concerns weigh on the sector.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=682af7a9bc3e110785a2e0f7dcfc890dcdf0a692d6523fc1e8616bdb9f2b0917"
+  },
+  {
+   "titular": "Final Trades: Amazon, Lockheed Martin and Clorox",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/video/2026/12/31/final-trades-amazon-lockheed-martin-and-clorox.html",
+   "fecha": "2026-12-31",
+   "resumen": "The Investment Committee gives you its top stocks to watch for the second half.",
+   "tipo": "prensa",
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=22681d46a9c0928581358e2645097119ebdba6a07511626b64aeaf9828d18ca4"
   },
   {
    "titular": "I Don't See A Tech Bubble Going Into 2027",
@@ -16513,112 +16606,6 @@
    "url_finnhub": "https://finnhub.io/api/news?id=f08e532bb70f3cef115150d2ad00ab589a1f5b9e861067517538b67ddeb5e62a"
   },
   {
-   "titular": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html",
-   "fecha": "2026-12-31",
-   "resumen": "AI data center deals reshape the story for Corning Corning (GLW) is back in focus after securing multi year optical connectivity agreements with Meta Platforms and Amazon, each estimated at US$6b, tied to AI driven data center build outs. Those long term commitments point to siza",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=3041b45a1712c646d56743da1d9e8185c213fcf1611643cc317b94f7c4cbd03b"
-  },
-  {
-   "titular": "3 Tech Giants to Buy in January and Hold for 20 Years",
-   "medio": "Yahoo Finance",
-   "url": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/",
-   "fecha": "2026-12-31",
-   "resumen": "Tech stocks have pulled back in recent months, giving long-term investors a chance to buy them at more attractive prices.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=a2efef6a3666513cdcbc1d0a6d0b3d71763ab12fada44bf00d3aab3ba8dd63e9"
-  },
-  {
-   "titular": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
-   "medio": "Yahoo Finance",
-   "url": "https://www.fool.com/coverage/better-buy/2026/12/31/mercadolibre-vs-shopify-which-stock-is-a-better-buy-for-2027/",
-   "fecha": "2026-12-31",
-   "resumen": "MercadoLibre posted about $38.5 billion in revenue over the 12 months ended Sept. 30, 2026, while Shopify reported about $14.2 billion over the same span.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=0fb3e6f20684bbf91667c1ea83ab0279c14b767d3e8f81d45a75293b309a9600"
-  },
-  {
-   "titular": "Anthropic's privacy problem just hit Wall Street",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html",
-   "fecha": "2026-12-31",
-   "resumen": "Anthropic (ANT) shares are sinking on the last trading day of 2026 as claims that Claude's desktop app sent private chat titles to a third-party tracker spill from X onto Wall Street. It's awkward timing for the \"safety-first\" lab, just hours after CEO Dario Amodei pledged to mak",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=439833691eb7c32c281dce63fd1f6368cef5b06f6bcbe0a5d312e488376de595"
-  },
-  {
-   "titular": "Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60%",
-   "medio": "Yahoo Finance",
-   "url": "https://247wallst.com/investing/2026/12/31/billionaire-chase-colemans-fund-cut-its-stake-in-one-amazon-rival-by-43-and-increased-another-by-nearly-60/",
-   "fecha": "2026-12-31",
-   "resumen": "Tiger Global went opposite ways on two emerging-market e-commerce giants that collide in Brazil. One has the faster growth and cheaper valuation, the other carries thinner margins and heavier debt. Which side of the bet looks riskier heading into 2027?",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=d12573f5f308d3d70eeca7c448597a3a54e8fcd12533eba24a0cdfbc8c0cbb3e"
-  },
-  {
-   "titular": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026",
-   "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?utm_source=rss",
-   "fecha": "2026-12-30",
-   "resumen": "Get the latest updates on how Amazon supports small businesses, creates jobs, sets up sustainability initiatives, and develops educational programs near AWS data centers.",
-   "medio": "Amazon (sala de prensa)",
-   "tipo": "nota_prensa",
-   "via": "Sala de prensa de la compañía"
-  },
-  {
-   "titular": "5 ways Amazon is investing in Wyoming",
-   "url": "https://www.aboutamazon.com/news/community/amazon-investment-wyoming-jobs-infrastructure-small-business?utm_source=rss",
-   "fecha": "2026-12-30",
-   "resumen": "Amazon’s investments are boosting the Cowboy State’s economy while creating opportunities for those who call Wyoming home.",
-   "medio": "Amazon (sala de prensa)",
-   "tipo": "nota_prensa",
-   "via": "Sala de prensa de la compañía"
-  },
-  {
-   "titular": "5 Ways Amazon is investing in Indiana",
-   "url": "https://www.aboutamazon.com/news/community/amazon-investment-alabama-jobs-infrastructure-small-business?utm_source=rss",
-   "fecha": "2026-12-30",
-   "resumen": "Amazon’s investments are boosting the Yellowhammer State’s economy while creating opportunities for those who call Alabama home.",
-   "medio": "Amazon (sala de prensa)",
-   "tipo": "nota_prensa",
-   "via": "Sala de prensa de la compañía"
-  },
-  {
-   "titular": "5 ways Amazon is investing in North Dakota",
-   "url": "https://www.aboutamazon.com/news/community/amazon-investment-north-dakota-jobs-infrastructure-small-business?utm_source=rss",
-   "fecha": "2026-12-30",
-   "resumen": "Amazon’s investments are boosting the Peace Garden State’s economy while creating opportunities for those who call North Dakota home.",
-   "medio": "Amazon (sala de prensa)",
-   "tipo": "nota_prensa",
-   "via": "Sala de prensa de la compañía"
-  },
-  {
-   "titular": "Amazon: What I Got Wrong About AI Capex (Rating Upgrade)",
-   "medio": "Seeking Alpha",
-   "url": "https://seekingalpha.com/article/4981209-amazon-what-i-got-wrong-about-ai-capex-rating-upgrade",
-   "fecha": "2026-12-30",
-   "resumen": "The bull case for Amazon: AWS growth could top 40% in 2027 and 2028, with rising profits supporting higher data center returns.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=9bd8d001c4cd9db3cd7f3c8dc9e1f835b60097aaf77c558aa354cf0b4e082dec"
-  },
-  {
-   "titular": "What's next for chip stocks in 2027? Citi Research weighs in",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/video/2026/12/31/whats-next-for-chip-stocks-in-2027-citi-research-weighs-in.html",
-   "fecha": "2026-12-30",
-   "resumen": "Citi Research's Scott Chronert favors diversifying semiconductor exposure beyond Nvidia to reduce concentration risk.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=8a961dff6870ea4d0b473d5217dce7e58c5fea831311aab23cbe3246b4fa8608"
-  },
-  {
    "titular": "Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue.",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOVBXaTNmTVF5S3l5dXZOUjVPdmVQTmoxSnFHSHR3d2lEVmxjd3VtUlRGYUJXdkdTTWJxTEJLRms1bWFERzNNMHpyMlp2TjZiUktBcTc5bDRra1FJbXhYS0hOUk5BajM1bDBpUmRBRWNhUVVKUWtTMFl5NlJFODBYdkFDaEZ5VU0?oc=5",
    "fecha": "2026-12-30",
@@ -16637,8 +16624,8 @@
    "via": "Google News"
   },
   {
-   "titular": "Amazon: Low Execution Risk In 2027",
-   "url": "https://seekingalpha.com/article/4981082-amazon-low-execution-risk-in-2027?source=feed_symbol_AMZN",
+   "titular": "Amazon: What I Got Wrong About AI Capex (Rating Upgrade)",
+   "url": "https://seekingalpha.com/article/4981209-amazon-what-i-got-wrong-about-ai-capex-rating-upgrade?source=feed_symbol_AMZN",
    "fecha": "2026-12-30",
    "resumen": "",
    "medio": "Seeking Alpha",
@@ -16646,13 +16633,14 @@
    "via": "RSS de Seeking Alpha"
   },
   {
-   "titular": "Microsoft, Palantir, Apple, CrowdStrike and Amazon are Dan Ives’ top tech picks for 2027",
-   "url": "https://seekingalpha.com/symbol/AMZN/news?source=feed_symbol_AMZN",
+   "titular": "What's next for chip stocks in 2027? Citi Research weighs in",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/video/2026/12/31/whats-next-for-chip-stocks-in-2027-citi-research-weighs-in.html",
    "fecha": "2026-12-30",
-   "resumen": "",
-   "medio": "Seeking Alpha",
+   "resumen": "Citi Research's Scott Chronert favors diversifying semiconductor exposure beyond Nvidia to reduce concentration risk.",
    "tipo": "prensa",
-   "via": "RSS de Seeking Alpha"
+   "via": "Finnhub",
+   "url_finnhub": "https://finnhub.io/api/news?id=8a961dff6870ea4d0b473d5217dce7e58c5fea831311aab23cbe3246b4fa8608"
   },
   {
    "titular": "AI Earnings Put the Trade's Split Leadership to the Test",
@@ -16683,15 +16671,6 @@
    "via": "Google News"
   },
   {
-   "titular": "Amazon.com Inc. (AMZN) Stock Price Today - The Wall Street Journal",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LUkFKS0NlWGRUS3NMWDVJem0xaEVTS2pscXBXWGNtT3lkc0kyNnJ3WDdKQTVwbUkybjdncFNUVE8zXzh4OGhGVU9JY1k1SmFLR1RpcA?oc=5",
-   "fecha": "2026-12-29",
-   "resumen": "",
-   "medio": "WSJ",
-   "tipo": "prensa",
-   "via": "Google News"
-  },
-  {
    "titular": "La sudadera de Tommy Hilfiger que Amazon rebaja un 69% y otras 14 de primeras marcas desde 15 euros",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORnlUNmRnM3RxSE1zVU40aHk0cDNnbkJlbGhTOWRfWHhGOWxJaWZEeng5d0tKOUR6NjRnanVBdDlDSF9yQkRQMEdSMzJ3eTNxaWFKcG1QRGh2czVNcFRYSy1oVmhYUTRyeU9EN1JTX09vWHViZDhCSzRsN3VVeGs5OExLTWxpZmJpcGxXTnNDWWxtMUQ2TWln0gGXAUFVX3lxTE9KMVRBOGpVVVhPenMwdVBZUk5ONnE5Q20wcUJyY2hUemN0U2RzQUZpa1ZpcU8yb2FjbXRiUjMzLXctYTVFa1lLZnJQU3dFUEtZZ2x4c1g1UURSR1hzc3UyQm5zemx1bUR5eElVOFJsS3RVZnZRXzF6VHVwUEMzVzBZUGpna3UyTUxnSWl5RTA1bzdpOXBMUG8?oc=5",
    "fecha": "2026-12-29",
@@ -16701,34 +16680,13 @@
    "via": "Google News"
   },
   {
-   "titular": "Google Discloses December 24-25 Cyber Intrusion Into Standalone Cloud Testing Environment Hosting Gemini Models; Security Teams Blocked Attacker’s Access To The Testing Environment",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/12/64475053/google-discloses-december-24-25-cyber-intrusion-standalone-cloud-testing-environment-hosting-gemini-",
+   "titular": "Amazon.com Inc. (AMZN) Stock Price Today - The Wall Street Journal",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LUkFKS0NlWGRUS3NMWDVJem0xaEVTS2pscXBXWGNtT3lkc0kyNnJ3WDdKQTVwbUkybjdncFNUVE8zXzh4OGhGVU9JY1k1SmFLR1RpcA?oc=5",
    "fecha": "2026-12-29",
-   "resumen": "On December 24 and 25, 2026, Google LLC (&#34;Google&#34;), a subsidiary of Alphabet Inc. (Alphabet&#34;), experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker",
+   "resumen": "",
+   "medio": "WSJ",
    "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=c08626b42b99c9ab575babab1ad70049aabeead6d9e3fc998f30f1c329e45fde"
-  },
-  {
-   "titular": "How Amazon.com Stacks Up Against MercadoLibre And eBay",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/news/26/12/64475035/how-amazoncom-stacks-up-against-mercadolibre-and-ebay",
-   "fecha": "2026-12-29",
-   "resumen": "Amazon.com’s P/S ratio is 3.7, the highest in the group and above the Broadline Retail industry median of 1.2. Its operating margin is 13.1%, above the 8.1% median.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=f0c8a8ad2eaeea8a655360d56b851b838982d4ae23d028b54094256a517c9dce"
-  },
-  {
-   "titular": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-   "medio": "Benzinga",
-   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64473379/nvidia-ai-chip-alternatives-axe",
-   "fecha": "2026-12-29",
-   "resumen": "Axe Compute CEO Chris Miglino says AI customers are increasingly asking for alternatives to Nvidia chips.",
-   "tipo": "prensa",
-   "via": "Finnhub",
-   "url_finnhub": "https://finnhub.io/api/news?id=cd45d4a9d7630627cb0aeace36196a25ed80a9f3683d7c76c0907b82bfc568be"
+   "via": "Google News"
   },
   {
    "titular": "8-K a la SEC: Otros hechos relevantes",
@@ -16746,13 +16704,13 @@
    "fuente": "StockTwits (API pública)",
    "url": "https://stocktwits.com/symbol/AMZN",
    "mensajes": 30,
-   "alcistas": 13,
-   "bajistas": 0,
-   "pct_alcista": 100,
-   "seguidores": 718127,
-   "desde": "2026-12-31",
-   "hasta": "2027-01-01",
-   "fecha": "2027-01-01"
+   "alcistas": 8,
+   "bajistas": 4,
+   "pct_alcista": 67,
+   "seguidores": 718186,
+   "desde": "2027-01-01",
+   "hasta": "2027-01-02",
+   "fecha": "2027-01-02"
   }
  },
  "noticias_fuentes": {
@@ -16773,7 +16731,7 @@
    },
    "Google News": {
     "ok": true,
-    "titulares": 19
+    "titulares": 17
    },
    "Seeking Alpha": {
     "ok": true,
@@ -16781,7 +16739,7 @@
    },
    "Yahoo Finance": {
     "ok": true,
-    "titulares": 7
+    "titulares": 11
    },
    "Marketaux": {
     "ok": true,
@@ -16789,7 +16747,7 @@
    },
    "RSS de medios": {
     "ok": true,
-    "titulares": 8
+    "titulares": 9
    },
    "Sala de prensa": {
     "ok": true,
@@ -22081,7 +22039,7 @@
    ],
    [
     "2026-12-31",
-    269.89
+    270.02
    ]
   ],
   "fuente": "Twelve Data (API oficial, plan gratuito)",
@@ -22089,11 +22047,11 @@
   "fecha": "2026-12-31",
   "ajuste": "splits"
  },
- "generado": "2027-01-01T03:50:21+00:00",
+ "generado": "2027-01-02T03:31:18+00:00",
  "peers": {
   "fuente_lista": "manual",
   "fuente_cifras": "SEC EDGAR (companyfacts, UDM) · precio Finnhub",
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "propia": {
    "ingresos": 797455000000,
    "crecimiento": 15.35,
